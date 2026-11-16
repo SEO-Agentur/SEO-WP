@@ -39,7 +39,12 @@
 			return;
 		}
 
+		// An empty field means "use the automatic value", so the badge then
+		// shows the length of what the page really outputs.
 		var length = input.value.length;
+		if ( 0 === length ) {
+			length = parseInt( badge.getAttribute( 'data-seo-wp-effective-length' ), 10 ) || 0;
+		}
 		badge.textContent = String( length );
 		badge.className = 'seo-wp-bulk-length is-' + statusFor( field, length );
 	}

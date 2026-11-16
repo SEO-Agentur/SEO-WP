@@ -45,9 +45,10 @@ final class Settings {
 	 */
 	private static function dedicated_pages(): array {
 		return array(
-			'sitemaps' => __( 'Sitemaps', 'seooptimierung-toolkit' ),
-			'security' => __( 'Security Headers', 'seooptimierung-toolkit' ),
-			'cleanup'  => __( 'WordPress Cleanup', 'seooptimierung-toolkit' ),
+			'sitemaps'     => __( 'Sitemaps', 'seooptimierung-toolkit' ),
+			'security'     => __( 'Security Headers', 'seooptimierung-toolkit' ),
+			'cleanup'      => __( 'WordPress Cleanup', 'seooptimierung-toolkit' ),
+			'verification' => __( 'Webmaster Verification', 'seooptimierung-toolkit' ),
 		);
 	}
 
@@ -71,6 +72,7 @@ final class Settings {
 			'block_ai_crawlers',
 			'enable_llms_txt',
 			'enable_llms_full_txt',
+			'enable_humans_txt',
 			'disable_author_archives',
 			'disable_date_archives',
 			'staging_noindex',
@@ -166,6 +168,10 @@ final class Settings {
 		'verification_baidu',
 		'verification_pinterest',
 		'verification_yandex',
+		'verification_facebook',
+		'verification_naver',
+		'verification_seznam',
+		'verification_ahrefs',
 		'cors_allowed_origin',
 		'local_business_street_address',
 		'local_business_locality',
@@ -415,6 +421,12 @@ final class Settings {
 			}
 		}
 
+		// Free field for further verification tags: only plain <meta name/property
+		// content> tags survive, everything else pasted with them is dropped.
+		if ( array_key_exists( Verification::OTHER_KEY, $input ) ) {
+			$clean[ Verification::OTHER_KEY ] = Verification::clean_meta_tags( wp_unslash( (string) $input[ Verification::OTHER_KEY ] ) );
+		}
+
 		foreach ( $input as $key => $value ) {
 			if ( ! is_string( $key ) || ! is_string( $value ) ) {
 				continue;
@@ -449,6 +461,14 @@ final class Settings {
 
 		if ( array_key_exists( 'llms_txt_custom', $input ) ) {
 			$clean['llms_txt_custom'] = sanitize_textarea_field( wp_unslash( (string) $input['llms_txt_custom'] ) );
+		}
+
+		if ( array_key_exists( 'humans_txt_custom', $input ) ) {
+			$clean['humans_txt_custom'] = sanitize_textarea_field( wp_unslash( (string) $input['humans_txt_custom'] ) );
+		}
+
+		if ( array_key_exists( 'llms_full_txt_custom', $input ) ) {
+			$clean['llms_full_txt_custom'] = sanitize_textarea_field( wp_unslash( (string) $input['llms_full_txt_custom'] ) );
 		}
 
 		if ( array_key_exists( 'critical_css', $input ) ) {
@@ -591,14 +611,15 @@ final class Settings {
 		}
 
 		$tabs = array(
-			'general'     => __( 'General', 'seooptimierung-toolkit' ),
-			'content'     => __( 'Content Types', 'seooptimierung-toolkit' ),
-			'sitemaps'    => __( 'Sitemaps', 'seooptimierung-toolkit' ),
-			'crawl'       => __( 'Crawl', 'seooptimierung-toolkit' ),
-			'performance' => __( 'Performance', 'seooptimierung-toolkit' ),
-			'cleanup'     => __( 'WordPress Cleanup', 'seooptimierung-toolkit' ),
-			'security'    => __( 'Security Headers', 'seooptimierung-toolkit' ),
-			'server'      => __( 'Server', 'seooptimierung-toolkit' ),
+			'general'      => __( 'General', 'seooptimierung-toolkit' ),
+			'content'      => __( 'Content Types', 'seooptimierung-toolkit' ),
+			'sitemaps'     => __( 'Sitemaps', 'seooptimierung-toolkit' ),
+			'crawl'        => __( 'Crawl', 'seooptimierung-toolkit' ),
+			'verification' => __( 'Webmaster Verification', 'seooptimierung-toolkit' ),
+			'performance'  => __( 'Performance', 'seooptimierung-toolkit' ),
+			'cleanup'      => __( 'WordPress Cleanup', 'seooptimierung-toolkit' ),
+			'security'     => __( 'Security Headers', 'seooptimierung-toolkit' ),
+			'server'       => __( 'Server', 'seooptimierung-toolkit' ),
 		);
 
 		$active_tab = $this->active_tab( $tabs );
@@ -631,6 +652,9 @@ final class Settings {
 				break;
 			case 'crawl':
 				$this->render_crawl_tab();
+				break;
+			case 'verification':
+				$this->render_verification_tab();
 				break;
 			case 'performance':
 				$this->render_performance_tab();
@@ -1056,6 +1080,82 @@ final class Settings {
 	}
 
 	/**
+	 * Renders the Webmaster Verification tab: one field per service whose
+	 * verification meta tag has a fixed name, plus a free field for the
+	 * tags of every other service.
+	 */
+	private function render_verification_tab(): void {
+		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'Paste either the code or the whole meta tag the service gives you; the tag is printed in the head of every page. Use these fields when the service lets you verify with an HTML tag.', 'seooptimierung-toolkit' ) . '</p></td></tr>';
+
+		$services = array(
+			'verification_google'    => array( __( 'Google Search Console', 'seooptimierung-toolkit' ), __( 'Settings > Ownership verification > HTML tag (URL-prefix property).', 'seooptimierung-toolkit' ) ),
+			'verification_bing'      => array( __( 'Bing Webmaster Tools', 'seooptimierung-toolkit' ), __( 'Add a site > HTML Meta Tag.', 'seooptimierung-toolkit' ) ),
+			'verification_pinterest' => array( __( 'Pinterest', 'seooptimierung-toolkit' ), __( 'Settings > Claimed accounts > Claim your website > add HTML tag.', 'seooptimierung-toolkit' ) ),
+			'verification_yandex'    => array( __( 'Yandex Webmaster', 'seooptimierung-toolkit' ), __( 'Add site > Meta tag.', 'seooptimierung-toolkit' ) ),
+			'verification_baidu'     => array( __( 'Baidu Webmaster', 'seooptimierung-toolkit' ), __( 'Site verification > HTML tag.', 'seooptimierung-toolkit' ) ),
+			'verification_facebook'  => array( __( 'Facebook / Meta', 'seooptimierung-toolkit' ), __( 'Business Settings > Brand safety > Domains > Add > Meta-tag verification.', 'seooptimierung-toolkit' ) ),
+			'verification_ahrefs'    => array( __( 'Ahrefs Webmaster Tools', 'seooptimierung-toolkit' ), __( 'Project > Ownership verification > HTML tag.', 'seooptimierung-toolkit' ) ),
+			'verification_naver'     => array( __( 'Naver Search Advisor', 'seooptimierung-toolkit' ), __( 'Site registration > HTML tag.', 'seooptimierung-toolkit' ) ),
+			'verification_seznam'    => array( __( 'Seznam Webmaster', 'seooptimierung-toolkit' ), __( 'Add site > Meta tag.', 'seooptimierung-toolkit' ) ),
+		);
+		$names    = Verification::meta_names();
+
+		foreach ( $services as $key => $service ) {
+			$this->text_field( $key, $service[0], __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
+			echo '<tr><td></td><td><p class="description">' . esc_html( $service[1] ) . ' <code>' . esc_html( $names[ $key ] ?? '' ) . '</code></p></td></tr>';
+		}
+
+		$this->textarea_field( Verification::OTHER_KEY, __( 'Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)', 'seooptimierung-toolkit' ) );
+		echo '<tr><td></td><td><p class="description">' . esc_html__( 'Paste the meta tags exactly as the service shows them, one per line. Only <meta name="…" content="…"> and <meta property="…" content="…"> tags are used; scripts, files and other markup are dropped when you save, and a tag one of the fields above already prints is not printed twice. If a service wants a script or a file instead, use its own method.', 'seooptimierung-toolkit' ) . '</p></td></tr>';
+	}
+
+	/**
+	 * Under the humans.txt field: an example of the format and, once the
+	 * file is on, a link to it.
+	 */
+	private function render_humans_note(): void {
+		$settings = get_option( self::OPTION_KEY, array() );
+		$settings = is_array( $settings ) ? $settings : array();
+
+		echo '<tr><td></td><td><p class="description">' . esc_html__( 'Format (humanstxt.org): headings like "/* TEAM */" followed by lines such as "Name: Jane Doe" and "Role: Editor". Write only what you want to publish; nothing is filled in for you.', 'seooptimierung-toolkit' );
+		if ( ! empty( $settings['enable_humans_txt'] ) ) {
+			echo ' <a href="' . esc_url( home_url( '/humans.txt' ) ) . '" target="_blank" rel="noopener">/humans.txt</a>';
+		}
+		echo '</p></td></tr>';
+	}
+
+	/**
+	 * Links to the two generated files, so the result of the fields above
+	 * can be looked at right away (the links only appear for files that are on).
+	 */
+	private function render_llms_links(): void {
+		$settings = get_option( self::OPTION_KEY, array() );
+		$settings = is_array( $settings ) ? $settings : array();
+		$links    = array();
+
+		if ( ! isset( $settings['enable_llms_txt'] ) || ! empty( $settings['enable_llms_txt'] ) ) {
+			$links[] = '<a href="' . esc_url( home_url( '/llms.txt' ) ) . '" target="_blank" rel="noopener">/llms.txt</a>';
+		}
+		if ( ! empty( $settings['enable_llms_full_txt'] ) ) {
+			$links[] = '<a href="' . esc_url( home_url( '/llms-full.txt' ) ) . '" target="_blank" rel="noopener">/llms-full.txt</a>';
+		}
+		if ( array() === $links ) {
+			return;
+		}
+
+		echo '<tr><th scope="row">' . esc_html__( 'Open the files', 'seooptimierung-toolkit' ) . '</th><td><p class="description">' . wp_kses(
+			implode( ' &middot; ', $links ),
+			array(
+				'a' => array(
+					'href'   => array(),
+					'target' => array(),
+					'rel'    => array(),
+				),
+			)
+		) . ' ' . esc_html__( '(save first to see changes)', 'seooptimierung-toolkit' ) . '</p></td></tr>';
+	}
+
+	/**
 	 * Renders the Crawl tab: robots.txt, llms.txt, verification,
 	 * archives, IndexNow.
 	 */
@@ -1069,11 +1169,18 @@ final class Settings {
 		$this->checkbox_field( 'enable_llms_txt', __( 'Enable /llms.txt (links plus each page\'s meta description)', 'seooptimierung-toolkit' ), true );
 		$this->checkbox_field( 'enable_llms_full_txt', __( 'Enable /llms-full.txt (additionally includes each page\'s body text)', 'seooptimierung-toolkit' ), false );
 		$this->textarea_field( 'llms_txt_custom', __( 'Custom llms.txt content (appended after the generated list)', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'verification_google', __( 'Google verification code', 'seooptimierung-toolkit' ), __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'verification_bing', __( 'Bing verification code', 'seooptimierung-toolkit' ), __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'verification_baidu', __( 'Baidu verification code', 'seooptimierung-toolkit' ), __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'verification_pinterest', __( 'Pinterest verification code', 'seooptimierung-toolkit' ), __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'verification_yandex', __( 'Yandex verification code', 'seooptimierung-toolkit' ), __( 'Code or the whole meta tag', 'seooptimierung-toolkit' ) );
+		$this->textarea_field( 'llms_full_txt_custom', __( 'Custom llms-full.txt content (appended after the generated list; while empty, the llms.txt text above is used)', 'seooptimierung-toolkit' ) );
+		$this->render_llms_links();
+		$this->checkbox_field( 'enable_humans_txt', __( 'Enable /humans.txt (a plain-text note about the people and the site behind it)', 'seooptimierung-toolkit' ), false );
+		$this->textarea_field( 'humans_txt_custom', __( 'Text of humans.txt (while empty, only a few facts about the site are listed)', 'seooptimierung-toolkit' ) );
+		$this->render_humans_note();
+		echo '<tr><th scope="row">' . esc_html__( 'Webmaster verification', 'seooptimierung-toolkit' ) . '</th><td><p class="description">';
+		printf(
+			/* translators: %s: link to the Webmaster Verification settings tab. */
+			esc_html__( 'The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others moved to %s.', 'seooptimierung-toolkit' ),
+			sprintf( '<a href="%1$s">%2$s</a>', esc_url( $this->tab_url( 'verification' ) ), esc_html__( 'Webmaster Verification', 'seooptimierung-toolkit' ) )
+		);
+		echo '</p></td></tr>';
 		$this->checkbox_field( 'auto_redirect_slug_change', __( 'When a published page\'s address changes, redirect the old address to the new one (301)', 'seooptimierung-toolkit' ), true );
 		$this->checkbox_field( 'auto_update_internal_links', __( '...and change links to the old address in your content and menus to the new one', 'seooptimierung-toolkit' ), true );
 		$this->checkbox_field( 'disable_author_archives', __( 'Disable author archives', 'seooptimierung-toolkit' ), false );

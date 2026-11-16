@@ -184,6 +184,7 @@ final class BulkEditor {
 		echo '<table class="widefat seo-wp-bulk-table">';
 		echo '<thead><tr>';
 		echo '<th>' . esc_html__( 'Content', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Slug', 'seooptimierung-toolkit' ) . '</th>';
 		echo '<th>' . esc_html__( 'Title', 'seooptimierung-toolkit' ) . '</th>';
 		echo '<th>' . esc_html__( 'Description', 'seooptimierung-toolkit' ) . '</th>';
 		echo '<th>' . esc_html__( 'Canonical', 'seooptimierung-toolkit' ) . '</th>';
@@ -228,8 +229,21 @@ final class BulkEditor {
 		$description = (string) get_post_meta( $post->ID, $this->meta_key( 'description', TitleDescription::META_DESCRIPTION ), true );
 		$canonical   = (string) get_post_meta( $post->ID, $this->meta_key( 'canonical', Canonical::META_CANONICAL ), true );
 		$noindex     = (string) get_post_meta( $post->ID, Robots::META_NOINDEX, true );
-		$post_type   = get_post_type_object( $post->post_type );
-		$edit_link   = (string) get_edit_post_link( $post->ID, 'raw' );
+
+		// What the page really outputs: the stored override with its
+		// {tokens} filled in, or — when nothing is stored — the template
+		// for this post type. Unknown (and not shown) while Coexistence Mode
+		// hands the output to Yoast or Rank Math.
+		$effective_title       = '';
+		$effective_description = '';
+		if ( ! CoexistenceMode::active() ) {
+			$resolver              = new TitleDescription();
+			$effective_title       = $resolver->resolve_title_for_post( $post );
+			$effective_description = $resolver->resolve_description_for_post( $post );
+		}
+
+		$post_type = get_post_type_object( $post->post_type );
+		$edit_link = (string) get_edit_post_link( $post->ID, 'raw' );
 
 		echo '<tr class="seo-wp-bulk-row" data-seo-wp-post-id="' . (int) $post->ID . '">';
 		printf(
@@ -239,18 +253,27 @@ final class BulkEditor {
 			esc_html( null !== $post_type ? $post_type->labels->singular_name : $post->post_type )
 		);
 		printf(
-			'<td><div class="seo-wp-bulk-length-wrap"><input type="text" name="seo_wp_bulk[%1$d][title]" value="%2$s" class="widefat seo-wp-bulk-ai-title seo-wp-bulk-length-input" data-seo-wp-length-field="title" />%3$s</div></td>',
+			'<td><textarea name="seo_wp_bulk[%1$d][slug]" rows="2" class="widefat seo-wp-bulk-slug" spellcheck="false">%2$s</textarea></td>',
 			(int) $post->ID,
-			esc_attr( $title ),
-			$this->length_badge( 'title', mb_strlen( $title ) ) // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- length_badge() escapes every attribute itself.
+			esc_textarea( rawurldecode( $post->post_name ) )
 		);
 		printf(
-			'<td><div class="seo-wp-bulk-length-wrap"><textarea name="seo_wp_bulk[%1$d][description]" rows="2" class="widefat seo-wp-bulk-ai-description seo-wp-bulk-length-input" data-seo-wp-length-field="description">%2$s</textarea>%3$s</div></td>',
+			'<td><div class="seo-wp-bulk-length-wrap"><textarea name="seo_wp_bulk[%1$d][title]" rows="2" placeholder="%3$s" class="widefat seo-wp-bulk-ai-title seo-wp-bulk-length-input" data-seo-wp-length-field="title">%2$s</textarea>%4$s%5$s</div></td>',
 			(int) $post->ID,
-			esc_textarea( $description ),
-			$this->length_badge( 'description', mb_strlen( $description ) ) // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- length_badge() escapes every attribute itself.
+			esc_textarea( $title ),
+			esc_attr( $effective_title ),
+			$this->length_badge( 'title', mb_strlen( '' !== $effective_title ? $effective_title : $title ), mb_strlen( $effective_title ) ), // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- length_badge() escapes every attribute itself.
+			$this->effective_note( $title, $effective_title ) // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- effective_note() escapes its output itself.
 		);
-		printf( '<td><input type="text" name="seo_wp_bulk[%1$d][canonical]" value="%2$s" class="widefat" /></td>', (int) $post->ID, esc_attr( $canonical ) );
+		printf(
+			'<td><div class="seo-wp-bulk-length-wrap"><textarea name="seo_wp_bulk[%1$d][description]" rows="2" placeholder="%2$s" class="widefat seo-wp-bulk-ai-description seo-wp-bulk-length-input" data-seo-wp-length-field="description">%3$s</textarea>%4$s%5$s</div></td>',
+			(int) $post->ID,
+			esc_attr( $effective_description ),
+			esc_textarea( $description ),
+			$this->length_badge( 'description', mb_strlen( '' !== $effective_description ? $effective_description : $description ), mb_strlen( $effective_description ) ), // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- length_badge() escapes every attribute itself.
+			$this->effective_note( $description, $effective_description ) // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- effective_note() escapes its output itself.
+		);
+		printf( '<td><textarea name="seo_wp_bulk[%1$d][canonical]" rows="2" class="widefat" spellcheck="false">%2$s</textarea></td>', (int) $post->ID, esc_textarea( $canonical ) );
 
 		echo '<td>';
 		printf( '<select name="seo_wp_bulk[%1$d][noindex]">', (int) $post->ID );
@@ -282,17 +305,44 @@ final class BulkEditor {
 	 * green in between. bulk-editor-ux.js re-renders this live as the
 	 * field is typed into; this is only the pre-JS/initial state.
 	 *
-	 * @param string $field  'title' or 'description', a LengthAdvisor::bands() key.
-	 * @param int    $length Current character count.
+	 * @param string $field            'title' or 'description', a LengthAdvisor::bands() key.
+	 * @param int    $length           Character count of what the page outputs (the stored value when the output is unknown).
+	 * @param int    $effective_length Character count of what the page outputs, used again when the field is emptied.
 	 */
-	private function length_badge( string $field, int $length ): string {
+	private function length_badge( string $field, int $length, int $effective_length = 0 ): string {
 		$status = LengthAdvisor::status( $field, $length );
 
 		return sprintf(
-			'<span class="seo-wp-bulk-length is-%1$s" data-seo-wp-length-field="%2$s">%3$d</span>',
+			'<span class="seo-wp-bulk-length is-%1$s" data-seo-wp-length-field="%2$s" data-seo-wp-effective-length="%4$d">%3$d</span>',
 			esc_attr( $status ),
 			esc_attr( $field ),
-			(int) $length
+			(int) $length,
+			(int) $effective_length
+		);
+	}
+
+	/**
+	 * The line under a field that shows what the page actually outputs:
+	 * for an empty field the automatic value from the template, for a
+	 * stored value that contains {tokens} the text they turn into. Nothing
+	 * when the stored value is already exactly what is output.
+	 *
+	 * @param string $stored    Value stored for this post (may be empty).
+	 * @param string $effective Value the page outputs.
+	 */
+	private function effective_note( string $stored, string $effective ): string {
+		if ( '' === $effective || $stored === $effective ) {
+			return '';
+		}
+
+		$label = '' === $stored
+			? __( 'Output (automatic):', 'seooptimierung-toolkit' )
+			: __( 'Output:', 'seooptimierung-toolkit' );
+
+		return sprintf(
+			'<span class="description seo-wp-bulk-effective"><strong>%1$s</strong> %2$s</span>',
+			esc_html( $label ),
+			esc_html( $effective )
 		);
 	}
 
@@ -317,6 +367,8 @@ final class BulkEditor {
 			$this->save_field( $post_id, $this->meta_key( 'title', TitleDescription::META_TITLE ), isset( $fields['title'] ) ? sanitize_text_field( (string) $fields['title'] ) : '' );
 			$this->save_field( $post_id, $this->meta_key( 'description', TitleDescription::META_DESCRIPTION ), isset( $fields['description'] ) ? sanitize_textarea_field( (string) $fields['description'] ) : '' );
 			$this->save_field( $post_id, $this->meta_key( 'canonical', Canonical::META_CANONICAL ), isset( $fields['canonical'] ) ? sanitize_text_field( (string) $fields['canonical'] ) : '' );
+
+			$this->save_slug( $post_id, isset( $fields['slug'] ) ? (string) $fields['slug'] : '' );
 
 			$noindex = isset( $fields['noindex'] ) ? sanitize_text_field( (string) $fields['noindex'] ) : '';
 			$this->save_field( $post_id, Robots::META_NOINDEX, in_array( $noindex, array( '0', '1' ), true ) ? $noindex : '' );
@@ -511,6 +563,33 @@ final class BulkEditor {
 			array(
 				'translated' => $translated,
 				'errors'     => $errors,
+			)
+		);
+	}
+
+	/**
+	 * Changes a post's slug when the field was edited. An empty field or one
+	 * that still holds the current slug is left alone, so saving a page of
+	 * rows never touches slugs nobody changed. The post goes through
+	 * wp_update_post(), so WordPress makes the slug unique and the slug
+	 * redirect/link-rewrite module reacts exactly as for an edit in the
+	 * post editor.
+	 *
+	 * @param int    $post_id Post ID.
+	 * @param string $raw     Slug as typed (already sanitized as textarea text).
+	 */
+	private function save_slug( int $post_id, string $raw ): void {
+		$slug = sanitize_title( $raw );
+		$post = get_post( $post_id );
+
+		if ( '' === $slug || ! $post instanceof WP_Post || rawurldecode( $post->post_name ) === $slug ) {
+			return;
+		}
+
+		wp_update_post(
+			array(
+				'ID'        => $post_id,
+				'post_name' => $slug,
 			)
 		);
 	}

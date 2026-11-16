@@ -29,6 +29,7 @@ use Seooptimierung\Toolkit\Admin\Settings;
 use Seooptimierung\Toolkit\Crawl\GoogleIndexing;
 use Seooptimierung\Toolkit\Crawl\ImageLinks;
 use Seooptimierung\Toolkit\Crawl\IndexNow;
+use Seooptimierung\Toolkit\Crawl\HumansTxt;
 use Seooptimierung\Toolkit\Crawl\LlmsTxt;
 use Seooptimierung\Toolkit\Crawl\NotFoundMonitor;
 use Seooptimierung\Toolkit\Crawl\Redirects;
@@ -104,6 +105,7 @@ final class Plugin {
 
 		( new RobotsTxt() )->register();
 		( new LlmsTxt() )->register();
+		( new HumansTxt() )->register();
 		( new Verification() )->register();
 		( new SpecialArchives() )->register();
 		( new IndexNow() )->register();

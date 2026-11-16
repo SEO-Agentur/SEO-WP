@@ -5443,3 +5443,131 @@ msgstr ""
 #: assets/blocks/blocks.js:51
 msgid "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr ""
+
+#: src/Admin/BulkEditor.php
+msgid "Output (automatic):"
+msgstr ""
+
+#: src/Admin/BulkEditor.php
+msgid "Output:"
+msgstr ""
+
+#: src/Admin/BulkEditor.php
+msgid "Slug"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Custom llms-full.txt content (appended after the generated list; while empty, the llms.txt text above is used)"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Open the files"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "(save first to see changes)"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Webmaster Verification"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others moved to %s."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Webmaster verification"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Paste either the code or the whole meta tag the service gives you; the tag is printed in the head of every page. Use these fields when the service lets you verify with an HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Google Search Console"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Bing Webmaster Tools"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Pinterest"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Yandex Webmaster"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Baidu Webmaster"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Facebook / Meta"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Ahrefs Webmaster Tools"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Naver Search Advisor"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Seznam Webmaster"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Add a site > HTML Meta Tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Add site > Meta tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Site verification > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Project > Ownership verification > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Site registration > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Paste the meta tags exactly as the service shows them, one per line. Only <meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags are used; scripts, files and other markup are dropped when you save, and a tag one of the fields above already prints is not printed twice. If a service wants a script or a file instead, use its own method."
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Enable /humans.txt (a plain-text note about the people and the site behind it)"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Text of humans.txt (while empty, only a few facts about the site are listed)"
+msgstr ""
+
+#: src/Admin/Settings.php
+msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
+msgstr ""

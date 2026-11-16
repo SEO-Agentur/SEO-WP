@@ -92,10 +92,36 @@
 	min-width: 100%;
 }
 
+/* Every text field can be dragged larger; long descriptions and slugs stay readable. */
+.seo-wp-bulk-table textarea {
+	resize: vertical;
+	box-sizing: border-box;
+	line-height: 1.4;
+}
+
+.seo-wp-bulk-table textarea.seo-wp-bulk-slug {
+	min-width: 150px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
 .seo-wp-bulk-length-wrap {
 	display: flex;
 	flex-direction: column;
 	gap: 2px;
+}
+
+.seo-wp-bulk-table input::placeholder,
+.seo-wp-bulk-table textarea::placeholder {
+	color: #50575e;
+	opacity: 0.75;
+}
+
+.seo-wp-bulk-effective {
+	display: block;
+	font-size: 12px;
+	line-height: 1.4;
+	word-break: break-word;
 }
 
 .seo-wp-bulk-length {

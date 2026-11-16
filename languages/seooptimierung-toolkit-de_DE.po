@@ -5443,3 +5443,131 @@ msgstr "Die aktuelle Seite verlinken"
 #: assets/blocks/blocks.js:51
 msgid "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr "Breadcrumbs erscheinen hier auf Seiten, die einen Pfad haben (nicht auf der Startseite)."
+
+#: src/Admin/BulkEditor.php
+msgid "Output (automatic):"
+msgstr "Ausgabe (automatisch):"
+
+#: src/Admin/BulkEditor.php
+msgid "Output:"
+msgstr "Ausgabe:"
+
+#: src/Admin/BulkEditor.php
+msgid "Slug"
+msgstr "Slug"
+
+#: src/Admin/Settings.php
+msgid "Custom llms-full.txt content (appended after the generated list; while empty, the llms.txt text above is used)"
+msgstr "Eigener Inhalt für llms-full.txt (wird hinter die erzeugte Liste gesetzt; solange leer, gilt der llms.txt-Text oben)"
+
+#: src/Admin/Settings.php
+msgid "Open the files"
+msgstr "Dateien öffnen"
+
+#: src/Admin/Settings.php
+msgid "(save first to see changes)"
+msgstr "(erst speichern, um Änderungen zu sehen)"
+
+#: src/Admin/Settings.php
+msgid "Webmaster Verification"
+msgstr "Webmaster-Verifizierung"
+
+#: src/Admin/Settings.php
+msgid "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others moved to %s."
+msgstr "Die Verifizierungscodes für Google, Bing, Pinterest, Yandex, Ahrefs und weitere sind jetzt unter %s zu finden."
+
+#: src/Admin/Settings.php
+msgid "Webmaster verification"
+msgstr "Webmaster-Verifizierung"
+
+#: src/Admin/Settings.php
+msgid "Paste either the code or the whole meta tag the service gives you; the tag is printed in the head of every page. Use these fields when the service lets you verify with an HTML tag."
+msgstr "Füge entweder den Code oder das ganze Meta-Tag ein, das der Dienst dir gibt; das Tag wird im Head jeder Seite ausgegeben. Nutze diese Felder, wenn der Dienst die Verifizierung per HTML-Tag erlaubt."
+
+#: src/Admin/Settings.php
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: src/Admin/Settings.php
+msgid "Bing Webmaster Tools"
+msgstr "Bing Webmaster Tools"
+
+#: src/Admin/Settings.php
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: src/Admin/Settings.php
+msgid "Yandex Webmaster"
+msgstr "Yandex Webmaster"
+
+#: src/Admin/Settings.php
+msgid "Baidu Webmaster"
+msgstr "Baidu Webmaster"
+
+#: src/Admin/Settings.php
+msgid "Facebook / Meta"
+msgstr "Facebook / Meta"
+
+#: src/Admin/Settings.php
+msgid "Ahrefs Webmaster Tools"
+msgstr "Ahrefs Webmaster Tools"
+
+#: src/Admin/Settings.php
+msgid "Naver Search Advisor"
+msgstr "Naver Search Advisor"
+
+#: src/Admin/Settings.php
+msgid "Seznam Webmaster"
+msgstr "Seznam Webmaster"
+
+#: src/Admin/Settings.php
+msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
+msgstr "Einstellungen > Inhabernachweis > HTML-Tag (Property mit URL-Präfix)."
+
+#: src/Admin/Settings.php
+msgid "Add a site > HTML Meta Tag."
+msgstr "Website hinzufügen > HTML-Meta-Tag."
+
+#: src/Admin/Settings.php
+msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
+msgstr "Einstellungen > Beanspruchte Konten > Website beanspruchen > HTML-Tag hinzufügen."
+
+#: src/Admin/Settings.php
+msgid "Add site > Meta tag."
+msgstr "Website hinzufügen > Meta-Tag."
+
+#: src/Admin/Settings.php
+msgid "Site verification > HTML tag."
+msgstr "Website-Verifizierung > HTML-Tag."
+
+#: src/Admin/Settings.php
+msgid "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
+msgstr "Unternehmenseinstellungen > Markensicherheit > Domains > Hinzufügen > Meta-Tag-Verifizierung."
+
+#: src/Admin/Settings.php
+msgid "Project > Ownership verification > HTML tag."
+msgstr "Projekt > Inhaberverifizierung > HTML-Tag."
+
+#: src/Admin/Settings.php
+msgid "Site registration > HTML tag."
+msgstr "Website-Registrierung > HTML-Tag."
+
+#: src/Admin/Settings.php
+msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
+msgstr "Weitere Verifizierungs-Tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
+
+#: src/Admin/Settings.php
+msgid "Paste the meta tags exactly as the service shows them, one per line. Only <meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags are used; scripts, files and other markup are dropped when you save, and a tag one of the fields above already prints is not printed twice. If a service wants a script or a file instead, use its own method."
+msgstr "Füge die Meta-Tags genau so ein, wie der Dienst sie zeigt, eines pro Zeile. Verwendet werden nur <meta name=\"…\" content=\"…\">- und <meta property=\"…\" content=\"…\">-Tags; Skripte, Dateien und anderes Markup werden beim Speichern entfernt, und ein Tag, das eines der Felder oben schon ausgibt, wird nicht doppelt ausgegeben. Verlangt ein Dienst stattdessen ein Skript oder eine Datei, nutze dessen eigene Methode."
+
+#: src/Admin/Settings.php
+msgid "Enable /humans.txt (a plain-text note about the people and the site behind it)"
+msgstr "Aktiviere /humans.txt (eine Textdatei über die Menschen und die Website dahinter)"
+
+#: src/Admin/Settings.php
+msgid "Text of humans.txt (while empty, only a few facts about the site are listed)"
+msgstr "Text der humans.txt (solange leer, werden nur ein paar Fakten zur Website aufgelistet)"
+
+#: src/Admin/Settings.php
+msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
+msgstr "Format (humanstxt.org): Überschriften wie \"/* TEAM */\", darunter Zeilen wie \"Name: Erika Mustermann\" und \"Role: Redaktion\". Schreibe nur, was du veröffentlichen willst; es wird nichts für dich ausgefüllt."

@@ -154,7 +154,7 @@ final class LlmsTxt {
 			}
 		}
 
-		$custom = $this->custom_content();
+		$custom = $this->custom_content( $full );
 		if ( '' !== $custom ) {
 			$lines[] = '';
 			$lines[] = $custom;
@@ -166,12 +166,21 @@ final class LlmsTxt {
 	/**
 	 * Reads the freely-editable custom content appended after the
 	 * auto-generated list, so site owners aren't limited to what this
-	 * plugin can infer on its own.
+	 * plugin can infer on its own. /llms-full.txt has a field of its own;
+	 * while that is empty it carries the /llms.txt text, as it did before
+	 * the field existed.
+	 *
+	 * @param bool $full Whether the full variant is being built.
 	 */
-	private function custom_content(): string {
+	private function custom_content( bool $full ): string {
 		$settings = get_option( self::OPTION_KEY, array() );
+		$custom   = isset( $settings['llms_txt_custom'] ) ? trim( (string) $settings['llms_txt_custom'] ) : '';
 
-		return isset( $settings['llms_txt_custom'] ) ? trim( (string) $settings['llms_txt_custom'] ) : '';
+		if ( $full && isset( $settings['llms_full_txt_custom'] ) && '' !== trim( (string) $settings['llms_full_txt_custom'] ) ) {
+			return trim( (string) $settings['llms_full_txt_custom'] );
+		}
+
+		return $custom;
 	}
 
 	/**

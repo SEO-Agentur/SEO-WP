@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.10.1
+Stable tag: 1.12.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,18 @@ Seooptimierung Toolkit integrates with several third-party services. Every one i
 **Resource Hint Scanner** — contacted only when you click "Scan site for suggestions" under Settings > Performance. Fetches your *own* site's pages (the home page and the newest post of a few content types) and your *own* stylesheets — never a third-party URL — to detect which external origins they load scripts, styles, fonts, images and media from. The result is a list of suggested lines you may choose to add to your own settings — nothing is applied automatically and nothing is sent anywhere else.
 
 == Changelog ==
+
+= 1.12.0 =
+* New: **/humans.txt** (Settings > Crawl, off by default). You write the text yourself (team, thanks, site notes, in the humanstxt.org format); while the field is empty only a few facts about the site are listed (name, address, language, date of the last update). Names of people are never filled in for you. A real humans.txt file in the web root takes precedence.
+
+= 1.11.0 =
+* New: **Webmaster Verification** tab. One field each for Google Search Console, Bing, Pinterest, Yandex, Baidu, Facebook/Meta, Ahrefs, Naver and Seznam (the code or the whole meta tag), with a hint where to find it. A free field takes the meta tags of every other service (for example CJ Affiliate or impact.com), one per line; only plain `<meta name/property content>` tags are kept, scripts and other markup are dropped when you save, and a tag one of the fields already prints is not printed twice.
+
+= 1.10.3 =
+* New: `/llms-full.txt` has its own text field (Settings > Crawl). It is appended after the generated list; while it is empty the `/llms.txt` text is used, as before. Links to the two files sit next to the fields.
+* New: the Bulk Editor has a **Slug** column. Saving only changes slugs you edited; WordPress keeps them unique and the automatic redirect and internal-link update for changed addresses work as in the post editor. The Title column is still the SEO title and never changes the page title or the slug.
+* New: Title, Description, Canonical and Slug fields in the Bulk Editor can be dragged larger.
+* Fixed: the Bulk Editor showed empty Title and Description fields for every page that has no value of its own, although the page outputs one from the template. Under each such field it now shows what the page really outputs, the length badge counts that text, and nothing is stored until you type something. A static front page uses the home template, as on the front end.
 
 = 1.10.1 =
 * Uninstalling the plugin now also removes the files it generated (the cache folder `uploads/seooptimierung-cache`) and empties the block it keeps in `.htaccess`.

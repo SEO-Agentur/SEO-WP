@@ -188,7 +188,14 @@ final class TitleDescription {
 		}
 
 		$defaults = self::defaults();
-		$template = (string) $this->option( "{$kind}_template_{$post->post_type}", $defaults[ "{$kind}_singular" ] );
+
+		// A static front page is answered with the home template on the
+		// front end (see template_for_current_context()), so do the same.
+		if ( 'page' === get_option( 'show_on_front' ) && (int) get_option( 'page_on_front' ) === (int) $post->ID ) {
+			$template = (string) $this->option( "{$kind}_template_home", $defaults[ "{$kind}_home" ] );
+		} else {
+			$template = (string) $this->option( "{$kind}_template_{$post->post_type}", $defaults[ "{$kind}_singular" ] );
+		}
 
 		return Renderer::render( $template, $values, $separator );
 	}
