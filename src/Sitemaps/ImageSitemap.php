@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Sitemaps;
 
 use Seooptimierung\Toolkit\Support\ContentRenderer;
+use Seooptimierung\Toolkit\Support\Url;
 use WP_Post;
 
 /**
@@ -41,24 +42,93 @@ final class ImageSitemap {
 		// literal <img> tags — reading raw post_content would miss them.
 		$post = get_post( $post_id );
 		if ( $post instanceof WP_Post && '' !== $post->post_content ) {
-			$images = array_merge( $images, self::extract_image_urls( ContentRenderer::render( $post ) ) );
+			$permalink = (string) get_permalink( $post_id );
+			foreach ( self::extract_image_urls( ContentRenderer::render( $post ) ) as $found ) {
+				// The sitemap protocol requires absolute URLs: a path written as
+				// "/assets/a.webp" or "img/a.webp" in the markup is resolved
+				// against the page it appears on.
+				$images[] = Url::absolute( $found, '' !== $permalink ? $permalink : home_url( '/' ) );
+			}
 		}
 
-		return array_values( array_unique( array_filter( $images ) ) );
+		$images = array_values( array_unique( array_filter( $images ) ) );
+
+		// A theme or plugin may rewrite such a path only while it prints the
+		// page, so the literal value in the stored content points at a file
+		// that doesn't exist on this server. Listing it would hand search
+		// engines an image URL that answers 404 — leave those out.
+		$images = array_values( array_filter( $images, array( $this, 'is_listable' ) ) );
+
+		/**
+		 * Filters the image URLs listed for a post in the image sitemap.
+		 *
+		 * @param string[] $images  Absolute image URLs.
+		 * @param int      $post_id Post ID.
+		 */
+		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.
+		return array_values( array_unique( array_filter( array_map( 'strval', (array) apply_filters( 'seooptimierung/sitemap/images', $images, $post_id ) ) ) ) );
 	}
 
 	/**
-	 * Extracts <img src="..."> URLs from a block of HTML. Pure string
-	 * logic, independent of WordPress, for easy unit testing.
+	 * Whether an image URL may be listed. Images on other hosts are
+	 * taken as-is; an image on this site must exist as a file below the
+	 * WordPress directory (uploads, theme, plugin assets all do).
+	 *
+	 * @param string $url Absolute image URL.
+	 */
+	private function is_listable( string $url ): bool {
+		$host = strtolower( (string) wp_parse_url( $url, PHP_URL_HOST ) );
+		if ( '' === $host || strtolower( (string) wp_parse_url( home_url( '/' ), PHP_URL_HOST ) ) !== $host ) {
+			return true;
+		}
+
+		$path = (string) wp_parse_url( $url, PHP_URL_PATH );
+		$base = (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH );
+		if ( '/' !== $base && 0 === strpos( $path, $base ) ) {
+			$path = substr( $path, strlen( $base ) - 1 );
+		}
+
+		$file = wp_normalize_path( untrailingslashit( ABSPATH ) . rawurldecode( $path ) );
+
+		// Stay inside the WordPress directory: "..", encoded or not, never gets out.
+		return 0 === strpos( $file, wp_normalize_path( ABSPATH ) ) && false === strpos( $file, '/../' ) && file_exists( $file );
+	}
+
+	/**
+	 * Extracts the image URL of every <img> tag in a block of HTML: its
+	 * src, or — when the src is only a lazy-loading placeholder (a data:
+	 * URI or empty) — the real URL from data-src / data-lazy-src /
+	 * data-original. Pure string logic, independent of WordPress, for
+	 * easy unit testing. URLs are returned as written (possibly
+	 * relative); resolve them with Support\Url::absolute().
 	 *
 	 * @param string $html HTML content to scan.
 	 * @return string[]
 	 */
 	public static function extract_image_urls( string $html ): array {
-		if ( ! preg_match_all( '/<img[^>]+src=["\']([^"\']+)["\']/i', $html, $matches ) ) {
+		if ( ! preg_match_all( '/<img\b[^>]*>/i', $html, $tags ) ) {
 			return array();
 		}
 
-		return $matches[1];
+		$urls = array();
+
+		foreach ( $tags[0] as $tag ) {
+			$candidate = '';
+			foreach ( array( 'src', 'data-src', 'data-lazy-src', 'data-original' ) as $attr ) {
+				if ( preg_match( '/(?<![\w-])' . preg_quote( $attr, '/' ) . '\s*=\s*(?:"([^"]*)"|\'([^\']*)\')/i', $tag, $m ) ) {
+					$value = '' !== $m[1] ? $m[1] : ( $m[2] ?? '' );
+					if ( '' !== trim( $value ) && 0 !== stripos( trim( $value ), 'data:' ) ) {
+						$candidate = $value;
+						break;
+					}
+				}
+			}
+
+			if ( '' !== $candidate ) {
+				$urls[] = $candidate;
+			}
+		}
+
+		return $urls;
 	}
 }
