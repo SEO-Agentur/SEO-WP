@@ -170,7 +170,18 @@ final class ImportWizard {
 		echo '<div class="seo-wp-import-progress" hidden><progress max="100" value="0"></progress> <span class="seo-wp-import-status"></span></div>';
 		echo '<div class="seo-wp-import-log"></div>';
 
-		if ( '' !== PluginRegistry::active_plugin_file( $source ) ) {
+		if ( PluginRegistry::is_network_active( $source ) ) {
+			printf(
+				'<p class="description seo-wp-import-network-note">%s</p>',
+				esc_html(
+					sprintf(
+						/* translators: %s: plugin name, e.g. "Yoast SEO". */
+						__( '%s is active for the whole network, so it is not switched off from here. Deactivate it in the Network Admin when you are ready; that affects every site of the network.', 'seooptimierung-toolkit' ),
+						PluginRegistry::label( $source )
+					)
+				)
+			);
+		} elseif ( '' !== PluginRegistry::active_plugin_file( $source ) ) {
 			printf(
 				'<p class="seo-wp-import-deactivate-wrap" hidden><button type="button" class="button seo-wp-import-deactivate">%s</button> <span class="seo-wp-import-deactivate-status"></span></p>',
 				esc_html(
@@ -191,59 +202,64 @@ final class ImportWizard {
 	 * source and reports what to call next.
 	 */
 	public function handle_ajax(): void {
-		Ajax::begin( 'import:batch' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'import:batch',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$source  = isset( $_POST['source'] ) ? sanitize_key( wp_unslash( $_POST['source'] ) ) : '';
-		$stage   = isset( $_POST['stage'] ) ? sanitize_key( wp_unslash( $_POST['stage'] ) ) : 'posts';
-		$page    = isset( $_POST['page'] ) ? max( 1, (int) $_POST['page'] ) : 1;
-		$dry_run = ! empty( $_POST['dry_run'] );
+				$source  = isset( $_POST['source'] ) ? sanitize_key( wp_unslash( $_POST['source'] ) ) : '';
+				$stage   = isset( $_POST['stage'] ) ? sanitize_key( wp_unslash( $_POST['stage'] ) ) : 'posts';
+				$page    = isset( $_POST['page'] ) ? max( 1, (int) $_POST['page'] ) : 1;
+				$dry_run = ! empty( $_POST['dry_run'] );
 
-		if ( ! isset( self::SOURCES[ $source ] ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown source.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				if ( ! isset( self::SOURCES[ $source ] ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown source.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		$batch = new Batch();
+				$batch = new Batch();
 
-		if ( 1 === $page && 'posts' === $stage ) {
-			$batch->reset_log();
-			$batch->log_skipped_redirects( $source );
-		}
+				if ( 1 === $page && 'posts' === $stage ) {
+					$batch->reset_log();
+					$batch->log_skipped_redirects( $source );
+				}
 
-		switch ( $stage ) {
-			case 'terms':
-				$result     = $batch->run_terms_page( $source, $page, $dry_run );
-				$next_stage = $result['has_more'] ? 'terms' : 'authors';
-				break;
-			case 'authors':
-				$result     = $batch->run_authors_page( $source, $page, $dry_run );
-				$next_stage = $result['has_more'] ? 'authors' : 'settings';
-				break;
-			case 'settings':
-				$result     = $batch->run_settings( $source, $dry_run );
-				$next_stage = 'done';
-				break;
-			case 'posts':
-			default:
-				$result     = $batch->run_posts_page( $source, $page, $dry_run );
-				$next_stage = $result['has_more'] ? 'posts' : 'terms';
-				break;
-		}
+				switch ( $stage ) {
+					case 'terms':
+						$result     = $batch->run_terms_page( $source, $page, $dry_run );
+						$next_stage = $result['has_more'] ? 'terms' : 'authors';
+						break;
+					case 'authors':
+						$result     = $batch->run_authors_page( $source, $page, $dry_run );
+						$next_stage = $result['has_more'] ? 'authors' : 'settings';
+						break;
+					case 'settings':
+						$result     = $batch->run_settings( $source, $dry_run );
+						$next_stage = 'done';
+						break;
+					case 'posts':
+					default:
+						$result     = $batch->run_posts_page( $source, $page, $dry_run );
+						$next_stage = $result['has_more'] ? 'posts' : 'terms';
+						break;
+				}
 
-		$next_page = $next_stage === $stage ? $page + 1 : 1;
+				$next_page = $next_stage === $stage ? $page + 1 : 1;
 
-		Ajax::success(
-			array(
-				'done'      => 'done' === $next_stage,
-				'stage'     => $next_stage,
-				'page'      => $next_page,
-				'processed' => $result['processed'],
-				'entries'   => $result['log'],
-			)
+				Ajax::success(
+					array(
+						'done'      => 'done' === $next_stage,
+						'stage'     => $next_stage,
+						'page'      => $next_page,
+						'processed' => $result['processed'],
+						'entries'   => $result['log'],
+					)
+				);
+			}
 		);
 	}
 
@@ -256,22 +272,31 @@ final class ImportWizard {
 	 * running this plugin's own import.
 	 */
 	public function handle_deactivate_ajax(): void {
-		Ajax::begin( 'import:deactivate' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'import:deactivate',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) || ! current_user_can( 'activate_plugins' ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! current_user_can( self::CAPABILITY ) || ! current_user_can( 'activate_plugins' ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$source = isset( $_POST['source'] ) ? sanitize_key( wp_unslash( $_POST['source'] ) ) : '';
-		if ( ! isset( self::SOURCES[ $source ] ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown source.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				$source = isset( $_POST['source'] ) ? sanitize_key( wp_unslash( $_POST['source'] ) ) : '';
+				if ( ! isset( self::SOURCES[ $source ] ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown source.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		if ( ! PluginRegistry::deactivate( $source ) ) {
-			Ajax::error( array( 'message' => __( 'Could not deactivate it automatically — deactivate it from the Plugins screen.', 'seooptimierung-toolkit' ) ), 500 );
-		}
+				if ( PluginRegistry::is_network_active( $source ) ) {
+					Ajax::error( array( 'message' => __( 'This plugin is active for the whole network. Deactivate it in the Network Admin.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		Ajax::success( array( 'message' => __( 'Deactivated.', 'seooptimierung-toolkit' ) ) );
+				if ( ! PluginRegistry::deactivate( $source ) ) {
+					Ajax::error( array( 'message' => __( 'Could not deactivate it automatically — deactivate it from the Plugins screen.', 'seooptimierung-toolkit' ) ), 500 );
+				}
+
+				Ajax::success( array( 'message' => __( 'Deactivated.', 'seooptimierung-toolkit' ) ) );
+			}
+		);
 	}
 }

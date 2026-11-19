@@ -484,24 +484,29 @@ final class IndexNowPage {
 	 * large site never risks a single PHP request timing out.
 	 */
 	public function handle_bulk_batch_ajax(): void {
-		Ajax::begin( 'indexnow:bulk' );
-		check_ajax_referer( self::BULK_NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'indexnow:bulk',
+			self::BULK_NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::BULK_NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$kind   = isset( $_POST['kind'] ) ? sanitize_key( wp_unslash( (string) $_POST['kind'] ) ) : '';
-		$name   = isset( $_POST['name'] ) ? sanitize_key( wp_unslash( (string) $_POST['name'] ) ) : '';
-		$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
+				$kind   = isset( $_POST['kind'] ) ? sanitize_key( wp_unslash( (string) $_POST['kind'] ) ) : '';
+				$name   = isset( $_POST['name'] ) ? sanitize_key( wp_unslash( (string) $_POST['name'] ) ) : '';
+				$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
 
-		if ( 'post_type' === $kind ) {
-			$this->handle_post_type_batch( $name, $offset );
-		} elseif ( 'taxonomy' === $kind ) {
-			$this->handle_taxonomy_batch( $name, $offset );
-		} else {
-			Ajax::error( array( 'message' => __( 'Unknown batch kind.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				if ( 'post_type' === $kind ) {
+					$this->handle_post_type_batch( $name, $offset );
+				} elseif ( 'taxonomy' === $kind ) {
+					$this->handle_taxonomy_batch( $name, $offset );
+				} else {
+					Ajax::error( array( 'message' => __( 'Unknown batch kind.', 'seooptimierung-toolkit' ) ), 400 );
+				}
+			}
+		);
 	}
 
 	/**

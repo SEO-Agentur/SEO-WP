@@ -55,7 +55,8 @@ if ( empty( $seo_wp_uploads['error'] ) ) {
 }
 
 // The block this plugin keeps in .htaccess (compression, caching, security headers): emptied, as core does with its own.
-$seo_wp_htaccess = ABSPATH . '.htaccess';
+require_once ABSPATH . 'wp-admin/includes/file.php';
+$seo_wp_htaccess = trailingslashit( get_home_path() ) . '.htaccess';
 if ( file_exists( $seo_wp_htaccess ) && is_writable( $seo_wp_htaccess ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable -- permission pre-check for insert_with_markers(), which writes the file directly as core does.
 	require_once ABSPATH . 'wp-admin/includes/misc.php';
 	insert_with_markers( $seo_wp_htaccess, 'Seooptimierung Toolkit Performance', array() );

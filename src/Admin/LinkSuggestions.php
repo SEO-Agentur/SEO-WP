@@ -65,19 +65,24 @@ final class LinkSuggestions {
 	 * Returns link suggestions for the post being edited.
 	 */
 	public function handle_suggestions_ajax(): void {
-		Ajax::begin( 'internal-links:suggest' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'internal-links:suggest',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		$post_id = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
-		$post    = $post_id > 0 ? get_post( $post_id ) : null;
+				$post_id = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
+				$post    = $post_id > 0 ? get_post( $post_id ) : null;
 
-		if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$html  = isset( $_POST['content'] ) ? substr( (string) wp_unslash( $_POST['content'] ), 0, 300000 ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only analysed as text, never stored or printed.
-		$title = isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['title'] ) ) : '';
+				$html  = isset( $_POST['content'] ) ? substr( (string) wp_unslash( $_POST['content'] ), 0, 300000 ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only analysed as text, never stored or printed.
+				$title = isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['title'] ) ) : '';
 
-		Ajax::success( array( 'suggestions' => Suggester::suggest( $post, $html, $title ) ) );
+				Ajax::success( array( 'suggestions' => Suggester::suggest( $post, $html, $title ) ) );
+			}
+		);
 	}
 }

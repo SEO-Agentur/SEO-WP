@@ -517,58 +517,68 @@ final class LinkAudit {
 
 	/** Starts a fresh persistent background audit. */
 	public function handle_start_ajax(): void {
-		Ajax::begin( 'link-audit:start' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
-		if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+		Ajax::run(
+			'link-audit:start',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+				if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		delete_option( self::SCAN_OPTION );
-		delete_option( self::QUEUE_OPTION );
-		delete_option( self::RESULTS_OPTION );
-		delete_transient( self::WORKER_LOCK );
+				delete_option( self::SCAN_OPTION );
+				delete_option( self::QUEUE_OPTION );
+				delete_option( self::RESULTS_OPTION );
+				delete_transient( self::WORKER_LOCK );
 
-		$total = (int) wp_count_posts( 'page' )->publish;
-		$query = new WP_Query(
-			array(
-				'post_type'      => get_post_types( array( 'public' => true ), 'names' ),
-				'post_status'    => 'publish',
-				'posts_per_page' => 1,
-				'fields'         => 'ids',
-				'no_found_rows'  => false,
-			)
+				$total = (int) wp_count_posts( 'page' )->publish;
+				$query = new WP_Query(
+					array(
+						'post_type'      => get_post_types( array( 'public' => true ), 'names' ),
+						'post_status'    => 'publish',
+						'posts_per_page' => 1,
+						'fields'         => 'ids',
+						'no_found_rows'  => false,
+					)
+				);
+				$total = (int) $query->found_posts;
+				$token = wp_generate_password( 32, false, false );
+				$job   = array(
+					'token'           => $token,
+					'status'          => 'scanning',
+					'started_at'      => time(),
+					'updated_at'      => time(),
+					'total_posts'     => $total,
+					'processed_posts' => 0,
+					'total_links'     => 0,
+					'checked_links'   => 0,
+					'current'         => __( 'Preparing content scan…', 'seooptimierung-toolkit' ),
+					'error'           => '',
+				);
+				update_option( self::JOB_OPTION, $job, false );
+				$this->dispatch_worker( $token );
+				Ajax::success( $this->public_job_data( $job ) );
+			}
 		);
-		$total = (int) $query->found_posts;
-		$token = wp_generate_password( 32, false, false );
-		$job   = array(
-			'token'           => $token,
-			'status'          => 'scanning',
-			'started_at'      => time(),
-			'updated_at'      => time(),
-			'total_posts'     => $total,
-			'processed_posts' => 0,
-			'total_links'     => 0,
-			'checked_links'   => 0,
-			'current'         => __( 'Preparing content scan…', 'seooptimierung-toolkit' ),
-			'error'           => '',
-		);
-		update_option( self::JOB_OPTION, $job, false );
-		$this->dispatch_worker( $token );
-		Ajax::success( $this->public_job_data( $job ) );
 	}
 
 	/** Returns the current persistent audit status. */
 	public function handle_status_ajax(): void {
-		Ajax::begin( 'link-audit:status' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
-		if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
-		$job = self::job_data();
-		if ( in_array( (string) ( $job['status'] ?? '' ), array( 'scanning', 'checking' ), true ) && time() - (int) ( $job['updated_at'] ?? 0 ) > 45 ) {
-			$this->dispatch_worker( (string) ( $job['token'] ?? '' ) );
-		}
-		Ajax::success( $this->public_job_data( $job ) );
+		Ajax::run(
+			'link-audit:status',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+				if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
+				$job = self::job_data();
+				if ( in_array( (string) ( $job['status'] ?? '' ), array( 'scanning', 'checking' ), true ) && time() - (int) ( $job['updated_at'] ?? 0 ) > 45 ) {
+					$this->dispatch_worker( (string) ( $job['token'] ?? '' ) );
+				}
+				Ajax::success( $this->public_job_data( $job ) );
+			}
+		);
 	}
 
 	/**
@@ -831,86 +841,91 @@ final class LinkAudit {
 	 * Handles one content-scan AJAX batch step.
 	 */
 	public function handle_scan_ajax(): void {
-		Ajax::begin( 'link-audit:scan' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
-		if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 ); }
-		// Guards against two concurrent batch steps (two admin tabs, or a
-		// slow request racing a client-side retry) interleaving their
-		// read-modify-write of SCAN_OPTION/QUEUE_OPTION.
-		if ( get_transient( self::SCAN_LOCK ) ) {
-			Ajax::error( array( 'message' => __( 'A scan is already in progress.', 'seooptimierung-toolkit' ) ), 409 ); }
-		set_transient( self::SCAN_LOCK, 1, 30 );
-		$page = isset( $_POST['page'] ) ? max( 1, (int) $_POST['page'] ) : 1;
-		if ( 1 === $page ) {
-			delete_option( self::SCAN_OPTION );
-			delete_option( self::QUEUE_OPTION );
-			delete_option( self::RESULTS_OPTION ); }
-		$query     = new WP_Query(
-			array(
-				'post_type'              => get_post_types( array( 'public' => true ), 'names' ),
-				'post_status'            => 'publish',
-				'posts_per_page'         => self::SCAN_BATCH_SIZE,
-				'paged'                  => $page,
-				'orderby'                => 'ID',
-				'order'                  => 'ASC',
-				'fields'                 => 'ids',
-				'no_found_rows'          => false,
-				'update_post_meta_cache' => false,
-				'update_post_term_cache' => false,
-			)
-		);
-		$scan      = self::scan_data();
-		$queue     = self::queue();
-		$host      = (string) wp_parse_url( home_url(), PHP_URL_HOST );
-		$last_item = '';
-		foreach ( $query->posts as $post_id ) {
-			$post = get_post( (int) $post_id );
-			if ( ! $post instanceof WP_Post ) {
-				continue; }
-			$title          = get_the_title( $post );
-			$last_item      = sprintf( '%s (#%d)', '' !== $title ? $title : __( '(no title)', 'seooptimierung-toolkit' ), (int) $post_id );
-			$raw_links      = self::extract_links( (string) $post->post_content );
-			$rendered_links = self::extract_links( ContentRenderer::render( $post ) );
-			foreach ( $raw_links as $link ) {
-				$this->process_link(
-					$link,
+		Ajax::run(
+			'link-audit:scan',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+				if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 ); }
+				// Guards against two concurrent batch steps (two admin tabs, or a
+				// slow request racing a client-side retry) interleaving their
+				// read-modify-write of SCAN_OPTION/QUEUE_OPTION.
+				if ( get_transient( self::SCAN_LOCK ) ) {
+					Ajax::error( array( 'message' => __( 'A scan is already in progress.', 'seooptimierung-toolkit' ) ), 409 ); }
+				set_transient( self::SCAN_LOCK, 1, 30 );
+				$page = isset( $_POST['page'] ) ? max( 1, (int) $_POST['page'] ) : 1;
+				if ( 1 === $page ) {
+					delete_option( self::SCAN_OPTION );
+					delete_option( self::QUEUE_OPTION );
+					delete_option( self::RESULTS_OPTION ); }
+				$query     = new WP_Query(
 					array(
-						'type'    => 'content',
-						'post_id' => (int) $post_id,
-					),
-					$host,
-					$scan,
-					$queue
-				); }
-			foreach ( array_diff( $rendered_links, $raw_links ) as $link ) {
-				$this->process_link(
-					$link,
+						'post_type'              => get_post_types( array( 'public' => true ), 'names' ),
+						'post_status'            => 'publish',
+						'posts_per_page'         => self::SCAN_BATCH_SIZE,
+						'paged'                  => $page,
+						'orderby'                => 'ID',
+						'order'                  => 'ASC',
+						'fields'                 => 'ids',
+						'no_found_rows'          => false,
+						'update_post_meta_cache' => false,
+						'update_post_term_cache' => false,
+					)
+				);
+				$scan      = self::scan_data();
+				$queue     = self::queue();
+				$host      = (string) wp_parse_url( home_url(), PHP_URL_HOST );
+				$last_item = '';
+				foreach ( $query->posts as $post_id ) {
+					$post = get_post( (int) $post_id );
+					if ( ! $post instanceof WP_Post ) {
+						continue; }
+					$title          = get_the_title( $post );
+					$last_item      = sprintf( '%s (#%d)', '' !== $title ? $title : __( '(no title)', 'seooptimierung-toolkit' ), (int) $post_id );
+					$raw_links      = self::extract_links( (string) $post->post_content );
+					$rendered_links = self::extract_links( ContentRenderer::render( $post ) );
+					foreach ( $raw_links as $link ) {
+						$this->process_link(
+							$link,
+							array(
+								'type'    => 'content',
+								'post_id' => (int) $post_id,
+							),
+							$host,
+							$scan,
+							$queue
+						); }
+					foreach ( array_diff( $rendered_links, $raw_links ) as $link ) {
+						$this->process_link(
+							$link,
+							array(
+								'type'    => 'template',
+								'post_id' => (int) $post_id,
+							),
+							$host,
+							$scan,
+							$queue
+						); }
+				}
+				$has_more = $page < (int) $query->max_num_pages;
+				if ( ! $has_more ) {
+					$this->scan_navigation_menus( $host, $scan, $queue );
+					$this->scan_widgets( $host, $scan, $queue );
+					$scan['scanned_at'] = time(); }
+				update_option( self::SCAN_OPTION, $scan, false );
+				update_option( self::QUEUE_OPTION, $queue, false );
+				delete_transient( self::SCAN_LOCK );
+				Ajax::success(
 					array(
-						'type'    => 'template',
-						'post_id' => (int) $post_id,
-					),
-					$host,
-					$scan,
-					$queue
-				); }
-		}
-		$has_more = $page < (int) $query->max_num_pages;
-		if ( ! $has_more ) {
-			$this->scan_navigation_menus( $host, $scan, $queue );
-			$this->scan_widgets( $host, $scan, $queue );
-			$scan['scanned_at'] = time(); }
-		update_option( self::SCAN_OPTION, $scan, false );
-		update_option( self::QUEUE_OPTION, $queue, false );
-		delete_transient( self::SCAN_LOCK );
-		Ajax::success(
-			array(
-				'done'        => ! $has_more,
-				'page'        => $page + 1,
-				'processed'   => count( $query->posts ),
-				'current'     => $last_item,
-				'total_pages' => (int) $query->max_num_pages,
-			)
+						'done'        => ! $has_more,
+						'page'        => $page + 1,
+						'processed'   => count( $query->posts ),
+						'current'     => $last_item,
+						'total_pages' => (int) $query->max_num_pages,
+					)
+				);
+			}
 		);
 	}
 
@@ -1139,21 +1154,26 @@ final class LinkAudit {
 	 * one background-check batch immediately instead of waiting for cron.
 	 */
 	public function handle_check_now_ajax(): void {
-		Ajax::begin( 'link-audit:check-now' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'link-audit:check-now',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$progress = $this->check_links_batch();
+				$progress = $this->check_links_batch();
 
-		Ajax::success(
-			array(
-				'remaining' => count( self::queue() ),
-				'current'   => (string) ( $progress['current'] ?? '' ),
-				'processed' => (int) ( $progress['processed'] ?? 0 ),
-			)
+				Ajax::success(
+					array(
+						'remaining' => count( self::queue() ),
+						'current'   => (string) ( $progress['current'] ?? '' ),
+						'processed' => (int) ( $progress['processed'] ?? 0 ),
+					)
+				);
+			}
 		);
 	}
 

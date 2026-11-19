@@ -113,6 +113,20 @@ final class ErrorLog {
 	}
 
 	/**
+	 * When the newest entry was recorded (Unix time), 0 for an empty log.
+	 */
+	public static function last_time(): int {
+		$log = self::all();
+		if ( array() === $log ) {
+			return 0;
+		}
+
+		$last = end( $log );
+
+		return isset( $last['time'] ) ? (int) $last['time'] : 0;
+	}
+
+	/**
 	 * Clears the log.
 	 */
 	public static function clear(): void {

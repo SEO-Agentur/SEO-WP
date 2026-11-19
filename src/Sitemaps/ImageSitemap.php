@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Sitemaps;
 
 use Seooptimierung\Toolkit\Support\ContentRenderer;
+use Seooptimierung\Toolkit\Support\Paths;
 use Seooptimierung\Toolkit\Support\Url;
 use WP_Post;
 
@@ -71,8 +72,8 @@ final class ImageSitemap {
 
 	/**
 	 * Whether an image URL may be listed. Images on other hosts are
-	 * taken as-is; an image on this site must exist as a file below the
-	 * WordPress directory (uploads, theme, plugin assets all do).
+	 * taken as-is; an image on this site must exist as a file in one of the
+	 * folders WordPress serves files from (uploads, theme, plugin assets all do).
 	 *
 	 * @param string $url Absolute image URL.
 	 */
@@ -82,16 +83,8 @@ final class ImageSitemap {
 			return true;
 		}
 
-		$path = (string) wp_parse_url( $url, PHP_URL_PATH );
-		$base = (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH );
-		if ( '/' !== $base && 0 === strpos( $path, $base ) ) {
-			$path = substr( $path, strlen( $base ) - 1 );
-		}
-
-		$file = wp_normalize_path( untrailingslashit( ABSPATH ) . rawurldecode( $path ) );
-
-		// Stay inside the WordPress directory: "..", encoded or not, never gets out.
-		return 0 === strpos( $file, wp_normalize_path( ABSPATH ) ) && false === strpos( $file, '/../' ) && file_exists( $file );
+		// The file has to exist in one of the folders WordPress serves files from (uploads, content, plugins, themes, the site folder).
+		return '' !== Paths::file_for_url( $url );
 	}
 
 	/**

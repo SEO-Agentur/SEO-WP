@@ -9,8 +9,10 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Performance;
 
+use Seooptimierung\Toolkit\Support\Paths;
 use WP_Dependencies;
 use WP_Filesystem_Base;
+use WP_HTML_Tag_Processor;
 use WP_Scripts;
 use WP_Styles;
 
@@ -105,12 +107,6 @@ final class AssetOptimizer {
 	 */
 	private ?bool $applies = null;
 
-	/**
-	 * Address-prefix => folder pairs (built once per request).
-	 *
-	 * @var array<string,string>|null
-	 */
-	private ?array $bases_cache = null;
 
 	/**
 	 * Registers the filters and the cache clean-up.
@@ -227,32 +223,6 @@ final class AssetOptimizer {
 	}
 
 	/**
-	 * Address-prefix => folder pairs for mapping a file address to disk.
-	 *
-	 * @return array<string,string>
-	 */
-	private function bases(): array {
-		if ( null !== $this->bases_cache ) {
-			return $this->bases_cache;
-		}
-
-		$uploads = wp_upload_dir( null, false );
-		$bases   = array(
-			content_url()   => untrailingslashit( WP_CONTENT_DIR ),
-			includes_url()  => untrailingslashit( ABSPATH . WPINC ),
-			site_url( '/' ) => untrailingslashit( ABSPATH ),
-			home_url( '/' ) => untrailingslashit( ABSPATH ),
-		);
-		if ( empty( $uploads['error'] ) ) {
-			$bases[ $uploads['baseurl'] ] = $uploads['basedir'];
-		}
-
-		$this->bases_cache = $bases;
-
-		return $bases;
-	}
-
-	/**
 	 * The file on disk behind a stylesheet or script address, when it is
 	 * a readable file of the expected type inside this WordPress
 	 * installation; otherwise ''.
@@ -261,24 +231,16 @@ final class AssetOptimizer {
 	 * @param string $extension css or js.
 	 */
 	private function local_path( string $url, string $extension ): string {
-		$path = AssetTools::url_to_path( $url, $this->bases() );
-		if ( '' === $path || strtolower( (string) pathinfo( $path, PATHINFO_EXTENSION ) ) !== $extension ) {
+		$real = Paths::file_for_url( $url );
+		if ( '' === $real || strtolower( (string) pathinfo( $real, PATHINFO_EXTENSION ) ) !== $extension ) {
 			return '';
 		}
 
-		$real = realpath( $path );
-		if ( false === $real || ! is_file( $real ) || (int) filesize( $real ) > self::MAX_FILE_BYTES ) {
+		if ( (int) filesize( $real ) > self::MAX_FILE_BYTES || false !== strpos( $real, DIRECTORY_SEPARATOR . self::CACHE_DIR . DIRECTORY_SEPARATOR ) ) {
 			return '';
 		}
 
-		$roots = array( realpath( ABSPATH ), realpath( WP_CONTENT_DIR ) );
-		foreach ( $roots as $root ) {
-			if ( false !== $root && 0 === strpos( $real, $root . DIRECTORY_SEPARATOR ) && false === strpos( $real, DIRECTORY_SEPARATOR . self::CACHE_DIR . DIRECTORY_SEPARATOR ) ) {
-				return $real;
-			}
-		}
-
-		return '';
+		return $real;
 	}
 
 	/**
@@ -446,12 +408,17 @@ final class AssetOptimizer {
 			return '';
 		}
 
-		return sprintf(
-			"<link rel='stylesheet' id='%s' href='%s' media='%s' />\n", // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet -- this replaces the tag WordPress itself is printing for stylesheets that were enqueued.
-			esc_attr( $entry['id'] ),
-			esc_url( $entry['url'] ),
-			esc_attr( $entry['media'] )
-		);
+		// Point the tag WordPress itself built for this stylesheet at the
+		// combined file instead of printing a tag of our own.
+		$processor = new WP_HTML_Tag_Processor( $tag );
+		if ( ! $processor->next_tag( 'link' ) ) {
+			return $tag;
+		}
+		$processor->set_attribute( 'id', $entry['id'] );
+		$processor->set_attribute( 'href', $entry['url'] );
+		$processor->set_attribute( 'media', $entry['media'] );
+
+		return $processor->get_updated_html();
 	}
 
 	/**

@@ -488,26 +488,31 @@ final class ImageSeo {
 	 * Saves one image's alt text and decorative flag.
 	 */
 	public function handle_save_ajax(): void {
-		Ajax::begin( 'image-seo:save' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'image-seo:save',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
-		if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
+				if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$alt        = isset( $_POST['alt'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['alt'] ) ) : '';
-		$decorative = ! empty( $_POST['decorative'] ) && 'false' !== $_POST['decorative'];
+				$alt        = isset( $_POST['alt'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['alt'] ) ) : '';
+				$decorative = ! empty( $_POST['decorative'] ) && 'false' !== $_POST['decorative'];
 
-		if ( $decorative ) {
-			update_post_meta( $id, AltText::META_DECORATIVE, '1' );
-			update_post_meta( $id, '_wp_attachment_image_alt', '' );
-		} else {
-			delete_post_meta( $id, AltText::META_DECORATIVE );
-			update_post_meta( $id, '_wp_attachment_image_alt', $alt );
-		}
+				if ( $decorative ) {
+					update_post_meta( $id, AltText::META_DECORATIVE, '1' );
+					update_post_meta( $id, '_wp_attachment_image_alt', '' );
+				} else {
+					delete_post_meta( $id, AltText::META_DECORATIVE );
+					update_post_meta( $id, '_wp_attachment_image_alt', $alt );
+				}
 
-		Ajax::success( array( 'alt' => $decorative ? '' : $alt ) );
+				Ajax::success( array( 'alt' => $decorative ? '' : $alt ) );
+			}
+		);
 	}
 
 	/**
@@ -515,90 +520,100 @@ final class ImageSeo {
 	 * browser puts the suggestion into the field, and only "Save" stores it.
 	 */
 	public function handle_suggest_ajax(): void {
-		Ajax::begin( 'image-seo:suggest' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'image-seo:suggest',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
-		if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) || ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
+				if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) || ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$provider = isset( $_POST['provider'] ) ? sanitize_key( wp_unslash( (string) $_POST['provider'] ) ) : '';
-		if ( '' !== $provider && ! isset( Ai::providers()[ $provider ] ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown provider.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				$provider = isset( $_POST['provider'] ) ? sanitize_key( wp_unslash( (string) $_POST['provider'] ) ) : '';
+				if ( '' !== $provider && ! isset( Ai::providers()[ $provider ] ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown provider.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		$parent = (int) wp_get_post_parent_id( $id );
-		$prompt = AltText::build_prompt(
-			AltText::humanize( (string) get_the_title( $id ) ),
-			wp_strip_all_tags( (string) wp_get_attachment_caption( $id ) ),
-			$parent > 0 ? wp_strip_all_tags( (string) get_the_title( $parent ) ) : '',
-			self::language_name()
+				$parent = (int) wp_get_post_parent_id( $id );
+				$prompt = AltText::build_prompt(
+					AltText::humanize( (string) get_the_title( $id ) ),
+					wp_strip_all_tags( (string) wp_get_attachment_caption( $id ) ),
+					$parent > 0 ? wp_strip_all_tags( (string) get_the_title( $parent ) ) : '',
+					self::language_name()
+				);
+
+				$reply = Ai::generate( $provider, $prompt, self::image_payload( $id ), 120 );
+				if ( is_wp_error( $reply ) ) {
+					Ajax::error( array( 'message' => $reply->get_error_message() ) );
+				}
+
+				$alt = AltText::clean_reply( $reply );
+				if ( '' === $alt ) {
+					Ajax::error( array( 'message' => __( 'The AI returned no usable text.', 'seooptimierung-toolkit' ) ) );
+				}
+
+				Ajax::success( array( 'alt' => $alt ) );
+			}
 		);
-
-		$reply = Ai::generate( $provider, $prompt, self::image_payload( $id ), 120 );
-		if ( is_wp_error( $reply ) ) {
-			Ajax::error( array( 'message' => $reply->get_error_message() ) );
-		}
-
-		$alt = AltText::clean_reply( $reply );
-		if ( '' === $alt ) {
-			Ajax::error( array( 'message' => __( 'The AI returned no usable text.', 'seooptimierung-toolkit' ) ) );
-		}
-
-		Ajax::success( array( 'alt' => $alt ) );
 	}
 
 	/**
 	 * Scans one batch of posts for <img> tags without an alt attribute.
 	 */
 	public function handle_scan_ajax(): void {
-		Ajax::begin( 'image-seo:scan' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'image-seo:scan',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
-
-		$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
-
-		$query = new WP_Query(
-			array(
-				'post_type'              => array_values( array_diff( get_post_types( array( 'public' => true ), 'names' ), array( 'attachment' ) ) ),
-				'post_status'            => 'publish',
-				'has_password'           => false,
-				'posts_per_page'         => self::SCAN_BATCH,
-				'offset'                 => $offset,
-				'orderby'                => 'ID',
-				'order'                  => 'ASC',
-				'update_post_meta_cache' => false,
-				'update_post_term_cache' => false,
-			)
-		);
-
-		$result = 0 === $offset ? array( 'posts' => array() ) : get_option( self::SCAN_OPTION, array() );
-		$result = is_array( $result ) && isset( $result['posts'] ) ? $result : array( 'posts' => array() );
-
-		foreach ( $query->posts as $post ) {
-			if ( $post instanceof WP_Post ) {
-				$count = self::count_images_without_alt( $post->post_content );
-				if ( $count > 0 ) {
-					$result['posts'][ $post->ID ] = $count;
+				if ( ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
 				}
+
+				$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
+
+				$query = new WP_Query(
+					array(
+						'post_type'              => array_values( array_diff( get_post_types( array( 'public' => true ), 'names' ), array( 'attachment' ) ) ),
+						'post_status'            => 'publish',
+						'has_password'           => false,
+						'posts_per_page'         => self::SCAN_BATCH,
+						'offset'                 => $offset,
+						'orderby'                => 'ID',
+						'order'                  => 'ASC',
+						'update_post_meta_cache' => false,
+						'update_post_term_cache' => false,
+					)
+				);
+
+				$result = 0 === $offset ? array( 'posts' => array() ) : get_option( self::SCAN_OPTION, array() );
+				$result = is_array( $result ) && isset( $result['posts'] ) ? $result : array( 'posts' => array() );
+
+				foreach ( $query->posts as $post ) {
+					if ( $post instanceof WP_Post ) {
+						$count = self::count_images_without_alt( $post->post_content );
+						if ( $count > 0 ) {
+							$result['posts'][ $post->ID ] = $count;
+						}
+					}
+				}
+
+				$next = $offset + self::SCAN_BATCH;
+				$done = $next >= (int) $query->found_posts;
+
+				update_option( self::SCAN_OPTION, $result, false );
+
+				Ajax::success(
+					array(
+						'next'  => $next,
+						'total' => (int) $query->found_posts,
+						'done'  => $done,
+					)
+				);
 			}
-		}
-
-		$next = $offset + self::SCAN_BATCH;
-		$done = $next >= (int) $query->found_posts;
-
-		update_option( self::SCAN_OPTION, $result, false );
-
-		Ajax::success(
-			array(
-				'next'  => $next,
-				'total' => (int) $query->found_posts,
-				'done'  => $done,
-			)
 		);
 	}
 

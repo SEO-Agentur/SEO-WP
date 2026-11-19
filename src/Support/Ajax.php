@@ -18,44 +18,55 @@ namespace Seooptimierung\Toolkit\Support;
  * every one of this plugin's batch-loop scripts (import, duplicate
  * scan, link audit, bulk-edit AI) then fails to parse and reports as
  * "something went wrong", stopping a multi-page loop partway through
- * with no useful error. begin() captures everything printed from that
- * point on into a buffer this plugin controls; success()/error() pull it
- * back out right before finally handing a clean response to
- * wp_send_json_*, so the batch itself never sees corrupted JSON — but
- * unlike simply discarding it, anything actually captured is recorded via
- * ErrorLog first, so a stray warning still surfaces on the Diagnostics
- * page instead of vanishing with no trace of what went wrong or where.
+ * with no useful error. run() verifies the nonce first and only then
+ * captures everything printed by the handler into a buffer this plugin
+ * controls; the buffer is always closed again in the same function,
+ * whichever way the handler ends. success()/error() pull the captured
+ * text back out right before handing a clean response to wp_send_json_*,
+ * and anything actually captured is recorded via ErrorLog first, so a
+ * stray warning still surfaces on the Diagnostics page instead of
+ * vanishing with no trace of what went wrong or where.
  */
 final class Ajax {
 
 	/**
-	 * The output buffering level begin() started from, so
-	 * flush_stray_output() only ever pops buffers this class itself
-	 * added — never a buffer some other plugin or WordPress core already
-	 * had open before this request reached us.
+	 * The output buffering level run() started from, so only buffers this
+	 * class itself added are ever popped — never one some other plugin or
+	 * WordPress core already had open before this request reached us.
 	 *
 	 * @var int
 	 */
 	private static int $baseline = 0;
 
 	/**
-	 * Short identifier for whichever handler called begin(), used as the
-	 * ErrorLog context if anything stray gets captured.
+	 * Short identifier for the running handler, used as the ErrorLog
+	 * context if anything stray gets captured.
 	 *
 	 * @var string
 	 */
 	private static string $context = 'ajax';
 
 	/**
-	 * Starts capturing all output from this point on. Call as the very
-	 * first line of an AJAX handler.
+	 * Runs an AJAX handler with its output captured. The nonce is verified
+	 * before the buffer is opened, so a failed check ends the request
+	 * without a buffer of ours being open at all.
 	 *
-	 * @param string $context Short identifier for this handler, e.g. 'import:batch' — recorded in ErrorLog if anything stray is captured.
+	 * @param string   $context      Short identifier for the handler, e.g. 'import:batch' — recorded in ErrorLog if anything stray is captured.
+	 * @param string   $nonce_action Nonce action the request has to carry in its "nonce" field.
+	 * @param callable $handler      The handler body; it ends the request through success() or error().
 	 */
-	public static function begin( string $context = 'ajax' ): void {
+	public static function run( string $context, string $nonce_action, callable $handler ): void {
+		check_ajax_referer( $nonce_action, 'nonce' );
+
 		self::$context  = $context;
 		self::$baseline = ob_get_level();
+
 		ob_start();
+		try {
+			$handler();
+		} finally {
+			self::close_buffers();
+		}
 	}
 
 	/**
@@ -66,7 +77,7 @@ final class Ajax {
 	 * @param mixed $data Data to encode as the response.
 	 */
 	public static function success( $data = null ): void {
-		self::flush_stray_output();
+		self::close_buffers();
 		wp_send_json_success( $data );
 	}
 
@@ -79,18 +90,18 @@ final class Ajax {
 	 * @param int|null $status_code HTTP status code to send, if any.
 	 */
 	public static function error( $data = null, ?int $status_code = null ): void {
-		self::flush_stray_output();
+		self::close_buffers();
 		wp_send_json_error( $data, $status_code );
 	}
 
 	/**
-	 * Pops every output buffer opened since begin(). Whatever they
-	 * captured is removed from the response either way (that's the whole
-	 * point — it can't be allowed to reach the JSON body), but if it's
-	 * non-empty it's recorded via ErrorLog first, so it's visible on the
-	 * Diagnostics page rather than simply disappearing.
+	 * Pops every output buffer opened since run(). Whatever they captured
+	 * is removed from the response either way (that's the whole point — it
+	 * can't be allowed to reach the JSON body), but if it's non-empty it's
+	 * recorded via ErrorLog first, so it's visible on the Diagnostics page
+	 * rather than simply disappearing. Safe to call more than once.
 	 */
-	private static function flush_stray_output(): void {
+	private static function close_buffers(): void {
 		$captured = '';
 
 		while ( ob_get_level() > self::$baseline ) {

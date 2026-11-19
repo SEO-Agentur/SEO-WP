@@ -11,6 +11,8 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Performance;
 
+use Seooptimierung\Toolkit\Support\Paths;
+
 /**
  * Unlike ServerHeaders (pure PHP, works on any web server), these five
  * features genuinely need web-server-level configuration — there's no
@@ -74,7 +76,7 @@ final class Htaccess {
 	 * core itself writes its rewrite rules.
 	 */
 	public function htaccess_path(): string {
-		return ( defined( 'ABSPATH' ) ? ABSPATH : '' ) . '.htaccess';
+		return Paths::home_path() . '.htaccess';
 	}
 
 	/**

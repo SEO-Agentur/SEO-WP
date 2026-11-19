@@ -76,6 +76,18 @@ final class PluginRegistry {
 	}
 
 	/**
+	 * Whether the active plugin of a source is active for the whole
+	 * multisite network (and so can only be switched off there).
+	 *
+	 * @param string $source 'yoast', 'rank_math' or 'aioseo'.
+	 */
+	public static function is_network_active( string $source ): bool {
+		$file = self::active_plugin_file( $source );
+
+		return '' !== $file && in_array( $file, self::network_active_plugins(), true );
+	}
+
+	/**
 	 * The display label for a source.
 	 *
 	 * @param string $source 'yoast', 'rank_math' or 'aioseo'.
@@ -85,13 +97,15 @@ final class PluginRegistry {
 	}
 
 	/**
-	 * Deactivates the active plugin file for a source, if one was found.
-	 * Loads wp-admin's plugin.php on demand, since deactivate_plugins()
-	 * isn't available outside the admin plugin-management screens by
-	 * default.
+	 * Deactivates the active plugin file for a source on this site, if one
+	 * was found. A plugin that is active for the whole multisite network is
+	 * never touched here — that affects every site of the network and is
+	 * left to the Network Admin. Loads wp-admin's plugin.php on demand,
+	 * since deactivate_plugins() isn't available outside the admin
+	 * plugin-management screens by default.
 	 *
 	 * @param string $source 'yoast', 'rank_math' or 'aioseo'.
-	 * @return bool True once confirmed inactive; false when nothing to deactivate or it's still active afterwards.
+	 * @return bool True once confirmed inactive; false when nothing to deactivate, it is network-active, or it's still active afterwards.
 	 */
 	public static function deactivate( string $source ): bool {
 		$file = self::active_plugin_file( $source );
@@ -103,9 +117,11 @@ final class PluginRegistry {
 			require_once ABSPATH . 'wp-admin/includes/plugin.php';
 		}
 
-		$network_wide = is_multisite() && in_array( $file, self::network_active_plugins(), true );
+		if ( in_array( $file, self::network_active_plugins(), true ) ) {
+			return false;
+		}
 
-		deactivate_plugins( $file, false, $network_wide );
+		deactivate_plugins( $file, false, false );
 
 		return ! in_array( $file, array_merge( self::site_active_plugins(), self::network_active_plugins() ), true );
 	}

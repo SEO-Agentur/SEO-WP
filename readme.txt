@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.12.0
+Stable tag: 1.12.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,14 @@ Seooptimierung Toolkit integrates with several third-party services. Every one i
 **Resource Hint Scanner** — contacted only when you click "Scan site for suggestions" under Settings > Performance. Fetches your *own* site's pages (the home page and the newest post of a few content types) and your *own* stylesheets — never a third-party URL — to detect which external origins they load scripts, styles, fonts, images and media from. The result is a list of suggested lines you may choose to add to your own settings — nothing is applied automatically and nothing is sent anywhere else.
 
 == Changelog ==
+
+= 1.12.1 =
+* Changed: the combined stylesheet is now written by changing the `<link>` tag WordPress itself builds for the first stylesheet of a group, instead of printing a tag of our own.
+* Changed: file locations are worked out from the folders WordPress reports (uploads, content, plugins, themes, the WordPress folder and the folder of the home address) rather than assuming every address maps onto `ABSPATH`; the `.htaccess` is found with `get_home_path()`. This affects the file optimizer, the image sitemap check and the uninstall clean-up.
+* Changed: the import wizard never switches off a plugin that is active for a whole multisite network; it points to the Network Admin instead.
+* Changed: AJAX handlers verify their nonce before any output buffer is opened, and the buffer is always closed in the same function.
+* Changed: the Diagnostics notice appears only on this plugin's own screens, and "Dismiss" is remembered per user until a newer entry is recorded.
+* Changed: the plugin package for WordPress.org no longer contains translation files (translate.wordpress.org provides them); the GitHub package still does.
 
 = 1.12.0 =
 * New: **/humans.txt** (Settings > Crawl, off by default). You write the text yourself (team, thanks, site notes, in the humanstxt.org format); while the field is empty only a few facts about the site are listed (name, address, language, date of the last update). Names of people are never filled in for you. A real humans.txt file in the web root takes precedence.

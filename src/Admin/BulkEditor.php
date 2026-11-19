@@ -401,37 +401,42 @@ final class BulkEditor {
 	 * normal "Save changes" submit persists it.
 	 */
 	public function handle_ai_suggest_ajax(): void {
-		Ajax::begin( 'bulk-editor:ai-suggest' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'bulk-editor:ai-suggest',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
+				if ( ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+				}
 
-		$post_id  = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
-		$provider = isset( $_POST['provider'] ) ? sanitize_key( wp_unslash( $_POST['provider'] ) ) : '';
+				$post_id  = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
+				$provider = isset( $_POST['provider'] ) ? sanitize_key( wp_unslash( $_POST['provider'] ) ) : '';
 
-		$post = $post_id > 0 ? get_post( $post_id ) : null;
-		if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown post.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				$post = $post_id > 0 ? get_post( $post_id ) : null;
+				if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown post.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		if ( ! isset( Ai::providers()[ $provider ] ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown provider.', 'seooptimierung-toolkit' ) ), 400 );
-		}
+				if ( ! isset( Ai::providers()[ $provider ] ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown provider.', 'seooptimierung-toolkit' ) ), 400 );
+				}
 
-		$reply = Ai::generate( $provider, self::build_ai_prompt( $post ) );
+				$reply = Ai::generate( $provider, self::build_ai_prompt( $post ) );
 
-		if ( is_wp_error( $reply ) ) {
-			Ajax::error( array( 'message' => $reply->get_error_message() ) );
-		}
+				if ( is_wp_error( $reply ) ) {
+					Ajax::error( array( 'message' => $reply->get_error_message() ) );
+				}
 
-		$parsed = AiClient::parse_title_description_reply( $reply );
-		if ( null === $parsed ) {
-			Ajax::error( array( 'message' => __( 'Could not parse the AI reply.', 'seooptimierung-toolkit' ) ) );
-		}
+				$parsed = AiClient::parse_title_description_reply( $reply );
+				if ( null === $parsed ) {
+					Ajax::error( array( 'message' => __( 'Could not parse the AI reply.', 'seooptimierung-toolkit' ) ) );
+				}
 
-		Ajax::success( $parsed );
+				Ajax::success( $parsed );
+			}
+		);
 	}
 
 	/**
@@ -478,92 +483,97 @@ final class BulkEditor {
 	 * deferred to "Save changes".
 	 */
 	public function handle_ai_translate_ajax(): void {
-		Ajax::begin( 'bulk-editor:ai-translate' );
-		check_ajax_referer( self::NONCE_ACTION, 'nonce' );
+		Ajax::run(
+			'bulk-editor:ai-translate',
+			self::NONCE_ACTION,
+			function (): void {
+				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
-		}
-
-		$post_id     = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
-		$title       = isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['title'] ) ) : '';
-		$description = isset( $_POST['description'] ) ? sanitize_textarea_field( wp_unslash( (string) $_POST['description'] ) ) : '';
-
-		$post = $post_id > 0 ? get_post( $post_id ) : null;
-		if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
-			Ajax::error( array( 'message' => __( 'Unknown post.', 'seooptimierung-toolkit' ) ), 400 );
-		}
-
-		if ( '' === $title && '' === $description ) {
-			Ajax::error( array( 'message' => __( 'Nothing to translate — fill in a title or description first.', 'seooptimierung-toolkit' ) ), 400 );
-		}
-
-		$key = Secrets::get( 'ai_deepl_key' );
-		if ( '' === $key ) {
-			Ajax::error( array( 'message' => __( 'No DeepL API key configured.', 'seooptimierung-toolkit' ) ), 400 );
-		}
-
-		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filters, not ones of ours.
-		if ( ! has_filter( 'wpml_active_languages' ) || ! has_filter( 'wpml_object_id' ) ) {
-			Ajax::error( array( 'message' => __( 'WPML is not active.', 'seooptimierung-toolkit' ) ), 400 );
-		}
-
-		$current_lang = '';
-		if ( has_filter( 'wpml_element_language_code' ) ) {
-			$language_args = array(
-				'element_id'   => $post_id,
-				'element_type' => $post->post_type,
-			);
-			// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
-			$current_lang = (string) apply_filters( 'wpml_element_language_code', null, $language_args );
-		}
-
-		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
-		$languages = apply_filters( 'wpml_active_languages', null, array( 'skip_missing' => 0 ) );
-		$languages = is_array( $languages ) ? $languages : array();
-
-		$translated = array();
-		$errors     = array();
-
-		foreach ( array_keys( $languages ) as $lang_code ) {
-			$lang_code = (string) $lang_code;
-			if ( $lang_code === $current_lang ) {
-				continue;
-			}
-
-			// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
-			$translated_id = apply_filters( 'wpml_object_id', $post_id, $post->post_type, false, $lang_code );
-			if ( ! is_numeric( $translated_id ) || (int) $translated_id <= 0 ) {
-				continue;
-			}
-			$translated_id = (int) $translated_id;
-
-			if ( '' !== $title ) {
-				$result = DeepLClient::translate( $key, $title, $lang_code );
-				if ( is_wp_error( $result ) ) {
-					$errors[] = $lang_code . ': ' . $result->get_error_message();
-				} else {
-					update_post_meta( $translated_id, $this->meta_key( 'title', TitleDescription::META_TITLE ), $result );
+				if ( ! current_user_can( self::CAPABILITY ) ) {
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
 				}
-			}
 
-			if ( '' !== $description ) {
-				$result = DeepLClient::translate( $key, $description, $lang_code );
-				if ( is_wp_error( $result ) ) {
-					$errors[] = $lang_code . ': ' . $result->get_error_message();
-				} else {
-					update_post_meta( $translated_id, $this->meta_key( 'description', TitleDescription::META_DESCRIPTION ), $result );
+				$post_id     = isset( $_POST['post_id'] ) ? (int) $_POST['post_id'] : 0;
+				$title       = isset( $_POST['title'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['title'] ) ) : '';
+				$description = isset( $_POST['description'] ) ? sanitize_textarea_field( wp_unslash( (string) $_POST['description'] ) ) : '';
+
+				$post = $post_id > 0 ? get_post( $post_id ) : null;
+				if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
+					Ajax::error( array( 'message' => __( 'Unknown post.', 'seooptimierung-toolkit' ) ), 400 );
 				}
+
+				if ( '' === $title && '' === $description ) {
+					Ajax::error( array( 'message' => __( 'Nothing to translate — fill in a title or description first.', 'seooptimierung-toolkit' ) ), 400 );
+				}
+
+				$key = Secrets::get( 'ai_deepl_key' );
+				if ( '' === $key ) {
+					Ajax::error( array( 'message' => __( 'No DeepL API key configured.', 'seooptimierung-toolkit' ) ), 400 );
+				}
+
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filters, not ones of ours.
+				if ( ! has_filter( 'wpml_active_languages' ) || ! has_filter( 'wpml_object_id' ) ) {
+					Ajax::error( array( 'message' => __( 'WPML is not active.', 'seooptimierung-toolkit' ) ), 400 );
+				}
+
+				$current_lang = '';
+				if ( has_filter( 'wpml_element_language_code' ) ) {
+					$language_args = array(
+						'element_id'   => $post_id,
+						'element_type' => $post->post_type,
+					);
+					// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
+					$current_lang = (string) apply_filters( 'wpml_element_language_code', null, $language_args );
+				}
+
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
+				$languages = apply_filters( 'wpml_active_languages', null, array( 'skip_missing' => 0 ) );
+				$languages = is_array( $languages ) ? $languages : array();
+
+				$translated = array();
+				$errors     = array();
+
+				foreach ( array_keys( $languages ) as $lang_code ) {
+					$lang_code = (string) $lang_code;
+					if ( $lang_code === $current_lang ) {
+						continue;
+					}
+
+					// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
+					$translated_id = apply_filters( 'wpml_object_id', $post_id, $post->post_type, false, $lang_code );
+					if ( ! is_numeric( $translated_id ) || (int) $translated_id <= 0 ) {
+						continue;
+					}
+					$translated_id = (int) $translated_id;
+
+					if ( '' !== $title ) {
+						$result = DeepLClient::translate( $key, $title, $lang_code );
+						if ( is_wp_error( $result ) ) {
+							$errors[] = $lang_code . ': ' . $result->get_error_message();
+						} else {
+							update_post_meta( $translated_id, $this->meta_key( 'title', TitleDescription::META_TITLE ), $result );
+						}
+					}
+
+					if ( '' !== $description ) {
+						$result = DeepLClient::translate( $key, $description, $lang_code );
+						if ( is_wp_error( $result ) ) {
+							$errors[] = $lang_code . ': ' . $result->get_error_message();
+						} else {
+							update_post_meta( $translated_id, $this->meta_key( 'description', TitleDescription::META_DESCRIPTION ), $result );
+						}
+					}
+
+					$translated[] = $lang_code;
+				}
+
+				Ajax::success(
+					array(
+						'translated' => $translated,
+						'errors'     => $errors,
+					)
+				);
 			}
-
-			$translated[] = $lang_code;
-		}
-
-		Ajax::success(
-			array(
-				'translated' => $translated,
-				'errors'     => $errors,
-			)
 		);
 	}
 
