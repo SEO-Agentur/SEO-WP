@@ -75,7 +75,7 @@ final class RankMathImporter {
 	/**
 	 * Maps a single post's Rank Math meta to this plugin's target meta
 	 * keys. Only fields with a non-empty Rank Math value are included, so
-	 * an import never clears an already-configured Seooptimierung Toolkit field.
+	 * an import never clears an already-configured Cyrus SEO Toolkit field.
 	 *
 	 * @param int $post_id Post ID.
 	 * @return array<string,mixed>

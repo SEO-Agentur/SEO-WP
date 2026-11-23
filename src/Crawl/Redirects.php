@@ -78,7 +78,7 @@ final class Redirects {
 		if ( in_array( $rule['type'], self::STATUS_ONLY_TYPES, true ) ) {
 			status_header( $rule['type'] );
 			nocache_headers();
-			echo esc_html__( 'This content is no longer available.', 'seooptimierung-toolkit' );
+			echo esc_html__( 'This content is no longer available.', 'cyrus-seo-toolkit' );
 			exit;
 		}
 

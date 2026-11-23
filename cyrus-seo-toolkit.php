@@ -1,15 +1,15 @@
 <?php
 /**
- * Plugin Name:       Seooptimierung Toolkit
+ * Plugin Name:       Cyrus SEO Toolkit
  * Plugin URI:        https://seooptimierung.de/seotoolkit/
  * Description:       A slim, page-type-agnostic SEO plugin with full WPML and Polylang compatibility: meta tags, social meta, JSON-LD schema, XML sitemaps and crawl control.
- * Version:           1.12.1
+ * Version:           1.13.0
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Author:            Cyrus Badde
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       seooptimierung-toolkit
+ * Text Domain:       cyrus-seo-toolkit
  * Domain Path:       /languages
  *
  * @package Seooptimierung\Toolkit
@@ -23,10 +23,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const VERSION  = '1.12.1';
+const VERSION  = '1.13.0';
 const FILE     = __FILE__;
 const DIR      = __DIR__;
-const BASENAME = 'seooptimierung-toolkit/seooptimierung-toolkit.php';
+const BASENAME = 'cyrus-seo-toolkit/cyrus-seo-toolkit.php';
 
 require_once __DIR__ . '/src/Autoloader.php';
 Autoloader::register();

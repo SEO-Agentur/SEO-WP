@@ -78,8 +78,8 @@ final class RedirectsPage {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'Redirects', 'seooptimierung-toolkit' ),
-			__( 'Redirects', 'seooptimierung-toolkit' ),
+			__( 'Redirects', 'cyrus-seo-toolkit' ),
+			__( 'Redirects', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -115,10 +115,10 @@ final class RedirectsPage {
 		$prefill_src = isset( $_GET['source'] ) ? sanitize_text_field( wp_unslash( (string) $_GET['source'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only prefill from the 404 monitor's "create redirect" link, not a state-changing action.
 
 		echo '<div class="wrap seo-wp-redirects">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit Redirects', 'seooptimierung-toolkit' ) . '</h1>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Redirects', 'cyrus-seo-toolkit' ) . '</h1>';
 
 		if ( isset( $_GET['updated'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only success banner, not a state-changing action.
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Redirect saved.', 'seooptimierung-toolkit' ) . '</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Redirect saved.', 'cyrus-seo-toolkit' ) . '</p></div>';
 		}
 
 		$this->maybe_render_import_notice();
@@ -138,15 +138,15 @@ final class RedirectsPage {
 	private function render_auto_log(): void {
 		$entries = SlugRedirects::log_entries();
 
-		echo '<h2>' . esc_html__( 'Automatic changes after an address change', 'seooptimierung-toolkit' ) . '</h2>';
-		echo '<p class="description">' . esc_html__( 'When you change the address of a published page, the plugin redirects the old address and updates internal links to it (switch either off under Settings > Crawl).', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<h2>' . esc_html__( 'Automatic changes after an address change', 'cyrus-seo-toolkit' ) . '</h2>';
+		echo '<p class="description">' . esc_html__( 'When you change the address of a published page, the plugin redirects the old address and updates internal links to it (switch either off under Settings > Crawl).', 'cyrus-seo-toolkit' ) . '</p>';
 
 		if ( array() === $entries ) {
-			echo '<p>' . esc_html__( 'Nothing yet.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'Nothing yet.', 'cyrus-seo-toolkit' ) . '</p>';
 			return;
 		}
 
-		echo '<table class="widefat striped"><thead><tr><th>' . esc_html__( 'When', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'Old address', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'New address', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'Addresses', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'Posts/menu items with links updated', 'seooptimierung-toolkit' ) . '</th></tr></thead><tbody>';
+		echo '<table class="widefat striped"><thead><tr><th>' . esc_html__( 'When', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Old address', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'New address', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Addresses', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Posts/menu items with links updated', 'cyrus-seo-toolkit' ) . '</th></tr></thead><tbody>';
 		foreach ( $entries as $entry ) {
 			printf(
 				'<tr><td>%1$s</td><td><code>%2$s</code></td><td><code>%3$s</code></td><td>%4$d</td><td>%5$d</td></tr>',
@@ -171,7 +171,7 @@ final class RedirectsPage {
 				esc_html(
 					sprintf(
 						/* translators: %s: maximum accepted upload size, e.g. "2 MB". */
-						__( 'Import stopped: the uploaded file is larger than the %s limit. Split it into smaller files and import them one at a time.', 'seooptimierung-toolkit' ),
+						__( 'Import stopped: the uploaded file is larger than the %s limit. Split it into smaller files and import them one at a time.', 'cyrus-seo-toolkit' ),
 						size_format( self::MAX_IMPORT_FILE_SIZE )
 					)
 				)
@@ -194,7 +194,7 @@ final class RedirectsPage {
 			esc_html(
 				sprintf(
 					/* translators: 1: number of rows imported, 2: number of rows skipped, 3: maximum field length, 4: maximum rows read per file. */
-					__( 'Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing source, or a field over the %3$s length limit). At most %4$d rows are read from one file — split a larger export into multiple files if needed.', 'seooptimierung-toolkit' ),
+					__( 'Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing source, or a field over the %3$s length limit). At most %4$d rows are read from one file — split a larger export into multiple files if needed.', 'cyrus-seo-toolkit' ),
 					$imported,
 					$skipped,
 					number_format_i18n( self::MAX_IMPORT_FIELD_LENGTH ),
@@ -218,7 +218,7 @@ final class RedirectsPage {
 		$active   = null === $editing || $editing['active'];
 		$is_regex = null !== $editing && ! empty( $editing['is_regex'] );
 
-		echo '<h2>' . ( $edit_id > 0 ? esc_html__( 'Edit redirect', 'seooptimierung-toolkit' ) : esc_html__( 'Add redirect', 'seooptimierung-toolkit' ) ) . '</h2>';
+		echo '<h2>' . ( $edit_id > 0 ? esc_html__( 'Edit redirect', 'cyrus-seo-toolkit' ) : esc_html__( 'Add redirect', 'cyrus-seo-toolkit' ) ) . '</h2>';
 
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" class="seo-wp-redirects-form">';
 		echo '<input type="hidden" name="action" value="seo_wp_redirects_save" />';
@@ -229,30 +229,30 @@ final class RedirectsPage {
 
 		printf(
 			'<tr><th scope="row"><label for="seo_wp_redirect_source">%1$s</label></th><td><input type="text" id="seo_wp_redirect_source" name="source" value="%2$s" class="regular-text code" placeholder="/old-page/" required /><p class="description" data-seo-wp-redirect-source-hint>%3$s</p></td></tr>',
-			esc_html__( 'Source path', 'seooptimierung-toolkit' ),
+			esc_html__( 'Source path', 'cyrus-seo-toolkit' ),
 			esc_attr( $source ),
-			esc_html__( 'The exact site-relative path to match, e.g. /old-page/.', 'seooptimierung-toolkit' )
+			esc_html__( 'The exact site-relative path to match, e.g. /old-page/.', 'cyrus-seo-toolkit' )
 		);
 		printf(
 			'<tr><th scope="row"><label for="seo_wp_redirect_target">%1$s</label></th><td><input type="text" id="seo_wp_redirect_target" name="target" value="%2$s" class="regular-text code" placeholder="https://example.com/new-page/" /><p class="description" data-seo-wp-redirect-target-hint style="display:none;">%3$s</p></td></tr>',
-			esc_html__( 'Target URL', 'seooptimierung-toolkit' ),
+			esc_html__( 'Target URL', 'cyrus-seo-toolkit' ),
 			esc_attr( $target ),
-			esc_html__( 'Can reference capture groups from the pattern above as $1, $2, …', 'seooptimierung-toolkit' )
+			esc_html__( 'Can reference capture groups from the pattern above as $1, $2, …', 'cyrus-seo-toolkit' )
 		);
 
 		printf(
 			'<tr><th scope="row">%1$s</th><td><label for="seo_wp_redirect_is_regex"><input type="checkbox" id="seo_wp_redirect_is_regex" name="is_regex" value="1" %2$s /> %3$s</label><p class="description">%4$s</p></td></tr>',
-			esc_html__( 'Pattern', 'seooptimierung-toolkit' ),
+			esc_html__( 'Pattern', 'cyrus-seo-toolkit' ),
 			checked( $is_regex, true, false ),
-			esc_html__( 'This is a regular expression, not a fixed path', 'seooptimierung-toolkit' ),
-			esc_html__( 'E.g. ^/blog/(.+)$ — no delimiters needed, they\'re added automatically. An invalid pattern is saved but will never match anything, and is flagged below.', 'seooptimierung-toolkit' )
+			esc_html__( 'This is a regular expression, not a fixed path', 'cyrus-seo-toolkit' ),
+			esc_html__( 'E.g. ^/blog/(.+)$ — no delimiters needed, they\'re added automatically. An invalid pattern is saved but will never match anything, and is flagged below.', 'cyrus-seo-toolkit' )
 		);
 
 		if ( null !== $editing && $is_regex && ! Redirects::is_valid_regex( $editing['source'] ) ) {
-			echo '<tr><td colspan="2"><div class="notice notice-warning inline"><p>' . esc_html__( 'This pattern is not valid regex and will never match — double-check it.', 'seooptimierung-toolkit' ) . '</p></div></td></tr>';
+			echo '<tr><td colspan="2"><div class="notice notice-warning inline"><p>' . esc_html__( 'This pattern is not valid regex and will never match — double-check it.', 'cyrus-seo-toolkit' ) . '</p></div></td></tr>';
 		}
 
-		echo '<tr><th scope="row"><label for="seo_wp_redirect_type">' . esc_html__( 'Type', 'seooptimierung-toolkit' ) . '</label></th><td><select id="seo_wp_redirect_type" name="type">';
+		echo '<tr><th scope="row"><label for="seo_wp_redirect_type">' . esc_html__( 'Type', 'cyrus-seo-toolkit' ) . '</label></th><td><select id="seo_wp_redirect_type" name="type">';
 		foreach ( $this->type_labels() as $value => $label ) {
 			printf( '<option value="%1$d" %2$s>%3$s</option>', (int) $value, selected( $type, $value, false ), esc_html( $label ) );
 		}
@@ -260,13 +260,13 @@ final class RedirectsPage {
 
 		printf(
 			'<tr><th scope="row">%1$s</th><td><label for="seo_wp_redirect_active"><input type="checkbox" id="seo_wp_redirect_active" name="active" value="1" %2$s /> %3$s</label></td></tr>',
-			esc_html__( 'Active', 'seooptimierung-toolkit' ),
+			esc_html__( 'Active', 'cyrus-seo-toolkit' ),
 			checked( $active, true, false ),
-			esc_html__( 'Active', 'seooptimierung-toolkit' )
+			esc_html__( 'Active', 'cyrus-seo-toolkit' )
 		);
 
 		echo '</tbody></table>';
-		submit_button( $edit_id > 0 ? __( 'Update redirect', 'seooptimierung-toolkit' ) : __( 'Add redirect', 'seooptimierung-toolkit' ) );
+		submit_button( $edit_id > 0 ? __( 'Update redirect', 'cyrus-seo-toolkit' ) : __( 'Add redirect', 'cyrus-seo-toolkit' ) );
 		echo '</form>';
 	}
 
@@ -279,22 +279,22 @@ final class RedirectsPage {
 			self::NONCE_ACTION . '_export'
 		);
 
-		echo '<h2>' . esc_html__( 'Import / export', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Import / export', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<p class="description">' . esc_html(
 			sprintf(
 				/* translators: %s: CSV column list. */
-				__( 'CSV columns: %s. Importing always adds new rows — it never overwrites or deduplicates existing ones, so review the list afterwards.', 'seooptimierung-toolkit' ),
+				__( 'CSV columns: %s. Importing always adds new rows — it never overwrites or deduplicates existing ones, so review the list afterwards.', 'cyrus-seo-toolkit' ),
 				implode( ', ', Redirects::csv_header() )
 			)
 		) . '</p>';
 
-		echo '<p><a href="' . esc_url( $export_url ) . '" class="button">' . esc_html__( 'Export CSV', 'seooptimierung-toolkit' ) . '</a></p>';
+		echo '<p><a href="' . esc_url( $export_url ) . '" class="button">' . esc_html__( 'Export CSV', 'cyrus-seo-toolkit' ) . '</a></p>';
 
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '" enctype="multipart/form-data" class="seo-wp-redirects-import-form">';
 		echo '<input type="hidden" name="action" value="seo_wp_redirects_import" />';
 		wp_nonce_field( self::NONCE_ACTION . '_import', self::NONCE_NAME . '_import' );
 		echo '<input type="file" name="csv_file" accept=".csv,text/csv" required /> ';
-		submit_button( __( 'Import CSV', 'seooptimierung-toolkit' ), 'secondary', 'submit', false );
+		submit_button( __( 'Import CSV', 'cyrus-seo-toolkit' ), 'secondary', 'submit', false );
 		echo '</form>';
 	}
 
@@ -304,10 +304,10 @@ final class RedirectsPage {
 	 * @param array<int,array{source:string,target:string,type:int,active:bool,is_regex?:bool,hits:int}> $rules Every stored rule.
 	 */
 	private function render_table( array $rules ): void {
-		echo '<h2>' . esc_html__( 'Existing redirects', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Existing redirects', 'cyrus-seo-toolkit' ) . '</h2>';
 
 		if ( array() === $rules ) {
-			echo '<p>' . esc_html__( 'No redirects yet.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'No redirects yet.', 'cyrus-seo-toolkit' ) . '</p>';
 			return;
 		}
 
@@ -315,12 +315,12 @@ final class RedirectsPage {
 
 		echo '<table class="widefat striped seo-wp-redirects-table">';
 		echo '<thead><tr>';
-		echo '<th>' . esc_html__( 'Source', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Target', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Type', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Active', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Hits', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Actions', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Source', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Target', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Type', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Active', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Hits', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Actions', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '</tr></thead><tbody>';
 
 		foreach ( $rules as $id => $rule ) {
@@ -350,29 +350,29 @@ final class RedirectsPage {
 				printf(
 					' <span class="seo-wp-badge %1$s" title="%2$s">%3$s</span>',
 					$valid ? 'seo-wp-badge-info' : 'seo-wp-badge-warning',
-					$valid ? esc_attr__( 'Regular expression', 'seooptimierung-toolkit' ) : esc_attr__( 'Invalid pattern — never matches', 'seooptimierung-toolkit' ),
-					$valid ? esc_html__( 'regex', 'seooptimierung-toolkit' ) : esc_html__( 'invalid regex', 'seooptimierung-toolkit' )
+					$valid ? esc_attr__( 'Regular expression', 'cyrus-seo-toolkit' ) : esc_attr__( 'Invalid pattern — never matches', 'cyrus-seo-toolkit' ),
+					$valid ? esc_html__( 'regex', 'cyrus-seo-toolkit' ) : esc_html__( 'invalid regex', 'cyrus-seo-toolkit' )
 				);
 			}
 			if ( ! empty( $rule['regex_quarantined'] ) ) {
 				printf(
 					' <span class="seo-wp-badge seo-wp-badge-warning" title="%1$s">%2$s</span>',
-					esc_attr__( 'Deactivated automatically: this pattern repeatedly hit PHP\'s PCRE backtrack/recursion limit against real requests, a sign it may be exploitable for denial-of-service. Rewrite it (avoid nested quantifiers like (a+)+) before reactivating.', 'seooptimierung-toolkit' ),
-					esc_html__( 'auto-deactivated: unsafe pattern', 'seooptimierung-toolkit' )
+					esc_attr__( 'Deactivated automatically: this pattern repeatedly hit PHP\'s PCRE backtrack/recursion limit against real requests, a sign it may be exploitable for denial-of-service. Rewrite it (avoid nested quantifiers like (a+)+) before reactivating.', 'cyrus-seo-toolkit' ),
+					esc_html__( 'auto-deactivated: unsafe pattern', 'cyrus-seo-toolkit' )
 				);
 			}
 			echo '</td>';
 			printf( '<td><code>%s</code></td>', esc_html( '' !== $rule['target'] ? $rule['target'] : '—' ) );
 			printf( '<td>%s</td>', esc_html( $type_labels[ $rule['type'] ] ?? (string) $rule['type'] ) );
-			printf( '<td>%s</td>', $rule['active'] ? esc_html__( 'Yes', 'seooptimierung-toolkit' ) : esc_html__( 'No', 'seooptimierung-toolkit' ) );
+			printf( '<td>%s</td>', $rule['active'] ? esc_html__( 'Yes', 'cyrus-seo-toolkit' ) : esc_html__( 'No', 'cyrus-seo-toolkit' ) );
 			printf( '<td>%d</td>', (int) $rule['hits'] );
 			printf(
 				'<td><a href="%1$s">%2$s</a> | <a href="%3$s" onclick="return confirm(\'%4$s\')">%5$s</a></td>',
 				esc_url( $edit_url ),
-				esc_html__( 'Edit', 'seooptimierung-toolkit' ),
+				esc_html__( 'Edit', 'cyrus-seo-toolkit' ),
 				esc_url( $delete_url ),
-				esc_attr__( 'Delete this redirect?', 'seooptimierung-toolkit' ),
-				esc_html__( 'Delete', 'seooptimierung-toolkit' )
+				esc_attr__( 'Delete this redirect?', 'cyrus-seo-toolkit' ),
+				esc_html__( 'Delete', 'cyrus-seo-toolkit' )
 			);
 			echo '</tr>';
 		}
@@ -387,11 +387,11 @@ final class RedirectsPage {
 	 */
 	private function type_labels(): array {
 		return array(
-			301 => __( '301 Permanent Redirect', 'seooptimierung-toolkit' ),
-			302 => __( '302 Temporary Redirect', 'seooptimierung-toolkit' ),
-			307 => __( '307 Temporary Redirect (method preserved)', 'seooptimierung-toolkit' ),
-			410 => __( '410 Gone', 'seooptimierung-toolkit' ),
-			451 => __( '451 Unavailable For Legal Reasons', 'seooptimierung-toolkit' ),
+			301 => __( '301 Permanent Redirect', 'cyrus-seo-toolkit' ),
+			302 => __( '302 Temporary Redirect', 'cyrus-seo-toolkit' ),
+			307 => __( '307 Temporary Redirect (method preserved)', 'cyrus-seo-toolkit' ),
+			410 => __( '410 Gone', 'cyrus-seo-toolkit' ),
+			451 => __( '451 Unavailable For Legal Reasons', 'cyrus-seo-toolkit' ),
 		);
 	}
 
@@ -400,7 +400,7 @@ final class RedirectsPage {
 	 */
 	public function handle_save(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION, self::NONCE_NAME );
@@ -435,7 +435,7 @@ final class RedirectsPage {
 	 */
 	public function handle_delete(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		$id = isset( $_GET['id'] ) ? max( 0, (int) $_GET['id'] ) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the ID is needed to build the per-row nonce action checked on the next line; an (int) cast can't carry unsafe data.
@@ -452,7 +452,7 @@ final class RedirectsPage {
 	 */
 	public function handle_export(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION . '_export' );
@@ -480,7 +480,7 @@ final class RedirectsPage {
 	 */
 	public function handle_import(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION . '_import', self::NONCE_NAME . '_import' );

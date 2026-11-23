@@ -10,7 +10,7 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Support;
 
 /**
- * Seooptimierung Toolkit's general settings (`seo_wp_settings`) are deliberately
+ * Cyrus SEO Toolkit's general settings (`seo_wp_settings`) are deliberately
  * autoloaded — that option is read on nearly every request, so keeping it
  * in memory avoids a query per read (see Plugin::activate()). Secrets
  * (AI provider keys, the Google service-account key) don't belong in

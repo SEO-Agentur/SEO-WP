@@ -128,7 +128,7 @@ final class IndexNow {
 
 		$permalink = get_permalink( $post );
 		if ( is_string( $permalink ) && '' !== $permalink ) {
-			$this->submit_fire_and_forget( array( $permalink ), __( 'Publish/update', 'seooptimierung-toolkit' ) );
+			$this->submit_fire_and_forget( array( $permalink ), __( 'Publish/update', 'cyrus-seo-toolkit' ) );
 		}
 	}
 
@@ -146,7 +146,7 @@ final class IndexNow {
 
 		$permalink = get_permalink( $post );
 		if ( is_string( $permalink ) && '' !== $permalink ) {
-			$this->submit_fire_and_forget( array( $permalink ), __( 'Delete', 'seooptimierung-toolkit' ) );
+			$this->submit_fire_and_forget( array( $permalink ), __( 'Delete', 'cyrus-seo-toolkit' ) );
 		}
 	}
 
@@ -244,7 +244,7 @@ final class IndexNow {
 			if ( ! $chunk_ok ) {
 				$ok = false;
 				/* translators: %d: HTTP status code returned by the IndexNow endpoint. */
-				$error = sprintf( __( 'IndexNow responded with HTTP %d.', 'seooptimierung-toolkit' ), $code );
+				$error = sprintf( __( 'IndexNow responded with HTTP %d.', 'cyrus-seo-toolkit' ), $code );
 			}
 
 			self::log( $source, count( $chunk ), $chunk_ok, $chunk_ok ? '' : $error );

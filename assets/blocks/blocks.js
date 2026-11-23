@@ -1,5 +1,5 @@
 /**
- * Editor side of the Seooptimierung Toolkit blocks. No build step: plain
+ * Editor side of the Cyrus SEO Toolkit blocks. No build step: plain
  * wp.element calls.
  *
  * - Breadcrumbs is rendered on the server; the editor shows a live preview.
@@ -34,9 +34,9 @@
 					null,
 					el(
 						components.PanelBody,
-						{ title: __( 'Breadcrumbs', 'seooptimierung-toolkit' ) },
+						{ title: __( 'Breadcrumbs', 'cyrus-seo-toolkit' ) },
 						el( components.ToggleControl, {
-							label: __( 'Link the current page', 'seooptimierung-toolkit' ),
+							label: __( 'Link the current page', 'cyrus-seo-toolkit' ),
 							checked: !! props.attributes.linkCurrent,
 							onChange: function ( value ) {
 								props.setAttributes( { linkCurrent: value } );
@@ -48,7 +48,7 @@
 					block: 'seooptimierung/breadcrumbs',
 					attributes: props.attributes,
 					EmptyResponsePlaceholder: function () {
-						return el( 'p', { style: { opacity: 0.6 } }, __( 'Breadcrumbs appear here on pages that have a trail (not on the home page).', 'seooptimierung-toolkit' ) );
+						return el( 'p', { style: { opacity: 0.6 } }, __( 'Breadcrumbs appear here on pages that have a trail (not on the home page).', 'cyrus-seo-toolkit' ) );
 					},
 				} )
 			);

@@ -79,7 +79,7 @@ final class DeepLClient {
 
 		$translated = $body['translations'][0]['text'] ?? null;
 		if ( ! is_string( $translated ) || '' === $translated ) {
-			return new WP_Error( 'seo_wp_deepl_error', __( 'DeepL returned no translation.', 'seooptimierung-toolkit' ) );
+			return new WP_Error( 'seo_wp_deepl_error', __( 'DeepL returned no translation.', 'cyrus-seo-toolkit' ) );
 		}
 
 		return $translated;

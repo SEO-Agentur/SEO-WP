@@ -174,7 +174,7 @@ final class GraphBuilder {
 		 * another plugin). A node added here with the same @id as a
 		 * built-in one and placed first in the array wins the dedup below.
 		 *
-		 * @param array<int,array<string,mixed>> $nodes   Nodes Seooptimierung Toolkit collected from its own builders.
+		 * @param array<int,array<string,mixed>> $nodes   Nodes Cyrus SEO Toolkit collected from its own builders.
 		 * @param mixed                          $queried The current request's queried object (WP_Post, WP_Term, ...), or null.
 		 */
 		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.

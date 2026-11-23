@@ -93,7 +93,7 @@ final class OpenGraph {
 		 * Filters the full set of og: tags (property => content) just
 		 * before they're printed — add, remove or change any of them.
 		 *
-		 * @param array<string,string> $tags    Tags Seooptimierung Toolkit would otherwise output.
+		 * @param array<string,string> $tags    Tags Cyrus SEO Toolkit would otherwise output.
 		 * @param mixed                 $queried The current request's queried object (WP_Post, WP_Term, ...), or null.
 		 */
 		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.

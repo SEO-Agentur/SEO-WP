@@ -115,7 +115,7 @@ final class Ajax {
 
 		ErrorLog::record(
 			'ajax:' . self::$context,
-			__( 'PHP printed unexpected output during an AJAX request (typically a warning, notice or deprecation) — it was stripped from the JSON response so the request could still complete, but is recorded here for diagnosis.', 'seooptimierung-toolkit' ),
+			__( 'PHP printed unexpected output during an AJAX request (typically a warning, notice or deprecation) — it was stripped from the JSON response so the request could still complete, but is recorded here for diagnosis.', 'cyrus-seo-toolkit' ),
 			array( 'output' => mb_substr( $captured, 0, 2000 ) )
 		);
 	}

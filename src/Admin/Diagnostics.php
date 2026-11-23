@@ -56,8 +56,8 @@ final class Diagnostics {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'Diagnostics', 'seooptimierung-toolkit' ),
-			__( 'Diagnostics', 'seooptimierung-toolkit' ),
+			__( 'Diagnostics', 'cyrus-seo-toolkit' ),
+			__( 'Diagnostics', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -107,11 +107,11 @@ final class Diagnostics {
 
 		printf(
 			'<div class="notice notice-warning"><p>%1$s <a href="%2$s">%3$s</a> &middot; <a href="%4$s">%5$s</a></p></div>',
-			esc_html__( 'Seooptimierung Toolkit recorded one or more issues recently (import mapping or a database check).', 'seooptimierung-toolkit' ),
+			esc_html__( 'Cyrus SEO Toolkit recorded one or more issues recently (import mapping or a database check).', 'cyrus-seo-toolkit' ),
 			esc_url( admin_url( 'admin.php?page=' . self::PAGE_SLUG ) ),
-			esc_html__( 'View details', 'seooptimierung-toolkit' ),
+			esc_html__( 'View details', 'cyrus-seo-toolkit' ),
 			esc_url( $dismiss_url ),
-			esc_html__( 'Dismiss', 'seooptimierung-toolkit' )
+			esc_html__( 'Dismiss', 'cyrus-seo-toolkit' )
 		);
 	}
 
@@ -121,7 +121,7 @@ final class Diagnostics {
 	 */
 	public function handle_dismiss(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( 'seo_wp_diagnostics_dismiss' );
@@ -144,24 +144,24 @@ final class Diagnostics {
 		$entries = array_reverse( ErrorLog::all() );
 
 		echo '<div class="wrap seo-wp-diagnostics">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit Diagnostics', 'seooptimierung-toolkit' ) . '</h1>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Diagnostics', 'cyrus-seo-toolkit' ) . '</h1>';
 
 		if ( array() === $entries ) {
-			echo '<p>' . esc_html__( 'No issues recorded.', 'seooptimierung-toolkit' ) . '</p></div>';
+			echo '<p>' . esc_html__( 'No issues recorded.', 'cyrus-seo-toolkit' ) . '</p></div>';
 			return;
 		}
 
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		echo '<input type="hidden" name="action" value="seo_wp_diagnostics_clear" />';
 		wp_nonce_field( self::NONCE_ACTION, self::NONCE_NAME );
-		submit_button( __( 'Clear log', 'seooptimierung-toolkit' ), 'delete', 'submit', false );
+		submit_button( __( 'Clear log', 'cyrus-seo-toolkit' ), 'delete', 'submit', false );
 		echo '</form>';
 
 		echo '<table class="widefat striped seo-wp-diagnostics-table">';
 		echo '<thead><tr>';
-		echo '<th>' . esc_html__( 'Time', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Where', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Message', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Time', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Where', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Message', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '</tr></thead><tbody>';
 
 		foreach ( $entries as $entry ) {
@@ -215,7 +215,7 @@ final class Diagnostics {
 
 		return sprintf(
 			'<details class="seo-wp-diagnostics-detail"><summary>%s</summary>%s</details>',
-			esc_html__( 'Details', 'seooptimierung-toolkit' ),
+			esc_html__( 'Details', 'cyrus-seo-toolkit' ),
 			$lines // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built entirely from esc_html()/esc_html__() above.
 		);
 	}
@@ -225,7 +225,7 @@ final class Diagnostics {
 	 */
 	public function handle_clear(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION, self::NONCE_NAME );

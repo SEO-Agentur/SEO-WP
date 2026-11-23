@@ -167,7 +167,7 @@ final class PostTypeSitemap {
 		}
 
 		/**
-		 * Filters the post IDs excluded from every Seooptimierung Toolkit post-type
+		 * Filters the post IDs excluded from every Cyrus SEO Toolkit post-type
 		 * sitemap, independently of their own noindex meta.
 		 *
 		 * @param int[] $post_ids Post IDs to exclude.

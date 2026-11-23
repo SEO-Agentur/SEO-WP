@@ -514,7 +514,7 @@ final class Optimizations {
 	 */
 	public function die_no_feed(): void {
 		wp_die(
-			esc_html__( 'No feed available, please visit our homepage.', 'seooptimierung-toolkit' ),
+			esc_html__( 'No feed available, please visit our homepage.', 'cyrus-seo-toolkit' ),
 			'',
 			array( 'response' => 404 )
 		);
@@ -563,7 +563,7 @@ final class Optimizations {
 
 		return new \WP_Error(
 			'seo_wp_rest_not_logged_in',
-			__( 'The REST API is restricted to logged-in users on this site.', 'seooptimierung-toolkit' ),
+			__( 'The REST API is restricted to logged-in users on this site.', 'cyrus-seo-toolkit' ),
 			array( 'status' => 401 )
 		);
 	}
@@ -666,7 +666,7 @@ final class Optimizations {
 			return $error;
 		}
 
-		return esc_html__( 'The username or password is incorrect.', 'seooptimierung-toolkit' );
+		return esc_html__( 'The username or password is incorrect.', 'cyrus-seo-toolkit' );
 	}
 
 	/**

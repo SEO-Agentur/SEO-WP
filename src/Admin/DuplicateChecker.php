@@ -80,8 +80,8 @@ final class DuplicateChecker {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'Duplicate Content', 'seooptimierung-toolkit' ),
-			__( 'Duplicate Content', 'seooptimierung-toolkit' ),
+			__( 'Duplicate Content', 'cyrus-seo-toolkit' ),
+			__( 'Duplicate Content', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -110,9 +110,9 @@ final class DuplicateChecker {
 				'nonce'   => wp_create_nonce( self::NONCE_ACTION ),
 				'action'  => self::AJAX_ACTION,
 				'i18n'    => array(
-					'scanning' => __( 'Scanning…', 'seooptimierung-toolkit' ),
-					'done'     => __( 'Scan complete.', 'seooptimierung-toolkit' ),
-					'error'    => __( 'Something went wrong.', 'seooptimierung-toolkit' ),
+					'scanning' => __( 'Scanning…', 'cyrus-seo-toolkit' ),
+					'done'     => __( 'Scan complete.', 'cyrus-seo-toolkit' ),
+					'error'    => __( 'Something went wrong.', 'cyrus-seo-toolkit' ),
 				),
 			)
 		);
@@ -130,11 +130,11 @@ final class DuplicateChecker {
 		$scan = self::scan_data();
 
 		echo '<div class="wrap seo-wp-duplicate-checker">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit Duplicate Content', 'seooptimierung-toolkit' ) . '</h1>';
-		echo '<p>' . esc_html__( 'Finds posts sharing the exact same effective title or meta description — the value actually used on the front end, whether from a manual override or a rendered template.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Duplicate Content', 'cyrus-seo-toolkit' ) . '</h1>';
+		echo '<p>' . esc_html__( 'Finds posts sharing the exact same effective title or meta description — the value actually used on the front end, whether from a manual override or a rendered template.', 'cyrus-seo-toolkit' ) . '</p>';
 
 		echo '<p>';
-		echo '<button type="button" class="button button-primary seo-wp-duplicate-scan-start">' . esc_html__( 'Scan now', 'seooptimierung-toolkit' ) . '</button> ';
+		echo '<button type="button" class="button button-primary seo-wp-duplicate-scan-start">' . esc_html__( 'Scan now', 'cyrus-seo-toolkit' ) . '</button> ';
 		echo '<span class="seo-wp-duplicate-scan-status"></span>';
 		echo '</p>';
 
@@ -144,14 +144,14 @@ final class DuplicateChecker {
 				esc_html(
 					sprintf(
 						/* translators: %s: date and time of the last completed scan. */
-						__( 'Last scanned: %s', 'seooptimierung-toolkit' ),
+						__( 'Last scanned: %s', 'cyrus-seo-toolkit' ),
 						gmdate( 'Y-m-d H:i:s', (int) $scan['scanned_at'] )
 					)
 				)
 			);
 
-			$this->render_duplicate_group( __( 'Duplicate titles', 'seooptimierung-toolkit' ), (array) ( $scan['titles'] ?? array() ) );
-			$this->render_duplicate_group( __( 'Duplicate descriptions', 'seooptimierung-toolkit' ), (array) ( $scan['descriptions'] ?? array() ) );
+			$this->render_duplicate_group( __( 'Duplicate titles', 'cyrus-seo-toolkit' ), (array) ( $scan['titles'] ?? array() ) );
+			$this->render_duplicate_group( __( 'Duplicate descriptions', 'cyrus-seo-toolkit' ), (array) ( $scan['descriptions'] ?? array() ) );
 		}
 
 		echo '</div>';
@@ -169,12 +169,12 @@ final class DuplicateChecker {
 		echo '<h2>' . esc_html( $heading ) . '</h2>';
 
 		if ( array() === $duplicates ) {
-			echo '<p>' . esc_html__( 'No duplicates found.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'No duplicates found.', 'cyrus-seo-toolkit' ) . '</p>';
 			return;
 		}
 
 		echo '<table class="widefat striped seo-wp-duplicate-table">';
-		echo '<thead><tr><th>' . esc_html__( 'Value', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'Posts', 'seooptimierung-toolkit' ) . '</th></tr></thead><tbody>';
+		echo '<thead><tr><th>' . esc_html__( 'Value', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Posts', 'cyrus-seo-toolkit' ) . '</th></tr></thead><tbody>';
 
 		foreach ( $duplicates as $value => $ids ) {
 			echo '<tr>';
@@ -206,11 +206,11 @@ final class DuplicateChecker {
 				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
 				if ( ! current_user_can( self::CAPABILITY ) && ! current_user_can( 'manage_options' ) ) {
-					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) ), 403 );
 				}
 
 				if ( get_transient( self::SCAN_LOCK ) ) {
-					Ajax::error( array( 'message' => __( 'A scan is already in progress.', 'seooptimierung-toolkit' ) ), 409 );
+					Ajax::error( array( 'message' => __( 'A scan is already in progress.', 'cyrus-seo-toolkit' ) ), 409 );
 				}
 				set_transient( self::SCAN_LOCK, 1, 30 );
 

@@ -58,7 +58,7 @@ final class Canonical {
 		 * (also applied in output_non_singular_canonical()) — one filter
 		 * covers every request type.
 		 *
-		 * @param string $resolved The canonical URL Seooptimierung Toolkit would otherwise output.
+		 * @param string $resolved The canonical URL Cyrus SEO Toolkit would otherwise output.
 		 * @param mixed  $queried  The current request's queried object (WP_Post, WP_Term, ...), or null.
 		 */
 		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.

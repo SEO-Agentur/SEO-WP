@@ -59,8 +59,8 @@ final class NotFoundMonitorPage {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( '404 Monitor', 'seooptimierung-toolkit' ),
-			__( '404 Monitor', 'seooptimierung-toolkit' ),
+			__( '404 Monitor', 'cyrus-seo-toolkit' ),
+			__( '404 Monitor', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -92,26 +92,26 @@ final class NotFoundMonitorPage {
 		uasort( $entries, static fn ( array $a, array $b ): int => $b['last_seen'] <=> $a['last_seen'] );
 
 		echo '<div class="wrap seo-wp-404-monitor">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit 404 Monitor', 'seooptimierung-toolkit' ) . '</h1>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit 404 Monitor', 'cyrus-seo-toolkit' ) . '</h1>';
 
 		if ( array() === $entries ) {
-			echo '<p>' . esc_html__( 'No 404s recorded.', 'seooptimierung-toolkit' ) . '</p></div>';
+			echo '<p>' . esc_html__( 'No 404s recorded.', 'cyrus-seo-toolkit' ) . '</p></div>';
 			return;
 		}
 
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		echo '<input type="hidden" name="action" value="seo_wp_404_monitor_clear" />';
 		wp_nonce_field( self::CLEAR_NONCE_ACTION, self::CLEAR_NONCE_NAME );
-		submit_button( __( 'Clear log', 'seooptimierung-toolkit' ), 'delete', 'submit', false );
+		submit_button( __( 'Clear log', 'cyrus-seo-toolkit' ), 'delete', 'submit', false );
 		echo '</form>';
 
 		echo '<table class="widefat striped seo-wp-404-monitor-table">';
 		echo '<thead><tr>';
-		echo '<th>' . esc_html__( 'URL', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Hits', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Referrer', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Last seen', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Actions', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'URL', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Hits', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Referrer', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Last seen', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Actions', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '</tr></thead><tbody>';
 
 		foreach ( $entries as $path => $entry ) {
@@ -156,9 +156,9 @@ final class NotFoundMonitorPage {
 		printf(
 			'<td><a href="%1$s">%2$s</a> | <a href="%3$s">%4$s</a></td>',
 			esc_url( $redirect_url ),
-			esc_html__( 'Create redirect', 'seooptimierung-toolkit' ),
+			esc_html__( 'Create redirect', 'cyrus-seo-toolkit' ),
 			esc_url( $forget_url ),
-			esc_html__( 'Dismiss', 'seooptimierung-toolkit' )
+			esc_html__( 'Dismiss', 'cyrus-seo-toolkit' )
 		);
 		echo '</tr>';
 	}
@@ -168,7 +168,7 @@ final class NotFoundMonitorPage {
 	 */
 	public function handle_forget(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		$path = isset( $_GET['path'] ) ? sanitize_text_field( wp_unslash( (string) $_GET['path'] ) ) : '';
@@ -185,7 +185,7 @@ final class NotFoundMonitorPage {
 	 */
 	public function handle_clear(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::CLEAR_NONCE_ACTION, self::CLEAR_NONCE_NAME );

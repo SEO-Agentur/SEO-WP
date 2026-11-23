@@ -2,8 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Seooptimierung Toolkit 1.10.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/seooptimierung-toolkit\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.10.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-toolkit\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -14,31 +14,31 @@ msgstr ""
 "POT-Creation-Date: 2026-11-03T16:37:41+00:00\n"
 "PO-Revision-Date: 2026-10-20 00:30+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: seooptimierung-toolkit\n"
+"X-Domain: cyrus-seo-toolkit\n"
 
 #. Plugin Name of the plugin
-#: seooptimierung-toolkit.php
+#: cyrus-seo-toolkit.php
 #: src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112
 #: src/Admin/Metabox.php:217
 #: src/Admin/Settings.php:244
 #: src/Admin/Settings.php:245
 #: src/Frontend/Blocks.php:48
-msgid "Seooptimierung Toolkit"
-msgstr "Seooptimierung Toolkit"
+msgid "Cyrus SEO Toolkit"
+msgstr "Cyrus SEO Toolkit"
 
 #. Plugin URI of the plugin
-#: seooptimierung-toolkit.php
+#: cyrus-seo-toolkit.php
 msgid "https://seooptimierung.de/seotoolkit/"
 msgstr "https://seooptimierung.de/seotoolkit/"
 
 #. Description of the plugin
-#: seooptimierung-toolkit.php
+#: cyrus-seo-toolkit.php
 msgid "A slim, page-type-agnostic SEO plugin with full WPML and Polylang compatibility: meta tags, social meta, JSON-LD schema, XML sitemaps and crawl control."
 msgstr "Ein schlankes, seitentyp-unabhängiges SEO-Plugin mit voller WPML- und Polylang-Unterstützung: Meta-Tags, Social-Meta, JSON-LD-Schema, XML-Sitemaps und Crawl-Steuerung."
 
 #. Author of the plugin
-#: seooptimierung-toolkit.php
+#: cyrus-seo-toolkit.php
 msgid "Cyrus Badde"
 msgstr "Cyrus Badde"
 
@@ -48,8 +48,8 @@ msgid "AI Settings"
 msgstr "KI-Einstellungen"
 
 #: src/Admin/AiSettings.php:114
-msgid "Seooptimierung Toolkit AI Settings"
-msgstr "Seooptimierung Toolkit KI-Einstellungen"
+msgid "Cyrus SEO Toolkit AI Settings"
+msgstr "Cyrus SEO Toolkit KI-Einstellungen"
 
 #: src/Admin/AiSettings.php:115
 msgid "AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup."
@@ -218,8 +218,8 @@ msgid "WPML is not active."
 msgstr "WPML ist nicht aktiv."
 
 #: src/Admin/BulkEditor.php:157
-msgid "Seooptimierung Toolkit Bulk Editor"
-msgstr "Seooptimierung Toolkit Bulk-Editor"
+msgid "Cyrus SEO Toolkit Bulk Editor"
+msgstr "Cyrus SEO Toolkit Bulk-Editor"
 
 #: src/Admin/BulkEditor.php:160
 msgid "Changes saved."
@@ -376,8 +376,8 @@ msgid "Content Freshness"
 msgstr "Aktualität der Inhalte"
 
 #: src/Admin/ContentFreshness.php:131
-msgid "Seooptimierung Toolkit Content Freshness"
-msgstr "Seooptimierung Toolkit Aktualität der Inhalte"
+msgid "Cyrus SEO Toolkit Content Freshness"
+msgstr "Cyrus SEO Toolkit Aktualität der Inhalte"
 
 #: src/Admin/ContentFreshness.php:132
 msgid "Published posts that haven't been updated in a while — a common signal both search engines and readers use to judge relevance. Purely informational: nothing here is changed automatically."
@@ -428,16 +428,16 @@ msgid "Diagnostics"
 msgstr "Diagnose"
 
 #: src/Admin/Diagnostics.php:90
-msgid "Seooptimierung Toolkit recorded one or more issues recently (import mapping or a database check)."
-msgstr "Seooptimierung Toolkit hat kürzlich ein oder mehrere Probleme festgehalten (Import-Zuordnung oder Datenbankprüfung)."
+msgid "Cyrus SEO Toolkit recorded one or more issues recently (import mapping or a database check)."
+msgstr "Cyrus SEO Toolkit hat kürzlich ein oder mehrere Probleme festgehalten (Import-Zuordnung oder Datenbankprüfung)."
 
 #: src/Admin/Diagnostics.php:92
 msgid "View details"
 msgstr "Details ansehen"
 
 #: src/Admin/Diagnostics.php:108
-msgid "Seooptimierung Toolkit Diagnostics"
-msgstr "Seooptimierung Toolkit Diagnose"
+msgid "Cyrus SEO Toolkit Diagnostics"
+msgstr "Cyrus SEO Toolkit Diagnose"
 
 #: src/Admin/Diagnostics.php:111
 msgid "No issues recorded."
@@ -478,8 +478,8 @@ msgid "Scan complete."
 msgstr "Scan abgeschlossen."
 
 #: src/Admin/DuplicateChecker.php:133
-msgid "Seooptimierung Toolkit Duplicate Content"
-msgstr "Seooptimierung Toolkit Doppelte Inhalte"
+msgid "Cyrus SEO Toolkit Duplicate Content"
+msgstr "Cyrus SEO Toolkit Doppelte Inhalte"
 
 #: src/Admin/DuplicateChecker.php:134
 msgid "Finds posts sharing the exact same effective title or meta description — the value actually used on the front end, whether from a manual override or a rendered template."
@@ -527,8 +527,8 @@ msgid "Google Indexing API"
 msgstr "Google Indexing API"
 
 #: src/Admin/GoogleIndexingPage.php:111
-msgid "Seooptimierung Toolkit Google Indexing API"
-msgstr "Seooptimierung Toolkit Google Indexing API"
+msgid "Cyrus SEO Toolkit Google Indexing API"
+msgstr "Cyrus SEO Toolkit Google Indexing API"
 
 #: src/Admin/GoogleIndexingPage.php:112
 msgid "Pings Google's Indexing API on publish, update and delete using a Google Cloud service account. Google supports this API only for pages with job postings (JobPosting) and live streams (a video with a BroadcastEvent) — use it for those, and see Sitemaps and Search Console for everything else. For Bing, Yandex, Seznam and Naver, see the separate Instant Indexing (IndexNow) page instead — Google does not participate in IndexNow."
@@ -634,8 +634,8 @@ msgid "Suggesting for all rows…"
 msgstr "Vorschläge für alle Zeilen werden geholt …"
 
 #: src/Admin/ImageSeo.php:150
-msgid "Seooptimierung Toolkit Image SEO"
-msgstr "Seooptimierung Toolkit Bilder-SEO"
+msgid "Cyrus SEO Toolkit Image SEO"
+msgstr "Cyrus SEO Toolkit Bilder-SEO"
 
 #. translators: 1: images in the media library, 2: images without alt text, 3: images marked decorative.
 #: src/Admin/ImageSeo.php:162
@@ -789,16 +789,16 @@ msgid "{{processed}} checked, {{found}} with data"
 msgstr "{{processed}} geprüft, {{found}} mit Daten"
 
 #: src/Admin/ImportWizard.php:136
-msgid "Seooptimierung Toolkit Import"
-msgstr "Seooptimierung Toolkit Import"
+msgid "Cyrus SEO Toolkit Import"
+msgstr "Cyrus SEO Toolkit Import"
 
 #: src/Admin/ImportWizard.php:139
 msgid "No supported SEO plugin data was detected on this site."
 msgstr "Auf dieser Website wurden keine Daten eines unterstützten SEO-Plugins gefunden."
 
 #: src/Admin/ImportWizard.php:143
-msgid "Data was found from the plugins below. Object meta, term meta and (Yoast/Rank Math) global settings are imported; redirects are never migrated. Safe to re-run: a field already set in Seooptimierung Toolkit — whether from a previous import or edited by hand — is never overwritten, so running this again only picks up new or previously-empty content."
-msgstr "Von den unten genannten Plugins wurden Daten gefunden. Objekt-Meta, Begriffs-Meta und (Yoast/Rank Math) globale Einstellungen werden importiert; Weiterleitungen werden nie übernommen. Der Import lässt sich gefahrlos wiederholen: Ein Feld, das in Seooptimierung Toolkit schon gesetzt ist – ob aus einem früheren Import oder von Hand – wird nie überschrieben, ein erneuter Lauf übernimmt also nur neue oder bisher leere Inhalte."
+msgid "Data was found from the plugins below. Object meta, term meta and (Yoast/Rank Math) global settings are imported; redirects are never migrated. Safe to re-run: a field already set in Cyrus SEO Toolkit — whether from a previous import or edited by hand — is never overwritten, so running this again only picks up new or previously-empty content."
+msgstr "Von den unten genannten Plugins wurden Daten gefunden. Objekt-Meta, Begriffs-Meta und (Yoast/Rank Math) globale Einstellungen werden importiert; Weiterleitungen werden nie übernommen. Der Import lässt sich gefahrlos wiederholen: Ein Feld, das in Cyrus SEO Toolkit schon gesetzt ist – ob aus einem früheren Import oder von Hand – wird nie überschrieben, ein erneuter Lauf übernimmt also nur neue oder bisher leere Inhalte."
 
 #: src/Admin/ImportWizard.php:163
 msgid "Redirects were also found for this plugin and will not be imported."
@@ -848,8 +848,8 @@ msgid "%1$d URLs submitted so far — working through %2$s…"
 msgstr "Bisher %1$d URLs übermittelt – bearbeite %2$s …"
 
 #: src/Admin/IndexNowPage.php:162
-msgid "Seooptimierung Toolkit Instant Indexing (IndexNow)"
-msgstr "Seooptimierung Toolkit Sofort-Indexierung (IndexNow)"
+msgid "Cyrus SEO Toolkit Instant Indexing (IndexNow)"
+msgstr "Cyrus SEO Toolkit Sofort-Indexierung (IndexNow)"
 
 #: src/Admin/IndexNowPage.php:163
 msgid "Pings the IndexNow protocol on publish, update and delete, and lets you trigger a submission on demand. Supported by Bing, Yandex, Seznam and Naver. Google does not participate in IndexNow — see the separate Google Indexing API page for that."
@@ -988,12 +988,12 @@ msgid "Unknown taxonomy."
 msgstr "Unbekannte Taxonomie."
 
 #: src/Admin/LinkAudit.php:187
-msgid "Weekly (Seooptimierung Toolkit link checks)"
-msgstr "Wöchentlich (Linkprüfungen von Seooptimierung Toolkit)"
+msgid "Weekly (Cyrus SEO Toolkit link checks)"
+msgstr "Wöchentlich (Linkprüfungen von Cyrus SEO Toolkit)"
 
 #: src/Admin/LinkAudit.php:191
-msgid "Monthly (Seooptimierung Toolkit link checks)"
-msgstr "Monatlich (Linkprüfungen von Seooptimierung Toolkit)"
+msgid "Monthly (Cyrus SEO Toolkit link checks)"
+msgstr "Monatlich (Linkprüfungen von Cyrus SEO Toolkit)"
 
 #: src/Admin/LinkAudit.php:287
 #: src/Admin/LinkAudit.php:288
@@ -1021,8 +1021,8 @@ msgid "The audit continues in the background. You may leave this page."
 msgstr "Das Audit läuft im Hintergrund weiter. Du kannst diese Seite verlassen."
 
 #: src/Admin/LinkAudit.php:347
-msgid "Seooptimierung Toolkit Link Audit"
-msgstr "Seooptimierung Toolkit Link-Audit"
+msgid "Cyrus SEO Toolkit Link Audit"
+msgstr "Cyrus SEO Toolkit Link-Audit"
 
 #: src/Admin/LinkAudit.php:348
 msgid "Scans every published page's content and every navigation menu to find pages nothing links to (orphans), and queues every other link for a broken-link check — checked on demand with the button below, or automatically on whatever schedule you choose."
@@ -1289,8 +1289,8 @@ msgid "404 Monitor"
 msgstr "404-Monitor"
 
 #: src/Admin/NotFoundMonitorPage.php:95
-msgid "Seooptimierung Toolkit 404 Monitor"
-msgstr "Seooptimierung Toolkit 404-Monitor"
+msgid "Cyrus SEO Toolkit 404 Monitor"
+msgstr "Cyrus SEO Toolkit 404-Monitor"
 
 #: src/Admin/NotFoundMonitorPage.php:98
 msgid "No 404s recorded."
@@ -1329,8 +1329,8 @@ msgid "Redirects"
 msgstr "Weiterleitungen"
 
 #: src/Admin/RedirectsPage.php:118
-msgid "Seooptimierung Toolkit Redirects"
-msgstr "Seooptimierung Toolkit Weiterleitungen"
+msgid "Cyrus SEO Toolkit Redirects"
+msgstr "Cyrus SEO Toolkit Weiterleitungen"
 
 #: src/Admin/RedirectsPage.php:121
 msgid "Redirect saved."
@@ -1547,12 +1547,12 @@ msgid "Link Audit (Broken Links / Orphan Pages)"
 msgstr "Link-Audit (defekte Links / verwaiste Seiten)"
 
 #: src/Admin/RoleManager.php:306
-msgid "Seooptimierung Toolkit Role Manager"
-msgstr "Seooptimierung Toolkit Rollenverwaltung"
+msgid "Cyrus SEO Toolkit Role Manager"
+msgstr "Cyrus SEO Toolkit Rollenverwaltung"
 
 #: src/Admin/RoleManager.php:307
-msgid "Control which roles can access which parts of Seooptimierung Toolkit. The Administrator role always keeps access to this page."
-msgstr "Lege fest, welche Rollen auf welche Bereiche von Seooptimierung Toolkit zugreifen dürfen. Die Administrator-Rolle behält immer Zugriff auf diese Seite."
+msgid "Control which roles can access which parts of Cyrus SEO Toolkit. The Administrator role always keeps access to this page."
+msgstr "Lege fest, welche Rollen auf welche Bereiche von Cyrus SEO Toolkit zugreifen dürfen. Die Administrator-Rolle behält immer Zugriff auf diese Seite."
 
 #: src/Admin/RoleManager.php:310
 msgid "Roles saved."
@@ -1642,24 +1642,24 @@ msgid "Server"
 msgstr "Server"
 
 #: src/Admin/Settings.php:607
-msgid "Seooptimierung Toolkit Settings"
-msgstr "Seooptimierung Toolkit Einstellungen"
+msgid "Cyrus SEO Toolkit Settings"
+msgstr "Cyrus SEO Toolkit Einstellungen"
 
 #: src/Admin/Settings.php:712
 msgid "Coexistence with another SEO plugin"
 msgstr "Koexistenz mit einem anderen SEO-Plugin"
 
 #: src/Admin/Settings.php:712
-msgid "Seooptimierung Toolkit is meant to replace Yoast SEO or Rank Math, not run alongside them. If you need to keep one of them active anyway (e.g. for a feature Seooptimierung Toolkit doesn't have), set this to stop Seooptimierung Toolkit printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output — leaving all of that to the other plugin, so you never get duplicate tags. The Bulk Editor's Title/Description/Canonical columns then read and write that plugin's own fields instead of Seooptimierung Toolkit's. Everything else (sitemaps, hreflang, redirects, 404 monitor, IndexNow, Link Audit, Duplicate Checker, Role Manager, Performance) is unaffected."
-msgstr "Seooptimierung Toolkit soll Yoast SEO oder Rank Math ersetzen, nicht neben ihnen laufen. Wenn du eines davon trotzdem aktiv lassen musst (z. B. für eine Funktion, die Seooptimierung Toolkit nicht hat), verhindert diese Einstellung, dass Seooptimierung Toolkit eigene Titel-/Meta-Beschreibungs-/Canonical-/Open-Graph-/Twitter-Card-/Schema-Ausgaben schreibt – das überlässt du dem anderen Plugin, sodass keine doppelten Tags entstehen. Die Spalten Titel/Beschreibung/Canonical im Bulk-Editor lesen und schreiben dann die Felder dieses Plugins statt die von Seooptimierung Toolkit. Alles andere (Sitemaps, hreflang, Weiterleitungen, 404-Monitor, IndexNow, Link-Audit, Duplikat-Prüfung, Rollenverwaltung, Performance) bleibt unberührt."
+msgid "Cyrus SEO Toolkit is meant to replace Yoast SEO or Rank Math, not run alongside them. If you need to keep one of them active anyway (e.g. for a feature Cyrus SEO Toolkit doesn't have), set this to stop Cyrus SEO Toolkit printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output — leaving all of that to the other plugin, so you never get duplicate tags. The Bulk Editor's Title/Description/Canonical columns then read and write that plugin's own fields instead of Cyrus SEO Toolkit's. Everything else (sitemaps, hreflang, redirects, 404 monitor, IndexNow, Link Audit, Duplicate Checker, Role Manager, Performance) is unaffected."
+msgstr "Cyrus SEO Toolkit soll Yoast SEO oder Rank Math ersetzen, nicht neben ihnen laufen. Wenn du eines davon trotzdem aktiv lassen musst (z. B. für eine Funktion, die Cyrus SEO Toolkit nicht hat), verhindert diese Einstellung, dass Cyrus SEO Toolkit eigene Titel-/Meta-Beschreibungs-/Canonical-/Open-Graph-/Twitter-Card-/Schema-Ausgaben schreibt – das überlässt du dem anderen Plugin, sodass keine doppelten Tags entstehen. Die Spalten Titel/Beschreibung/Canonical im Bulk-Editor lesen und schreiben dann die Felder dieses Plugins statt die von Cyrus SEO Toolkit. Alles andere (Sitemaps, hreflang, Weiterleitungen, 404-Monitor, IndexNow, Link-Audit, Duplikat-Prüfung, Rollenverwaltung, Performance) bleibt unberührt."
 
 #: src/Admin/Settings.php:715
 msgid "Leave title/meta output to"
 msgstr "Titel-/Meta-Ausgabe überlassen an"
 
 #: src/Admin/Settings.php:717
-msgid "Seooptimierung Toolkit itself (default)"
-msgstr "Seooptimierung Toolkit selbst (Standard)"
+msgid "Cyrus SEO Toolkit itself (default)"
+msgstr "Cyrus SEO Toolkit selbst (Standard)"
 
 #: src/Admin/Settings.php:718
 msgid "Yoast SEO"
@@ -2801,8 +2801,8 @@ msgstr "Dieser Inhalt ist nicht mehr verfügbar."
 #. translators: %s: detected hostname.
 #: src/Crawl/StagingProtection.php:117
 #, php-format
-msgid "Seooptimierung Toolkit: \"%s\" looks like a staging or development site. If it is, search engines could index it and compete with your real site."
-msgstr "Seooptimierung Toolkit: „%s“ sieht nach einer Staging- oder Entwicklungsseite aus. Falls ja, könnten Suchmaschinen sie indexieren und mit deiner echten Website konkurrieren."
+msgid "Cyrus SEO Toolkit: \"%s\" looks like a staging or development site. If it is, search engines could index it and compete with your real site."
+msgstr "Cyrus SEO Toolkit: „%s“ sieht nach einer Staging- oder Entwicklungsseite aus. Falls ja, könnten Suchmaschinen sie indexieren und mit deiner echten Website konkurrieren."
 
 #: src/Crawl/StagingProtection.php:125
 msgid "Noindex this entire site now"

@@ -109,13 +109,13 @@
 			} ).then( function ( json ) {
 				setBusy( false );
 				if ( ! json || ! json.success ) {
-					setMessage( ( json && json.data && json.data.message ) || __( 'Something went wrong.', 'seooptimierung-toolkit' ) );
+					setMessage( ( json && json.data && json.data.message ) || __( 'Something went wrong.', 'cyrus-seo-toolkit' ) );
 					return;
 				}
 				setItems( json.data.suggestions );
 			} ).catch( function () {
 				setBusy( false );
-				setMessage( __( 'Something went wrong.', 'seooptimierung-toolkit' ) );
+				setMessage( __( 'Something went wrong.', 'cyrus-seo-toolkit' ) );
 			} );
 		}
 
@@ -129,30 +129,30 @@
 			if ( applyLink( item.anchor, item.url ) ) {
 				remove( item.id );
 			} else {
-				setMessage( __( 'The phrase was not found in a text block — copy the link instead.', 'seooptimierung-toolkit' ) );
+				setMessage( __( 'The phrase was not found in a text block — copy the link instead.', 'cyrus-seo-toolkit' ) );
 			}
 		}
 
 		return el(
 			'div',
 			null,
-			el( 'p', { className: 'description' }, __( 'Pages on this site that fit the text. Where a phrase in your text matches, one click turns it into a link.', 'seooptimierung-toolkit' ) ),
-			el( Button, { variant: 'secondary', onClick: find, disabled: busy }, busy ? __( 'Searching…', 'seooptimierung-toolkit' ) : __( 'Find link suggestions', 'seooptimierung-toolkit' ) ),
+			el( 'p', { className: 'description' }, __( 'Pages on this site that fit the text. Where a phrase in your text matches, one click turns it into a link.', 'cyrus-seo-toolkit' ) ),
+			el( Button, { variant: 'secondary', onClick: find, disabled: busy }, busy ? __( 'Searching…', 'cyrus-seo-toolkit' ) : __( 'Find link suggestions', 'cyrus-seo-toolkit' ) ),
 			busy ? el( Spinner ) : null,
 			message ? el( 'p', { style: { color: '#b32d2e' } }, message ) : null,
-			null !== items && 0 === items.length && ! busy ? el( 'p', null, __( 'No further suggestions.', 'seooptimierung-toolkit' ) ) : null,
+			null !== items && 0 === items.length && ! busy ? el( 'p', null, __( 'No further suggestions.', 'cyrus-seo-toolkit' ) ) : null,
 			( items || [] ).map( function ( item ) {
 				return el(
 					'div',
 					{ key: item.id, style: { borderTop: '1px solid #ddd', padding: '8px 0' } },
 					el( 'a', { href: item.url, target: '_blank', rel: 'noopener noreferrer' }, item.title ),
-					item.matched && item.matched.length ? el( 'div', { className: 'description' }, __( 'Shared:', 'seooptimierung-toolkit' ) + ' ' + item.matched.join( ', ' ) ) : null,
-					item.anchor ? el( 'div', { className: 'description' }, __( 'Link the phrase:', 'seooptimierung-toolkit' ) + ' “' + item.anchor + '”' ) : null,
+					item.matched && item.matched.length ? el( 'div', { className: 'description' }, __( 'Shared:', 'cyrus-seo-toolkit' ) + ' ' + item.matched.join( ', ' ) ) : null,
+					item.anchor ? el( 'div', { className: 'description' }, __( 'Link the phrase:', 'cyrus-seo-toolkit' ) + ' “' + item.anchor + '”' ) : null,
 					el(
 						'div',
 						{ style: { display: 'flex', gap: '6px', marginTop: '6px' } },
-						item.anchor ? el( Button, { variant: 'primary', size: 'small', onClick: function () { link( item ); } }, __( 'Link it', 'seooptimierung-toolkit' ) ) : null,
-						el( Button, { variant: 'secondary', size: 'small', onClick: function () { copy( item.url ); } }, __( 'Copy link', 'seooptimierung-toolkit' ) )
+						item.anchor ? el( Button, { variant: 'primary', size: 'small', onClick: function () { link( item ); } }, __( 'Link it', 'cyrus-seo-toolkit' ) ) : null,
+						el( Button, { variant: 'secondary', size: 'small', onClick: function () { copy( item.url ); } }, __( 'Copy link', 'cyrus-seo-toolkit' ) )
 					)
 				);
 			} )
@@ -161,7 +161,7 @@
 
 	wp.plugins.registerPlugin( 'seooptimierung-link-suggestions', {
 		render: function () {
-			return el( Panel, { name: 'seooptimierung-link-suggestions', title: __( 'Link suggestions', 'seooptimierung-toolkit' ), className: 'seooptimierung-link-suggestions' }, el( Suggestions ) );
+			return el( Panel, { name: 'seooptimierung-link-suggestions', title: __( 'Link suggestions', 'cyrus-seo-toolkit' ), className: 'seooptimierung-link-suggestions' }, el( Suggestions ) );
 		},
 	} );
 } )( window.wp );

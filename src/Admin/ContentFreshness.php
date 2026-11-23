@@ -64,8 +64,8 @@ final class ContentFreshness {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'Content Freshness', 'seooptimierung-toolkit' ),
-			__( 'Content Freshness', 'seooptimierung-toolkit' ),
+			__( 'Content Freshness', 'cyrus-seo-toolkit' ),
+			__( 'Content Freshness', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -128,8 +128,8 @@ final class ContentFreshness {
 		$cutoff = self::cutoff_timestamp( $threshold, time() );
 
 		echo '<div class="wrap seo-wp-content-freshness">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit Content Freshness', 'seooptimierung-toolkit' ) . '</h1>';
-		echo '<p>' . esc_html__( 'Published posts that haven\'t been updated in a while — a common signal both search engines and readers use to judge relevance. Purely informational: nothing here is changed automatically.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Content Freshness', 'cyrus-seo-toolkit' ) . '</h1>';
+		echo '<p>' . esc_html__( 'Published posts that haven\'t been updated in a while — a common signal both search engines and readers use to judge relevance. Purely informational: nothing here is changed automatically.', 'cyrus-seo-toolkit' ) . '</p>';
 
 		$this->render_threshold_form( $threshold );
 
@@ -167,7 +167,7 @@ final class ContentFreshness {
 	private function render_threshold_form( int $threshold ): void {
 		echo '<form method="get" action="' . esc_url( admin_url( 'admin.php' ) ) . '" class="seo-wp-freshness-filter">';
 		echo '<input type="hidden" name="page" value="' . esc_attr( self::PAGE_SLUG ) . '" />';
-		echo '<label for="seo-wp-freshness-months">' . esc_html__( 'Not updated in the last:', 'seooptimierung-toolkit' ) . '</label> ';
+		echo '<label for="seo-wp-freshness-months">' . esc_html__( 'Not updated in the last:', 'cyrus-seo-toolkit' ) . '</label> ';
 		echo '<select name="months" id="seo-wp-freshness-months">';
 		foreach ( self::THRESHOLD_CHOICES as $choice ) {
 			printf(
@@ -177,14 +177,14 @@ final class ContentFreshness {
 				esc_html(
 					sprintf(
 						/* translators: %d: number of months. */
-						_n( '%d month', '%d months', $choice, 'seooptimierung-toolkit' ),
+						_n( '%d month', '%d months', $choice, 'cyrus-seo-toolkit' ),
 						$choice
 					)
 				)
 			);
 		}
 		echo '</select> ';
-		echo '<button type="submit" class="button">' . esc_html__( 'Filter', 'seooptimierung-toolkit' ) . '</button>';
+		echo '<button type="submit" class="button">' . esc_html__( 'Filter', 'cyrus-seo-toolkit' ) . '</button>';
 		echo '</form>';
 	}
 
@@ -195,15 +195,15 @@ final class ContentFreshness {
 	 */
 	private function render_results_table( WP_Query $query ): void {
 		if ( ! $query->have_posts() ) {
-			echo '<p>' . esc_html__( 'Nothing found — every post is within this threshold.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'Nothing found — every post is within this threshold.', 'cyrus-seo-toolkit' ) . '</p>';
 			return;
 		}
 
 		echo '<table class="widefat striped seo-wp-freshness-table">';
 		echo '<thead><tr>';
-		echo '<th>' . esc_html__( 'Post', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Type', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Last updated', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Post', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Type', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Last updated', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '</tr></thead><tbody>';
 
 		foreach ( $query->posts as $post ) {

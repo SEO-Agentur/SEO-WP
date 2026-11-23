@@ -48,217 +48,217 @@ final class ContentTypes {
 		$all = array(
 			'faq'                  => array(
 				'type'        => 'FAQPage',
-				'title'       => __( 'FAQ (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'Questions and answers, shown on the page and marked up as FAQ.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'FAQ (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'Questions and answers, shown on the page and marked up as FAQ.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'editor-help',
 				'fields'      => array(
-					self::field( 'items', __( 'Questions and answers', 'seooptimierung-toolkit' ), 'qa' ),
+					self::field( 'items', __( 'Questions and answers', 'cyrus-seo-toolkit' ), 'qa' ),
 				),
 			),
 			'howto'                => array(
 				'type'        => 'HowTo',
-				'title'       => __( 'How-to (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'Step-by-step instructions, shown on the page and marked up as HowTo.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'How-to (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'Step-by-step instructions, shown on the page and marked up as HowTo.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'list-view',
 				'fields'      => array(
-					self::field( 'name', __( 'Title', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Short description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'image', __( 'Image', 'seooptimierung-toolkit' ), 'image' ),
-					self::field( 'totalTime', __( 'Total time (minutes)', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'supplies', __( 'Materials', 'seooptimierung-toolkit' ), 'list' ),
-					self::field( 'tools', __( 'Tools', 'seooptimierung-toolkit' ), 'list' ),
-					self::field( 'steps', __( 'Steps', 'seooptimierung-toolkit' ), 'list', array( 'help' => __( 'One step per entry, in order.', 'seooptimierung-toolkit' ) ) ),
+					self::field( 'name', __( 'Title', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Short description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'image', __( 'Image', 'cyrus-seo-toolkit' ), 'image' ),
+					self::field( 'totalTime', __( 'Total time (minutes)', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'supplies', __( 'Materials', 'cyrus-seo-toolkit' ), 'list' ),
+					self::field( 'tools', __( 'Tools', 'cyrus-seo-toolkit' ), 'list' ),
+					self::field( 'steps', __( 'Steps', 'cyrus-seo-toolkit' ), 'list', array( 'help' => __( 'One step per entry, in order.', 'cyrus-seo-toolkit' ) ) ),
 				),
 			),
 			'recipe'               => array(
 				'type'        => 'Recipe',
-				'title'       => __( 'Recipe (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'A recipe card, shown on the page and marked up as Recipe.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Recipe (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'A recipe card, shown on the page and marked up as Recipe.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'carrot',
 				'fields'      => array(
-					self::field( 'name', __( 'Recipe name', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Short description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'image', __( 'Image', 'seooptimierung-toolkit' ), 'image' ),
-					self::field( 'prepTime', __( 'Preparation time (minutes)', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'cookTime', __( 'Cooking time (minutes)', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'recipeYield', __( 'Yield', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 4 servings', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'recipeCategory', __( 'Category', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. Main course', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'recipeCuisine', __( 'Cuisine', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. Italian', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'calories', __( 'Calories per serving', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 320 calories', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'ingredients', __( 'Ingredients', 'seooptimierung-toolkit' ), 'list' ),
-					self::field( 'steps', __( 'Instructions', 'seooptimierung-toolkit' ), 'list', array( 'help' => __( 'One step per entry, in order.', 'seooptimierung-toolkit' ) ) ),
+					self::field( 'name', __( 'Recipe name', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Short description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'image', __( 'Image', 'cyrus-seo-toolkit' ), 'image' ),
+					self::field( 'prepTime', __( 'Preparation time (minutes)', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'cookTime', __( 'Cooking time (minutes)', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'recipeYield', __( 'Yield', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 4 servings', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'recipeCategory', __( 'Category', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. Main course', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'recipeCuisine', __( 'Cuisine', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. Italian', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'calories', __( 'Calories per serving', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 320 calories', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'ingredients', __( 'Ingredients', 'cyrus-seo-toolkit' ), 'list' ),
+					self::field( 'steps', __( 'Instructions', 'cyrus-seo-toolkit' ), 'list', array( 'help' => __( 'One step per entry, in order.', 'cyrus-seo-toolkit' ) ) ),
 				),
 			),
 			'event'                => array(
 				'type'        => 'Event',
-				'title'       => __( 'Event (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'Date, place and tickets of an event, shown on the page and marked up as Event.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Event (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'Date, place and tickets of an event, shown on the page and marked up as Event.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'calendar-alt',
 				'fields'      => array(
-					self::field( 'name', __( 'Event name', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Short description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'startDate', __( 'Starts', 'seooptimierung-toolkit' ), 'datetime' ),
-					self::field( 'endDate', __( 'Ends', 'seooptimierung-toolkit' ), 'datetime' ),
+					self::field( 'name', __( 'Event name', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Short description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'startDate', __( 'Starts', 'cyrus-seo-toolkit' ), 'datetime' ),
+					self::field( 'endDate', __( 'Ends', 'cyrus-seo-toolkit' ), 'datetime' ),
 					self::field(
 						'status',
-						__( 'Status', 'seooptimierung-toolkit' ),
+						__( 'Status', 'cyrus-seo-toolkit' ),
 						'select',
 						array(
 							'options' => array(
-								'EventScheduled'   => __( 'Scheduled', 'seooptimierung-toolkit' ),
-								'EventCancelled'   => __( 'Cancelled', 'seooptimierung-toolkit' ),
-								'EventPostponed'   => __( 'Postponed', 'seooptimierung-toolkit' ),
-								'EventRescheduled' => __( 'Rescheduled', 'seooptimierung-toolkit' ),
-								'EventMovedOnline' => __( 'Moved online', 'seooptimierung-toolkit' ),
+								'EventScheduled'   => __( 'Scheduled', 'cyrus-seo-toolkit' ),
+								'EventCancelled'   => __( 'Cancelled', 'cyrus-seo-toolkit' ),
+								'EventPostponed'   => __( 'Postponed', 'cyrus-seo-toolkit' ),
+								'EventRescheduled' => __( 'Rescheduled', 'cyrus-seo-toolkit' ),
+								'EventMovedOnline' => __( 'Moved online', 'cyrus-seo-toolkit' ),
 							),
 						)
 					),
 					self::field(
 						'attendanceMode',
-						__( 'Attendance', 'seooptimierung-toolkit' ),
+						__( 'Attendance', 'cyrus-seo-toolkit' ),
 						'select',
 						array(
 							'options' => array(
-								'OfflineEventAttendanceMode' => __( 'In person', 'seooptimierung-toolkit' ),
-								'OnlineEventAttendanceMode' => __( 'Online', 'seooptimierung-toolkit' ),
-								'MixedEventAttendanceMode' => __( 'In person and online', 'seooptimierung-toolkit' ),
+								'OfflineEventAttendanceMode' => __( 'In person', 'cyrus-seo-toolkit' ),
+								'OnlineEventAttendanceMode' => __( 'Online', 'cyrus-seo-toolkit' ),
+								'MixedEventAttendanceMode' => __( 'In person and online', 'cyrus-seo-toolkit' ),
 							),
 						)
 					),
-					self::field( 'locationName', __( 'Venue name', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'address', __( 'Venue address', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'onlineUrl', __( 'Online link', 'seooptimierung-toolkit' ), 'url' ),
-					self::field( 'organizer', __( 'Organizer', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'organizerUrl', __( 'Organizer website', 'seooptimierung-toolkit' ), 'url' ),
-					self::field( 'image', __( 'Image', 'seooptimierung-toolkit' ), 'image' ),
-					self::field( 'price', __( 'Ticket price', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 25 (0 for free)', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'currency', __( 'Currency', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
-					self::field( 'ticketUrl', __( 'Ticket link', 'seooptimierung-toolkit' ), 'url' ),
+					self::field( 'locationName', __( 'Venue name', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'address', __( 'Venue address', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'onlineUrl', __( 'Online link', 'cyrus-seo-toolkit' ), 'url' ),
+					self::field( 'organizer', __( 'Organizer', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'organizerUrl', __( 'Organizer website', 'cyrus-seo-toolkit' ), 'url' ),
+					self::field( 'image', __( 'Image', 'cyrus-seo-toolkit' ), 'image' ),
+					self::field( 'price', __( 'Ticket price', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( 'e.g. 25 (0 for free)', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'currency', __( 'Currency', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
+					self::field( 'ticketUrl', __( 'Ticket link', 'cyrus-seo-toolkit' ), 'url' ),
 				),
 			),
 			'job-posting'          => array(
 				'type'        => 'JobPosting',
-				'title'       => __( 'Job posting (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'A job ad, shown on the page and marked up as JobPosting.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Job posting (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'A job ad, shown on the page and marked up as JobPosting.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'businessperson',
 				'fields'      => array(
-					self::field( 'title', __( 'Job title', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Job description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'datePosted', __( 'Posted on', 'seooptimierung-toolkit' ), 'date' ),
-					self::field( 'validThrough', __( 'Apply until', 'seooptimierung-toolkit' ), 'date' ),
+					self::field( 'title', __( 'Job title', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Job description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'datePosted', __( 'Posted on', 'cyrus-seo-toolkit' ), 'date' ),
+					self::field( 'validThrough', __( 'Apply until', 'cyrus-seo-toolkit' ), 'date' ),
 					self::field(
 						'employmentType',
-						__( 'Employment type', 'seooptimierung-toolkit' ),
+						__( 'Employment type', 'cyrus-seo-toolkit' ),
 						'select',
 						array(
 							'options' => array(
-								'FULL_TIME'  => __( 'Full time', 'seooptimierung-toolkit' ),
-								'PART_TIME'  => __( 'Part time', 'seooptimierung-toolkit' ),
-								'CONTRACTOR' => __( 'Contractor', 'seooptimierung-toolkit' ),
-								'TEMPORARY'  => __( 'Temporary', 'seooptimierung-toolkit' ),
-								'INTERN'     => __( 'Internship', 'seooptimierung-toolkit' ),
-								'VOLUNTEER'  => __( 'Volunteer', 'seooptimierung-toolkit' ),
-								'PER_DIEM'   => __( 'Per diem', 'seooptimierung-toolkit' ),
-								'OTHER'      => __( 'Other', 'seooptimierung-toolkit' ),
+								'FULL_TIME'  => __( 'Full time', 'cyrus-seo-toolkit' ),
+								'PART_TIME'  => __( 'Part time', 'cyrus-seo-toolkit' ),
+								'CONTRACTOR' => __( 'Contractor', 'cyrus-seo-toolkit' ),
+								'TEMPORARY'  => __( 'Temporary', 'cyrus-seo-toolkit' ),
+								'INTERN'     => __( 'Internship', 'cyrus-seo-toolkit' ),
+								'VOLUNTEER'  => __( 'Volunteer', 'cyrus-seo-toolkit' ),
+								'PER_DIEM'   => __( 'Per diem', 'cyrus-seo-toolkit' ),
+								'OTHER'      => __( 'Other', 'cyrus-seo-toolkit' ),
 							),
 						)
 					),
-					self::field( 'company', __( 'Hiring company', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'companyUrl', __( 'Company website', 'seooptimierung-toolkit' ), 'url' ),
-					self::field( 'companyLogo', __( 'Company logo', 'seooptimierung-toolkit' ), 'image' ),
-					self::field( 'remote', __( 'Fully remote', 'seooptimierung-toolkit' ), 'toggle' ),
-					self::field( 'streetAddress', __( 'Street address', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'postalCode', __( 'Postal code', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'locality', __( 'City', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'region', __( 'State / region', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'country', __( 'Country (2-letter code)', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => 'DE' ) ),
-					self::field( 'salaryMin', __( 'Salary from', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'salaryMax', __( 'Salary up to', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'salaryCurrency', __( 'Salary currency', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
+					self::field( 'company', __( 'Hiring company', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'companyUrl', __( 'Company website', 'cyrus-seo-toolkit' ), 'url' ),
+					self::field( 'companyLogo', __( 'Company logo', 'cyrus-seo-toolkit' ), 'image' ),
+					self::field( 'remote', __( 'Fully remote', 'cyrus-seo-toolkit' ), 'toggle' ),
+					self::field( 'streetAddress', __( 'Street address', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'postalCode', __( 'Postal code', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'locality', __( 'City', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'region', __( 'State / region', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'country', __( 'Country (2-letter code)', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => 'DE' ) ),
+					self::field( 'salaryMin', __( 'Salary from', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'salaryMax', __( 'Salary up to', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'salaryCurrency', __( 'Salary currency', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
 					self::field(
 						'salaryUnit',
-						__( 'Salary per', 'seooptimierung-toolkit' ),
+						__( 'Salary per', 'cyrus-seo-toolkit' ),
 						'select',
 						array(
 							'options' => array(
-								'YEAR'  => __( 'Year', 'seooptimierung-toolkit' ),
-								'MONTH' => __( 'Month', 'seooptimierung-toolkit' ),
-								'WEEK'  => __( 'Week', 'seooptimierung-toolkit' ),
-								'DAY'   => __( 'Day', 'seooptimierung-toolkit' ),
-								'HOUR'  => __( 'Hour', 'seooptimierung-toolkit' ),
+								'YEAR'  => __( 'Year', 'cyrus-seo-toolkit' ),
+								'MONTH' => __( 'Month', 'cyrus-seo-toolkit' ),
+								'WEEK'  => __( 'Week', 'cyrus-seo-toolkit' ),
+								'DAY'   => __( 'Day', 'cyrus-seo-toolkit' ),
+								'HOUR'  => __( 'Hour', 'cyrus-seo-toolkit' ),
 							),
 						)
 					),
-					self::field( 'applyUrl', __( 'Application link', 'seooptimierung-toolkit' ), 'url' ),
+					self::field( 'applyUrl', __( 'Application link', 'cyrus-seo-toolkit' ), 'url' ),
 				),
 			),
 			'course'               => array(
 				'type'        => 'Course',
-				'title'       => __( 'Course (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'A course or training, shown on the page and marked up as Course.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Course (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'A course or training, shown on the page and marked up as Course.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'welcome-learn-more',
 				'fields'      => array(
-					self::field( 'name', __( 'Course name', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'provider', __( 'Provider', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'providerUrl', __( 'Provider website', 'seooptimierung-toolkit' ), 'url' ),
+					self::field( 'name', __( 'Course name', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'provider', __( 'Provider', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'providerUrl', __( 'Provider website', 'cyrus-seo-toolkit' ), 'url' ),
 				),
 			),
 			'software-application' => array(
 				'type'        => 'SoftwareApplication',
-				'title'       => __( 'Software (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'An app or program, shown on the page and marked up as SoftwareApplication.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Software (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'An app or program, shown on the page and marked up as SoftwareApplication.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'laptop',
 				'fields'      => array(
-					self::field( 'name', __( 'Name', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'image', __( 'Image', 'seooptimierung-toolkit' ), 'image' ),
+					self::field( 'name', __( 'Name', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'image', __( 'Image', 'cyrus-seo-toolkit' ), 'image' ),
 					self::field(
 						'category',
-						__( 'Category', 'seooptimierung-toolkit' ),
+						__( 'Category', 'cyrus-seo-toolkit' ),
 						'select',
 						array(
 							'options' => array(
-								'BusinessApplication'      => __( 'Business', 'seooptimierung-toolkit' ),
-								'DeveloperApplication'     => __( 'Developer tools', 'seooptimierung-toolkit' ),
-								'DesignApplication'        => __( 'Design', 'seooptimierung-toolkit' ),
-								'EducationalApplication'   => __( 'Education', 'seooptimierung-toolkit' ),
-								'EntertainmentApplication' => __( 'Entertainment', 'seooptimierung-toolkit' ),
-								'FinanceApplication'       => __( 'Finance', 'seooptimierung-toolkit' ),
-								'GameApplication'          => __( 'Game', 'seooptimierung-toolkit' ),
-								'HealthApplication'        => __( 'Health', 'seooptimierung-toolkit' ),
-								'LifestyleApplication'     => __( 'Lifestyle', 'seooptimierung-toolkit' ),
-								'MultimediaApplication'    => __( 'Multimedia', 'seooptimierung-toolkit' ),
-								'SecurityApplication'      => __( 'Security', 'seooptimierung-toolkit' ),
-								'ShoppingApplication'      => __( 'Shopping', 'seooptimierung-toolkit' ),
-								'UtilitiesApplication'     => __( 'Utilities', 'seooptimierung-toolkit' ),
+								'BusinessApplication'      => __( 'Business', 'cyrus-seo-toolkit' ),
+								'DeveloperApplication'     => __( 'Developer tools', 'cyrus-seo-toolkit' ),
+								'DesignApplication'        => __( 'Design', 'cyrus-seo-toolkit' ),
+								'EducationalApplication'   => __( 'Education', 'cyrus-seo-toolkit' ),
+								'EntertainmentApplication' => __( 'Entertainment', 'cyrus-seo-toolkit' ),
+								'FinanceApplication'       => __( 'Finance', 'cyrus-seo-toolkit' ),
+								'GameApplication'          => __( 'Game', 'cyrus-seo-toolkit' ),
+								'HealthApplication'        => __( 'Health', 'cyrus-seo-toolkit' ),
+								'LifestyleApplication'     => __( 'Lifestyle', 'cyrus-seo-toolkit' ),
+								'MultimediaApplication'    => __( 'Multimedia', 'cyrus-seo-toolkit' ),
+								'SecurityApplication'      => __( 'Security', 'cyrus-seo-toolkit' ),
+								'ShoppingApplication'      => __( 'Shopping', 'cyrus-seo-toolkit' ),
+								'UtilitiesApplication'     => __( 'Utilities', 'cyrus-seo-toolkit' ),
 							),
 						)
 					),
-					self::field( 'operatingSystem', __( 'Operating system', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => 'Windows, macOS, Android' ) ),
-					self::field( 'price', __( 'Price', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => __( '0 for free', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'currency', __( 'Currency', 'seooptimierung-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
-					self::field( 'downloadUrl', __( 'Download link', 'seooptimierung-toolkit' ), 'url' ),
-					self::field( 'ratingValue', __( 'Average rating', 'seooptimierung-toolkit' ), 'number', array( 'help' => __( 'Only if you really collect ratings — never invent them. Google shows a rich result for software only with a rating or review.', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'ratingCount', __( 'Number of ratings', 'seooptimierung-toolkit' ), 'number' ),
+					self::field( 'operatingSystem', __( 'Operating system', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => 'Windows, macOS, Android' ) ),
+					self::field( 'price', __( 'Price', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => __( '0 for free', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'currency', __( 'Currency', 'cyrus-seo-toolkit' ), 'text', array( 'placeholder' => 'EUR' ) ),
+					self::field( 'downloadUrl', __( 'Download link', 'cyrus-seo-toolkit' ), 'url' ),
+					self::field( 'ratingValue', __( 'Average rating', 'cyrus-seo-toolkit' ), 'number', array( 'help' => __( 'Only if you really collect ratings — never invent them. Google shows a rich result for software only with a rating or review.', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'ratingCount', __( 'Number of ratings', 'cyrus-seo-toolkit' ), 'number' ),
 				),
 			),
 			'video'                => array(
 				'type'        => 'VideoObject',
-				'title'       => __( 'Video (structured data)', 'seooptimierung-toolkit' ),
-				'description' => __( 'A video with its details, shown on the page and marked up as VideoObject.', 'seooptimierung-toolkit' ),
+				'title'       => __( 'Video (structured data)', 'cyrus-seo-toolkit' ),
+				'description' => __( 'A video with its details, shown on the page and marked up as VideoObject.', 'cyrus-seo-toolkit' ),
 				'icon'        => 'format-video',
 				'fields'      => array(
-					self::field( 'name', __( 'Title', 'seooptimierung-toolkit' ), 'text' ),
-					self::field( 'description', __( 'Description', 'seooptimierung-toolkit' ), 'textarea' ),
-					self::field( 'thumbnail', __( 'Thumbnail', 'seooptimierung-toolkit' ), 'image' ),
-					self::field( 'uploadDate', __( 'Published', 'seooptimierung-toolkit' ), 'datetime' ),
-					self::field( 'contentUrl', __( 'Video file URL', 'seooptimierung-toolkit' ), 'url' ),
-					self::field( 'embedUrl', __( 'Embed URL', 'seooptimierung-toolkit' ), 'url', array( 'help' => __( 'e.g. https://www.youtube.com/embed/… — shown as the player.', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'duration', __( 'Length (seconds)', 'seooptimierung-toolkit' ), 'number' ),
-					self::field( 'isLive', __( 'Live stream', 'seooptimierung-toolkit' ), 'toggle', array( 'help' => __( 'Marks the page as a live broadcast (BroadcastEvent).', 'seooptimierung-toolkit' ) ) ),
-					self::field( 'liveStart', __( 'Live stream starts', 'seooptimierung-toolkit' ), 'datetime' ),
-					self::field( 'liveEnd', __( 'Live stream ends', 'seooptimierung-toolkit' ), 'datetime' ),
+					self::field( 'name', __( 'Title', 'cyrus-seo-toolkit' ), 'text' ),
+					self::field( 'description', __( 'Description', 'cyrus-seo-toolkit' ), 'textarea' ),
+					self::field( 'thumbnail', __( 'Thumbnail', 'cyrus-seo-toolkit' ), 'image' ),
+					self::field( 'uploadDate', __( 'Published', 'cyrus-seo-toolkit' ), 'datetime' ),
+					self::field( 'contentUrl', __( 'Video file URL', 'cyrus-seo-toolkit' ), 'url' ),
+					self::field( 'embedUrl', __( 'Embed URL', 'cyrus-seo-toolkit' ), 'url', array( 'help' => __( 'e.g. https://www.youtube.com/embed/… — shown as the player.', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'duration', __( 'Length (seconds)', 'cyrus-seo-toolkit' ), 'number' ),
+					self::field( 'isLive', __( 'Live stream', 'cyrus-seo-toolkit' ), 'toggle', array( 'help' => __( 'Marks the page as a live broadcast (BroadcastEvent).', 'cyrus-seo-toolkit' ) ) ),
+					self::field( 'liveStart', __( 'Live stream starts', 'cyrus-seo-toolkit' ), 'datetime' ),
+					self::field( 'liveEnd', __( 'Live stream ends', 'cyrus-seo-toolkit' ), 'datetime' ),
 				),
 			),
 		);
@@ -1148,16 +1148,16 @@ final class ContentTypes {
 		$time = self::format_minutes( (int) ( $attrs['totalTime'] ?? 0 ) );
 
 		if ( '' !== $time ) {
-			$out .= '<ul class="seooptimierung-schema__meta"><li>' . esc_html__( 'Time:', 'seooptimierung-toolkit' ) . ' ' . esc_html( $time ) . '</li></ul>';
+			$out .= '<ul class="seooptimierung-schema__meta"><li>' . esc_html__( 'Time:', 'cyrus-seo-toolkit' ) . ' ' . esc_html( $time ) . '</li></ul>';
 		}
 		if ( array() !== self::clean_list( $attrs['supplies'] ?? array() ) ) {
-			$out .= '<h3>' . esc_html__( 'Materials', 'seooptimierung-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['supplies'] ) );
+			$out .= '<h3>' . esc_html__( 'Materials', 'cyrus-seo-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['supplies'] ) );
 		}
 		if ( array() !== self::clean_list( $attrs['tools'] ?? array() ) ) {
-			$out .= '<h3>' . esc_html__( 'Tools', 'seooptimierung-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['tools'] ) );
+			$out .= '<h3>' . esc_html__( 'Tools', 'cyrus-seo-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['tools'] ) );
 		}
 		if ( array() !== self::clean_list( $attrs['steps'] ?? array() ) ) {
-			$out .= '<h3>' . esc_html__( 'Steps', 'seooptimierung-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['steps'] ), true );
+			$out .= '<h3>' . esc_html__( 'Steps', 'cyrus-seo-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['steps'] ), true );
 		}
 
 		return $out;
@@ -1171,10 +1171,10 @@ final class ContentTypes {
 	private static function html_recipe( array $attrs ): string {
 		$meta = array();
 		foreach ( array(
-			__( 'Prep:', 'seooptimierung-toolkit' )     => self::format_minutes( (int) ( $attrs['prepTime'] ?? 0 ) ),
-			__( 'Cook:', 'seooptimierung-toolkit' )     => self::format_minutes( (int) ( $attrs['cookTime'] ?? 0 ) ),
-			__( 'Yield:', 'seooptimierung-toolkit' )    => self::text( $attrs, 'recipeYield' ),
-			__( 'Calories:', 'seooptimierung-toolkit' ) => self::text( $attrs, 'calories' ),
+			__( 'Prep:', 'cyrus-seo-toolkit' )     => self::format_minutes( (int) ( $attrs['prepTime'] ?? 0 ) ),
+			__( 'Cook:', 'cyrus-seo-toolkit' )     => self::format_minutes( (int) ( $attrs['cookTime'] ?? 0 ) ),
+			__( 'Yield:', 'cyrus-seo-toolkit' )    => self::text( $attrs, 'recipeYield' ),
+			__( 'Calories:', 'cyrus-seo-toolkit' ) => self::text( $attrs, 'calories' ),
 		) as $label => $value ) {
 			if ( '' !== $value ) {
 				$meta[] = '<li>' . esc_html( $label ) . ' ' . esc_html( $value ) . '</li>';
@@ -1186,10 +1186,10 @@ final class ContentTypes {
 			$out .= '<ul class="seooptimierung-schema__meta">' . implode( '', $meta ) . '</ul>';
 		}
 		if ( array() !== self::clean_list( $attrs['ingredients'] ?? array() ) ) {
-			$out .= '<h3>' . esc_html__( 'Ingredients', 'seooptimierung-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['ingredients'] ) );
+			$out .= '<h3>' . esc_html__( 'Ingredients', 'cyrus-seo-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['ingredients'] ) );
 		}
 		if ( array() !== self::clean_list( $attrs['steps'] ?? array() ) ) {
-			$out .= '<h3>' . esc_html__( 'Instructions', 'seooptimierung-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['steps'] ), true );
+			$out .= '<h3>' . esc_html__( 'Instructions', 'cyrus-seo-toolkit' ) . '</h3>' . self::list_html( self::clean_list( $attrs['steps'] ), true );
 		}
 
 		return $out;
@@ -1201,19 +1201,19 @@ final class ContentTypes {
 	 * @param array<string,mixed> $attrs Attributes.
 	 */
 	private static function html_event( array $attrs ): string {
-		$link  = '' !== self::url( $attrs, 'ticketUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'ticketUrl' ) ) . '">' . esc_html__( 'Tickets', 'seooptimierung-toolkit' ) . '</a>' : '';
+		$link  = '' !== self::url( $attrs, 'ticketUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'ticketUrl' ) ) . '">' . esc_html__( 'Tickets', 'cyrus-seo-toolkit' ) . '</a>' : '';
 		$web   = '' !== self::url( $attrs, 'onlineUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'onlineUrl' ) ) . '">' . esc_html( self::url( $attrs, 'onlineUrl' ) ) . '</a>' : '';
 		$venue = trim( self::text( $attrs, 'locationName' ) . ( '' !== self::text( $attrs, 'address' ) ? ', ' . self::text( $attrs, 'address' ) : '' ), ', ' );
 
 		return self::title( self::text( $attrs, 'name' ) ) . self::paragraph( self::text( $attrs, 'description' ) ) . self::rows(
 			array(
-				__( 'Starts', 'seooptimierung-toolkit' )  => esc_html( str_replace( 'T', ' ', self::text( $attrs, 'startDate' ) ) ),
-				__( 'Ends', 'seooptimierung-toolkit' )    => esc_html( str_replace( 'T', ' ', self::text( $attrs, 'endDate' ) ) ),
-				__( 'Venue', 'seooptimierung-toolkit' )   => esc_html( $venue ),
-				__( 'Online', 'seooptimierung-toolkit' )  => $web,
-				__( 'Organizer', 'seooptimierung-toolkit' ) => esc_html( self::text( $attrs, 'organizer' ) ),
-				__( 'Price', 'seooptimierung-toolkit' )   => esc_html( trim( self::text( $attrs, 'price' ) . ' ' . ( '' !== self::text( $attrs, 'price' ) ? strtoupper( self::text( $attrs, 'currency' ) ) : '' ) ) ),
-				__( 'Tickets', 'seooptimierung-toolkit' ) => $link,
+				__( 'Starts', 'cyrus-seo-toolkit' )    => esc_html( str_replace( 'T', ' ', self::text( $attrs, 'startDate' ) ) ),
+				__( 'Ends', 'cyrus-seo-toolkit' )      => esc_html( str_replace( 'T', ' ', self::text( $attrs, 'endDate' ) ) ),
+				__( 'Venue', 'cyrus-seo-toolkit' )     => esc_html( $venue ),
+				__( 'Online', 'cyrus-seo-toolkit' )    => $web,
+				__( 'Organizer', 'cyrus-seo-toolkit' ) => esc_html( self::text( $attrs, 'organizer' ) ),
+				__( 'Price', 'cyrus-seo-toolkit' )     => esc_html( trim( self::text( $attrs, 'price' ) . ' ' . ( '' !== self::text( $attrs, 'price' ) ? strtoupper( self::text( $attrs, 'currency' ) ) : '' ) ) ),
+				__( 'Tickets', 'cyrus-seo-toolkit' )   => $link,
 			)
 		);
 	}
@@ -1226,7 +1226,7 @@ final class ContentTypes {
 	private static function html_job( array $attrs ): string {
 		$place = trim( implode( ', ', array_filter( array( self::text( $attrs, 'streetAddress' ), trim( self::text( $attrs, 'postalCode' ) . ' ' . self::text( $attrs, 'locality' ) ), self::text( $attrs, 'region' ), strtoupper( self::text( $attrs, 'country' ) ) ) ) ) );
 		if ( ! empty( $attrs['remote'] ) ) {
-			$place = trim( __( 'Remote', 'seooptimierung-toolkit' ) . ( '' !== $place ? ' · ' . $place : '' ) );
+			$place = trim( __( 'Remote', 'cyrus-seo-toolkit' ) . ( '' !== $place ? ' · ' . $place : '' ) );
 		}
 
 		$salary = '';
@@ -1236,16 +1236,16 @@ final class ContentTypes {
 			$salary = ( '' !== $min && '' !== $max ? $min . ' – ' . $max : ( '' !== $min ? $min : $max ) ) . ' ' . ( '' !== self::text( $attrs, 'salaryCurrency' ) ? strtoupper( self::text( $attrs, 'salaryCurrency' ) ) : 'EUR' ) . ' / ' . strtolower( '' !== self::text( $attrs, 'salaryUnit' ) ? self::text( $attrs, 'salaryUnit' ) : 'YEAR' );
 		}
 
-		$apply = '' !== self::url( $attrs, 'applyUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'applyUrl' ) ) . '">' . esc_html__( 'Apply now', 'seooptimierung-toolkit' ) . '</a>' : '';
+		$apply = '' !== self::url( $attrs, 'applyUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'applyUrl' ) ) . '">' . esc_html__( 'Apply now', 'cyrus-seo-toolkit' ) . '</a>' : '';
 
 		return self::title( self::text( $attrs, 'title' ) ) . self::rows(
 			array(
-				__( 'Company', 'seooptimierung-toolkit' )  => esc_html( self::text( $attrs, 'company' ) ),
-				__( 'Location', 'seooptimierung-toolkit' ) => esc_html( $place ),
-				__( 'Type', 'seooptimierung-toolkit' )     => esc_html( str_replace( '_', ' ', strtolower( self::text( $attrs, 'employmentType' ) ) ) ),
-				__( 'Salary', 'seooptimierung-toolkit' )   => esc_html( $salary ),
-				__( 'Posted', 'seooptimierung-toolkit' )   => esc_html( self::text( $attrs, 'datePosted' ) ),
-				__( 'Apply until', 'seooptimierung-toolkit' ) => esc_html( self::text( $attrs, 'validThrough' ) ),
+				__( 'Company', 'cyrus-seo-toolkit' )     => esc_html( self::text( $attrs, 'company' ) ),
+				__( 'Location', 'cyrus-seo-toolkit' )    => esc_html( $place ),
+				__( 'Type', 'cyrus-seo-toolkit' )        => esc_html( str_replace( '_', ' ', strtolower( self::text( $attrs, 'employmentType' ) ) ) ),
+				__( 'Salary', 'cyrus-seo-toolkit' )      => esc_html( $salary ),
+				__( 'Posted', 'cyrus-seo-toolkit' )      => esc_html( self::text( $attrs, 'datePosted' ) ),
+				__( 'Apply until', 'cyrus-seo-toolkit' ) => esc_html( self::text( $attrs, 'validThrough' ) ),
 			)
 		) . wp_kses_post( wpautop( (string) ( $attrs['description'] ?? '' ) ) ) . ( '' !== $apply ? '<p>' . $apply . '</p>' : '' );
 	}
@@ -1261,7 +1261,7 @@ final class ContentTypes {
 
 		return self::title( self::text( $attrs, 'name' ) ) . self::paragraph( self::text( $attrs, 'description' ) ) . self::rows(
 			array(
-				__( 'Provider', 'seooptimierung-toolkit' ) => '' !== $url && '' !== $provider ? '<a href="' . esc_url( $url ) . '">' . esc_html( $provider ) . '</a>' : esc_html( $provider ),
+				__( 'Provider', 'cyrus-seo-toolkit' ) => '' !== $url && '' !== $provider ? '<a href="' . esc_url( $url ) . '">' . esc_html( $provider ) . '</a>' : esc_html( $provider ),
 			)
 		);
 	}
@@ -1272,16 +1272,16 @@ final class ContentTypes {
 	 * @param array<string,mixed> $attrs Attributes.
 	 */
 	private static function html_software( array $attrs ): string {
-		$download = '' !== self::url( $attrs, 'downloadUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'downloadUrl' ) ) . '">' . esc_html__( 'Download', 'seooptimierung-toolkit' ) . '</a>' : '';
+		$download = '' !== self::url( $attrs, 'downloadUrl' ) ? '<a href="' . esc_url( self::url( $attrs, 'downloadUrl' ) ) . '">' . esc_html__( 'Download', 'cyrus-seo-toolkit' ) . '</a>' : '';
 		$price    = '' !== self::text( $attrs, 'price' ) ? trim( self::text( $attrs, 'price' ) . ' ' . strtoupper( self::text( $attrs, 'currency' ) ) ) : '';
 		$rating   = '' !== self::text( $attrs, 'ratingValue' ) && (int) self::text( $attrs, 'ratingCount' ) > 0 ? self::text( $attrs, 'ratingValue' ) . ' / 5 (' . (int) self::text( $attrs, 'ratingCount' ) . ')' : '';
 
 		return self::title( self::text( $attrs, 'name' ) ) . self::paragraph( self::text( $attrs, 'description' ) ) . self::rows(
 			array(
-				__( 'Operating system', 'seooptimierung-toolkit' ) => esc_html( self::text( $attrs, 'operatingSystem' ) ),
-				__( 'Price', 'seooptimierung-toolkit' )    => esc_html( $price ),
-				__( 'Rating', 'seooptimierung-toolkit' )   => esc_html( $rating ),
-				__( 'Download', 'seooptimierung-toolkit' ) => $download,
+				__( 'Operating system', 'cyrus-seo-toolkit' ) => esc_html( self::text( $attrs, 'operatingSystem' ) ),
+				__( 'Price', 'cyrus-seo-toolkit' )    => esc_html( $price ),
+				__( 'Rating', 'cyrus-seo-toolkit' )   => esc_html( $rating ),
+				__( 'Download', 'cyrus-seo-toolkit' ) => $download,
 			)
 		);
 	}

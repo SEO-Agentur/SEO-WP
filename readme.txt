@@ -1,11 +1,11 @@
-=== Seooptimierung Toolkit ===
+=== Cyrus SEO Toolkit ===
 Contributors: seooptimierung
 Donate link: https://buymeacoffee.com/cyrusbadde
 Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.12.1
+Stable tag: 1.13.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,7 +13,7 @@ A slim SEO plugin with full WPML and Polylang support: meta tags, JSON-LD schema
 
 == Description ==
 
-Seooptimierung Toolkit covers the essentials of on-page and technical SEO without a scoring UI, nag screens or external tracking. It works out of the box with sensible defaults, and stays out of the way for any public post type or taxonomy your site adds — nothing here is hardcoded to "post" or "page".
+Cyrus SEO Toolkit covers the essentials of on-page and technical SEO without a scoring UI, nag screens or external tracking. It works out of the box with sensible defaults, and stays out of the way for any public post type or taxonomy your site adds — nothing here is hardcoded to "post" or "page".
 
 Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/cyrusbadde) — entirely optional, the plugin stays fully free either way.
 
@@ -37,17 +37,17 @@ Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If
 
 1. Upload the plugin to the `/wp-content/plugins/` directory, or install it through the WordPress plugins screen.
 2. Activate the plugin.
-3. Visit the Seooptimierung Toolkit menu to review defaults; no configuration is required to start.
+3. Visit the Cyrus SEO Toolkit menu to review defaults; no configuration is required to start.
 
 == Frequently Asked Questions ==
 
 = Does this replace Yoast SEO, Rank Math or All in One SEO? =
 
-Normally, yes — use the Import screen to bring over your existing titles, descriptions, robots settings, social meta and (Yoast/Rank Math) global settings, then use the "Deactivate now" button that appears after a real import to turn off the previous plugin (it's never deactivated automatically). If you need to keep Yoast or Rank Math active anyway, Settings > General has a Coexistence Mode: Seooptimierung Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output entirely (so you never get duplicate tags), and the Bulk Editor reads and writes that plugin's own fields instead of Seooptimierung Toolkit's. Everything else Seooptimierung Toolkit does — sitemaps, hreflang, redirects, the 404 monitor, IndexNow, Link Audit, Duplicate Checker, Content Freshness, Role Manager, Performance — keeps working either way, since none of it duplicates what Yoast/Rank Math already do.
+Normally, yes — use the Import screen to bring over your existing titles, descriptions, robots settings, social meta and (Yoast/Rank Math) global settings, then use the "Deactivate now" button that appears after a real import to turn off the previous plugin (it's never deactivated automatically). If you need to keep Yoast or Rank Math active anyway, Settings > General has a Coexistence Mode: Cyrus SEO Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output entirely (so you never get duplicate tags), and the Bulk Editor reads and writes that plugin's own fields instead of Cyrus SEO Toolkit's. Everything else Cyrus SEO Toolkit does — sitemaps, hreflang, redirects, the 404 monitor, IndexNow, Link Audit, Duplicate Checker, Content Freshness, Role Manager, Performance — keeps working either way, since none of it duplicates what Yoast/Rank Math already do.
 
 = Are redirects imported? =
 
-No. Existing redirect *rules* from another plugin aren't migrated automatically — the import wizard tells you when it found some so you can recreate them by hand. Seooptimierung Toolkit does have its own Redirects screen (exact-path source → target URL, 301/302/307/410/451) and a 404 monitor for creating new ones going forward.
+No. Existing redirect *rules* from another plugin aren't migrated automatically — the import wizard tells you when it found some so you can recreate them by hand. Cyrus SEO Toolkit does have its own Redirects screen (exact-path source → target URL, 301/302/307/410/451) and a 404 monitor for creating new ones going forward.
 
 = Does this work without WPML or Polylang? =
 
@@ -55,19 +55,19 @@ Yes. Every WPML/Polylang-specific feature (hreflang, per-language templates) is 
 
 = Do I need slim-hreflang if I'm already using WPML or Polylang? =
 
-No. slim-hreflang exists for cross-*domain* hreflang (separate WordPress installs, e.g. one per market) — a scenario WPML and Polylang don't cover since they translate within a single install. If you're using WPML or Polylang, Seooptimierung Toolkit's built-in hreflang support already covers your site; there's nothing more to install.
+No. slim-hreflang exists for cross-*domain* hreflang (separate WordPress installs, e.g. one per market) — a scenario WPML and Polylang don't cover since they translate within a single install. If you're using WPML or Polylang, Cyrus SEO Toolkit's built-in hreflang support already covers your site; there's nothing more to install.
 
 == External services ==
 
-Seooptimierung Toolkit integrates with several third-party services. Every one is optional, off by default, and only ever contacted when you explicitly enable and use that specific feature — nothing below runs on its own without your action, with the sole exception of the two "on publish" pings noted, which only fire automatically once you've explicitly turned that toggle on.
+Cyrus SEO Toolkit integrates with several third-party services. Every one is optional, off by default, and only ever contacted when you explicitly enable and use that specific feature — nothing below runs on its own without your action, with the sole exception of the two "on publish" pings noted, which only fire automatically once you've explicitly turned that toggle on.
 
-**Google Indexing API** — notifies Google when you publish, update or delete content, if enabled under Seooptimierung Toolkit > Google Indexing API with your own Google Cloud service-account key. Sends the affected page's URL to Google on publish/update/delete. You provide and own the Google Cloud service account; Seooptimierung Toolkit never proxies this call or adds a markup. [Google APIs Terms of Service](https://developers.google.com/terms), [Google Privacy Policy](https://policies.google.com/privacy).
+**Google Indexing API** — notifies Google when you publish, update or delete content, if enabled under Cyrus SEO Toolkit > Google Indexing API with your own Google Cloud service-account key. Sends the affected page's URL to Google on publish/update/delete. You provide and own the Google Cloud service account; Cyrus SEO Toolkit never proxies this call or adds a markup. [Google APIs Terms of Service](https://developers.google.com/terms), [Google Privacy Policy](https://policies.google.com/privacy).
 
-**IndexNow** (Bing, Yandex, Seznam, Naver) — pings the shared IndexNow endpoint (api.indexnow.org) on publish/update/delete if enabled under Seooptimierung Toolkit > Instant Indexing, or when you manually submit URLs there. Sends the affected page URL(s) and your site's IndexNow key (auto-generated, or one you choose). [IndexNow protocol & privacy](https://www.indexnow.org/privacy).
+**IndexNow** (Bing, Yandex, Seznam, Naver) — pings the shared IndexNow endpoint (api.indexnow.org) on publish/update/delete if enabled under Cyrus SEO Toolkit > Instant Indexing, or when you manually submit URLs there. Sends the affected page URL(s) and your site's IndexNow key (auto-generated, or one you choose). [IndexNow protocol & privacy](https://www.indexnow.org/privacy).
 
 **WordPress AI** — on WordPress 7.0+ the plugin can use the AI provider you connected in WordPress itself (Settings → Connectors). The same click-only rule applies; which service receives the request is whatever you connected there.
 
-**Anthropic (Claude)** — contacted only when you click "Suggest" or "Translate" in the Bulk Editor or "Suggest" on the Image SEO screen with an Anthropic API key configured under Seooptimierung Toolkit > AI Settings and Anthropic selected as the provider. Sends the edited page's URL, your focus keyword, and up to roughly 1200 characters of its rendered content to Anthropic's Messages API, to generate a title/description suggestion; for an alt-text suggestion it sends the image itself (a resized copy up to 4 MB) with its title, caption and the title of the page it is used on. Bring-your-own-key: billed directly by Anthropic, never proxied or marked up by Seooptimierung Toolkit. [Anthropic Consumer Terms](https://www.anthropic.com/legal/consumer-terms), [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy).
+**Anthropic (Claude)** — contacted only when you click "Suggest" or "Translate" in the Bulk Editor or "Suggest" on the Image SEO screen with an Anthropic API key configured under Cyrus SEO Toolkit > AI Settings and Anthropic selected as the provider. Sends the edited page's URL, your focus keyword, and up to roughly 1200 characters of its rendered content to Anthropic's Messages API, to generate a title/description suggestion; for an alt-text suggestion it sends the image itself (a resized copy up to 4 MB) with its title, caption and the title of the page it is used on. Bring-your-own-key: billed directly by Anthropic, never proxied or marked up by Cyrus SEO Toolkit. [Anthropic Consumer Terms](https://www.anthropic.com/legal/consumer-terms), [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy).
 
 **OpenAI** — same trigger and the same data as the Anthropic integration above, sent to OpenAI's Chat Completions API instead, only when an OpenAI key is configured and OpenAI is the selected provider. Bring-your-own-key, same as Anthropic. [OpenAI Terms of Use](https://openai.com/policies/terms-of-use), [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy).
 
@@ -76,6 +76,9 @@ Seooptimierung Toolkit integrates with several third-party services. Every one i
 **Resource Hint Scanner** — contacted only when you click "Scan site for suggestions" under Settings > Performance. Fetches your *own* site's pages (the home page and the newest post of a few content types) and your *own* stylesheets — never a third-party URL — to detect which external origins they load scripts, styles, fonts, images and media from. The result is a list of suggested lines you may choose to add to your own settings — nothing is applied automatically and nothing is sent anywhere else.
 
 == Changelog ==
+
+= 1.13.0 =
+* Changed: the plugin is now called **Cyrus SEO Toolkit** (slug `cyrus-seo-toolkit`, text domain, folder and main file match). Settings, content blocks, filters (`seooptimierung/*`) and stored data are unchanged. If the former "Seooptimierung Toolkit" is installed, deactivate it before you activate this one; your settings stay. Do not use "Delete" in the plugins list for the old copy — its uninstaller would remove those settings. Remove the old folder by FTP or in your host's file manager instead.
 
 = 1.12.1 =
 * Changed: the combined stylesheet is now written by changing the `<link>` tag WordPress itself builds for the first stylesheet of a group, instead of printing a tag of our own.

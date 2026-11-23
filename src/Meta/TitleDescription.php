@@ -72,10 +72,10 @@ final class TitleDescription {
 		$rendered = '' !== $rendered ? $rendered : $title;
 
 		/**
-		 * Filters the final document title, after Seooptimierung Toolkit's own template
+		 * Filters the final document title, after Cyrus SEO Toolkit's own template
 		 * rendering and override resolution.
 		 *
-		 * @param string $rendered The title Seooptimierung Toolkit would otherwise output.
+		 * @param string $rendered The title Cyrus SEO Toolkit would otherwise output.
 		 * @param mixed  $queried  The current request's queried object (WP_Post, WP_Term, ...), or null.
 		 */
 		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.
@@ -102,10 +102,10 @@ final class TitleDescription {
 		$description = $this->resolve_description();
 
 		/**
-		 * Filters the final meta description, after Seooptimierung Toolkit's own template
+		 * Filters the final meta description, after Cyrus SEO Toolkit's own template
 		 * rendering and override resolution.
 		 *
-		 * @param string $description The description Seooptimierung Toolkit would otherwise output.
+		 * @param string $description The description Cyrus SEO Toolkit would otherwise output.
 		 * @param mixed  $queried     The current request's queried object (WP_Post, WP_Term, ...), or null.
 		 */
 		// phpcs:ignore WordPress.NamingConventions.ValidHookName.UseUnderscores -- namespaced public extension point, documented for third-party developers.
@@ -281,12 +281,12 @@ final class TitleDescription {
 		} elseif ( is_search() ) {
 			$values['title'] = (string) get_search_query();
 		} elseif ( is_404() ) {
-			$values['title'] = __( 'Page not found', 'seooptimierung-toolkit' );
+			$values['title'] = __( 'Page not found', 'cyrus-seo-toolkit' );
 		}
 
 		$paged = max( (int) get_query_var( 'paged' ), (int) get_query_var( 'page' ) );
 		if ( $paged > 1 ) {
-			$values['page'] = sprintf( /* translators: %d: page number. */ __( 'Page %d', 'seooptimierung-toolkit' ), $paged );
+			$values['page'] = sprintf( /* translators: %d: page number. */ __( 'Page %d', 'cyrus-seo-toolkit' ), $paged );
 		}
 
 		return $values;

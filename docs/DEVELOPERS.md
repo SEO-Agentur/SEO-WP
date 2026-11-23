@@ -1,25 +1,25 @@
-# Seooptimierung Toolkit — Developer Integration Guide
+# Cyrus SEO Toolkit — Developer Integration Guide
 
-This document is for developers who want to customize Seooptimierung Toolkit's output from
+This document is for developers who want to customize Cyrus SEO Toolkit's output from
 their own theme or plugin, or integrate another plugin with it. It is not
 shipped in the distributable zip (see `.distignore`) — it lives in the
 repository for anyone working with the source.
 
 Everything here is either a public WordPress filter or a public PHP method.
-None of it requires editing Seooptimierung Toolkit's own files, so none of it is lost on
+None of it requires editing Cyrus SEO Toolkit's own files, so none of it is lost on
 update.
 
 ## Filters
 
 **Breaking change in 1.5.0:** every filter below was renamed from `seo_wp/*`
 to `seooptimierung/*` when the plugin itself was renamed from "SEO-WP" to
-"Seooptimierung Toolkit". If you're integrating with an older install,
+"Cyrus SEO Toolkit". If you're integrating with an older install,
 update your `add_filter()` calls to the new names — the old `seo_wp/*` names
 no longer fire.
 
 The first five filters below were added in **1.4.1**;
 `seooptimierung/sitemap/excluded_post_ids` was added in **1.4.6**. Every one of them
-wraps a value Seooptimierung Toolkit had already fully computed — a filter with nothing
+wraps a value Cyrus SEO Toolkit had already fully computed — a filter with nothing
 attached to it changes nothing and costs essentially nothing (a function
 call and an empty-array check).
 
@@ -32,7 +32,7 @@ resolved title is handed back to WordPress core's `pre_get_document_title`.
 apply_filters( 'seooptimierung/title', string $title, mixed $queried_object ): string
 ```
 
-- `$title` — the title Seooptimierung Toolkit would otherwise output (per-object override or
+- `$title` — the title Cyrus SEO Toolkit would otherwise output (per-object override or
   rendered template, whichever applied).
 - `$queried_object` — the result of `get_queried_object()` for the current
   request (`WP_Post`, `WP_Term`, `WP_User`, `WP_Post_Type`, or `null`).
@@ -76,7 +76,7 @@ path always has a value (WordPress core's own computed canonical, at worst).
 
 Fires in `Seooptimierung\Toolkit\Social\OpenGraph::output()`, on the full `property => content`
 array just before it's printed. Add, remove, or change any tag — including
-ones Seooptimierung Toolkit doesn't set at all (e.g. `og:video`).
+ones Cyrus SEO Toolkit doesn't set at all (e.g. `og:video`).
 
 ```php
 apply_filters( 'seooptimierung/opengraph/tags', array $tags, mixed $queried_object ): array
@@ -96,7 +96,7 @@ add_filter( 'seooptimierung/opengraph/tags', function ( array $tags, $queried ) 
 Fires in `Seooptimierung\Toolkit\Schema\GraphBuilder::render()`, on the collected list of
 JSON-LD nodes **before** `@id` deduplication. Add a node here (e.g. a
 `Review` node from a reviews plugin); giving it the same `@id` as one of
-Seooptimierung Toolkit's own built-in nodes and placing it earlier in the array makes it win
+Cyrus SEO Toolkit's own built-in nodes and placing it earlier in the array makes it win
 the dedup step, effectively replacing that node.
 
 ```php
@@ -105,15 +105,15 @@ apply_filters( 'seooptimierung/schema/graph', array $nodes, mixed $queried_objec
 
 Each `$node` is a plain associative array matching JSON-LD shape (`@type`,
 `@id`, and whatever properties apply) — see `Seooptimierung\Toolkit\Schema\Nodes\*` for the
-shapes Seooptimierung Toolkit's own builders produce.
+shapes Cyrus SEO Toolkit's own builders produce.
 
 ### `seooptimierung/sitemap/excluded_post_ids`
 
 Fires in `Seooptimierung\Toolkit\Sitemaps\PostTypeSitemap::query_args()`, on the list of post
-IDs to leave out of every Seooptimierung Toolkit post-type sitemap, regardless of their own
+IDs to leave out of every Cyrus SEO Toolkit post-type sitemap, regardless of their own
 noindex meta. Intended for a companion plugin that noindexes some of its own
 pages by another means (a cart, checkout or account page kept out of search
-engines purely via the `wp_robots` filter, never through Seooptimierung Toolkit's own
+engines purely via the `wp_robots` filter, never through Cyrus SEO Toolkit's own
 per-post meta) — listing those IDs here keeps them out of the sitemap too,
 matching Google's own guidance that a noindexed URL shouldn't appear in a
 sitemap at all.
@@ -130,12 +130,12 @@ are mutually exclusive in practice). With neither installed, it also exposes
 two of its own filters, `seooptimierung/hreflang/alternates` and
 `seooptimierung/hreflang/managed_externally`, used by the companion
 [slim-hreflang](https://seooptimierung.de/seotoolkit/) plugin to feed cross-domain hreflang data
-into Seooptimierung Toolkit's output. It's the same mechanism as the filters above, just
+into Cyrus SEO Toolkit's output. It's the same mechanism as the filters above, just
 plugin-to-plugin instead of theme-to-plugin — worth reading
 `Seooptimierung\Toolkit\Wpml\Hreflang::apply_contract()` as a second example if you're
 building an integration of comparable depth (e.g. a plugin that wants to
-fully replace one piece of Seooptimierung Toolkit's output for URLs it manages itself). With
-none of WPML, Polylang or a listener on these filters present, Seooptimierung Toolkit emits
+fully replace one piece of Cyrus SEO Toolkit's output for URLs it manages itself). With
+none of WPML, Polylang or a listener on these filters present, Cyrus SEO Toolkit emits
 no hreflang output at all — including no `x-default` — since there is no
 localization plugin to make that entry meaningful.
 
@@ -145,14 +145,14 @@ apply_filters( 'seooptimierung/hreflang/alternates', array $alternates, array $c
 ```
 
 `$context` is `array{url: string, object_id: int|null, lang: string}`.
-Returning `true` from `managed_externally` discards Seooptimierung Toolkit's own computed
+Returning `true` from `managed_externally` discards Cyrus SEO Toolkit's own computed
 alternates entirely before `alternates` runs — full takeover, not just an
 addition.
 
 ## Constants (meta keys and option key)
 
 Reading or writing these directly is a valid integration path — e.g. for a
-migration script, or a custom admin UI that needs to set an Seooptimierung Toolkit override
+migration script, or a custom admin UI that needs to set an Cyrus SEO Toolkit override
 without going through wp-admin.
 
 | Constant | Value | Purpose |
@@ -174,18 +174,18 @@ schema.
 ## Useful public methods
 
 These aren't filters — call them directly when your own code needs to ask
-Seooptimierung Toolkit something, rather than override what it outputs.
+Cyrus SEO Toolkit something, rather than override what it outputs.
 
-- **`Seooptimierung\Toolkit\Support\CoexistenceMode::active(): bool`** — true when Seooptimierung Toolkit has
+- **`Seooptimierung\Toolkit\Support\CoexistenceMode::active(): bool`** — true when Cyrus SEO Toolkit has
   been configured to leave title/meta/schema output to Yoast SEO or Rank
-  Math instead. Check this before assuming Seooptimierung Toolkit is the one producing a
+  Math instead. Check this before assuming Cyrus SEO Toolkit is the one producing a
   page's meta output.
 - **`Seooptimierung\Toolkit\Support\CoexistenceMode::source(): string`** — `'yoast'`,
   `'rank_math'`, or `''`.
 - **`Seooptimierung\Toolkit\Support\CoexistenceMode::meta_key( string $field ): ?string`** —
   resolves `'title'|'description'|'canonical'` to the *other* plugin's own
   postmeta key when Coexistence Mode is active, or `null` when it isn't
-  (fall back to Seooptimierung Toolkit's own constants above in that case).
+  (fall back to Cyrus SEO Toolkit's own constants above in that case).
 - **`Seooptimierung\Toolkit\Meta\TitleDescription::resolve_title_for_post( WP_Post $post ): string`**
   and **`resolve_description_for_post( WP_Post $post ): string`** — resolve
   the *effective* title/description for an arbitrary post (override or
@@ -202,12 +202,12 @@ Seooptimierung Toolkit something, rather than override what it outputs.
   resolve its final target, including `$1`/`$2` backreference substitution
   for regex rules.
 - **`Seooptimierung\Toolkit\Support\StagingDetector::looks_like_staging_host( string $host ): bool`**
-  — the same staging/development hostname heuristic Seooptimierung Toolkit's own staging
+  — the same staging/development hostname heuristic Cyrus SEO Toolkit's own staging
   safeguard uses, in case another part of your stack needs the same check.
 
 ## Compatibility
 
-Everything on this page is part of Seooptimierung Toolkit's stable public surface as of
+Everything on this page is part of Cyrus SEO Toolkit's stable public surface as of
 **1.4.1** — a filter or method listed here won't be renamed or removed
 without a corresponding changelog entry and, for a breaking rename, a major
 version bump (see the `seooptimierung/hreflang/*` rename in 1.4.1/slim-hreflang 1.2.2

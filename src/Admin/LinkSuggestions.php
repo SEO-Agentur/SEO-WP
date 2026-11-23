@@ -50,7 +50,7 @@ final class LinkSuggestions {
 			\Seooptimierung\Toolkit\VERSION,
 			true
 		);
-		wp_set_script_translations( 'seo-wp-link-suggestions', 'seooptimierung-toolkit', \Seooptimierung\Toolkit\DIR . '/languages' );
+		wp_set_script_translations( 'seo-wp-link-suggestions', 'cyrus-seo-toolkit', \Seooptimierung\Toolkit\DIR . '/languages' );
 		wp_localize_script(
 			'seo-wp-link-suggestions',
 			'seoWpLinkSuggestions',
@@ -75,7 +75,7 @@ final class LinkSuggestions {
 				$post    = $post_id > 0 ? get_post( $post_id ) : null;
 
 				if ( ! $post instanceof WP_Post || ! current_user_can( 'edit_post', $post_id ) ) {
-					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) ), 403 );
 				}
 
 				$html  = isset( $_POST['content'] ) ? substr( (string) wp_unslash( $_POST['content'] ), 0, 300000 ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- only analysed as text, never stored or printed.

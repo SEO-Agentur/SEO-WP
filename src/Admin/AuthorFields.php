@@ -46,16 +46,16 @@ final class AuthorFields {
 
 		$noindex = '1' === (string) get_user_meta( $user->ID, Robots::META_AUTHOR_NOINDEX, true );
 
-		echo '<h2>' . esc_html__( 'Seooptimierung Toolkit', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Cyrus SEO Toolkit', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<table class="form-table" role="presentation"><tr>';
-		echo '<th scope="row">' . esc_html__( 'Author archive', 'seooptimierung-toolkit' ) . '</th><td>';
+		echo '<th scope="row">' . esc_html__( 'Author archive', 'cyrus-seo-toolkit' ) . '</th><td>';
 		wp_nonce_field( self::NONCE_ACTION, 'seo_wp_author_noindex_nonce' );
 		printf(
 			'<label for="seo_wp_author_noindex"><input type="checkbox" id="seo_wp_author_noindex" name="seo_wp_author_noindex" value="1" %s /> %s</label>',
 			checked( $noindex, true, false ),
-			esc_html__( 'Noindex this author\'s archive page', 'seooptimierung-toolkit' )
+			esc_html__( 'Noindex this author\'s archive page', 'cyrus-seo-toolkit' )
 		);
-		echo '<p class="description">' . esc_html__( 'Keeps the page listing this author\'s posts out of search results. Useful for single-author sites or accounts that only exist for technical reasons.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<p class="description">' . esc_html__( 'Keeps the page listing this author\'s posts out of search results. Useful for single-author sites or accounts that only exist for technical reasons.', 'cyrus-seo-toolkit' ) . '</p>';
 		echo '</td></tr></table>';
 	}
 

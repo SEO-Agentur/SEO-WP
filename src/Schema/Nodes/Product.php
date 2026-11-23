@@ -19,7 +19,7 @@ use WP_Post;
  * active and the current request is a single product; safe to call
  * unconditionally otherwise. Brand/GTIN/MPN/price-valid-until have no
  * reliable WooCommerce-core equivalent (core has no such fields), so
- * they're this plugin's own optional post meta, editable in the Seooptimierung Toolkit
+ * they're this plugin's own optional post meta, editable in the Cyrus SEO Toolkit
  * metabox's Schema tab for products.
  */
 final class Product {

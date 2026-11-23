@@ -165,9 +165,9 @@ final class SitemapNames {
 			);
 		}
 
-		$raw[] = array( self::KIND_IMAGES, '', __( 'Images', 'seooptimierung-toolkit' ), Inclusion::images_sitemap() );
-		$raw[] = array( self::KIND_VIDEO, '', __( 'Videos', 'seooptimierung-toolkit' ), Inclusion::video_sitemap() );
-		$raw[] = array( self::KIND_NEWS, '', __( 'Google News', 'seooptimierung-toolkit' ), ! array_key_exists( 'enable_news_sitemap', $settings ) || ! empty( $settings['enable_news_sitemap'] ) );
+		$raw[] = array( self::KIND_IMAGES, '', __( 'Images', 'cyrus-seo-toolkit' ), Inclusion::images_sitemap() );
+		$raw[] = array( self::KIND_VIDEO, '', __( 'Videos', 'cyrus-seo-toolkit' ), Inclusion::video_sitemap() );
+		$raw[] = array( self::KIND_NEWS, '', __( 'Google News', 'cyrus-seo-toolkit' ), ! array_key_exists( 'enable_news_sitemap', $settings ) || ! empty( $settings['enable_news_sitemap'] ) );
 
 		$used    = array( 'index' => true );
 		$entries = array();

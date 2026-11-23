@@ -33,7 +33,7 @@ final class YoastImporter {
 	/**
 	 * Maps a single post's Yoast meta to this plugin's target meta keys.
 	 * Only fields with a non-empty Yoast value are included, so an import
-	 * never clears an already-configured Seooptimierung Toolkit field.
+	 * never clears an already-configured Cyrus SEO Toolkit field.
 	 *
 	 * @param int $post_id Post ID.
 	 * @return array<string,mixed>

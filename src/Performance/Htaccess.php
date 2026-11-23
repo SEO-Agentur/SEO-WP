@@ -193,7 +193,7 @@ final class Htaccess {
 		if ( ! $this->server_supports_htaccess() ) {
 			return new \WP_Error(
 				'seo_wp_htaccess_unsupported',
-				__( 'This server doesn\'t appear to be Apache or LiteSpeed — .htaccess has no effect here. Use the shown snippet in your server\'s own configuration instead.', 'seooptimierung-toolkit' )
+				__( 'This server doesn\'t appear to be Apache or LiteSpeed — .htaccess has no effect here. Use the shown snippet in your server\'s own configuration instead.', 'cyrus-seo-toolkit' )
 			);
 		}
 
@@ -204,13 +204,13 @@ final class Htaccess {
 		if ( ! $file_exists && ! $directory_usable ) {
 			return new \WP_Error(
 				'seo_wp_htaccess_unwritable',
-				__( '.htaccess doesn\'t exist and its directory isn\'t writable by PHP — create the file manually and try again.', 'seooptimierung-toolkit' )
+				__( '.htaccess doesn\'t exist and its directory isn\'t writable by PHP — create the file manually and try again.', 'cyrus-seo-toolkit' )
 			);
 		}
 		if ( $file_exists && ! is_writable( $path ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable -- see above.
 			return new \WP_Error(
 				'seo_wp_htaccess_unwritable',
-				__( '.htaccess isn\'t writable by PHP — fix its file permissions and try again.', 'seooptimierung-toolkit' )
+				__( '.htaccess isn\'t writable by PHP — fix its file permissions and try again.', 'cyrus-seo-toolkit' )
 			);
 		}
 
@@ -222,6 +222,6 @@ final class Htaccess {
 		$lines  = '' === $rules ? array() : explode( "\n", $rules );
 		$result = insert_with_markers( $path, self::MARKER, $lines );
 
-		return $result ? true : new \WP_Error( 'seo_wp_htaccess_write_failed', __( 'Writing to .htaccess failed for an unknown reason.', 'seooptimierung-toolkit' ) );
+		return $result ? true : new \WP_Error( 'seo_wp_htaccess_write_failed', __( 'Writing to .htaccess failed for an unknown reason.', 'cyrus-seo-toolkit' ) );
 	}
 }

@@ -103,7 +103,7 @@ final class SettingsImporter {
 	/**
 	 * Copies one field from a source options array into the target array,
 	 * converting its token syntax, only when the source has a non-empty
-	 * value — so an import never clears an already-configured Seooptimierung Toolkit
+	 * value — so an import never clears an already-configured Cyrus SEO Toolkit
 	 * field by writing an empty string over it.
 	 *
 	 * @param array<string,string> $target       Target array, modified by reference.

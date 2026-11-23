@@ -36,7 +36,7 @@ final class Blocks {
 	}
 
 	/**
-	 * Adds the "Seooptimierung Toolkit" block category.
+	 * Adds the "Cyrus SEO Toolkit" block category.
 	 *
 	 * @param array<int,array<string,string>> $categories Existing categories.
 	 * @return array<int,array<string,string>>
@@ -45,7 +45,7 @@ final class Blocks {
 		$categories   = is_array( $categories ) ? $categories : array();
 		$categories[] = array(
 			'slug'  => self::CATEGORY,
-			'title' => __( 'Seooptimierung Toolkit', 'seooptimierung-toolkit' ),
+			'title' => __( 'Cyrus SEO Toolkit', 'cyrus-seo-toolkit' ),
 		);
 
 		return $categories;
@@ -63,7 +63,7 @@ final class Blocks {
 			true
 		);
 
-		wp_set_script_translations( 'seooptimierung-blocks', 'seooptimierung-toolkit', \Seooptimierung\Toolkit\DIR . '/languages' );
+		wp_set_script_translations( 'seooptimierung-blocks', 'cyrus-seo-toolkit', \Seooptimierung\Toolkit\DIR . '/languages' );
 
 		wp_localize_script(
 			'seooptimierung-blocks',
@@ -71,13 +71,13 @@ final class Blocks {
 			array(
 				'types' => ContentTypes::definitions_for_editor(),
 				'i18n'  => array(
-					'addItem'     => __( 'Add item', 'seooptimierung-toolkit' ),
-					'addQuestion' => __( 'Add question', 'seooptimierung-toolkit' ),
-					'remove'      => __( 'Remove', 'seooptimierung-toolkit' ),
-					'question'    => __( 'Question', 'seooptimierung-toolkit' ),
-					'answer'      => __( 'Answer', 'seooptimierung-toolkit' ),
-					'chooseImage' => __( 'Choose image', 'seooptimierung-toolkit' ),
-					'note'        => __( 'Shown on the page and added to the structured data (JSON-LD).', 'seooptimierung-toolkit' ),
+					'addItem'     => __( 'Add item', 'cyrus-seo-toolkit' ),
+					'addQuestion' => __( 'Add question', 'cyrus-seo-toolkit' ),
+					'remove'      => __( 'Remove', 'cyrus-seo-toolkit' ),
+					'question'    => __( 'Question', 'cyrus-seo-toolkit' ),
+					'answer'      => __( 'Answer', 'cyrus-seo-toolkit' ),
+					'chooseImage' => __( 'Choose image', 'cyrus-seo-toolkit' ),
+					'note'        => __( 'Shown on the page and added to the structured data (JSON-LD).', 'cyrus-seo-toolkit' ),
 				),
 			)
 		);
@@ -86,8 +86,8 @@ final class Blocks {
 			'seooptimierung/breadcrumbs',
 			array(
 				'api_version'     => 3,
-				'title'           => __( 'Breadcrumbs', 'seooptimierung-toolkit' ),
-				'description'     => __( 'The trail from the home page to the current page.', 'seooptimierung-toolkit' ),
+				'title'           => __( 'Breadcrumbs', 'cyrus-seo-toolkit' ),
+				'description'     => __( 'The trail from the home page to the current page.', 'cyrus-seo-toolkit' ),
 				'category'        => self::CATEGORY,
 				'icon'            => 'arrow-right-alt2',
 				'editor_script'   => 'seooptimierung-blocks',

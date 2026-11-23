@@ -78,8 +78,8 @@ final class AiSettings {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'AI Settings', 'seooptimierung-toolkit' ),
-			__( 'AI Settings', 'seooptimierung-toolkit' ),
+			__( 'AI Settings', 'cyrus-seo-toolkit' ),
+			__( 'AI Settings', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -111,45 +111,45 @@ final class AiSettings {
 		$settings = is_array( $settings ) ? $settings : array();
 
 		echo '<div class="wrap seo-wp-ai-settings">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit AI Settings', 'seooptimierung-toolkit' ) . '</h1>';
-		echo '<p>' . esc_html__( 'AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit AI Settings', 'cyrus-seo-toolkit' ) . '</h1>';
+		echo '<p>' . esc_html__( 'AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup.', 'cyrus-seo-toolkit' ) . '</p>';
 
-		echo '<h2>' . esc_html__( 'WordPress AI (recommended)', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'WordPress AI (recommended)', 'cyrus-seo-toolkit' ) . '</h2>';
 		if ( Ai::core_available() ) {
-			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'WordPress has an AI provider connected. It is used automatically — no key has to be stored in this plugin.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'WordPress has an AI provider connected. It is used automatically — no key has to be stored in this plugin.', 'cyrus-seo-toolkit' ) . '</p>';
 		} elseif ( function_exists( 'wp_ai_client_prompt' ) ) {
-			echo '<p>' . esc_html__( 'This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress and it will show up here and in the Bulk Editor. Or use your own key below.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress and it will show up here and in the Bulk Editor. Or use your own key below.', 'cyrus-seo-toolkit' ) . '</p>';
 		} else {
-			echo '<p>' . esc_html__( 'WordPress 7.0 and later can connect an AI provider once for the whole site. This site runs an older version, so use your own key below.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'WordPress 7.0 and later can connect an AI provider once for the whole site. This site runs an older version, so use your own key below.', 'cyrus-seo-toolkit' ) . '</p>';
 		}
-		echo '<p class="description">' . esc_html__( 'Your own keys below are an alternative: billed directly by the provider.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<p class="description">' . esc_html__( 'Your own keys below are an alternative: billed directly by the provider.', 'cyrus-seo-toolkit' ) . '</p>';
 
 		if ( isset( $_GET['updated'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only success banner, not a state-changing action.
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'seooptimierung-toolkit' ) . '</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'cyrus-seo-toolkit' ) . '</p></div>';
 		}
 
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		echo '<input type="hidden" name="action" value="seo_wp_ai_settings_save" />';
 		wp_nonce_field( self::NONCE_ACTION, self::NONCE_NAME );
 
-		echo '<h2>' . esc_html__( 'Anthropic (Claude)', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'Anthropic (Claude)', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_anthropic_key', __( 'API key', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'ai_anthropic_model', __( 'Model override', 'seooptimierung-toolkit' ), 'claude-haiku-4-5-20251001', $settings );
+		$this->secret_field( 'ai_anthropic_key', __( 'API key', 'cyrus-seo-toolkit' ) );
+		$this->text_field( 'ai_anthropic_model', __( 'Model override', 'cyrus-seo-toolkit' ), 'claude-haiku-4-5-20251001', $settings );
 		echo '</tbody></table>';
 
-		echo '<h2>' . esc_html__( 'OpenAI', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'OpenAI', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_openai_key', __( 'API key', 'seooptimierung-toolkit' ) );
-		$this->text_field( 'ai_openai_model', __( 'Model override', 'seooptimierung-toolkit' ), 'gpt-4o-mini', $settings );
+		$this->secret_field( 'ai_openai_key', __( 'API key', 'cyrus-seo-toolkit' ) );
+		$this->text_field( 'ai_openai_model', __( 'Model override', 'cyrus-seo-toolkit' ), 'gpt-4o-mini', $settings );
 		echo '</tbody></table>';
 
-		echo '<h2>' . esc_html__( 'DeepL', 'seooptimierung-toolkit' ) . '</h2>';
+		echo '<h2>' . esc_html__( 'DeepL', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_deepl_key', __( 'API key', 'seooptimierung-toolkit' ) );
+		$this->secret_field( 'ai_deepl_key', __( 'API key', 'cyrus-seo-toolkit' ) );
 		echo '</tbody></table>';
 
-		submit_button( __( 'Save settings', 'seooptimierung-toolkit' ) );
+		submit_button( __( 'Save settings', 'cyrus-seo-toolkit' ) );
 		echo '</form>';
 		echo '</div>';
 	}
@@ -164,8 +164,8 @@ final class AiSettings {
 	private function secret_field( string $key, string $label ): void {
 		$has_value   = Secrets::has( $key );
 		$placeholder = $has_value
-			? __( '•••••••• (saved — leave blank to keep)', 'seooptimierung-toolkit' )
-			: __( 'Not set', 'seooptimierung-toolkit' );
+			? __( '•••••••• (saved — leave blank to keep)', 'cyrus-seo-toolkit' )
+			: __( 'Not set', 'cyrus-seo-toolkit' );
 
 		printf(
 			'<tr><th scope="row"><label for="seo_wp_%1$s">%2$s</label></th><td><input type="password" id="seo_wp_%1$s" name="%1$s" value="" autocomplete="off" placeholder="%3$s" class="regular-text" /></td></tr>',
@@ -200,7 +200,7 @@ final class AiSettings {
 	 */
 	public function handle_save(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION, self::NONCE_NAME );

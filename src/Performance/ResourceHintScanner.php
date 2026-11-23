@@ -72,7 +72,7 @@ final class ResourceHintScanner {
 						'seo_wp_resource_hint_scan_failed',
 						sprintf(
 						/* translators: %d: HTTP status code. */
-							__( 'The homepage returned HTTP %d.', 'seooptimierung-toolkit' ),
+							__( 'The homepage returned HTTP %d.', 'cyrus-seo-toolkit' ),
 							$code
 						)
 					);

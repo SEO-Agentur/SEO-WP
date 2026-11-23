@@ -151,10 +151,10 @@ final class Plugin {
 		}
 
 		foreach ( $candidates as $candidate ) {
-			$file = DIR . '/languages/seooptimierung-toolkit-' . $candidate . '.mo';
+			$file = DIR . '/languages/cyrus-seo-toolkit-' . $candidate . '.mo';
 
 			if ( is_readable( $file ) ) {
-				load_textdomain( 'seooptimierung-toolkit', $file, $locale );
+				load_textdomain( 'cyrus-seo-toolkit', $file, $locale );
 				return;
 			}
 		}

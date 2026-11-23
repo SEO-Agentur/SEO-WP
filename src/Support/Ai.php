@@ -38,13 +38,13 @@ final class Ai {
 		$providers = array();
 
 		if ( self::core_available() ) {
-			$providers[ self::PROVIDER_CORE ] = __( 'WordPress AI', 'seooptimierung-toolkit' );
+			$providers[ self::PROVIDER_CORE ] = __( 'WordPress AI', 'cyrus-seo-toolkit' );
 		}
 		if ( Secrets::has( 'ai_anthropic_key' ) ) {
-			$providers[ self::PROVIDER_ANTHROPIC ] = __( 'Claude', 'seooptimierung-toolkit' );
+			$providers[ self::PROVIDER_ANTHROPIC ] = __( 'Claude', 'cyrus-seo-toolkit' );
 		}
 		if ( Secrets::has( 'ai_openai_key' ) ) {
-			$providers[ self::PROVIDER_OPENAI ] = __( 'OpenAI', 'seooptimierung-toolkit' );
+			$providers[ self::PROVIDER_OPENAI ] = __( 'OpenAI', 'cyrus-seo-toolkit' );
 		}
 
 		return $providers;
@@ -105,19 +105,19 @@ final class Ai {
 			case self::PROVIDER_ANTHROPIC:
 				$key = Secrets::get( 'ai_anthropic_key' );
 				if ( '' === $key ) {
-					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No Anthropic API key configured.', 'seooptimierung-toolkit' ) );
+					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No Anthropic API key configured.', 'cyrus-seo-toolkit' ) );
 				}
 				return AiClient::anthropic( $key, $prompt, (string) ( $settings['ai_anthropic_model'] ?? '' ), $image, $max_tokens );
 
 			case self::PROVIDER_OPENAI:
 				$key = Secrets::get( 'ai_openai_key' );
 				if ( '' === $key ) {
-					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No OpenAI API key configured.', 'seooptimierung-toolkit' ) );
+					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No OpenAI API key configured.', 'cyrus-seo-toolkit' ) );
 				}
 				return AiClient::openai( $key, $prompt, (string) ( $settings['ai_openai_model'] ?? '' ), $image, $max_tokens );
 
 			default:
-				return new \WP_Error( 'seo_wp_ai_no_provider', __( 'No AI provider available — connect one in WordPress (Settings → Connectors) or add a key on the AI Settings page.', 'seooptimierung-toolkit' ) );
+				return new \WP_Error( 'seo_wp_ai_no_provider', __( 'No AI provider available — connect one in WordPress (Settings → Connectors) or add a key on the AI Settings page.', 'cyrus-seo-toolkit' ) );
 		}
 	}
 
@@ -131,7 +131,7 @@ final class Ai {
 	 */
 	private static function core( string $prompt, ?array $image, int $max_tokens ) {
 		if ( ! self::core_available() ) {
-			return new \WP_Error( 'seo_wp_ai_core_unavailable', __( 'WordPress has no AI provider connected.', 'seooptimierung-toolkit' ) );
+			return new \WP_Error( 'seo_wp_ai_core_unavailable', __( 'WordPress has no AI provider connected.', 'cyrus-seo-toolkit' ) );
 		}
 
 		try {
@@ -152,6 +152,6 @@ final class Ai {
 
 		return is_string( $text ) && '' !== trim( $text )
 			? trim( $text )
-			: new \WP_Error( 'seo_wp_ai_core_error', __( 'WordPress AI returned no text.', 'seooptimierung-toolkit' ) );
+			: new \WP_Error( 'seo_wp_ai_core_error', __( 'WordPress AI returned no text.', 'cyrus-seo-toolkit' ) );
 	}
 }

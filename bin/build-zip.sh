@@ -6,12 +6,12 @@
 #   bin/build-zip.sh full    everything, including languages/*.po, *.mo, *.json
 #                            (GitHub release, own site)
 #
-# The zip is written next to the plugin folder, e.g. ../seooptimierung-toolkit-1.12.1.zip
+# The zip is written next to the plugin folder, e.g. ../cyrus-seo-toolkit-1.13.0.zip
 set -euo pipefail
 
 mode="${1:-wporg}"
 root="$(cd "$(dirname "$0")/.." && pwd)"
-slug="seooptimierung-toolkit"
+slug="cyrus-seo-toolkit"
 version="$(sed -n 's/^ \* Version: *//p' "$root/$slug.php" | head -1)"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT

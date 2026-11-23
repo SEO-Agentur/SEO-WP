@@ -1,4 +1,4 @@
-# Seooptimierung Toolkit — full feature list
+# Cyrus SEO Toolkit — full feature list
 
 Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 characters). Current as of 1.7.0.
 
@@ -15,7 +15,7 @@ Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 c
 * A single deduplicated JSON-LD `@graph`: WebSite, Organization/Person/LocalBusiness, WebPage, Article (for non-hierarchical post types), BreadcrumbList, FAQPage, and Product when WooCommerce is active — exactly one primary content node per URL, never Article and Product stacked on the same page
 * Local business identity: set "Site represents" to "A local business" for a full LocalBusiness node (or any more specific Schema.org business type — Restaurant, Store, ProfessionalService, and so on) with address, geo coordinates, phone, price range and opening hours, on the same Organization node rather than a second competing one
 * The schema type of that primary content node is freely overridable per post *and* per taxonomy term (with autocomplete suggestions, but any Schema.org type name is accepted) — a specific article, product, product category, or plain category page can each be set independently
-* Product schema includes an `aggregateRating` node (star ratings in search results) whenever a WooCommerce product has reviews, sourced directly from WooCommerce's own rating data, plus optional brand/GTIN/MPN/price-valid-until fields and the full WooCommerce image gallery — none of which WooCommerce core has a field for, so they're edited in the Seooptimierung Toolkit metabox's Schema tab
+* Product schema includes an `aggregateRating` node (star ratings in search results) whenever a WooCommerce product has reviews, sourced directly from WooCommerce's own rating data, plus optional brand/GTIN/MPN/price-valid-until fields and the full WooCommerce image gallery — none of which WooCommerce core has a field for, so they're edited in the Cyrus SEO Toolkit metabox's Schema tab
 * A live Google search-result preview and social share-card preview in the metabox, updating as you type the title/description/social fields (falling back to the post title/excerpt when those are left empty) — mirrored in a block editor sidebar panel too, so the title/description fields and a live length traffic-light badge stay visible without scrolling down to the metabox
 
 **Sitemaps**
@@ -59,10 +59,10 @@ Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 c
 
 * Non-destructive, dry-run capable, paginated import from Yoast SEO, Rank Math and All in One SEO — object meta, term meta, and (Yoast and Rank Math) author archive noindex settings; AIOSEO has no per-author SEO settings to import. Rank Math's Schema.org type mapping specifically is best-effort — Rank Math's internal type slugs (both the legacy dropdown and the newer per-post Schema Generator) are translated via an inferred lookup that hasn't been verified against Rank Math's own source, so always spot-check imported schema types in the dry-run preview
 * Site-wide settings (title/description templates, separator, Twitter handle) are also imported from Yoast (high confidence — a stable option layout) and Rank Math (moderate confidence — flag any surprising result and adjust by hand); AIOSEO's settings format isn't imported, since it was never verified with enough confidence to map safely
-* Existing redirect rules from another plugin are never migrated automatically; the import wizard flags when a source has redirect data so you can recreate it in Seooptimierung Toolkit's own Redirects screen
+* Existing redirect rules from another plugin are never migrated automatically; the import wizard flags when a source has redirect data so you can recreate it in Cyrus SEO Toolkit's own Redirects screen
 * An explicit "Deactivate {plugin} now" button appears after a real (non-dry-run) import completes — never automatic, and only shown when that plugin is actually confirmed active
-* Safe to re-run at any time: a field already set in Seooptimierung Toolkit — whether from an earlier import or edited by hand — is never overwritten, so running the import again only fills in what's still empty
-* Coexistence Mode (Settings > General): for when Yoast SEO or Rank Math needs to stay active instead of being replaced — Seooptimierung Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output, and the Bulk Editor redirects to that plugin's own fields instead
+* Safe to re-run at any time: a field already set in Cyrus SEO Toolkit — whether from an earlier import or edited by hand — is never overwritten, so running the import again only fills in what's still empty
+* Coexistence Mode (Settings > General): for when Yoast SEO or Rank Math needs to stay active instead of being replaced — Cyrus SEO Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output, and the Bulk Editor redirects to that plugin's own fields instead
 
 **Admin**
 
@@ -81,7 +81,7 @@ Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 c
 
 **Developers**
 
-* `seooptimierung/title`, `seooptimierung/meta_description` and `seooptimierung/canonical` filter the final title/description/canonical, after Seooptimierung Toolkit's own override and template resolution
+* `seooptimierung/title`, `seooptimierung/meta_description` and `seooptimierung/canonical` filter the final title/description/canonical, after Cyrus SEO Toolkit's own override and template resolution
 * `seooptimierung/opengraph/tags` filters the full set of `og:*` tags before they're printed; `seooptimierung/schema/graph` filters the collected JSON-LD nodes before `@id` deduplication, so another plugin can add or replace a node
 * None of the above are attached to anything by default — a site that never uses them pays no cost for their existence
 * Full parameter reference, examples and the public constants/methods worth calling directly (redirect matching, staging detection, Coexistence Mode's own state) are in `docs/DEVELOPERS.md` in the plugin's source repository

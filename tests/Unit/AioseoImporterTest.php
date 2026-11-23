@@ -89,7 +89,7 @@ final class AioseoImporterTest extends TestCase {
 
 	/**
 	 * Empty/absent fields are simply omitted, never written as empty
-	 * strings that would otherwise clear an existing Seooptimierung Toolkit value.
+	 * strings that would otherwise clear an existing Cyrus SEO Toolkit value.
 	 */
 	public function test_empty_fields_are_omitted(): void {
 		$result = AioseoImporter::map_row( array( 'title' => '' ) );

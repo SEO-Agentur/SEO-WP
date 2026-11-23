@@ -100,7 +100,7 @@ final class Breadcrumbs {
 		}
 
 		$last = count( $items ) - 1;
-		$html = '<nav class="seooptimierung-breadcrumbs' . ( '' !== $class ? ' ' . $class : '' ) . '" aria-label="' . esc_attr__( 'Breadcrumb', 'seooptimierung-toolkit' ) . '"><ol>';
+		$html = '<nav class="seooptimierung-breadcrumbs' . ( '' !== $class ? ' ' . $class : '' ) . '" aria-label="' . esc_attr__( 'Breadcrumb', 'cyrus-seo-toolkit' ) . '"><ol>';
 
 		foreach ( $items as $index => $item ) {
 			$name = esc_html( $item['name'] );

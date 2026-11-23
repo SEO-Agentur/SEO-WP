@@ -87,8 +87,8 @@ final class ImageSeo {
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'Image SEO', 'seooptimierung-toolkit' ),
-			__( 'Image SEO', 'seooptimierung-toolkit' ),
+			__( 'Image SEO', 'cyrus-seo-toolkit' ),
+			__( 'Image SEO', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -116,15 +116,15 @@ final class ImageSeo {
 				'nonce'     => wp_create_nonce( self::NONCE_ACTION ),
 				'providers' => Ai::providers(),
 				'i18n'      => array(
-					'saving'     => __( 'Saving…', 'seooptimierung-toolkit' ),
-					'saved'      => __( 'Saved', 'seooptimierung-toolkit' ),
-					'asking'     => __( 'Asking AI…', 'seooptimierung-toolkit' ),
-					'error'      => __( 'Something went wrong.', 'seooptimierung-toolkit' ),
-					'scanning'   => __( 'Scanning content…', 'seooptimierung-toolkit' ),
+					'saving'     => __( 'Saving…', 'cyrus-seo-toolkit' ),
+					'saved'      => __( 'Saved', 'cyrus-seo-toolkit' ),
+					'asking'     => __( 'Asking AI…', 'cyrus-seo-toolkit' ),
+					'error'      => __( 'Something went wrong.', 'cyrus-seo-toolkit' ),
+					'scanning'   => __( 'Scanning content…', 'cyrus-seo-toolkit' ),
 					/* translators: 1: posts scanned so far, 2: total posts. */
-					'progress'   => __( 'Scanned %1$s of %2$s…', 'seooptimierung-toolkit' ),
-					'scanDone'   => __( 'Scan finished — reload the page to see the result.', 'seooptimierung-toolkit' ),
-					'suggestAll' => __( 'Suggesting for all rows…', 'seooptimierung-toolkit' ),
+					'progress'   => __( 'Scanned %1$s of %2$s…', 'cyrus-seo-toolkit' ),
+					'scanDone'   => __( 'Scan finished — reload the page to see the result.', 'cyrus-seo-toolkit' ),
+					'suggestAll' => __( 'Suggesting for all rows…', 'cyrus-seo-toolkit' ),
 				),
 			)
 		);
@@ -147,11 +147,11 @@ final class ImageSeo {
 		$total     = $this->total_images();
 
 		echo '<div class="wrap seo-wp-image-seo">';
-		echo '<h1>' . esc_html__( 'Seooptimierung Toolkit Image SEO', 'seooptimierung-toolkit' ) . '</h1>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Image SEO', 'cyrus-seo-toolkit' ) . '</h1>';
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only banner.
 		if ( isset( $_GET['updated'] ) ) {
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'seooptimierung-toolkit' ) . '</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'cyrus-seo-toolkit' ) . '</p></div>';
 		}
 
 		printf(
@@ -159,14 +159,14 @@ final class ImageSeo {
 			esc_html(
 				sprintf(
 					/* translators: 1: images in the media library, 2: images without alt text, 3: images marked decorative. */
-					__( '%1$s images in the media library — %2$s without alt text, %3$s marked decorative.', 'seooptimierung-toolkit' ),
+					__( '%1$s images in the media library — %2$s without alt text, %3$s marked decorative.', 'cyrus-seo-toolkit' ),
 					number_format_i18n( $total ),
 					number_format_i18n( $missing ),
 					number_format_i18n( $decorated )
 				)
 			)
 		);
-		echo '<p class="description">' . esc_html__( 'Alt text describes an image for screen readers and search engines. Describe what is visible, briefly; mark purely decorative images as decorative so they are not counted as missing.', 'seooptimierung-toolkit' ) . '</p>';
+		echo '<p class="description">' . esc_html__( 'Alt text describes an image for screen readers and search engines. Describe what is visible, briefly; mark purely decorative images as decorative so they are not counted as missing.', 'cyrus-seo-toolkit' ) . '</p>';
 
 		$this->render_settings_form();
 		$this->render_filters( $filter, $missing, $decorated, $total );
@@ -274,16 +274,16 @@ final class ImageSeo {
 		printf(
 			'<p><label><input type="checkbox" name="image_alt_on_upload" value="1" %1$s /> %2$s</label></p>',
 			checked( ! empty( $settings['image_alt_on_upload'] ), true, false ),
-			esc_html__( 'Fill in alt text automatically when an image is uploaded (made from the file name; camera names like IMG_1234 are skipped)', 'seooptimierung-toolkit' )
+			esc_html__( 'Fill in alt text automatically when an image is uploaded (made from the file name; camera names like IMG_1234 are skipped)', 'cyrus-seo-toolkit' )
 		);
 		printf(
 			'<p><label><input type="checkbox" name="image_alt_fallback" value="1" %1$s /> %2$s</label><br /><span class="description">%3$s</span></p>',
 			checked( ! empty( $settings['image_alt_fallback'] ), true, false ),
-			esc_html__( 'Show the image title as alt text on the website for images that have no alt attribute at all', 'seooptimierung-toolkit' ),
-			esc_html__( 'Only fills a missing attribute — an alt you set (even an empty one) is never replaced, and decorative images stay as they are. Fixing the alt text itself below is always better.', 'seooptimierung-toolkit' )
+			esc_html__( 'Show the image title as alt text on the website for images that have no alt attribute at all', 'cyrus-seo-toolkit' ),
+			esc_html__( 'Only fills a missing attribute — an alt you set (even an empty one) is never replaced, and decorative images stay as they are. Fixing the alt text itself below is always better.', 'cyrus-seo-toolkit' )
 		);
 
-		submit_button( __( 'Save', 'seooptimierung-toolkit' ), 'secondary', 'submit', false );
+		submit_button( __( 'Save', 'cyrus-seo-toolkit' ), 'secondary', 'submit', false );
 		echo '</form>';
 	}
 
@@ -292,7 +292,7 @@ final class ImageSeo {
 	 */
 	public function handle_save_settings(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) );
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
 		}
 
 		check_admin_referer( self::NONCE_ACTION, 'seo_wp_image_seo_nonce' );
@@ -327,9 +327,9 @@ final class ImageSeo {
 	 */
 	private function render_filters( string $filter, int $missing, int $decorated, int $total ): void {
 		$links = array(
-			'missing'    => sprintf( /* translators: %s: number. */ __( 'Missing alt text (%s)', 'seooptimierung-toolkit' ), number_format_i18n( $missing ) ),
-			'all'        => sprintf( /* translators: %s: number. */ __( 'All images (%s)', 'seooptimierung-toolkit' ), number_format_i18n( $total ) ),
-			'decorative' => sprintf( /* translators: %s: number. */ __( 'Decorative (%s)', 'seooptimierung-toolkit' ), number_format_i18n( $decorated ) ),
+			'missing'    => sprintf( /* translators: %s: number. */ __( 'Missing alt text (%s)', 'cyrus-seo-toolkit' ), number_format_i18n( $missing ) ),
+			'all'        => sprintf( /* translators: %s: number. */ __( 'All images (%s)', 'cyrus-seo-toolkit' ), number_format_i18n( $total ) ),
+			'decorative' => sprintf( /* translators: %s: number. */ __( 'Decorative (%s)', 'cyrus-seo-toolkit' ), number_format_i18n( $decorated ) ),
 		);
 
 		echo '<ul class="subsubsub">';
@@ -363,19 +363,19 @@ final class ImageSeo {
 	 */
 	private function render_table( WP_Query $query, string $filter, int $paged ): void {
 		if ( ! $query->have_posts() ) {
-			echo '<p>' . esc_html( 'missing' === $filter ? __( 'Every image has alt text. Nothing to fix here.', 'seooptimierung-toolkit' ) : __( 'No images in this list.', 'seooptimierung-toolkit' ) ) . '</p>';
+			echo '<p>' . esc_html( 'missing' === $filter ? __( 'Every image has alt text. Nothing to fix here.', 'cyrus-seo-toolkit' ) : __( 'No images in this list.', 'cyrus-seo-toolkit' ) ) . '</p>';
 			return;
 		}
 
 		if ( 'missing' === $filter && array() !== Ai::providers() ) {
-			echo '<p><button type="button" class="button seo-wp-image-suggest-all">' . esc_html__( 'Suggest alt text for every image on this page', 'seooptimierung-toolkit' ) . '</button> <span class="seo-wp-image-bulk-status"></span></p>';
+			echo '<p><button type="button" class="button seo-wp-image-suggest-all">' . esc_html__( 'Suggest alt text for every image on this page', 'cyrus-seo-toolkit' ) . '</button> <span class="seo-wp-image-bulk-status"></span></p>';
 		}
 
 		echo '<table class="widefat striped seo-wp-image-table"><thead><tr>';
-		echo '<th style="width:70px;">' . esc_html__( 'Image', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'File', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'Alt text', 'seooptimierung-toolkit' ) . '</th>';
-		echo '<th style="width:110px;">' . esc_html__( 'Decorative', 'seooptimierung-toolkit' ) . '</th>';
+		echo '<th style="width:70px;">' . esc_html__( 'Image', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'File', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th>' . esc_html__( 'Alt text', 'cyrus-seo-toolkit' ) . '</th>';
+		echo '<th style="width:110px;">' . esc_html__( 'Decorative', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '<th style="width:200px;"></th>';
 		echo '</tr></thead><tbody>';
 
@@ -436,15 +436,15 @@ final class ImageSeo {
 		printf(
 			'<td><label><input type="checkbox" class="seo-wp-alt-decorative" %1$s /> %2$s</label></td>',
 			checked( $decorative, true, false ),
-			esc_html__( 'Decorative', 'seooptimierung-toolkit' )
+			esc_html__( 'Decorative', 'cyrus-seo-toolkit' )
 		);
 		echo '<td>';
-		echo '<button type="button" class="button button-primary seo-wp-alt-save">' . esc_html__( 'Save', 'seooptimierung-toolkit' ) . '</button> ';
+		echo '<button type="button" class="button button-primary seo-wp-alt-save">' . esc_html__( 'Save', 'cyrus-seo-toolkit' ) . '</button> ';
 		if ( '' !== $fallback ) {
-			echo '<button type="button" class="button seo-wp-alt-title">' . esc_html__( 'Use title', 'seooptimierung-toolkit' ) . '</button> ';
+			echo '<button type="button" class="button seo-wp-alt-title">' . esc_html__( 'Use title', 'cyrus-seo-toolkit' ) . '</button> ';
 		}
 		if ( array() !== Ai::providers() ) {
-			echo '<button type="button" class="button seo-wp-alt-suggest">' . esc_html__( 'Suggest', 'seooptimierung-toolkit' ) . '</button>';
+			echo '<button type="button" class="button seo-wp-alt-suggest">' . esc_html__( 'Suggest', 'cyrus-seo-toolkit' ) . '</button>';
 		}
 		echo ' <span class="seo-wp-alt-status" aria-live="polite"></span></td>';
 		echo '</tr>';
@@ -457,9 +457,9 @@ final class ImageSeo {
 		$result = get_option( self::SCAN_OPTION, array() );
 		$result = is_array( $result ) ? $result : array();
 
-		echo '<h2>' . esc_html__( 'Images in content without an alt attribute', 'seooptimierung-toolkit' ) . '</h2>';
-		echo '<p class="description">' . esc_html__( 'Looks through the content of all published posts and pages for <img> tags that have no alt attribute at all (an empty alt="" counts as a decision and is fine). Open the post to fix them.', 'seooptimierung-toolkit' ) . '</p>';
-		echo '<p><button type="button" class="button seo-wp-image-scan">' . esc_html__( 'Scan content now', 'seooptimierung-toolkit' ) . '</button> <span class="seo-wp-image-scan-status"></span></p>';
+		echo '<h2>' . esc_html__( 'Images in content without an alt attribute', 'cyrus-seo-toolkit' ) . '</h2>';
+		echo '<p class="description">' . esc_html__( 'Looks through the content of all published posts and pages for <img> tags that have no alt attribute at all (an empty alt="" counts as a decision and is fine). Open the post to fix them.', 'cyrus-seo-toolkit' ) . '</p>';
+		echo '<p><button type="button" class="button seo-wp-image-scan">' . esc_html__( 'Scan content now', 'cyrus-seo-toolkit' ) . '</button> <span class="seo-wp-image-scan-status"></span></p>';
 
 		if ( ! isset( $result['posts'] ) ) {
 			return;
@@ -468,11 +468,11 @@ final class ImageSeo {
 		$posts = (array) $result['posts'];
 
 		if ( array() === $posts ) {
-			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'The last scan found no image without an alt attribute.', 'seooptimierung-toolkit' ) . '</p>';
+			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'The last scan found no image without an alt attribute.', 'cyrus-seo-toolkit' ) . '</p>';
 			return;
 		}
 
-		echo '<table class="widefat striped" style="max-width:800px;"><thead><tr><th>' . esc_html__( 'Post', 'seooptimierung-toolkit' ) . '</th><th>' . esc_html__( 'Images without alt', 'seooptimierung-toolkit' ) . '</th></tr></thead><tbody>';
+		echo '<table class="widefat striped" style="max-width:800px;"><thead><tr><th>' . esc_html__( 'Post', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Images without alt', 'cyrus-seo-toolkit' ) . '</th></tr></thead><tbody>';
 		foreach ( $posts as $post_id => $count ) {
 			$edit = get_edit_post_link( (int) $post_id );
 			printf(
@@ -496,7 +496,7 @@ final class ImageSeo {
 
 				$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
 				if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) ) {
-					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) ), 403 );
 				}
 
 				$alt        = isset( $_POST['alt'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['alt'] ) ) : '';
@@ -528,12 +528,12 @@ final class ImageSeo {
 
 				$id = isset( $_POST['id'] ) ? (int) $_POST['id'] : 0;
 				if ( $id <= 0 || ! wp_attachment_is_image( $id ) || ! current_user_can( 'edit_post', $id ) || ! current_user_can( self::CAPABILITY ) ) {
-					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) ), 403 );
 				}
 
 				$provider = isset( $_POST['provider'] ) ? sanitize_key( wp_unslash( (string) $_POST['provider'] ) ) : '';
 				if ( '' !== $provider && ! isset( Ai::providers()[ $provider ] ) ) {
-					Ajax::error( array( 'message' => __( 'Unknown provider.', 'seooptimierung-toolkit' ) ), 400 );
+					Ajax::error( array( 'message' => __( 'Unknown provider.', 'cyrus-seo-toolkit' ) ), 400 );
 				}
 
 				$parent = (int) wp_get_post_parent_id( $id );
@@ -551,7 +551,7 @@ final class ImageSeo {
 
 				$alt = AltText::clean_reply( $reply );
 				if ( '' === $alt ) {
-					Ajax::error( array( 'message' => __( 'The AI returned no usable text.', 'seooptimierung-toolkit' ) ) );
+					Ajax::error( array( 'message' => __( 'The AI returned no usable text.', 'cyrus-seo-toolkit' ) ) );
 				}
 
 				Ajax::success( array( 'alt' => $alt ) );
@@ -570,7 +570,7 @@ final class ImageSeo {
 				check_ajax_referer( self::NONCE_ACTION, 'nonce' );
 
 				if ( ! current_user_can( self::CAPABILITY ) ) {
-					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'seooptimierung-toolkit' ) ), 403 );
+					Ajax::error( array( 'message' => __( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) ), 403 );
 				}
 
 				$offset = isset( $_POST['offset'] ) ? max( 0, (int) $_POST['offset'] ) : 0;
