@@ -10,44 +10,30 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Support;
 
 /**
- * Hands a prompt (optionally with one image) to the chosen provider and
- * returns its text reply:
- *
- * - "core": WordPress' own AI client (wp_ai_client_prompt(), WordPress 7.0+),
- *   which uses whichever provider/connector the site owner has set up for
- *   WordPress itself — no key is stored by this plugin at all.
- * - "anthropic" / "openai": the site owner's own API key, entered on the AI
- *   Settings page and called directly (see AiClient).
+ * Hands a prompt (optionally with one image) to WordPress' own AI client
+ * (wp_ai_client_prompt(), WordPress 7.0+) and returns its text reply. The
+ * provider is whichever one the site owner has connected in WordPress itself;
+ * this plugin stores no API key and makes no HTTP request to an AI service of
+ * its own.
  *
  * Nothing here runs by itself: every caller is an explicit, capability-gated
- * admin action (a "Suggest" click).
+ * admin action (a "Suggest" or "Translate" click).
  */
 final class Ai {
 
-	public const PROVIDER_CORE      = 'core';
-	public const PROVIDER_ANTHROPIC = 'anthropic';
-	public const PROVIDER_OPENAI    = 'openai';
+	public const PROVIDER_CORE = 'core';
 
 	/**
-	 * Providers that can be used right now: provider slug => label.
-	 * "core" comes first when WordPress has a usable AI provider.
+	 * Providers that can be used right now: provider slug => label. Only
+	 * WordPress' own AI client exists, and only when WordPress has a usable
+	 * AI provider connected; otherwise the list is empty.
 	 *
 	 * @return array<string,string>
 	 */
 	public static function providers(): array {
-		$providers = array();
-
-		if ( self::core_available() ) {
-			$providers[ self::PROVIDER_CORE ] = __( 'WordPress AI', 'cyrus-seo-toolkit' );
-		}
-		if ( Secrets::has( 'ai_anthropic_key' ) ) {
-			$providers[ self::PROVIDER_ANTHROPIC ] = __( 'Claude', 'cyrus-seo-toolkit' );
-		}
-		if ( Secrets::has( 'ai_openai_key' ) ) {
-			$providers[ self::PROVIDER_OPENAI ] = __( 'OpenAI', 'cyrus-seo-toolkit' );
-		}
-
-		return $providers;
+		return self::core_available()
+			? array( self::PROVIDER_CORE => __( 'WordPress AI', 'cyrus-seo-toolkit' ) )
+			: array();
 	}
 
 	/**
@@ -75,8 +61,8 @@ final class Ai {
 	}
 
 	/**
-	 * Picks the provider to use when the caller doesn't care: the first
-	 * available one (WordPress AI, then Claude, then OpenAI).
+	 * Picks the provider to use when the caller doesn't care: WordPress AI
+	 * when it is available, otherwise none.
 	 */
 	public static function default_provider(): string {
 		$providers = self::providers();
@@ -95,30 +81,59 @@ final class Ai {
 	 */
 	public static function generate( string $provider, string $prompt, ?array $image = null, int $max_tokens = 300 ) {
 		$provider = '' === $provider ? self::default_provider() : $provider;
-		$settings = get_option( 'seo_wp_settings', array() );
-		$settings = is_array( $settings ) ? $settings : array();
 
-		switch ( $provider ) {
-			case self::PROVIDER_CORE:
-				return self::core( $prompt, $image, $max_tokens );
-
-			case self::PROVIDER_ANTHROPIC:
-				$key = Secrets::get( 'ai_anthropic_key' );
-				if ( '' === $key ) {
-					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No Anthropic API key configured.', 'cyrus-seo-toolkit' ) );
-				}
-				return AiClient::anthropic( $key, $prompt, (string) ( $settings['ai_anthropic_model'] ?? '' ), $image, $max_tokens );
-
-			case self::PROVIDER_OPENAI:
-				$key = Secrets::get( 'ai_openai_key' );
-				if ( '' === $key ) {
-					return new \WP_Error( 'seo_wp_ai_no_key', __( 'No OpenAI API key configured.', 'cyrus-seo-toolkit' ) );
-				}
-				return AiClient::openai( $key, $prompt, (string) ( $settings['ai_openai_model'] ?? '' ), $image, $max_tokens );
-
-			default:
-				return new \WP_Error( 'seo_wp_ai_no_provider', __( 'No AI provider available — connect one in WordPress (Settings → Connectors) or add a key on the AI Settings page.', 'cyrus-seo-toolkit' ) );
+		if ( self::PROVIDER_CORE === $provider ) {
+			return self::core( $prompt, $image, $max_tokens );
 		}
+
+		return new \WP_Error( 'seo_wp_ai_no_provider', __( 'No AI provider available — connect one in WordPress under Settings → Connectors (WordPress 7.0 or later).', 'cyrus-seo-toolkit' ) );
+	}
+
+	/**
+	 * Translates a short text (a title or meta description) into another
+	 * language through WordPress' AI client.
+	 *
+	 * @param string $text      Text to translate.
+	 * @param string $lang_code Target language code (e.g. "de", "pt-br").
+	 * @return string|\WP_Error Translated text, or a WP_Error.
+	 */
+	public static function translate( string $text, string $lang_code ) {
+		$prompt = 'Translate the following text into the language with the code "' . $lang_code . "\". Keep the meaning, the tone and any brand names. Respond with ONLY the translated text, no quotes, no explanation.\n\n" . $text;
+
+		return self::generate( self::PROVIDER_CORE, $prompt, null, 400 );
+	}
+
+	/**
+	 * Extracts a {"title": ..., "description": ...} object from a model
+	 * reply, tolerating a reply wrapped in a markdown code fence (models
+	 * do this even when explicitly told not to). Pure string logic,
+	 * independent of WordPress, for easy unit testing.
+	 *
+	 * @param string $reply Raw model reply text.
+	 * @return array{title: string, description: string}|null
+	 */
+	public static function parse_title_description_reply( string $reply ): ?array {
+		$reply = trim( $reply );
+		$reply = (string) preg_replace( '/^```(?:json)?/i', '', $reply );
+		$reply = (string) preg_replace( '/```$/', '', $reply );
+		$reply = trim( $reply );
+
+		$decoded = json_decode( $reply, true );
+		if ( ! is_array( $decoded ) || ! isset( $decoded['title'], $decoded['description'] ) ) {
+			return null;
+		}
+
+		$title       = trim( (string) $decoded['title'] );
+		$description = trim( (string) $decoded['description'] );
+
+		if ( '' === $title || '' === $description ) {
+			return null;
+		}
+
+		return array(
+			'title'       => $title,
+			'description' => $description,
+		);
 	}
 
 	/**

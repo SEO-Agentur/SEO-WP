@@ -516,7 +516,7 @@ final class ImageSeo {
 	}
 
 	/**
-	 * Asks the chosen AI provider for an alt text. Writes nothing: the
+	 * Asks WordPress' AI client for an alt text. Writes nothing: the
 	 * browser puts the suggestion into the field, and only "Save" stores it.
 	 */
 	public function handle_suggest_ajax(): void {

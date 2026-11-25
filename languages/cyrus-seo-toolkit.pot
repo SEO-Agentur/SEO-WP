@@ -40,39 +40,6 @@ msgstr ""
 msgid "Cyrus Badde"
 msgstr ""
 
-#: src/Admin/AiSettings.php:81
-#: src/Admin/AiSettings.php:82
-msgid "AI Settings"
-msgstr ""
-
-#: src/Admin/AiSettings.php:114
-msgid "Cyrus SEO Toolkit AI Settings"
-msgstr ""
-
-#: src/Admin/AiSettings.php:115
-msgid "AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup."
-msgstr ""
-
-#: src/Admin/AiSettings.php:117
-msgid "WordPress AI (recommended)"
-msgstr ""
-
-#: src/Admin/AiSettings.php:119
-msgid "WordPress has an AI provider connected. It is used automatically — no key has to be stored in this plugin."
-msgstr ""
-
-#: src/Admin/AiSettings.php:121
-msgid "This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress and it will show up here and in the Bulk Editor. Or use your own key below."
-msgstr ""
-
-#: src/Admin/AiSettings.php:123
-msgid "WordPress 7.0 and later can connect an AI provider once for the whole site. This site runs an older version, so use your own key below."
-msgstr ""
-
-#: src/Admin/AiSettings.php:125
-msgid "Your own keys below are an alternative: billed directly by the provider."
-msgstr ""
-
 #: src/Admin/AiSettings.php:128
 #: src/Admin/GoogleIndexingPage.php:115
 #: src/Admin/ImageSeo.php:154
@@ -80,42 +47,10 @@ msgstr ""
 msgid "Settings saved."
 msgstr ""
 
-#: src/Admin/AiSettings.php:135
-msgid "Anthropic (Claude)"
-msgstr ""
-
-#: src/Admin/AiSettings.php:137
-#: src/Admin/AiSettings.php:143
-#: src/Admin/AiSettings.php:149
-msgid "API key"
-msgstr ""
-
-#: src/Admin/AiSettings.php:138
-#: src/Admin/AiSettings.php:144
-msgid "Model override"
-msgstr ""
-
-#: src/Admin/AiSettings.php:141
-#: src/Support/Ai.php:47
-msgid "OpenAI"
-msgstr ""
-
-#: src/Admin/AiSettings.php:147
-msgid "DeepL"
-msgstr ""
-
 #: src/Admin/AiSettings.php:152
 #: src/Admin/GoogleIndexingPage.php:179
 #: src/Admin/IndexNowPage.php:258
 msgid "Save settings"
-msgstr ""
-
-#: src/Admin/AiSettings.php:167
-msgid "•••••••• (saved — leave blank to keep)"
-msgstr ""
-
-#: src/Admin/AiSettings.php:168
-msgid "Not set"
 msgstr ""
 
 #: src/Admin/AiSettings.php:203
@@ -200,14 +135,6 @@ msgstr ""
 #: src/Admin/IndexNowPage.php:139
 #: src/Admin/LinkAudit.php:324
 msgid "Done."
-msgstr ""
-
-#: src/Admin/BulkEditor.php:125
-msgid "No AI provider configured — add a key on the AI Settings page."
-msgstr ""
-
-#: src/Admin/BulkEditor.php:126
-msgid "No DeepL API key configured — add one on the AI Settings page."
 msgstr ""
 
 #: src/Admin/BulkEditor.php:127
@@ -339,10 +266,6 @@ msgstr ""
 
 #: src/Admin/BulkEditor.php:446
 msgid "Nothing to translate — fill in a title or description first."
-msgstr ""
-
-#: src/Admin/BulkEditor.php:451
-msgid "No DeepL API key configured."
 msgstr ""
 
 #. translators: 1: first item shown, 2: last item shown, 3: total matching items.
@@ -5352,22 +5275,6 @@ msgstr ""
 msgid "WordPress AI"
 msgstr ""
 
-#: src/Support/Ai.php:44
-msgid "Claude"
-msgstr ""
-
-#: src/Support/Ai.php:108
-msgid "No Anthropic API key configured."
-msgstr ""
-
-#: src/Support/Ai.php:115
-msgid "No OpenAI API key configured."
-msgstr ""
-
-#: src/Support/Ai.php:120
-msgid "No AI provider available — connect one in WordPress (Settings → Connectors) or add a key on the AI Settings page."
-msgstr ""
-
 #: src/Support/Ai.php:134
 msgid "WordPress has no AI provider connected."
 msgstr ""
@@ -5376,24 +5283,12 @@ msgstr ""
 msgid "WordPress AI returned no text."
 msgstr ""
 
-#: src/Support/AiClient.php:110
-msgid "Claude returned no text."
-msgstr ""
-
-#: src/Support/AiClient.php:174
-msgid "OpenAI returned no text."
-msgstr ""
-
 #: src/Support/Ajax.php:107
 msgid "PHP printed unexpected output during an AJAX request (typically a warning, notice or deprecation) — it was stripped from the JSON response so the request could still complete, but is recorded here for diagnosis."
 msgstr ""
 
 #: src/Support/Breadcrumbs.php:103
 msgid "Breadcrumb"
-msgstr ""
-
-#: src/Support/DeepLClient.php:82
-msgid "DeepL returned no translation."
 msgstr ""
 
 #: assets/admin/link-suggestions.js:132
@@ -5570,4 +5465,59 @@ msgstr ""
 
 #: src/Admin/Settings.php
 msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
+msgstr ""
+
+#: src/Admin/BulkEditor.php:121 src/Admin/BulkEditor.php:505
+msgid ""
+"WordPress has no AI provider connected — connect one under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+
+#: src/Admin/AiSettings.php:84
+msgid ""
+"The AI actions need WordPress 7.0 or later, which can connect an AI provider "
+"once for the whole site. This site runs an older version, so the AI actions "
+"are not available here."
+msgstr ""
+
+#: src/Admin/AiSettings.php:80
+msgid "WordPress has an AI provider connected. The AI actions are available."
+msgstr ""
+
+#: src/Admin/AiSettings.php:82
+msgid ""
+"This WordPress supports AI, but no provider is connected yet. Connect one "
+"under Settings → Connectors in WordPress; the AI actions then appear in the "
+"Bulk Editor and on the Image SEO screen."
+msgstr ""
+
+#: src/Admin/AiSettings.php:77
+msgid ""
+"AI is used only when you explicitly click an AI action (Bulk Editor "
+"suggestions and translations, image alt text). Nothing is called "
+"automatically. The requests go through the AI client built into WordPress; "
+"this plugin stores no API key and does not contact any AI service itself."
+msgstr ""
+
+#: src/Admin/AiSettings.php:76
+msgid "Cyrus SEO Toolkit AI"
+msgstr ""
+
+#: src/Admin/ImportWizard.php:291
+msgid ""
+"This plugin is active for the whole network. Deactivate it in the Network "
+"Admin."
+msgstr ""
+
+#: src/Support/Ai.php:89
+msgid ""
+"No AI provider available — connect one in WordPress under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+
+#: src/Admin/ImportWizard.php:179
+msgid ""
+"%s is active for the whole network, so it is not switched off from here. "
+"Deactivate it in the Network Admin when you are ready; that affects every "
+"site of the network."
 msgstr ""

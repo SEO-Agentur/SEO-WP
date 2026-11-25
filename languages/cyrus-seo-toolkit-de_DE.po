@@ -42,39 +42,6 @@ msgstr "Ein schlankes, seitentyp-unabhängiges SEO-Plugin mit voller WPML- und P
 msgid "Cyrus Badde"
 msgstr "Cyrus Badde"
 
-#: src/Admin/AiSettings.php:81
-#: src/Admin/AiSettings.php:82
-msgid "AI Settings"
-msgstr "KI-Einstellungen"
-
-#: src/Admin/AiSettings.php:114
-msgid "Cyrus SEO Toolkit AI Settings"
-msgstr "Cyrus SEO Toolkit KI-Einstellungen"
-
-#: src/Admin/AiSettings.php:115
-msgid "AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup."
-msgstr "KI wird nur verwendet, wenn du ausdrücklich eine KI-Aktion anklickst (Vorschläge im Bulk-Editor, Alt-Texte für Bilder). Nichts wird automatisch aufgerufen, und das Plugin leitet Anfragen nie über eigene Server und schlägt nichts auf den Preis auf."
-
-#: src/Admin/AiSettings.php:117
-msgid "WordPress AI (recommended)"
-msgstr "WordPress-KI (empfohlen)"
-
-#: src/Admin/AiSettings.php:119
-msgid "WordPress has an AI provider connected. It is used automatically — no key has to be stored in this plugin."
-msgstr "WordPress hat einen KI-Anbieter verbunden. Er wird automatisch genutzt – in diesem Plugin muss kein Schlüssel gespeichert werden."
-
-#: src/Admin/AiSettings.php:121
-msgid "This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress and it will show up here and in the Bulk Editor. Or use your own key below."
-msgstr "Dieses WordPress unterstützt KI, aber es ist noch kein Anbieter verbunden. Verbinde einen unter Einstellungen → Connectors in WordPress, dann erscheint er hier und im Bulk-Editor. Oder nutze unten deinen eigenen Schlüssel."
-
-#: src/Admin/AiSettings.php:123
-msgid "WordPress 7.0 and later can connect an AI provider once for the whole site. This site runs an older version, so use your own key below."
-msgstr "WordPress 7.0 und neuer kann einen KI-Anbieter einmal für die ganze Website verbinden. Diese Website läuft auf einer älteren Version – nutze also unten deinen eigenen Schlüssel."
-
-#: src/Admin/AiSettings.php:125
-msgid "Your own keys below are an alternative: billed directly by the provider."
-msgstr "Deine eigenen Schlüssel unten sind eine Alternative: Die Abrechnung erfolgt direkt über den Anbieter."
-
 #: src/Admin/AiSettings.php:128
 #: src/Admin/GoogleIndexingPage.php:115
 #: src/Admin/ImageSeo.php:154
@@ -82,43 +49,11 @@ msgstr "Deine eigenen Schlüssel unten sind eine Alternative: Die Abrechnung erf
 msgid "Settings saved."
 msgstr "Einstellungen gespeichert."
 
-#: src/Admin/AiSettings.php:135
-msgid "Anthropic (Claude)"
-msgstr "Anthropic (Claude)"
-
-#: src/Admin/AiSettings.php:137
-#: src/Admin/AiSettings.php:143
-#: src/Admin/AiSettings.php:149
-msgid "API key"
-msgstr "API-Schlüssel"
-
-#: src/Admin/AiSettings.php:138
-#: src/Admin/AiSettings.php:144
-msgid "Model override"
-msgstr "Modell überschreiben"
-
-#: src/Admin/AiSettings.php:141
-#: src/Support/Ai.php:47
-msgid "OpenAI"
-msgstr "OpenAI"
-
-#: src/Admin/AiSettings.php:147
-msgid "DeepL"
-msgstr "DeepL"
-
 #: src/Admin/AiSettings.php:152
 #: src/Admin/GoogleIndexingPage.php:179
 #: src/Admin/IndexNowPage.php:258
 msgid "Save settings"
 msgstr "Einstellungen speichern"
-
-#: src/Admin/AiSettings.php:167
-msgid "•••••••• (saved — leave blank to keep)"
-msgstr "•••••••• (gespeichert – leer lassen, um ihn zu behalten)"
-
-#: src/Admin/AiSettings.php:168
-msgid "Not set"
-msgstr "Nicht gesetzt"
 
 #: src/Admin/AiSettings.php:203
 #: src/Admin/BulkEditor.php:304
@@ -203,14 +138,6 @@ msgstr "Etwas ist schiefgelaufen."
 #: src/Admin/LinkAudit.php:324
 msgid "Done."
 msgstr "Fertig."
-
-#: src/Admin/BulkEditor.php:125
-msgid "No AI provider configured — add a key on the AI Settings page."
-msgstr "Kein KI-Anbieter eingerichtet – füge auf der Seite „KI-Einstellungen“ einen Schlüssel hinzu."
-
-#: src/Admin/BulkEditor.php:126
-msgid "No DeepL API key configured — add one on the AI Settings page."
-msgstr "Kein DeepL-API-Schlüssel eingerichtet – füge ihn auf der Seite „KI-Einstellungen“ hinzu."
 
 #: src/Admin/BulkEditor.php:127
 #: src/Admin/BulkEditor.php:456
@@ -342,10 +269,6 @@ msgstr "Die KI-Antwort konnte nicht gelesen werden."
 #: src/Admin/BulkEditor.php:446
 msgid "Nothing to translate — fill in a title or description first."
 msgstr "Nichts zu übersetzen – trage zuerst einen Titel oder eine Beschreibung ein."
-
-#: src/Admin/BulkEditor.php:451
-msgid "No DeepL API key configured."
-msgstr "Kein DeepL-API-Schlüssel eingerichtet."
 
 #. translators: 1: first item shown, 2: last item shown, 3: total matching items.
 #: src/Admin/BulkEditor.php:570
@@ -5352,22 +5275,6 @@ msgstr "Google News"
 msgid "WordPress AI"
 msgstr "WordPress-KI"
 
-#: src/Support/Ai.php:44
-msgid "Claude"
-msgstr "Claude"
-
-#: src/Support/Ai.php:108
-msgid "No Anthropic API key configured."
-msgstr "Kein Anthropic-API-Schlüssel eingerichtet."
-
-#: src/Support/Ai.php:115
-msgid "No OpenAI API key configured."
-msgstr "Kein OpenAI-API-Schlüssel eingerichtet."
-
-#: src/Support/Ai.php:120
-msgid "No AI provider available — connect one in WordPress (Settings → Connectors) or add a key on the AI Settings page."
-msgstr "Kein KI-Anbieter verfügbar – verbinde einen in WordPress (Einstellungen → Connectors) oder füge auf der Seite „KI-Einstellungen“ einen Schlüssel hinzu."
-
 #: src/Support/Ai.php:134
 msgid "WordPress has no AI provider connected."
 msgstr "In WordPress ist kein KI-Anbieter verbunden."
@@ -5376,14 +5283,6 @@ msgstr "In WordPress ist kein KI-Anbieter verbunden."
 msgid "WordPress AI returned no text."
 msgstr "WordPress-KI hat keinen Text geliefert."
 
-#: src/Support/AiClient.php:110
-msgid "Claude returned no text."
-msgstr "Claude hat keinen Text geliefert."
-
-#: src/Support/AiClient.php:174
-msgid "OpenAI returned no text."
-msgstr "OpenAI hat keinen Text geliefert."
-
 #: src/Support/Ajax.php:107
 msgid "PHP printed unexpected output during an AJAX request (typically a warning, notice or deprecation) — it was stripped from the JSON response so the request could still complete, but is recorded here for diagnosis."
 msgstr "PHP hat während einer AJAX-Anfrage unerwartete Ausgaben erzeugt (meist eine Warnung, ein Hinweis oder eine Deprecation) – sie wurden aus der JSON-Antwort entfernt, damit die Anfrage trotzdem abgeschlossen werden konnte, werden hier aber zur Diagnose festgehalten."
@@ -5391,10 +5290,6 @@ msgstr "PHP hat während einer AJAX-Anfrage unerwartete Ausgaben erzeugt (meist 
 #: src/Support/Breadcrumbs.php:103
 msgid "Breadcrumb"
 msgstr "Breadcrumb"
-
-#: src/Support/DeepLClient.php:82
-msgid "DeepL returned no translation."
-msgstr "DeepL hat keine Übersetzung geliefert."
 
 #: assets/admin/link-suggestions.js:132
 msgid "The phrase was not found in a text block — copy the link instead."
@@ -5571,3 +5466,58 @@ msgstr "Text der humans.txt (solange leer, werden nur ein paar Fakten zur Websit
 #: src/Admin/Settings.php
 msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
 msgstr "Format (humanstxt.org): Überschriften wie \"/* TEAM */\", darunter Zeilen wie \"Name: Erika Mustermann\" und \"Role: Redaktion\". Schreibe nur, was du veröffentlichen willst; es wird nichts für dich ausgefüllt."
+
+#: src/Admin/BulkEditor.php:121 src/Admin/BulkEditor.php:505
+msgid ""
+"WordPress has no AI provider connected — connect one under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr "WordPress hat keinen KI-Anbieter verbunden – verbinde einen unter Einstellungen → Konnektoren (WordPress 7.0 oder neuer)."
+
+#: src/Admin/AiSettings.php:84
+msgid ""
+"The AI actions need WordPress 7.0 or later, which can connect an AI provider "
+"once for the whole site. This site runs an older version, so the AI actions "
+"are not available here."
+msgstr "Die KI-Aktionen brauchen WordPress 7.0 oder neuer, das einen KI-Anbieter einmal für die ganze Website verbinden kann. Diese Website läuft mit einer älteren Version, deshalb sind die KI-Aktionen hier nicht verfügbar."
+
+#: src/Admin/AiSettings.php:80
+msgid "WordPress has an AI provider connected. The AI actions are available."
+msgstr "WordPress hat einen KI-Anbieter verbunden. Die KI-Aktionen sind verfügbar."
+
+#: src/Admin/AiSettings.php:82
+msgid ""
+"This WordPress supports AI, but no provider is connected yet. Connect one "
+"under Settings → Connectors in WordPress; the AI actions then appear in the "
+"Bulk Editor and on the Image SEO screen."
+msgstr "Diese WordPress-Version unterstützt KI, aber es ist noch kein Anbieter verbunden. Verbinde einen unter Einstellungen → Konnektoren in WordPress; danach erscheinen die KI-Aktionen im Bulk-Editor und im Bild-SEO-Bereich."
+
+#: src/Admin/AiSettings.php:77
+msgid ""
+"AI is used only when you explicitly click an AI action (Bulk Editor "
+"suggestions and translations, image alt text). Nothing is called "
+"automatically. The requests go through the AI client built into WordPress; "
+"this plugin stores no API key and does not contact any AI service itself."
+msgstr "KI wird nur genutzt, wenn du ausdrücklich auf eine KI-Aktion klickst (Vorschläge und Übersetzungen im Bulk-Editor, Alt-Texte für Bilder). Nichts wird automatisch aufgerufen. Die Anfragen laufen über den in WordPress eingebauten KI-Client; dieses Plugin speichert keinen API-Schlüssel und kontaktiert keinen KI-Dienst selbst."
+
+#: src/Admin/AiSettings.php:76
+msgid "Cyrus SEO Toolkit AI"
+msgstr "Cyrus SEO Toolkit KI"
+
+#: src/Admin/ImportWizard.php:291
+msgid ""
+"This plugin is active for the whole network. Deactivate it in the Network "
+"Admin."
+msgstr "Dieses Plugin ist für das ganze Netzwerk aktiv. Deaktiviere es in der Netzwerkverwaltung."
+
+#: src/Support/Ai.php:89
+msgid ""
+"No AI provider available — connect one in WordPress under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr "Kein KI-Anbieter verfügbar – verbinde einen in WordPress unter Einstellungen → Konnektoren (WordPress 7.0 oder neuer)."
+
+#: src/Admin/ImportWizard.php:179
+msgid ""
+"%s is active for the whole network, so it is not switched off from here. "
+"Deactivate it in the Network Admin when you are ready; that affects every "
+"site of the network."
+msgstr "%s ist für das ganze Netzwerk aktiv und wird deshalb hier nicht abgeschaltet. Deaktiviere es in der Netzwerkverwaltung, wenn du so weit bist; das betrifft alle Websites des Netzwerks."

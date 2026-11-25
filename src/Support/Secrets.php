@@ -13,7 +13,7 @@ namespace Seooptimierung\Toolkit\Support;
  * Cyrus SEO Toolkit's general settings (`seo_wp_settings`) are deliberately
  * autoloaded — that option is read on nearly every request, so keeping it
  * in memory avoids a query per read (see Plugin::activate()). Secrets
- * (AI provider keys, the Google service-account key) don't belong in
+ * (the Google service-account key) don't belong in
  * that option: autoloading pulls them into memory on every request
  * whether or not that specific feature is even used on it, unnecessarily
  * widening the blast radius of anything that can read PHP memory.
@@ -24,9 +24,8 @@ namespace Seooptimierung\Toolkit\Support;
  * location inside `seo_wp_settings` for a value saved by an older version
  * of the plugin before this class existed — read-only, never written
  * back automatically. The next time that field is saved through the
- * admin UI, it moves to the new option for good (see AiSettings::
- * handle_save() / GoogleIndexingPage::handle_save(), which write via
- * set() and stop writing the key into seo_wp_settings).
+ * admin UI, it moves to the new option for good (see GoogleIndexingPage::handle_save(), which writes via set() and
+ * stops writing the key into seo_wp_settings).
  */
 final class Secrets {
 
@@ -86,5 +85,29 @@ final class Secrets {
 		$secrets[ $key ] = $value;
 
 		update_option( self::OPTION_KEY, $secrets, false );
+	}
+
+	/**
+	 * Removes stored values for keys that no longer exist, from the dedicated
+	 * option and from the legacy location inside the general settings.
+	 *
+	 * @param string[] $keys Secret keys to delete.
+	 */
+	public static function purge( array $keys ): void {
+		$secrets = get_option( self::OPTION_KEY, array() );
+		if ( is_array( $secrets ) ) {
+			$left = array_diff_key( $secrets, array_flip( $keys ) );
+			if ( $left !== $secrets ) {
+				update_option( self::OPTION_KEY, $left, false );
+			}
+		}
+
+		$legacy = get_option( self::LEGACY_OPTION_KEY, array() );
+		if ( is_array( $legacy ) ) {
+			$left = array_diff_key( $legacy, array_flip( $keys ) );
+			if ( $left !== $legacy ) {
+				update_option( self::LEGACY_OPTION_KEY, $left, 'yes' );
+			}
+		}
 	}
 }

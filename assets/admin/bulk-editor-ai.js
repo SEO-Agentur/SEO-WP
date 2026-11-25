@@ -100,8 +100,8 @@
 			return;
 		}
 
-		if ( ! window.seoWpBulkAi.deeplConfigured ) {
-			fields.status.textContent = i18n.noDeepl;
+		if ( 0 === Object.keys( window.seoWpBulkAi.providers || {} ).length ) {
+			fields.status.textContent = i18n.noProviders;
 			return;
 		}
 

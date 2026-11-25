@@ -46,6 +46,7 @@ use Seooptimierung\Toolkit\Performance\Optimizations;
 use Seooptimierung\Toolkit\Performance\ServerHeaders;
 use Seooptimierung\Toolkit\Sitemaps\Router;
 use Seooptimierung\Toolkit\Wpml\StringTranslation;
+use Seooptimierung\Toolkit\Support\Secrets;
 
 /**
  * Singleton container responsible for wiring up all plugin modules.
@@ -89,6 +90,10 @@ final class Plugin {
 		// llms.txt, ...) would stay unknown until someone flushed by hand.
 		// Runs after every other init callback has registered its rules.
 		add_action( 'init', array( self::class, 'maybe_flush_rewrite_rules' ), 99 );
+
+		// Version 1.13.1 dropped the direct Anthropic/OpenAI/DeepL connections;
+		// keys saved by an earlier version are deleted once.
+		add_action( 'admin_init', array( self::class, 'maybe_remove_provider_keys' ) );
 
 		( new Head() )->register();
 		( new AltText() )->register();
@@ -170,6 +175,19 @@ final class Plugin {
 
 		flush_rewrite_rules( false );
 		update_option( 'seo_wp_rewrite_version', VERSION, true );
+	}
+
+	/**
+	 * Deletes the API keys and model overrides of the removed external AI
+	 * connections, once.
+	 */
+	public static function maybe_remove_provider_keys(): void {
+		if ( get_option( 'seo_wp_provider_keys_removed' ) ) {
+			return;
+		}
+
+		Secrets::purge( array( 'ai_anthropic_key', 'ai_openai_key', 'ai_deepl_key', 'ai_anthropic_model', 'ai_openai_model' ) );
+		update_option( 'seo_wp_provider_keys_removed', 1, false );
 	}
 
 	/**

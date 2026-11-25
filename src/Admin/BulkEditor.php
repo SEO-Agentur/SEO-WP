@@ -13,13 +13,10 @@ use Seooptimierung\Toolkit\Meta\Canonical;
 use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Meta\TitleDescription;
 use Seooptimierung\Toolkit\Support\Ai;
-use Seooptimierung\Toolkit\Support\AiClient;
 use Seooptimierung\Toolkit\Support\Ajax;
 use Seooptimierung\Toolkit\Support\CoexistenceMode;
 use Seooptimierung\Toolkit\Support\ContentRenderer;
-use Seooptimierung\Toolkit\Support\DeepLClient;
 use Seooptimierung\Toolkit\Support\LengthAdvisor;
-use Seooptimierung\Toolkit\Support\Secrets;
 use WP_Post;
 use WP_Query;
 
@@ -115,15 +112,13 @@ final class BulkEditor {
 				'suggestAction'   => 'seo_wp_bulk_ai_suggest',
 				'translateAction' => 'seo_wp_bulk_ai_translate',
 				'providers'       => $providers,
-				'deeplConfigured' => Secrets::has( 'ai_deepl_key' ),
 				'wpmlActive'      => has_filter( 'wpml_object_id' ),
 				'i18n'            => array(
 					'suggesting'  => __( 'Asking AI…', 'cyrus-seo-toolkit' ),
 					'translating' => __( 'Translating…', 'cyrus-seo-toolkit' ),
 					'error'       => __( 'Something went wrong.', 'cyrus-seo-toolkit' ),
 					'done'        => __( 'Done.', 'cyrus-seo-toolkit' ),
-					'noProviders' => __( 'No AI provider configured — add a key on the AI Settings page.', 'cyrus-seo-toolkit' ),
-					'noDeepl'     => __( 'No DeepL API key configured — add one on the AI Settings page.', 'cyrus-seo-toolkit' ),
+					'noProviders' => __( 'WordPress has no AI provider connected — connect one under Settings → Connectors (WordPress 7.0 or later).', 'cyrus-seo-toolkit' ),
 					'noWpml'      => __( 'WPML is not active.', 'cyrus-seo-toolkit' ),
 				),
 			)
@@ -394,7 +389,7 @@ final class BulkEditor {
 	}
 
 	/**
-	 * Handles a "Suggest" click: asks the chosen AI provider for a
+	 * Handles a "Suggest" click: asks WordPress' AI client for a
 	 * title/description pair, in this plugin's "{KW}: {USP} | {USP} >
 	 * {CTA}" template. Returns the suggestion for the browser to drop
 	 * into the row's fields — this never writes anything itself; only the
@@ -429,7 +424,7 @@ final class BulkEditor {
 					Ajax::error( array( 'message' => $reply->get_error_message() ) );
 				}
 
-				$parsed = AiClient::parse_title_description_reply( $reply );
+				$parsed = Ai::parse_title_description_reply( $reply );
 				if ( null === $parsed ) {
 					Ajax::error( array( 'message' => __( 'Could not parse the AI reply.', 'cyrus-seo-toolkit' ) ) );
 				}
@@ -475,7 +470,7 @@ final class BulkEditor {
 
 	/**
 	 * Handles a "Translate" click: pushes the row's current title/
-	 * description through DeepL into every other WPML-active language
+	 * description through WordPress' AI client into every other WPML-active language
 	 * that already has a translation of this post, writing directly into
 	 * that translation's own title/description meta. Distinct from the
 	 * AI-suggest flow: this always writes immediately (it targets other
@@ -506,9 +501,8 @@ final class BulkEditor {
 					Ajax::error( array( 'message' => __( 'Nothing to translate — fill in a title or description first.', 'cyrus-seo-toolkit' ) ), 400 );
 				}
 
-				$key = Secrets::get( 'ai_deepl_key' );
-				if ( '' === $key ) {
-					Ajax::error( array( 'message' => __( 'No DeepL API key configured.', 'cyrus-seo-toolkit' ) ), 400 );
+				if ( ! Ai::core_available() ) {
+					Ajax::error( array( 'message' => __( 'WordPress has no AI provider connected — connect one under Settings → Connectors (WordPress 7.0 or later).', 'cyrus-seo-toolkit' ) ), 400 );
 				}
 
 				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filters, not ones of ours.
@@ -547,7 +541,7 @@ final class BulkEditor {
 					$translated_id = (int) $translated_id;
 
 					if ( '' !== $title ) {
-						$result = DeepLClient::translate( $key, $title, $lang_code );
+						$result = Ai::translate( $title, $lang_code );
 						if ( is_wp_error( $result ) ) {
 							$errors[] = $lang_code . ': ' . $result->get_error_message();
 						} else {
@@ -556,7 +550,7 @@ final class BulkEditor {
 					}
 
 					if ( '' !== $description ) {
-						$result = DeepLClient::translate( $key, $description, $lang_code );
+						$result = Ai::translate( $description, $lang_code );
 						if ( is_wp_error( $result ) ) {
 							$errors[] = $lang_code . ': ' . $result->get_error_message();
 						} else {

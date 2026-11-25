@@ -115,4 +115,22 @@ final class SecretsTest extends TestCase {
 		);
 		$this->assertArrayNotHasKey( 'seo_wp_secrets', $GLOBALS['seo_wp_test_options'] );
 	}
+
+	/**
+	 * purge() deletes the named keys from the dedicated option and from the
+	 * legacy location, and leaves every other value alone.
+	 */
+	public function test_purge_removes_named_keys_from_both_locations(): void {
+		Secrets::set( 'ai_openai_key', 'sk-test' );
+		Secrets::set( 'google_indexing_key', '{"keep":"me"}' );
+		$GLOBALS['seo_wp_test_options']['seo_wp_settings'] = array(
+			'ai_anthropic_key' => 'old',
+			'title_separator'  => '-',
+		);
+
+		Secrets::purge( array( 'ai_openai_key', 'ai_anthropic_key' ) );
+
+		$this->assertSame( array( 'google_indexing_key' => '{"keep":"me"}' ), $GLOBALS['seo_wp_test_options']['seo_wp_secrets'] );
+		$this->assertSame( array( 'title_separator' => '-' ), $GLOBALS['seo_wp_test_options']['seo_wp_settings'] );
+	}
 }

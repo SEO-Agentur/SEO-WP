@@ -9,13 +9,13 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Tests\Unit;
 
-use Seooptimierung\Toolkit\Support\AiClient;
+use Seooptimierung\Toolkit\Support\Ai;
 use PHPUnit\Framework\TestCase;
 
 /**
- * @covers \Seooptimierung\Toolkit\Support\AiClient
+ * @covers \Seooptimierung\Toolkit\Support\Ai
  */
-final class AiClientTest extends TestCase {
+final class AiTest extends TestCase {
 
 	/**
 	 * A plain JSON reply parses directly.
@@ -23,7 +23,7 @@ final class AiClientTest extends TestCase {
 	public function test_parses_plain_json(): void {
 		$reply = '{"title": "SEO: Fast | Reliable > Get a quote", "description": "SEO: Fast | Reliable | Proven > Get a quote"}';
 
-		$result = AiClient::parse_title_description_reply( $reply );
+		$result = Ai::parse_title_description_reply( $reply );
 
 		$this->assertSame(
 			array(
@@ -41,7 +41,7 @@ final class AiClientTest extends TestCase {
 	public function test_parses_reply_wrapped_in_markdown_fence(): void {
 		$reply = "```json\n{\"title\": \"A\", \"description\": \"B\"}\n```";
 
-		$result = AiClient::parse_title_description_reply( $reply );
+		$result = Ai::parse_title_description_reply( $reply );
 
 		$this->assertSame( array( 'title' => 'A', 'description' => 'B' ), $result );
 	}
@@ -50,20 +50,20 @@ final class AiClientTest extends TestCase {
 	 * Invalid JSON returns null rather than throwing.
 	 */
 	public function test_returns_null_for_invalid_json(): void {
-		$this->assertNull( AiClient::parse_title_description_reply( 'not json at all' ) );
+		$this->assertNull( Ai::parse_title_description_reply( 'not json at all' ) );
 	}
 
 	/**
 	 * A JSON object missing one of the two required keys returns null.
 	 */
 	public function test_returns_null_when_a_key_is_missing(): void {
-		$this->assertNull( AiClient::parse_title_description_reply( '{"title": "Only title"}' ) );
+		$this->assertNull( Ai::parse_title_description_reply( '{"title": "Only title"}' ) );
 	}
 
 	/**
 	 * A JSON object with an empty value for either key returns null.
 	 */
 	public function test_returns_null_when_a_value_is_empty(): void {
-		$this->assertNull( AiClient::parse_title_description_reply( '{"title": "", "description": "B"}' ) );
+		$this->assertNull( Ai::parse_title_description_reply( '{"title": "", "description": "B"}' ) );
 	}
 }

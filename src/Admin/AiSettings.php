@@ -1,6 +1,6 @@
 <?php
 /**
- * Admin screen for bring-your-own-key AI provider settings.
+ * Admin status page for the plugin's AI features.
  *
  * @package Seooptimierung\Toolkit
  */
@@ -10,17 +10,12 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Admin;
 
 use Seooptimierung\Toolkit\Support\Ai;
-use Seooptimierung\Toolkit\Support\Secrets;
 
 /**
- * Optional API keys for Anthropic (Claude), OpenAI and DeepL, used by the
- * Bulk Editor's AI-suggestion and translation actions. Bring-your-own-key
- * throughout: this plugin never proxies requests through its own servers
- * or adds any markup — a site owner's key is billed directly by that
- * provider. Keys are never echoed back into the page after saving (only
- * a "saved" placeholder is shown); an empty submission always keeps the
- * existing key rather than clearing it, since these fields are otherwise
- * indistinguishable from "no key yet".
+ * A read-only status page. AI is provided by WordPress itself (the AI client in WordPress 7.0 and
+ * later, with a provider connected under Settings → Connectors). This plugin
+ * stores no API key and makes no request to an AI service of its own, so
+ * there is nothing to configure here, only to explain and to check.
  */
 final class AiSettings {
 
@@ -30,56 +25,26 @@ final class AiSettings {
 	private const PAGE_SLUG = 'seooptimierung-ai';
 
 	/**
-	 * Option key holding the plugin's settings array.
-	 */
-	private const OPTION_KEY = 'seo_wp_settings';
-
-	/**
-	 * Capability required to view or manage this page.
+	 * Capability required to view this page.
 	 */
 	private const CAPABILITY = 'seo_wp_manage_settings';
 
 	/**
-	 * Nonce action/field name.
-	 */
-	private const NONCE_ACTION = 'seo_wp_ai_settings';
-
-	/**
-	 * Nonce field name.
-	 */
-	private const NONCE_NAME = 'seo_wp_ai_settings_nonce';
-
-	/**
-	 * Settings keys that hold a secret (never echoed back).
-	 *
-	 * @var string[]
-	 */
-	private const SECRET_KEYS = array( 'ai_anthropic_key', 'ai_openai_key', 'ai_deepl_key' );
-
-	/**
-	 * Settings keys that hold a plain, non-secret text override.
-	 *
-	 * @var string[]
-	 */
-	private const TEXT_KEYS = array( 'ai_anthropic_model', 'ai_openai_model' );
-
-	/**
-	 * Registers the submenu page and its save handler.
+	 * Registers the submenu page.
 	 */
 	public function register(): void {
 		add_action( 'admin_menu', array( $this, 'add_menu' ) );
-		add_action( 'admin_post_seo_wp_ai_settings_save', array( $this, 'handle_save' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'maybe_enqueue_assets' ) );
 	}
 
 	/**
-	 * Adds the AI Settings submenu page.
+	 * Adds the AI submenu page.
 	 */
 	public function add_menu(): void {
 		add_submenu_page(
 			Settings::PAGE_SLUG,
-			__( 'AI Settings', 'cyrus-seo-toolkit' ),
-			__( 'AI Settings', 'cyrus-seo-toolkit' ),
+			__( 'AI', 'cyrus-seo-toolkit' ),
+			__( 'AI', 'cyrus-seo-toolkit' ),
 			self::CAPABILITY,
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
@@ -100,142 +65,25 @@ final class AiSettings {
 	}
 
 	/**
-	 * Renders the settings form.
+	 * Renders the status page.
 	 */
 	public function render_page(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
 			return;
 		}
 
-		$settings = get_option( self::OPTION_KEY, array() );
-		$settings = is_array( $settings ) ? $settings : array();
-
 		echo '<div class="wrap seo-wp-ai-settings">';
-		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit AI Settings', 'cyrus-seo-toolkit' ) . '</h1>';
-		echo '<p>' . esc_html__( 'AI is used only when you explicitly click an AI action (Bulk Editor suggestions, image alt text). Nothing is called automatically, and the plugin never proxies requests or adds a markup.', 'cyrus-seo-toolkit' ) . '</p>';
+		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit AI', 'cyrus-seo-toolkit' ) . '</h1>';
+		echo '<p>' . esc_html__( 'AI is used only when you explicitly click an AI action (Bulk Editor suggestions and translations, image alt text). Nothing is called automatically. The requests go through the AI client built into WordPress; this plugin stores no API key and does not contact any AI service itself.', 'cyrus-seo-toolkit' ) . '</p>';
 
-		echo '<h2>' . esc_html__( 'WordPress AI (recommended)', 'cyrus-seo-toolkit' ) . '</h2>';
 		if ( Ai::core_available() ) {
-			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'WordPress has an AI provider connected. It is used automatically — no key has to be stored in this plugin.', 'cyrus-seo-toolkit' ) . '</p>';
+			echo '<p><span style="color:#00a32a;">&#10003;</span> ' . esc_html__( 'WordPress has an AI provider connected. The AI actions are available.', 'cyrus-seo-toolkit' ) . '</p>';
 		} elseif ( function_exists( 'wp_ai_client_prompt' ) ) {
-			echo '<p>' . esc_html__( 'This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress and it will show up here and in the Bulk Editor. Or use your own key below.', 'cyrus-seo-toolkit' ) . '</p>';
+			echo '<p>' . esc_html__( 'This WordPress supports AI, but no provider is connected yet. Connect one under Settings → Connectors in WordPress; the AI actions then appear in the Bulk Editor and on the Image SEO screen.', 'cyrus-seo-toolkit' ) . '</p>';
 		} else {
-			echo '<p>' . esc_html__( 'WordPress 7.0 and later can connect an AI provider once for the whole site. This site runs an older version, so use your own key below.', 'cyrus-seo-toolkit' ) . '</p>';
-		}
-		echo '<p class="description">' . esc_html__( 'Your own keys below are an alternative: billed directly by the provider.', 'cyrus-seo-toolkit' ) . '</p>';
-
-		if ( isset( $_GET['updated'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only success banner, not a state-changing action.
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Settings saved.', 'cyrus-seo-toolkit' ) . '</p></div>';
+			echo '<p>' . esc_html__( 'The AI actions need WordPress 7.0 or later, which can connect an AI provider once for the whole site. This site runs an older version, so the AI actions are not available here.', 'cyrus-seo-toolkit' ) . '</p>';
 		}
 
-		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
-		echo '<input type="hidden" name="action" value="seo_wp_ai_settings_save" />';
-		wp_nonce_field( self::NONCE_ACTION, self::NONCE_NAME );
-
-		echo '<h2>' . esc_html__( 'Anthropic (Claude)', 'cyrus-seo-toolkit' ) . '</h2>';
-		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_anthropic_key', __( 'API key', 'cyrus-seo-toolkit' ) );
-		$this->text_field( 'ai_anthropic_model', __( 'Model override', 'cyrus-seo-toolkit' ), 'claude-haiku-4-5-20251001', $settings );
-		echo '</tbody></table>';
-
-		echo '<h2>' . esc_html__( 'OpenAI', 'cyrus-seo-toolkit' ) . '</h2>';
-		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_openai_key', __( 'API key', 'cyrus-seo-toolkit' ) );
-		$this->text_field( 'ai_openai_model', __( 'Model override', 'cyrus-seo-toolkit' ), 'gpt-4o-mini', $settings );
-		echo '</tbody></table>';
-
-		echo '<h2>' . esc_html__( 'DeepL', 'cyrus-seo-toolkit' ) . '</h2>';
-		echo '<table class="form-table" role="presentation"><tbody>';
-		$this->secret_field( 'ai_deepl_key', __( 'API key', 'cyrus-seo-toolkit' ) );
-		echo '</tbody></table>';
-
-		submit_button( __( 'Save settings', 'cyrus-seo-toolkit' ) );
-		echo '</form>';
 		echo '</div>';
-	}
-
-	/**
-	 * Renders a secret field: never shows the stored value, only whether
-	 * one is already saved.
-	 *
-	 * @param string $key   Secret key (see Support\Secrets).
-	 * @param string $label Field label.
-	 */
-	private function secret_field( string $key, string $label ): void {
-		$has_value   = Secrets::has( $key );
-		$placeholder = $has_value
-			? __( '•••••••• (saved — leave blank to keep)', 'cyrus-seo-toolkit' )
-			: __( 'Not set', 'cyrus-seo-toolkit' );
-
-		printf(
-			'<tr><th scope="row"><label for="seo_wp_%1$s">%2$s</label></th><td><input type="password" id="seo_wp_%1$s" name="%1$s" value="" autocomplete="off" placeholder="%3$s" class="regular-text" /></td></tr>',
-			esc_attr( $key ),
-			esc_html( $label ),
-			esc_attr( $placeholder )
-		);
-	}
-
-	/**
-	 * Renders a plain text override field.
-	 *
-	 * @param string              $key      Settings key.
-	 * @param string              $label    Field label.
-	 * @param string              $default_value Placeholder shown when empty.
-	 * @param array<string,mixed> $settings Current settings.
-	 */
-	private function text_field( string $key, string $label, string $default_value, array $settings ): void {
-		$value = isset( $settings[ $key ] ) ? (string) $settings[ $key ] : '';
-
-		printf(
-			'<tr><th scope="row"><label for="seo_wp_%1$s">%2$s</label></th><td><input type="text" id="seo_wp_%1$s" name="%1$s" value="%3$s" placeholder="%4$s" class="regular-text" /></td></tr>',
-			esc_attr( $key ),
-			esc_html( $label ),
-			esc_attr( $value ),
-			esc_attr( $default_value )
-		);
-	}
-
-	/**
-	 * Handles the settings form submission.
-	 */
-	public function handle_save(): void {
-		if ( ! current_user_can( self::CAPABILITY ) ) {
-			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
-		}
-
-		check_admin_referer( self::NONCE_ACTION, self::NONCE_NAME );
-
-		$settings = get_option( self::OPTION_KEY, array() );
-		$settings = is_array( $settings ) ? $settings : array();
-
-		foreach ( self::SECRET_KEYS as $key ) {
-			$submitted = isset( $_POST[ $key ] ) ? trim( sanitize_text_field( wp_unslash( $_POST[ $key ] ) ) ) : '';
-			if ( '' !== $submitted ) {
-				Secrets::set( $key, $submitted );
-			}
-			// A key already sitting in the legacy seo_wp_settings location
-			// (from before Secrets existed) is removed as soon as this form
-			// is saved at all — from then on Secrets::get()'s fallback is no
-			// longer needed for this key, and the plaintext copy stops
-			// being autoloaded on every request.
-			unset( $settings[ $key ] );
-		}
-
-		foreach ( self::TEXT_KEYS as $key ) {
-			$settings[ $key ] = isset( $_POST[ $key ] ) ? sanitize_text_field( wp_unslash( (string) $_POST[ $key ] ) ) : '';
-		}
-
-		update_option( self::OPTION_KEY, $settings, 'yes' );
-
-		wp_safe_redirect(
-			add_query_arg(
-				array(
-					'page'    => self::PAGE_SLUG,
-					'updated' => 1,
-				),
-				admin_url( 'admin.php' )
-			)
-		);
-		exit;
 	}
 }
