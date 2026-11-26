@@ -1969,18 +1969,6 @@ msgstr "Immer %1$s (%2$s)"
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Kritisches CSS und nicht blockierende Stylesheets"
 
-#: src/Admin/Settings.php:1193
-msgid "This plugin cannot auto-detect critical CSS — that requires actually rendering the page (real layout, real box positions), which no CSS parsing pass can do. Paste critical CSS from a tool of your choice, or write it by hand."
-msgstr "Dieses Plugin kann kritisches CSS nicht automatisch erkennen – dazu muss die Seite tatsächlich gerendert werden (echtes Layout, echte Boxpositionen), was kein CSS-Parser leisten kann. Füge kritisches CSS aus einem Werkzeug deiner Wahl ein oder schreibe es von Hand."
-
-#: src/Admin/Settings.php:1196
-msgid "Critical CSS (inlined in <head>)"
-msgstr "Kritisches CSS (im <head> eingebettet)"
-
-#: src/Admin/Settings.php:1199
-msgid "Independent of the above: without critical CSS in place, deferring every other stylesheet will show a flash of unstyled content until they finish loading — enable this once you have critical CSS covering what visitors see immediately, or if you've decided that tradeoff is acceptable for your site."
-msgstr "Unabhängig vom Obigen: Ohne kritisches CSS zeigt das Zurückstellen aller anderen Stylesheets einen kurzen Moment ungestylte Inhalte, bis sie geladen sind – aktiviere das, sobald du kritisches CSS für das hast, was Besucher sofort sehen, oder wenn du diesen Kompromiss für deine Website akzeptabel findest."
-
 #: src/Admin/Settings.php:1202
 msgid "Load all other stylesheets non-blocking"
 msgstr "Alle anderen Stylesheets nicht blockierend laden"
@@ -5521,3 +5509,466 @@ msgid ""
 "Deactivate it in the Network Admin when you are ready; that affects every "
 "site of the network."
 msgstr "%s ist für das ganze Netzwerk aktiv und wird deshalb hier nicht abgeschaltet. Deaktiviere es in der Netzwerkverwaltung, wenn du so weit bist; das betrifft alle Websites des Netzwerks."
+
+#. translators: %d: number of settings changed.
+#: src/Admin/RecommendedSetupPage.php:136
+msgid "%d setting changed."
+msgid_plural "%d settings changed."
+msgstr[0] "%d Einstellung geändert."
+msgstr[1] "%d Einstellungen geändert."
+
+#: src/Support/RecommendedSetup.php:83
+msgid ""
+"A short overview of your pages for AI assistants; costs nothing when nobody "
+"requests it."
+msgstr "Eine kurze Übersicht deiner Seiten für KI-Assistenten; kostet nichts, solange niemand sie abruft."
+
+#: src/Admin/RecommendedSetupPage.php:171
+msgid "Already set as recommended"
+msgstr "Bereits wie empfohlen eingestellt"
+
+#. translators: %s: names of active SEO plugins.
+#: src/Admin/RecommendedSetupPage.php:203
+msgid ""
+"Also active: %s. Both plugins would print titles, meta tags and schema. "
+"Import its data with the Import Wizard and deactivate it, or switch on "
+"Coexistence Mode (Settings > General) before relying on this plugin's output."
+msgstr "Ebenfalls aktiv: %s. Beide Plugins würden Titel, Meta-Tags und Schema ausgeben. Übernimm die Daten mit dem Import-Assistenten und deaktiviere es, oder schalte den Koexistenz-Modus ein (Einstellungen > Allgemein), bevor du dich auf die Ausgabe dieses Plugins verlässt."
+
+#: src/Admin/CriticalCssPage.php:350
+msgid "Always include"
+msgstr "Immer einbeziehen"
+
+#: src/Admin/RecommendedSetupPage.php:155
+msgid "Apply ticked settings"
+msgstr "Angehakte Einstellungen übernehmen"
+
+#: src/Support/RecommendedSetup.php:86
+msgid "Attachment pages hold only an image and count as thin content."
+msgstr "Anhangseiten enthalten nur ein Bild und gelten als dünner Inhalt."
+
+#: src/Support/RecommendedSetup.php:82
+msgid "Avoids two sitemaps listing the same pages."
+msgstr "Verhindert zwei Sitemaps mit denselben Seiten."
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Block username lookups (?author=1 and the public user list)"
+msgstr "Abfrage von Benutzernamen blockieren (?author=1 und die öffentliche Benutzerliste)"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Browsers show emoji themselves; saves a script on every page."
+msgstr "Browser zeigen Emojis selbst an; spart ein Skript auf jeder Seite."
+
+#: src/Support/RecommendedSetup.php:85
+msgid "Change internal links to the new address as well"
+msgstr "Interne Links ebenfalls auf die neue Adresse ändern"
+
+#: src/Admin/Settings.php:1312 src/Admin/CriticalCssPage.php:61
+#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:220
+msgid "Critical CSS"
+msgstr "Critical CSS"
+
+#. translators: %s: link to the Critical CSS screen.
+#: src/Admin/Settings.php:1311
+msgid ""
+"Critical CSS is generated per template on its own screen: %s. The field "
+"below is a fallback for templates that have no generated critical CSS; leave "
+"it empty if you don't write critical CSS by hand."
+msgstr "Critical CSS wird pro Template auf einer eigenen Seite erzeugt: %s. Das Feld unten ist der Ersatz für Templates ohne erzeugtes Critical CSS; lass es leer, wenn du Critical CSS nicht von Hand schreibst."
+
+#: src/Admin/CriticalCssPage.php:227
+msgid ""
+"Critical CSS is the part of your stylesheets that the first screen of a page "
+"needs. It is placed directly in the page, so the visible part can be drawn "
+"before the stylesheet files have loaded. It depends on the template your "
+"theme uses for a page, so it is generated per template."
+msgstr "Critical CSS ist der Teil deiner Stylesheets, den der erste Bildschirm einer Seite braucht. Es steht direkt in der Seite, damit der sichtbare Teil gezeichnet werden kann, bevor die Stylesheet-Dateien geladen sind. Es hängt vom Template ab, das dein Theme für eine Seite nutzt, deshalb wird es pro Template erzeugt."
+
+#. translators: %d: number of templates.
+#: src/Admin/CriticalCssPage.php:100
+msgid "Done: critical CSS saved for %d template(s). Reloading…"
+msgstr "Fertig: Critical CSS für %d Template(s) gespeichert. Seite wird neu geladen …"
+
+#: src/Admin/RecommendedSetupPage.php:149
+msgid "Everything on the list is already set as recommended."
+msgstr "Alles auf der Liste ist bereits wie empfohlen eingestellt."
+
+#: src/Admin/Settings.php:1316
+msgid "Fallback critical CSS (inlined in <head>)"
+msgstr "Ersatz-Critical-CSS (inline im <head>)"
+
+#. translators: 1: number of sample pages, 2: pages done so far.
+#: src/Admin/CriticalCssPage.php:96
+msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
+msgstr "Ermittle die Templates von %1$d Beispielseiten … (%2$d/%1$d)"
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Fits the attachment redirect above."
+msgstr "Passt zur Weiterleitung der Anhangseiten oben."
+
+#: src/Admin/CriticalCssPage.php:316
+msgid "Generate again"
+msgstr "Neu erzeugen"
+
+#: src/Admin/CriticalCssPage.php:230
+msgid "Generate critical CSS for all templates"
+msgstr "Critical CSS für alle Templates erzeugen"
+
+#: src/Admin/CriticalCssPage.php:283
+msgid "Generated from"
+msgstr "Erzeugt aus"
+
+#. translators: 1: template key, 2: number done, 3: number in total.
+#: src/Admin/CriticalCssPage.php:98
+msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
+msgstr "Erzeuge Critical CSS für %1$s … (%2$d/%3$d)"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Hides login names from bots."
+msgstr "Verbirgt Login-Namen vor Bots."
+
+#: src/Admin/CriticalCssPage.php:300
+msgid "In use"
+msgstr "In Verwendung"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Jetpack is active and needs XML-RPC — leave this off."
+msgstr "Jetpack ist aktiv und braucht XML-RPC – lass das aus."
+
+#: src/Support/RecommendedSetup.php:84
+msgid "Keeps links and rankings when you rename a page."
+msgstr "Erhält Links und Rankings, wenn du eine Seite umbenennst."
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Leave this off if the site uses one of them, e.g. a store locator."
+msgstr "Lass das aus, wenn die Website eine dieser Funktionen nutzt, z. B. eine Filialsuche."
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Linking to your own post no longer creates a comment on it."
+msgstr "Ein Link auf deinen eigenen Beitrag erzeugt dort keinen Kommentar mehr."
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Mostly used by spam pingbacks."
+msgstr "Wird vor allem für Spam-Pingbacks genutzt."
+
+#: src/Admin/Settings.php:633
+msgid ""
+"New here? The recommended setup lists the safe settings for most sites, so "
+"you can switch them on in one step."
+msgstr "Neu hier? Die empfohlene Einrichtung listet die Einstellungen, die für die meisten Websites unbedenklich sind, damit du sie in einem Schritt einschalten kannst."
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:105
+msgid "No CSS found for %s (its stylesheets may come from another domain)."
+msgstr "Keine CSS-Regeln für %s gefunden (die Stylesheets kommen vielleicht von einer anderen Domain)."
+
+#: src/Admin/CriticalCssPage.php:277
+msgid "No critical CSS generated yet."
+msgstr "Noch kein Critical CSS erzeugt."
+
+#: src/Admin/RecommendedSetupPage.php:146
+msgid ""
+"Not on this list on purpose, because they can break a layout, a function or "
+"the reachability of a site: combining, minifying or deferring files, "
+"critical CSS, HSTS, Content-Security-Policy, rules written to .htaccess, "
+"indexing pings, blocking crawlers, restricting the REST API and switching "
+"comments off. Set those yourself once you have checked them on your site."
+msgstr "Absichtlich nicht auf der Liste, weil sie ein Layout, eine Funktion oder die Erreichbarkeit einer Website kaputt machen können: Dateien zusammenfassen, minimieren oder verzögert laden, Critical CSS, HSTS, Content-Security-Policy, Regeln in der .htaccess, Indexierungs-Pings, Crawler blockieren, die REST-API einschränken und Kommentare abschalten. Stelle sie selbst ein, sobald du sie auf deiner Website geprüft hast."
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Nothing on the site needs it."
+msgstr "Nichts auf der Website braucht sie."
+
+#: src/Admin/CriticalCssPage.php:383
+msgid "Nothing to save."
+msgstr "Nichts zu speichern."
+
+#: src/Admin/CriticalCssPage.php:355
+msgid ""
+"One CSS selector per line, for example .site-header or .main-navigation. "
+"Rules for these elements are always taken into the critical CSS, even when "
+"they were not visible while the page was measured — useful for menus, "
+"sliders or banners that a script shows after loading. Generate again after "
+"changing this list."
+msgstr "Ein CSS-Selektor pro Zeile, zum Beispiel .site-header oder .main-navigation. Regeln für diese Elemente kommen immer ins Critical CSS, auch wenn sie beim Messen nicht sichtbar waren – nützlich für Menüs, Slider oder Banner, die ein Skript erst nach dem Laden zeigt. Erzeuge danach neu."
+
+#: src/Support/RecommendedSetup.php:102
+msgid ""
+"Only Jetpack and some old apps use it; a frequent target of login attacks."
+msgstr "Nur Jetpack und einige alte Apps nutzen es; ein häufiges Ziel von Login-Angriffen."
+
+#: src/Support/RecommendedSetup.php:91
+msgid "Only old desktop publishing tools used it."
+msgstr "Nur alte Desktop-Schreibprogramme haben ihn genutzt."
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Only one person publishes here, so the author archive repeats the blog."
+msgstr "Hier veröffentlicht nur eine Person, das Autorenarchiv wiederholt also den Blog."
+
+#: src/Admin/Settings.php:635
+msgid "Open the recommended setup"
+msgstr "Empfohlene Einrichtung öffnen"
+
+#: src/Support/RecommendedSetup.php:106
+msgid ""
+"Other sites can no longer frame your pages; your own previews keep working."
+msgstr "Andere Websites können deine Seiten nicht mehr einrahmen; deine eigenen Vorschauen funktionieren weiter."
+
+#: src/Admin/CriticalCssPage.php:296
+msgid "Outdated (theme changed) — not used; generate again"
+msgstr "Veraltet (Theme geändert) – wird nicht genutzt; neu erzeugen"
+
+#: src/Support/RecommendedSetup.php:83
+msgid "Publish /llms.txt"
+msgstr "/llms.txt veröffentlichen"
+
+#: src/Admin/RecommendedSetupPage.php:65 src/Admin/RecommendedSetupPage.php:66
+#: src/Admin/RecommendedSetupPage.php:130
+msgid "Recommended Setup"
+msgstr "Empfohlene Einrichtung"
+
+#: src/Support/RecommendedSetup.php:86
+msgid "Redirect attachment pages to the post they belong to"
+msgstr "Anhangseiten auf den zugehörigen Beitrag weiterleiten"
+
+#: src/Support/RecommendedSetup.php:84
+msgid "Redirect the old address when a published page's address changes (301)"
+msgstr "Alte Adresse weiterleiten, wenn sich die Adresse einer veröffentlichten Seite ändert (301)"
+
+#: src/Support/RecommendedSetup.php:94
+msgid "Remove rel=\"prev\"/\"next\" links between posts"
+msgstr "rel=\"prev\"/\"next\"-Links zwischen Beiträgen entfernen"
+
+#: src/Support/RecommendedSetup.php:91
+msgid "Remove the RSD link"
+msgstr "RSD-Link entfernen"
+
+#: src/Support/RecommendedSetup.php:92
+msgid "Remove the Windows Live Writer link"
+msgstr "Windows-Live-Writer-Link entfernen"
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Remove the WordPress version from the page source"
+msgstr "WordPress-Version aus dem Quelltext entfernen"
+
+#: src/Support/RecommendedSetup.php:93
+msgid "Remove the shortlink"
+msgstr "Shortlink entfernen"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Safe on practically every site."
+msgstr "Auf praktisch jeder Website unbedenklich."
+
+#: src/Admin/CriticalCssPage.php:357
+msgid "Save list"
+msgstr "Liste speichern"
+
+#: src/Admin/CriticalCssPage.php:224
+msgid "Saved."
+msgstr "Gespeichert."
+
+#: src/Support/RecommendedSetup.php:85
+msgid "Saves a redirect for every internal link."
+msgstr "Spart eine Weiterleitung für jeden internen Link."
+
+#: src/Support/RecommendedSetup.php:77
+msgid "Search engines"
+msgstr "Suchmaschinen"
+
+#: src/Support/RecommendedSetup.php:94
+msgid "Search engines no longer use them."
+msgstr "Suchmaschinen nutzen sie nicht mehr."
+
+#: src/Support/RecommendedSetup.php:79
+msgid "Security headers"
+msgstr "Sicherheits-Header"
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
+msgstr "Permissions-Policy senden (schaltet Standort, Kamera und Mikrofon ab)"
+
+#: src/Support/RecommendedSetup.php:105
+msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
+msgstr "Referrer-Policy senden (strict-origin-when-cross-origin)"
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Send X-Frame-Options: SAMEORIGIN"
+msgstr "X-Frame-Options: SAMEORIGIN senden"
+
+#: src/Admin/CriticalCssPage.php:248
+msgid "Settings > Performance"
+msgstr "Einstellungen > Performance"
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Several people publish here; keep author archives if readers use them."
+msgstr "Hier veröffentlichen mehrere Personen; behalte die Autorenarchive, wenn Leser sie nutzen."
+
+#: src/Admin/CriticalCssPage.php:284
+msgid "Size"
+msgstr "Größe"
+
+#. translators: %s: error message or address.
+#: src/Admin/CriticalCssPage.php:107
+msgid "Something went wrong: %s"
+msgstr "Etwas ist schiefgelaufen: %s"
+
+#: src/Admin/CriticalCssPage.php:285
+msgid "State"
+msgstr "Zustand"
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Stylesheets are only loaded non-blocking on pages that have critical CSS "
+"(generated for their template, or the fallback above); every other page "
+"loads them as before. Check a few pages after switching this on — menus, "
+"sliders and page builders are the most likely to look wrong for a moment."
+msgstr "Stylesheets werden nur auf Seiten nicht blockierend geladen, die Critical CSS haben (für ihr Template erzeugt oder der Ersatz oben); alle anderen Seiten laden sie wie bisher. Prüfe nach dem Einschalten ein paar Seiten – Menüs, Slider und Page-Builder sehen am ehesten kurz falsch aus."
+
+#: src/Admin/CriticalCssPage.php:318
+msgid "Switch off"
+msgstr "Ausschalten"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Switch off XML-RPC"
+msgstr "XML-RPC abschalten"
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Switch off author archives"
+msgstr "Autorenarchive abschalten"
+
+#: src/Support/RecommendedSetup.php:88
+msgid "Switch off date archives"
+msgstr "Datumsarchive abschalten"
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Switch off self-pingbacks"
+msgstr "Self-Pingbacks abschalten"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Switch off the emoji script"
+msgstr "Emoji-Skript abschalten"
+
+#: src/Admin/CriticalCssPage.php:318
+msgid "Switch on"
+msgstr "Einschalten"
+
+#: src/Admin/CriticalCssPage.php:298
+msgid "Switched off"
+msgstr "Ausgeschaltet"
+
+#: src/Admin/CriticalCssPage.php:282
+msgid "Template"
+msgstr "Template"
+
+#: src/Admin/CriticalCssPage.php:274
+msgid "Templates"
+msgstr "Templates"
+
+#: src/Support/RecommendedSetup.php:93
+msgid "The ?p= address duplicates the real one."
+msgstr "Die ?p=-Adresse dupliziert die echte."
+
+#: src/Support/RecommendedSetup.php:105
+msgid "The browsers' own default, now stated explicitly."
+msgstr "Der eigene Standard der Browser, jetzt ausdrücklich angegeben."
+
+#. translators: %s: link to the performance settings.
+#: src/Admin/CriticalCssPage.php:260
+msgid ""
+"The critical CSS is placed in the page; the other stylesheets still load as "
+"before. To load them non-blocking on pages that have critical CSS, switch on "
+"\"Load all other stylesheets non-blocking\" in %s — after checking a few "
+"pages."
+msgstr "Das Critical CSS steht in der Seite; die übrigen Stylesheets laden weiter wie bisher. Um sie auf Seiten mit Critical CSS nicht blockierend zu laden, schalte „Load all other stylesheets non-blocking“ in %s ein – nachdem du ein paar Seiten geprüft hast."
+
+#: src/Admin/CriticalCssPage.php:228
+msgid ""
+"The generator loads sample pages of your site in this browser window "
+"(hidden), at a desktop and a phone width, and keeps the rules that apply to "
+"what is visible. Nothing is sent to another service. Stylesheets from other "
+"domains (for example web fonts from a font service) cannot be read and keep "
+"loading as before."
+msgstr "Der Generator lädt Beispielseiten deiner Website in diesem Browserfenster (verborgen), in Desktop- und Handybreite, und behält die Regeln, die für den sichtbaren Teil gelten. Nichts wird an einen anderen Dienst gesendet. Stylesheets von anderen Domains (zum Beispiel Webfonts eines Schriftdienstes) lassen sich nicht lesen und laden weiter wie bisher."
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupPage.php:162
+msgid ""
+"The last run changed %d setting. Undo puts back its previous value; settings "
+"you changed yourself since then stay as they are."
+msgid_plural ""
+"The last run changed %d settings. Undo puts back their previous values; "
+"settings you changed yourself since then stay as they are."
+msgstr[0] "Der letzte Durchlauf hat %d Einstellung geändert. „Rückgängig“ stellt ihren vorherigen Wert wieder her; Einstellungen, die du seitdem selbst geändert hast, bleiben wie sie sind."
+msgstr[1] "Der letzte Durchlauf hat %d Einstellungen geändert. „Rückgängig“ stellt ihre vorherigen Werte wieder her; Einstellungen, die du seitdem selbst geändert hast, bleiben wie sie sind."
+
+#: src/Support/RecommendedSetup.php:101
+msgid "The login no longer reveals whether a username exists."
+msgstr "Der Login verrät nicht mehr, ob ein Benutzername existiert."
+
+#. translators: %s: link to the performance settings.
+#: src/Admin/CriticalCssPage.php:254
+msgid ""
+"The other stylesheets load non-blocking on pages that have critical CSS "
+"(switch in %s). Pages without critical CSS load them as before."
+msgstr "Die übrigen Stylesheets laden auf Seiten mit Critical CSS nicht blockierend (Schalter in %s). Seiten ohne Critical CSS laden sie wie bisher."
+
+#: src/Admin/CriticalCssPage.php:101
+msgid ""
+"The page did not report its template. Is the plugin active on the front end, "
+"and are you still logged in?"
+msgstr "Die Seite hat ihr Template nicht gemeldet. Ist das Plugin im Frontend aktiv, und bist du noch angemeldet?"
+
+#: src/Admin/CriticalCssPage.php:387
+msgid "The page is not part of this site."
+msgstr "Die Seite gehört nicht zu dieser Website."
+
+#. translators: %s: page address.
+#: src/Admin/CriticalCssPage.php:109
+msgid "The page took too long to load: %s"
+msgstr "Die Seite hat zu lange zum Laden gebraucht: %s"
+
+#: src/Admin/RecommendedSetupPage.php:139
+msgid "The previous values are back."
+msgstr "Die vorherigen Werte sind wiederhergestellt."
+
+#: src/Support/RecommendedSetup.php:92
+msgid "The program no longer exists."
+msgstr "Das Programm gibt es nicht mehr."
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:103
+msgid "The result is larger than the limit and was not saved: %s"
+msgstr "Das Ergebnis ist größer als das Limit und wurde nicht gespeichert: %s"
+
+#: src/Support/RecommendedSetup.php:96
+msgid "Themes style the widget themselves."
+msgstr "Themes gestalten das Widget selbst."
+
+#: src/Admin/RecommendedSetupPage.php:145
+msgid ""
+"These are settings that are safe on practically every site. Nothing changes "
+"until you click the button; untick anything you don't want. The previous "
+"values are kept, so you can undo the change with one click."
+msgstr "Diese Einstellungen sind auf praktisch jeder Website unbedenklich. Nichts ändert sich, bevor du auf den Button klickst; nimm den Haken weg bei allem, was du nicht willst. Die vorherigen Werte bleiben gespeichert, du kannst die Änderung mit einem Klick zurücknehmen."
+
+#: src/Support/RecommendedSetup.php:88
+msgid ""
+"They repeat the blog by month and year; keep them if your theme links to "
+"them."
+msgstr "Sie wiederholen den Blog nach Monat und Jahr; behalte sie, wenn dein Theme darauf verlinkt."
+
+#: src/Admin/RecommendedSetupPage.php:160
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: src/Admin/RecommendedSetupPage.php:166
+msgid "Undo the last run"
+msgstr "Letzten Durchlauf rückgängig machen"
+
+#: src/Support/RecommendedSetup.php:82
+msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
+msgstr "Die Sitemaps dieses Plugins statt der eigenen /wp-sitemap.xml von WordPress verwenden"
+
+#: src/Support/RecommendedSetup.php:78
+msgid "WordPress cleanup"
+msgstr "WordPress-Aufräumen"

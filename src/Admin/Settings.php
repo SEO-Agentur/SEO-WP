@@ -19,6 +19,7 @@ use Seooptimierung\Toolkit\Schema\LocalBusinessTypes;
 use Seooptimierung\Toolkit\Sitemaps\SitemapNames;
 use Seooptimierung\Toolkit\Support\StagingDetector;
 use Seooptimierung\Toolkit\Templates\Tokens;
+use Seooptimierung\Toolkit\Support\RecommendedSetup;
 
 /**
  * Registers the General, Content Types, Sitemaps and Crawl settings tabs,
@@ -626,6 +627,14 @@ final class Settings {
 
 		echo '<div class="wrap seo-wp-settings">';
 		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Settings', 'cyrus-seo-toolkit' ) . '</h1>';
+		if ( 'general' === $active_tab && false === get_option( RecommendedSetup::BACKUP_OPTION ) ) {
+			printf(
+				'<p class="seo-wp-setup-hint">%1$s <a href="%2$s">%3$s</a></p>',
+				esc_html__( 'New here? The recommended setup lists the safe settings for most sites, so you can switch them on in one step.', 'cyrus-seo-toolkit' ),
+				esc_url( admin_url( 'admin.php?page=' . RecommendedSetupPage::PAGE_SLUG ) ),
+				esc_html__( 'Open the recommended setup', 'cyrus-seo-toolkit' )
+			);
+		}
 		echo '<h2 class="nav-tab-wrapper">';
 		foreach ( $tabs as $slug => $label ) {
 			$class = $slug === $active_tab ? 'nav-tab nav-tab-active' : 'nav-tab';
@@ -1297,13 +1306,17 @@ final class Settings {
 
 		$this->section_heading( __( 'Critical CSS and non-blocking stylesheets', 'cyrus-seo-toolkit' ) );
 		echo '<tr><td colspan="2"><p class="description">';
-		echo esc_html__( 'This plugin cannot auto-detect critical CSS — that requires actually rendering the page (real layout, real box positions), which no CSS parsing pass can do. Paste critical CSS from a tool of your choice, or write it by hand.', 'cyrus-seo-toolkit' );
+		printf(
+			/* translators: %s: link to the Critical CSS screen. */
+			esc_html__( 'Critical CSS is generated per template on its own screen: %s. The field below is a fallback for templates that have no generated critical CSS; leave it empty if you don\'t write critical CSS by hand.', 'cyrus-seo-toolkit' ),
+			'<a href="' . esc_url( admin_url( 'admin.php?page=' . CriticalCssPage::PAGE_SLUG ) ) . '">' . esc_html__( 'Critical CSS', 'cyrus-seo-toolkit' ) . '</a>'
+		);
 		echo '</p></td></tr>';
 
-		$this->textarea_field( 'critical_css', __( 'Critical CSS (inlined in <head>)', 'cyrus-seo-toolkit' ) );
+		$this->textarea_field( 'critical_css', __( 'Fallback critical CSS (inlined in <head>)', 'cyrus-seo-toolkit' ) );
 
 		echo '<tr><td colspan="2"><p class="description">';
-		echo esc_html__( 'Independent of the above: without critical CSS in place, deferring every other stylesheet will show a flash of unstyled content until they finish loading — enable this once you have critical CSS covering what visitors see immediately, or if you\'ve decided that tradeoff is acceptable for your site.', 'cyrus-seo-toolkit' );
+		echo esc_html__( 'Stylesheets are only loaded non-blocking on pages that have critical CSS (generated for their template, or the fallback above); every other page loads them as before. Check a few pages after switching this on — menus, sliders and page builders are the most likely to look wrong for a moment.', 'cyrus-seo-toolkit' );
 		echo '</p></td></tr>';
 
 		$this->checkbox_field( 'defer_noncritical_css', __( 'Load all other stylesheets non-blocking', 'cyrus-seo-toolkit' ), false );

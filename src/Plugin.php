@@ -10,6 +10,8 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit;
 
 use Seooptimierung\Toolkit\Admin\AiSettings;
+use Seooptimierung\Toolkit\Admin\CriticalCssPage;
+use Seooptimierung\Toolkit\Admin\RecommendedSetupPage;
 use Seooptimierung\Toolkit\Admin\AuthorFields;
 use Seooptimierung\Toolkit\Admin\BulkEditor;
 use Seooptimierung\Toolkit\Admin\ContentFreshness;
@@ -140,6 +142,8 @@ final class Plugin {
 			( new DuplicateChecker() )->register();
 			( new ContentFreshness() )->register();
 			( new AiSettings() )->register();
+			( new RecommendedSetupPage() )->register();
+			( new CriticalCssPage() )->register();
 		}
 	}
 
