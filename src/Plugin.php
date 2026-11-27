@@ -11,7 +11,7 @@ namespace Seooptimierung\Toolkit;
 
 use Seooptimierung\Toolkit\Admin\AiSettings;
 use Seooptimierung\Toolkit\Admin\CriticalCssPage;
-use Seooptimierung\Toolkit\Admin\RecommendedSetupPage;
+use Seooptimierung\Toolkit\Admin\RecommendedSetupSection;
 use Seooptimierung\Toolkit\Admin\AuthorFields;
 use Seooptimierung\Toolkit\Admin\BulkEditor;
 use Seooptimierung\Toolkit\Admin\ContentFreshness;
@@ -142,7 +142,7 @@ final class Plugin {
 			( new DuplicateChecker() )->register();
 			( new ContentFreshness() )->register();
 			( new AiSettings() )->register();
-			( new RecommendedSetupPage() )->register();
+			( new RecommendedSetupSection() )->register();
 			( new CriticalCssPage() )->register();
 		}
 	}

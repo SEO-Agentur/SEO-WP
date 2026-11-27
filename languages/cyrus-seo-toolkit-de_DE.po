@@ -5651,12 +5651,6 @@ msgstr "Ein Link auf deinen eigenen Beitrag erzeugt dort keinen Kommentar mehr."
 msgid "Mostly used by spam pingbacks."
 msgstr "Wird vor allem für Spam-Pingbacks genutzt."
 
-#: src/Admin/Settings.php:633
-msgid ""
-"New here? The recommended setup lists the safe settings for most sites, so "
-"you can switch them on in one step."
-msgstr "Neu hier? Die empfohlene Einrichtung listet die Einstellungen, die für die meisten Websites unbedenklich sind, damit du sie in einem Schritt einschalten kannst."
-
 #. translators: %s: template key.
 #: src/Admin/CriticalCssPage.php:105
 msgid "No CSS found for %s (its stylesheets may come from another domain)."
@@ -5705,10 +5699,6 @@ msgstr "Nur alte Desktop-Schreibprogramme haben ihn genutzt."
 msgid "Only one person publishes here, so the author archive repeats the blog."
 msgstr "Hier veröffentlicht nur eine Person, das Autorenarchiv wiederholt also den Blog."
 
-#: src/Admin/Settings.php:635
-msgid "Open the recommended setup"
-msgstr "Empfohlene Einrichtung öffnen"
-
 #: src/Support/RecommendedSetup.php:106
 msgid ""
 "Other sites can no longer frame your pages; your own previews keep working."
@@ -5721,11 +5711,6 @@ msgstr "Veraltet (Theme geändert) – wird nicht genutzt; neu erzeugen"
 #: src/Support/RecommendedSetup.php:83
 msgid "Publish /llms.txt"
 msgstr "/llms.txt veröffentlichen"
-
-#: src/Admin/RecommendedSetupPage.php:65 src/Admin/RecommendedSetupPage.php:66
-#: src/Admin/RecommendedSetupPage.php:130
-msgid "Recommended Setup"
-msgstr "Empfohlene Einrichtung"
 
 #: src/Support/RecommendedSetup.php:86
 msgid "Redirect attachment pages to the post they belong to"
@@ -5890,17 +5875,6 @@ msgid ""
 "loading as before."
 msgstr "Der Generator lädt Beispielseiten deiner Website in diesem Browserfenster (verborgen), in Desktop- und Handybreite, und behält die Regeln, die für den sichtbaren Teil gelten. Nichts wird an einen anderen Dienst gesendet. Stylesheets von anderen Domains (zum Beispiel Webfonts eines Schriftdienstes) lassen sich nicht lesen und laden weiter wie bisher."
 
-#. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupPage.php:162
-msgid ""
-"The last run changed %d setting. Undo puts back its previous value; settings "
-"you changed yourself since then stay as they are."
-msgid_plural ""
-"The last run changed %d settings. Undo puts back their previous values; "
-"settings you changed yourself since then stay as they are."
-msgstr[0] "Der letzte Durchlauf hat %d Einstellung geändert. „Rückgängig“ stellt ihren vorherigen Wert wieder her; Einstellungen, die du seitdem selbst geändert hast, bleiben wie sie sind."
-msgstr[1] "Der letzte Durchlauf hat %d Einstellungen geändert. „Rückgängig“ stellt ihre vorherigen Werte wieder her; Einstellungen, die du seitdem selbst geändert hast, bleiben wie sie sind."
-
 #: src/Support/RecommendedSetup.php:101
 msgid "The login no longer reveals whether a username exists."
 msgstr "Der Login verrät nicht mehr, ob ein Benutzername existiert."
@@ -5944,22 +5918,11 @@ msgstr "Das Ergebnis ist größer als das Limit und wurde nicht gespeichert: %s"
 msgid "Themes style the widget themselves."
 msgstr "Themes gestalten das Widget selbst."
 
-#: src/Admin/RecommendedSetupPage.php:145
-msgid ""
-"These are settings that are safe on practically every site. Nothing changes "
-"until you click the button; untick anything you don't want. The previous "
-"values are kept, so you can undo the change with one click."
-msgstr "Diese Einstellungen sind auf praktisch jeder Website unbedenklich. Nichts ändert sich, bevor du auf den Button klickst; nimm den Haken weg bei allem, was du nicht willst. Die vorherigen Werte bleiben gespeichert, du kannst die Änderung mit einem Klick zurücknehmen."
-
 #: src/Support/RecommendedSetup.php:88
 msgid ""
 "They repeat the blog by month and year; keep them if your theme links to "
 "them."
 msgstr "Sie wiederholen den Blog nach Monat und Jahr; behalte sie, wenn dein Theme darauf verlinkt."
-
-#: src/Admin/RecommendedSetupPage.php:160
-msgid "Undo"
-msgstr "Rückgängig"
 
 #: src/Admin/RecommendedSetupPage.php:166
 msgid "Undo the last run"
@@ -5972,3 +5935,36 @@ msgstr "Die Sitemaps dieses Plugins statt der eigenen /wp-sitemap.xml von WordPr
 #: src/Support/RecommendedSetup.php:78
 msgid "WordPress cleanup"
 msgstr "WordPress-Aufräumen"
+
+#: src/Admin/RecommendedSetupPage.php:74 src/Admin/RecommendedSetupPage.php:122
+msgid "Recommended setup"
+msgstr "Empfohlene Einrichtung"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupPage.php:126
+msgid ""
+"%d recommended setting is not switched on yet. It is safe on practically "
+"every site; you can undo it with one click."
+msgid_plural ""
+"%d recommended settings are not switched on yet. They are safe on "
+"practically every site; you can undo them with one click."
+msgstr[0] "%d empfohlene Einstellung ist noch nicht eingeschaltet. Sie ist auf praktisch jeder Website unbedenklich; du kannst sie mit einem Klick zurücknehmen."
+msgstr[1] "%d empfohlene Einstellungen sind noch nicht eingeschaltet. Sie sind auf praktisch jeder Website unbedenklich; du kannst sie mit einem Klick zurücknehmen."
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupPage.php:139
+msgid "Apply %d recommended setting"
+msgid_plural "Apply all %d recommended settings"
+msgstr[0] "%d empfohlene Einstellung übernehmen"
+msgstr[1] "Alle %d empfohlenen Einstellungen übernehmen"
+
+#: src/Admin/RecommendedSetupSection.php:185
+msgid "Choose one by one"
+msgstr "Einzeln auswählen"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:210
+msgid "The last run changed %d setting."
+msgid_plural "The last run changed %d settings."
+msgstr[0] "Der letzte Durchlauf hat %d Einstellung geändert."
+msgstr[1] "Der letzte Durchlauf hat %d Einstellungen geändert."

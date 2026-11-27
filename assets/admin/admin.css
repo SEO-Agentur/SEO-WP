@@ -341,3 +341,39 @@
 .seo-wp-length-badge.is-long {
 	background: #d63638;
 }
+
+/* Recommended setup: one-click box at the top of the settings screens. */
+.seo-wp-setup-card {
+	margin: 16px 0 20px;
+	padding: 16px 20px 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #2271b1;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.seo-wp-setup-card h2 {
+	margin: 0 0 6px;
+}
+
+.seo-wp-setup-card p {
+	margin: 0 0 14px;
+	max-width: 60em;
+}
+
+.seo-wp-setup-oneclick {
+	margin: 0 0 12px;
+}
+
+.seo-wp-setup-details summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.seo-wp-setup-details[open] summary {
+	margin-bottom: 8px;
+}
+
+.seo-wp-setup-undo p {
+	margin: 12px 0 0;
+}

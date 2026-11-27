@@ -5651,12 +5651,6 @@ msgstr ""
 msgid "Mostly used by spam pingbacks."
 msgstr ""
 
-#: src/Admin/Settings.php:633
-msgid ""
-"New here? The recommended setup lists the safe settings for most sites, so "
-"you can switch them on in one step."
-msgstr ""
-
 #. translators: %s: template key.
 #: src/Admin/CriticalCssPage.php:105
 msgid "No CSS found for %s (its stylesheets may come from another domain)."
@@ -5705,10 +5699,6 @@ msgstr ""
 msgid "Only one person publishes here, so the author archive repeats the blog."
 msgstr ""
 
-#: src/Admin/Settings.php:635
-msgid "Open the recommended setup"
-msgstr ""
-
 #: src/Support/RecommendedSetup.php:106
 msgid ""
 "Other sites can no longer frame your pages; your own previews keep working."
@@ -5720,11 +5710,6 @@ msgstr ""
 
 #: src/Support/RecommendedSetup.php:83
 msgid "Publish /llms.txt"
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:65 src/Admin/RecommendedSetupPage.php:66
-#: src/Admin/RecommendedSetupPage.php:130
-msgid "Recommended Setup"
 msgstr ""
 
 #: src/Support/RecommendedSetup.php:86
@@ -5890,17 +5875,6 @@ msgid ""
 "loading as before."
 msgstr ""
 
-#. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupPage.php:162
-msgid ""
-"The last run changed %d setting. Undo puts back its previous value; settings "
-"you changed yourself since then stay as they are."
-msgid_plural ""
-"The last run changed %d settings. Undo puts back their previous values; "
-"settings you changed yourself since then stay as they are."
-msgstr[0] ""
-msgstr[1] ""
-
 #: src/Support/RecommendedSetup.php:101
 msgid "The login no longer reveals whether a username exists."
 msgstr ""
@@ -5944,21 +5918,10 @@ msgstr ""
 msgid "Themes style the widget themselves."
 msgstr ""
 
-#: src/Admin/RecommendedSetupPage.php:145
-msgid ""
-"These are settings that are safe on practically every site. Nothing changes "
-"until you click the button; untick anything you don't want. The previous "
-"values are kept, so you can undo the change with one click."
-msgstr ""
-
 #: src/Support/RecommendedSetup.php:88
 msgid ""
 "They repeat the blog by month and year; keep them if your theme links to "
 "them."
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:160
-msgid "Undo"
 msgstr ""
 
 #: src/Admin/RecommendedSetupPage.php:166
@@ -5972,3 +5935,36 @@ msgstr ""
 #: src/Support/RecommendedSetup.php:78
 msgid "WordPress cleanup"
 msgstr ""
+
+#: src/Admin/RecommendedSetupPage.php:74 src/Admin/RecommendedSetupPage.php:122
+msgid "Recommended setup"
+msgstr ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupPage.php:126
+msgid ""
+"%d recommended setting is not switched on yet. It is safe on practically "
+"every site; you can undo it with one click."
+msgid_plural ""
+"%d recommended settings are not switched on yet. They are safe on "
+"practically every site; you can undo them with one click."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupPage.php:139
+msgid "Apply %d recommended setting"
+msgid_plural "Apply all %d recommended settings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecommendedSetupSection.php:185
+msgid "Choose one by one"
+msgstr ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:210
+msgid "The last run changed %d setting."
+msgid_plural "The last run changed %d settings."
+msgstr[0] ""
+msgstr[1] ""

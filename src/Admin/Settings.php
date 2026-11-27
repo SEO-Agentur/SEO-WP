@@ -19,7 +19,6 @@ use Seooptimierung\Toolkit\Schema\LocalBusinessTypes;
 use Seooptimierung\Toolkit\Sitemaps\SitemapNames;
 use Seooptimierung\Toolkit\Support\StagingDetector;
 use Seooptimierung\Toolkit\Templates\Tokens;
-use Seooptimierung\Toolkit\Support\RecommendedSetup;
 
 /**
  * Registers the General, Content Types, Sitemaps and Crawl settings tabs,
@@ -627,13 +626,8 @@ final class Settings {
 
 		echo '<div class="wrap seo-wp-settings">';
 		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Settings', 'cyrus-seo-toolkit' ) . '</h1>';
-		if ( 'general' === $active_tab && false === get_option( RecommendedSetup::BACKUP_OPTION ) ) {
-			printf(
-				'<p class="seo-wp-setup-hint">%1$s <a href="%2$s">%3$s</a></p>',
-				esc_html__( 'New here? The recommended setup lists the safe settings for most sites, so you can switch them on in one step.', 'cyrus-seo-toolkit' ),
-				esc_url( admin_url( 'admin.php?page=' . RecommendedSetupPage::PAGE_SLUG ) ),
-				esc_html__( 'Open the recommended setup', 'cyrus-seo-toolkit' )
-			);
+		if ( 'general' === $active_tab ) {
+			RecommendedSetupSection::render();
 		}
 		echo '<h2 class="nav-tab-wrapper">';
 		foreach ( $tabs as $slug => $label ) {
