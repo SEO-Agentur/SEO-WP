@@ -15,6 +15,8 @@ A slim SEO plugin with full WPML and Polylang support: meta tags, JSON-LD schema
 
 Cyrus SEO Toolkit covers the essentials of on-page and technical SEO without a scoring UI, nag screens or external tracking. It works out of the box with sensible defaults, and stays out of the way for any public post type or taxonomy your site adds — nothing here is hardcoded to "post" or "page".
 
+**What it adds beyond meta tags and sitemaps:** 42 structured-data content blocks, a link audit that finds orphan pages, broken links and redirect chains, a bulk editor that shows the title and description each page really outputs, automatic redirects when an address changes, critical CSS generated per theme template, and a Coexistence Mode that runs next to Yoast SEO or Rank Math without duplicate tags.
+
 Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/cyrusbadde) — entirely optional, the plugin stays fully free either way.
 
 **Meta & social:** title/description templates with Yoast/Rank Math/AIOSEO token syntax, robots meta, canonicals, Open Graph, Twitter Cards, live previews.
@@ -27,23 +29,31 @@ Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If
 
 **Crawl control:** robots.txt, llms.txt / llms-full.txt, redirects with a 404 monitor, IndexNow, Google Indexing API (for job and live-stream pages), staging protection.
 
-**Performance & security:** a WordPress Cleanup page for unused core features, critical CSS, a resource-hint scanner, and a Security Headers page (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Content-Type-Options) with a live check.
+**Performance & security:** a WordPress Cleanup page for unused core features, critical CSS generated per theme template in your own browser (no outside service), optional combining, minifying and deferring of your own files, a resource-hint scanner, and a Security Headers page (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Content-Type-Options) with a live check.
 
 **Multilingual:** hreflang for WPML and Polylang, x-default control, optional companion plugin for separate installations.
 
-**Import & admin:** non-destructive import from Yoast SEO, Rank Math and All in One SEO, bulk editor with optional AI suggestions (your own key), link audit, duplicate checker, role manager, public filters for developers.
+**Import & admin:** a one-click recommended setup for the settings that are safe on practically every site (with undo), non-destructive import from Yoast SEO, Rank Math and All in One SEO, bulk editor for titles, descriptions and slugs with optional AI suggestions through the AI client built into WordPress, link audit, duplicate checker, role manager, public filters for developers.
 
 == Installation ==
 
 1. Upload the plugin to the `/wp-content/plugins/` directory, or install it through the WordPress plugins screen.
 2. Activate the plugin.
-3. Visit the Cyrus SEO Toolkit menu to review defaults; no configuration is required to start.
+3. Open Cyrus SEO Toolkit > Settings. The box at the top of the General tab switches on the recommended settings in one click, or lets you choose them one by one; you can undo it. No configuration is required to start.
 
 == Frequently Asked Questions ==
 
 = Does this replace Yoast SEO, Rank Math or All in One SEO? =
 
 Normally, yes — use the Import screen to bring over your existing titles, descriptions, robots settings, social meta and (Yoast/Rank Math) global settings, then use the "Deactivate now" button that appears after a real import to turn off the previous plugin (it's never deactivated automatically). If you need to keep Yoast or Rank Math active anyway, Settings > General has a Coexistence Mode: Cyrus SEO Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output entirely (so you never get duplicate tags), and the Bulk Editor reads and writes that plugin's own fields instead of Cyrus SEO Toolkit's. Everything else Cyrus SEO Toolkit does — sitemaps, hreflang, redirects, the 404 monitor, IndexNow, Link Audit, Duplicate Checker, Content Freshness, Role Manager, Performance — keeps working either way, since none of it duplicates what Yoast/Rank Math already do.
+
+= What does the recommended setup change? =
+
+Only settings that are safe on practically every site: this plugin's sitemaps instead of WordPress' own, redirects when a page's address changes, removing unneeded output from the page head (WordPress version, RSD, shortlink and similar), the emoji script, username lookups, and the basic security headers X-Content-Type-Options, Referrer-Policy and X-Frame-Options. Nothing changes until you click, and the previous values are kept for a one-click undo. Settings that can break a layout or a function — combining or deferring files, critical CSS, HSTS, Content-Security-Policy, .htaccess rules, indexing pings — are never part of it.
+
+= How is the critical CSS generated? =
+
+Under Cyrus SEO Toolkit > Critical CSS, one click loads sample pages of your site in a hidden frame in your own browser, at a desktop, tablet and phone width. The plugin finds out which theme template each page uses and keeps the CSS rules the first screen of that template needs. Nothing is sent to an outside service. After a theme update the stored CSS is no longer used until you generate it again. The other stylesheets are only loaded non-blocking on pages that have critical CSS, and only if you switch that on.
 
 = Are redirects imported? =
 
