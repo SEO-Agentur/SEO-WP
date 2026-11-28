@@ -94,6 +94,12 @@ final class StagingProtection {
 			return;
 		}
 
+		// Only on this plugin's own screens, never across the whole admin.
+		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+		if ( null === $screen || false === strpos( (string) $screen->id, 'seooptimierung' ) ) {
+			return;
+		}
+
 		$host = (string) wp_parse_url( home_url( '/' ), PHP_URL_HOST );
 		if ( ! StagingDetector::looks_like_staging_host( $host ) ) {
 			return;

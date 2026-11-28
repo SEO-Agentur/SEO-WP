@@ -30,16 +30,17 @@ final class CriticalCssStoreTest extends TestCase {
 	 * Classic theme files are keyed relative to the theme they come from.
 	 */
 	public function test_template_key_for_theme_files(): void {
-		$this->assertSame( 'theme:single.php', CriticalCssStore::template_key( '', '/www/wp-content/themes/child/single.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', '/www/wp-content' ) );
-		$this->assertSame( 'parent:page-templates/landing.php', CriticalCssStore::template_key( '', '/www/wp-content/themes/parent/page-templates/landing.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', '/www/wp-content' ) );
-		$this->assertSame( 'other:plugins/woocommerce/templates/archive-product.php', CriticalCssStore::template_key( '', '/www/wp-content/plugins/woocommerce/templates/archive-product.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', '/www/wp-content' ) );
+		$this->assertSame( 'theme:single.php', CriticalCssStore::template_key( '', '/www/wp-content/themes/child/single.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', 'www/wp-content/themes/child/single.php' ) );
+		$this->assertSame( 'parent:page-templates/landing.php', CriticalCssStore::template_key( '', '/www/wp-content/themes/parent/page-templates/landing.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', 'www/wp-content/themes/parent/page-templates/landing.php' ) );
+		$this->assertSame( 'plugin:woocommerce/templates/archive-product.php', CriticalCssStore::template_key( '', '/www/wp-content/plugins/woocommerce/templates/archive-product.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', 'woocommerce/templates/archive-product.php' ) );
+		$this->assertSame( 'other:template-canvas.php', CriticalCssStore::template_key( '', '/www/wp-includes/template-canvas.php', '/www/wp-content/themes/child', '/www/wp-content/themes/parent', 'www/wp-includes/template-canvas.php' ) );
 	}
 
 	/**
 	 * Block themes are keyed by their template id.
 	 */
 	public function test_template_key_for_block_templates(): void {
-		$this->assertSame( 'block:twentytwentyfive//single', CriticalCssStore::template_key( 'twentytwentyfive//single', '/www/wp-includes/template-canvas.php', '/a', '/a', '/www/wp-content' ) );
+		$this->assertSame( 'block:twentytwentyfive//single', CriticalCssStore::template_key( 'twentytwentyfive//single', '/www/wp-includes/template-canvas.php', '/a', '/a', 'www/wp-includes/template-canvas.php' ) );
 	}
 
 	/**

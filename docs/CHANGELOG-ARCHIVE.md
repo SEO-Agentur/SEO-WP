@@ -2,6 +2,9 @@
 
 Older entries, moved out of readme.txt (WordPress.org truncates the changelog at 5,000 characters). Recent versions are in readme.txt.
 
+## 1.11.0
+* New: **Webmaster Verification** tab. One field each for Google Search Console, Bing, Pinterest, Yandex, Baidu, Facebook/Meta, Ahrefs, Naver and Seznam (the code or the whole meta tag), with a hint where to find it. A free field takes the meta tags of every other service (for example CJ Affiliate or impact.com), one per line; only plain `<meta name/property content>` tags are kept, scripts and other markup are dropped when you save, and a tag one of the fields already prints is not printed twice.
+
 ## 1.10.3
 * New: `/llms-full.txt` has its own text field (Settings > Crawl). It is appended after the generated list; while it is empty the `/llms.txt` text is used, as before. Links to the two files sit next to the fields.
 * New: the Bulk Editor has a **Slug** column. Saving only changes slugs you edited; WordPress keeps them unique and the automatic redirect and internal-link update for changed addresses work as in the post editor. The Title column is still the SEO title and never changes the page title or the slug.

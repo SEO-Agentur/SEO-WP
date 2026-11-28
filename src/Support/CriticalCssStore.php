@@ -216,21 +216,23 @@ final class CriticalCssStore {
 	 *
 	 * @param string $block_template_id Block template id ($_wp_current_template_id), '' for a classic theme.
 	 * @param string $file              Absolute path of the template file.
-	 * @param string $child_dir         Active (child) theme directory.
-	 * @param string $parent_dir        Parent (template) theme directory.
-	 * @param string $content_dir       wp-content directory.
+	 * @param string $child_dir         Active (child) theme directory (get_stylesheet_directory()).
+	 * @param string $parent_dir        Parent theme directory (get_template_directory()).
+	 * @param string $plugin_relative   plugin_basename() of the file: its path relative to the plugins folder when it lies inside it.
 	 */
-	public static function template_key( string $block_template_id, string $file, string $child_dir, string $parent_dir, string $content_dir ): string {
+	public static function template_key( string $block_template_id, string $file, string $child_dir, string $parent_dir, string $plugin_relative ): string {
 		if ( '' !== $block_template_id ) {
 			return self::clean_key( 'block:' . $block_template_id );
 		}
 
 		$file = str_replace( '\\', '/', $file );
+		if ( '' === $file ) {
+			return '';
+		}
 
 		foreach ( array(
 			'theme'  => $child_dir,
 			'parent' => $parent_dir,
-			'other'  => $content_dir,
 		) as $prefix => $dir ) {
 			$dir = rtrim( str_replace( '\\', '/', $dir ), '/' ) . '/';
 			if ( '/' !== $dir && 0 === strpos( $file, $dir ) ) {
@@ -238,6 +240,13 @@ final class CriticalCssStore {
 			}
 		}
 
-		return '' === $file ? '' : self::clean_key( 'other:' . basename( $file ) );
+		// plugin_basename() returns the full path (without its leading slash)
+		// for a file outside the plugins folder.
+		$plugin_relative = ltrim( str_replace( '\\', '/', $plugin_relative ), '/' );
+		if ( '' !== $plugin_relative && ltrim( $file, '/' ) !== $plugin_relative ) {
+			return self::clean_key( 'plugin:' . $plugin_relative );
+		}
+
+		return self::clean_key( 'other:' . basename( $file ) );
 	}
 }

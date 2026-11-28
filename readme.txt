@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.14.1
+Stable tag: 1.14.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -81,6 +81,10 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 == Changelog ==
 
+= 1.14.2 =
+* Changed: the staging-site notice appears only on this plugin's own screens.
+* Changed: the structured data (JSON-LD) is printed with WordPress' own wp_print_inline_script_tag().
+
 = 1.14.1 =
 * Changed: the recommended setup is now one box at the top of Settings > General, with the one-click button, the list to choose from and the undo in the same place. It no longer has its own menu entry or a link in the plugin list.
 
@@ -106,8 +110,5 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 = 1.12.0 =
 * New: **/humans.txt** (Settings > Crawl, off by default). You write the text yourself (team, thanks, site notes, in the humanstxt.org format); while the field is empty only a few facts about the site are listed (name, address, language, date of the last update). Names of people are never filled in for you. A real humans.txt file in the web root takes precedence.
-
-= 1.11.0 =
-* New: **Webmaster Verification** tab. One field each for Google Search Console, Bing, Pinterest, Yandex, Baidu, Facebook/Meta, Ahrefs, Naver and Seznam (the code or the whole meta tag), with a hint where to find it. A free field takes the meta tags of every other service (for example CJ Affiliate or impact.com), one per line; only plain `<meta name/property content>` tags are kept, scripts and other markup are dropped when you save, and a tag one of the fields already prints is not printed twice.
 
 Earlier versions are listed in the changelog on GitHub: https://github.com/SEO-Agentur/SEO-WP/blob/main/docs/CHANGELOG-ARCHIVE.md

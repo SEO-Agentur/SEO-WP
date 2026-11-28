@@ -95,7 +95,7 @@ final class CriticalCss {
 			is_string( $template ) ? $template : '',
 			get_stylesheet_directory(),
 			get_template_directory(),
-			WP_CONTENT_DIR
+			is_string( $template ) && '' !== $template ? plugin_basename( $template ) : ''
 		);
 
 		return $template;

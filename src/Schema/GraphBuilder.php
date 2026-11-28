@@ -158,8 +158,9 @@ final class GraphBuilder {
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- render() returns wp_json_encode() output, already safe inside a script tag.
-		printf( '<script type="application/ld+json">%s</script>' . "\n", $json );
+		// Printed through WordPress' own inline-script helper. render() returns
+		// wp_json_encode() output, which cannot close the script element.
+		wp_print_inline_script_tag( $json, array( 'type' => 'application/ld+json' ) );
 	}
 
 	/**
