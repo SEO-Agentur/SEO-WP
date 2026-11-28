@@ -19,22 +19,39 @@ use Seooptimierung\Toolkit\Support\ErrorLog;
 final class Detector {
 
 	/**
-	 * Sources with any object or term meta detected.
+	 * Post and term meta keys Rank Math writes for data this plugin imports.
+	 *
+	 * @var string[]
+	 */
+	private const RANK_MATH_META_KEYS = array(
+		'rank_math_title',
+		'rank_math_description',
+		'rank_math_robots',
+		'rank_math_canonical_url',
+		'rank_math_facebook_title',
+		'rank_math_facebook_description',
+	);
+
+	/**
+	 * Sources that are active on this site or have importable data. An
+	 * active source plugin is always listed, even before it has stored
+	 * anything, so the wizard never hides a plugin the site owner can see
+	 * in their plugin list; the dry run then reports what there is.
 	 *
 	 * @return string[]
 	 */
 	public function detected(): array {
 		$found = array();
 
-		if ( $this->yoast_present() ) {
+		if ( $this->yoast_present() || '' !== PluginRegistry::active_plugin_file( 'yoast' ) ) {
 			$found[] = 'yoast';
 		}
 
-		if ( $this->rank_math_present() ) {
+		if ( $this->rank_math_present() || '' !== PluginRegistry::active_plugin_file( 'rank_math' ) ) {
 			$found[] = 'rank_math';
 		}
 
-		if ( $this->aioseo_present() ) {
+		if ( $this->aioseo_present() || '' !== PluginRegistry::active_plugin_file( 'aioseo' ) ) {
 			$found[] = 'aioseo';
 		}
 
@@ -51,10 +68,15 @@ final class Detector {
 	}
 
 	/**
-	 * Whether Rank Math object meta is present.
+	 * Whether Rank Math data is present: its global title settings, or
+	 * any post or term meta it writes. A post often has only a custom
+	 * description (its title follows the global template), so the title
+	 * key alone is not enough.
 	 */
 	public function rank_math_present(): bool {
-		return $this->postmeta_key_exists( 'rank_math_title' );
+		return false !== get_option( 'rank-math-options-titles', false )
+			|| $this->meta_key_exists( 'postmeta', self::RANK_MATH_META_KEYS )
+			|| $this->meta_key_exists( 'termmeta', self::RANK_MATH_META_KEYS );
 	}
 
 	/**
@@ -105,6 +127,27 @@ final class Detector {
 			default:
 				return false;
 		}
+	}
+
+	/**
+	 * Whether at least one row in wp_postmeta or wp_termmeta uses one of
+	 * the given meta keys.
+	 *
+	 * @param string   $table     'postmeta' or 'termmeta'.
+	 * @param string[] $meta_keys Meta keys to look for.
+	 */
+	private function meta_key_exists( string $table, array $meta_keys ): bool {
+		global $wpdb;
+
+		$table_name   = 'termmeta' === $table ? $wpdb->termmeta : $wpdb->postmeta;
+		$placeholders = implode( ', ', array_fill( 0, count( $meta_keys ), '%s' ) );
+
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare -- one-off detection; the table is a core table property and the IN list is built only from %s placeholders.
+		$result = $wpdb->get_var( $wpdb->prepare( "SELECT 1 FROM {$table_name} WHERE meta_key IN ( {$placeholders} ) LIMIT 1", $meta_keys ) );
+
+		$this->maybe_record_db_error( "detector:meta_key_exists:{$table}" );
+
+		return (bool) $result;
 	}
 
 	/**
