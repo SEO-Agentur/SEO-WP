@@ -2,94 +2,42 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.10.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-toolkit\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-03T16:37:41+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-08T06:00:14+00:00\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.15.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-toolkit\n"
 "X-Domain: cyrus-seo-toolkit\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: cyrus-seo-toolkit.php
+#: cyrus-seo-toolkit.php:3
 #: src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112
 #: src/Admin/Metabox.php:217
-#: src/Admin/Settings.php:244
-#: src/Admin/Settings.php:245
+#: src/Admin/Settings.php:249
+#: src/Admin/Settings.php:250
 #: src/Frontend/Blocks.php:48
 msgid "Cyrus SEO Toolkit"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: cyrus-seo-toolkit.php
+#: cyrus-seo-toolkit.php:4
 msgid "https://seooptimierung.de/seotoolkit/"
 msgstr ""
 
 #. Description of the plugin
-#: cyrus-seo-toolkit.php
+#: cyrus-seo-toolkit.php:5
 msgid "A slim, page-type-agnostic SEO plugin with full WPML and Polylang compatibility: meta tags, social meta, JSON-LD schema, XML sitemaps and crawl control."
 msgstr ""
 
 #. Author of the plugin
-#: cyrus-seo-toolkit.php
+#: cyrus-seo-toolkit.php:9
 msgid "Cyrus Badde"
-msgstr ""
-
-#: src/Admin/AiSettings.php:128
-#: src/Admin/GoogleIndexingPage.php:115
-#: src/Admin/ImageSeo.php:154
-#: src/Admin/IndexNowPage.php:182
-msgid "Settings saved."
-msgstr ""
-
-#: src/Admin/AiSettings.php:152
-#: src/Admin/GoogleIndexingPage.php:179
-#: src/Admin/IndexNowPage.php:258
-msgid "Save settings"
-msgstr ""
-
-#: src/Admin/AiSettings.php:203
-#: src/Admin/BulkEditor.php:304
-#: src/Admin/BulkEditor.php:356
-#: src/Admin/BulkEditor.php:433
-#: src/Admin/Diagnostics.php:189
-#: src/Admin/DuplicateChecker.php:206
-#: src/Admin/GoogleIndexingPage.php:226
-#: src/Admin/GoogleIndexingPage.php:277
-#: src/Admin/ImageSeo.php:295
-#: src/Admin/ImageSeo.php:496
-#: src/Admin/ImageSeo.php:523
-#: src/Admin/ImageSeo.php:560
-#: src/Admin/ImportWizard.php:198
-#: src/Admin/ImportWizard.php:263
-#: src/Admin/IndexNowPage.php:375
-#: src/Admin/IndexNowPage.php:417
-#: src/Admin/IndexNowPage.php:468
-#: src/Admin/IndexNowPage.php:491
-#: src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:523
-#: src/Admin/LinkAudit.php:565
-#: src/Admin/LinkAudit.php:837
-#: src/Admin/LinkAudit.php:1146
-#: src/Admin/LinkSuggestions.php:75
-#: src/Admin/NotFoundMonitorPage.php:171
-#: src/Admin/NotFoundMonitorPage.php:188
-#: src/Admin/RedirectsPage.php:403
-#: src/Admin/RedirectsPage.php:438
-#: src/Admin/RedirectsPage.php:455
-#: src/Admin/RedirectsPage.php:483
-#: src/Admin/RoleManager.php:348
-#: src/Admin/Settings.php:364
-#: src/Admin/Settings.php:1279
-#: src/Admin/Settings.php:1774
-#: src/Crawl/StagingProtection.php:137
-#: src/Crawl/StagingProtection.php:156
-msgid "You are not allowed to do this."
 msgstr ""
 
 #: src/Admin/AuthorFields.php:51
@@ -104,66 +52,79 @@ msgstr ""
 msgid "Keeps the page listing this author's posts out of search results. Useful for single-author sites or accounts that only exist for technical reasons."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:85
-#: src/Admin/BulkEditor.php:86
+#: src/Admin/BulkEditor.php:89
+#: src/Admin/BulkEditor.php:90
 #: src/Admin/RoleManager.php:277
 msgid "Bulk Editor"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:121
+#: src/Admin/BulkEditor.php:124
 #: src/Admin/ImageSeo.php:121
 msgid "Asking AI…"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:122
+#: src/Admin/BulkEditor.php:125
 msgid "Translating…"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:123
+#: src/Admin/BulkEditor.php:126
 #: src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122
 #: src/Admin/ImportWizard.php:112
 #: src/Admin/LinkAudit.php:326
-#: src/Admin/Settings.php:312
+#: src/Admin/Settings.php:317
 #: assets/admin/link-suggestions.js:112
 #: assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:124
+#: src/Admin/BulkEditor.php:127
 #: src/Admin/ImportWizard.php:111
 #: src/Admin/IndexNowPage.php:139
 #: src/Admin/LinkAudit.php:324
 msgid "Done."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:127
-#: src/Admin/BulkEditor.php:456
+#: src/Admin/BulkEditor.php:128
+#: src/Admin/BulkEditor.php:521
+msgid "WordPress has no AI provider connected — connect one under Settings → Connectors (WordPress 7.0 or later)."
+msgstr ""
+
+#: src/Admin/BulkEditor.php:129
+#: src/Admin/BulkEditor.php:526
 msgid "WPML is not active."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:157
+#: src/Admin/BulkEditor.php:159
 msgid "Cyrus SEO Toolkit Bulk Editor"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:160
+#: src/Admin/BulkEditor.php:162
 msgid "Changes saved."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:164
+#: src/Admin/BulkEditor.php:166
 msgid "No content found."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:172
+#: src/Admin/BulkEditor.php:176
 msgid "Suggest AI titles/descriptions for empty fields on this page"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:186
-#: src/Admin/LinkAudit.php:1107
+#: src/Admin/BulkEditor.php:180
+msgid "AI suggestions and translations appear here once an AI provider is connected under Settings → Connectors in WordPress."
+msgstr ""
+
+#: src/Admin/BulkEditor.php:193
+#: src/Admin/LinkAudit.php:1122
 msgid "Content"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:187
+#: src/Admin/BulkEditor.php:194
+msgid "Slug"
+msgstr ""
+
+#: src/Admin/BulkEditor.php:195
 #: src/Admin/Metabox.php:430
 #: src/Schema/ContentTypes.php:64
 #: src/Schema/ContentTypes.php:252
@@ -180,7 +141,7 @@ msgstr ""
 msgid "Title"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:188
+#: src/Admin/BulkEditor.php:196
 #: src/Schema/ContentTypes.php:202
 #: src/Schema/ContentTypes.php:214
 #: src/Schema/ContentTypes.php:253
@@ -210,82 +171,133 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:189
+#: src/Admin/BulkEditor.php:197
 msgid "Canonical"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:190
+#: src/Admin/BulkEditor.php:198
 msgid "Robots"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:191
+#: src/Admin/BulkEditor.php:200
 msgid "AI"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:202
+#: src/Admin/BulkEditor.php:212
 msgid "Save changes"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:259
+#: src/Admin/BulkEditor.php:291
 #: src/Admin/Metabox.php:569
 msgid "Default"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:260
+#: src/Admin/BulkEditor.php:292
 #: src/Admin/Metabox.php:570
 msgid "Index"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:261
+#: src/Admin/BulkEditor.php:293
 #: src/Admin/Metabox.php:571
 msgid "Noindex"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:270
+#: src/Admin/BulkEditor.php:303
 #: src/Admin/ImageSeo.php:447
 msgid "Suggest"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:271
+#: src/Admin/BulkEditor.php:304
 msgid "Translate"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:364
-#: src/Admin/BulkEditor.php:442
+#: src/Admin/BulkEditor.php:350
+msgid "Output (automatic):"
+msgstr ""
+
+#: src/Admin/BulkEditor.php:351
+msgid "Output:"
+msgstr ""
+
+#: src/Admin/BulkEditor.php:365
+#: src/Admin/BulkEditor.php:422
+#: src/Admin/BulkEditor.php:504
+#: src/Admin/CriticalCssPage.php:365
+#: src/Admin/CriticalCssPage.php:395
+#: src/Admin/Diagnostics.php:136
+#: src/Admin/Diagnostics.php:240
+#: src/Admin/DuplicateChecker.php:209
+#: src/Admin/GoogleIndexingPage.php:226
+#: src/Admin/GoogleIndexingPage.php:277
+#: src/Admin/ImageSeo.php:295
+#: src/Admin/ImageSeo.php:499
+#: src/Admin/ImageSeo.php:531
+#: src/Admin/ImageSeo.php:573
+#: src/Admin/ImportWizard.php:212
+#: src/Admin/ImportWizard.php:282
+#: src/Admin/IndexNowPage.php:375
+#: src/Admin/IndexNowPage.php:417
+#: src/Admin/IndexNowPage.php:468
+#: src/Admin/IndexNowPage.php:494
+#: src/Admin/LinkAudit.php:239
+#: src/Admin/LinkAudit.php:526
+#: src/Admin/LinkAudit.php:573
+#: src/Admin/LinkAudit.php:850
+#: src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkSuggestions.php:78
+#: src/Admin/NotFoundMonitorPage.php:171
+#: src/Admin/NotFoundMonitorPage.php:188
+#: src/Admin/RecommendedSetupSection.php:295
+#: src/Admin/RecommendedSetupSection.php:330
+#: src/Admin/RedirectsPage.php:403
+#: src/Admin/RedirectsPage.php:438
+#: src/Admin/RedirectsPage.php:455
+#: src/Admin/RedirectsPage.php:483
+#: src/Admin/RoleManager.php:348
+#: src/Admin/Settings.php:369
+#: src/Admin/Settings.php:1384
+#: src/Admin/Settings.php:1892
+#: src/Crawl/StagingProtection.php:143
+#: src/Crawl/StagingProtection.php:162
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/BulkEditor.php:430
+#: src/Admin/BulkEditor.php:513
 msgid "Unknown post."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:368
-#: src/Admin/ImageSeo.php:528
+#: src/Admin/BulkEditor.php:434
+#: src/Admin/ImageSeo.php:536
 msgid "Unknown provider."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:379
+#: src/Admin/BulkEditor.php:445
 msgid "Could not parse the AI reply."
 msgstr ""
 
-#: src/Admin/BulkEditor.php:446
+#: src/Admin/BulkEditor.php:517
 msgid "Nothing to translate — fill in a title or description first."
 msgstr ""
 
 #. translators: 1: first item shown, 2: last item shown, 3: total matching items.
-#: src/Admin/BulkEditor.php:570
+#: src/Admin/BulkEditor.php:669
 #, php-format
 msgid "%1$d–%2$d of %3$d"
 msgstr ""
 
-#: src/Admin/BulkEditor.php:579
+#: src/Admin/BulkEditor.php:678
 msgid "Rows per page"
 msgstr ""
 
 #. translators: %d: number of rows shown per page.
-#: src/Admin/BulkEditor.php:589
+#: src/Admin/BulkEditor.php:688
 #, php-format
 msgid "%d per page"
 msgstr ""
 
 #. translators: 1: page-number input, 2: total number of pages.
-#: src/Admin/BulkEditor.php:602
+#: src/Admin/BulkEditor.php:701
 #, php-format
 msgid "Page %1$s of %2$d"
 msgstr ""
@@ -333,7 +345,7 @@ msgstr ""
 #: src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:255
 #: src/Admin/RedirectsPage.php:320
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:836
 #: src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr ""
@@ -342,46 +354,220 @@ msgstr ""
 msgid "Last updated"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:58
-#: src/Admin/Diagnostics.php:59
+#: src/Admin/CriticalCssPage.php:61
+#: src/Admin/CriticalCssPage.php:62
+#: src/Admin/CriticalCssPage.php:220
+#: src/Admin/Settings.php:1305
+msgid "Critical CSS"
+msgstr ""
+
+#. translators: 1: number of sample pages, 2: pages done so far.
+#: src/Admin/CriticalCssPage.php:96
+#, php-format
+msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
+msgstr ""
+
+#. translators: 1: template key, 2: number done, 3: number in total.
+#: src/Admin/CriticalCssPage.php:98
+#, php-format
+msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
+msgstr ""
+
+#. translators: %d: number of templates.
+#: src/Admin/CriticalCssPage.php:100
+#, php-format
+msgid "Done: critical CSS saved for %d template(s). Reloading…"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:101
+msgid "The page did not report its template. Is the plugin active on the front end, and are you still logged in?"
+msgstr ""
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:103
+#, php-format
+msgid "The result is larger than the limit and was not saved: %s"
+msgstr ""
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:105
+#, php-format
+msgid "No CSS found for %s (its stylesheets may come from another domain)."
+msgstr ""
+
+#. translators: %s: error message or address.
+#: src/Admin/CriticalCssPage.php:107
+#, php-format
+msgid "Something went wrong: %s"
+msgstr ""
+
+#. translators: %s: page address.
+#: src/Admin/CriticalCssPage.php:109
+#, php-format
+msgid "The page took too long to load: %s"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:224
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:227
+msgid "Critical CSS is the part of your stylesheets that the first screen of a page needs. It is placed directly in the page, so the visible part can be drawn before the stylesheet files have loaded. It depends on the template your theme uses for a page, so it is generated per template."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:228
+msgid "The generator loads sample pages of your site in this browser window (hidden), at a desktop and a phone width, and keeps the rules that apply to what is visible. Nothing is sent to another service. Stylesheets from other domains (for example web fonts from a font service) cannot be read and keep loading as before."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:230
+msgid "Generate critical CSS for all templates"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:248
+msgid "Templates"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:251
+msgid "No critical CSS generated yet."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:256
+msgid "Template"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:257
+msgid "Generated from"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:258
+msgid "Size"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:259
+msgid "State"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:270
+msgid "Outdated (theme changed) — not used; generate again"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:272
+msgid "Switched off"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:274
+msgid "In use"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:290
+msgid "Generate again"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:292
+msgid "Switch off"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:292
+msgid "Switch on"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:293
+#: src/Admin/RedirectsPage.php:375
+#: src/Crawl/IndexNow.php:149
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:328
+#: src/Admin/IndexNowPage.php:226
+#: src/Admin/RoleManager.php:275
+#: src/Admin/Settings.php:260
+#: src/Admin/Settings.php:261
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:337
+msgid "Load all other stylesheets non-blocking"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:339
+msgid "Applies only to pages that have critical CSS; every other page loads its stylesheets as before. Check a few pages after switching this on — menus, sliders and page builders are the most likely to look wrong for a moment."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:341
+msgid "Always include"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:342
+msgid "One CSS selector per line, for example .site-header or .main-navigation. Rules for these elements are always taken into the critical CSS, even when they were not visible while the page was measured — useful for menus, sliders or banners that a script shows after loading. Generate again after changing this list."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:345
+msgid "Hand-written fallback"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:346
+msgid "Used only for templates that have no generated critical CSS. Leave it empty if you don't write critical CSS by hand."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:350
+#: src/Admin/GoogleIndexingPage.php:179
+#: src/Admin/IndexNowPage.php:258
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:376
+msgid "Nothing to save."
+msgstr ""
+
+#: src/Admin/CriticalCssPage.php:380
+msgid "The page is not part of this site."
+msgstr ""
+
+#: src/Admin/Diagnostics.php:60
+#: src/Admin/Diagnostics.php:61
 #: src/Admin/RoleManager.php:279
 msgid "Diagnostics"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:90
+#: src/Admin/Diagnostics.php:122
 msgid "Cyrus SEO Toolkit recorded one or more issues recently (import mapping or a database check)."
 msgstr ""
 
-#: src/Admin/Diagnostics.php:92
+#: src/Admin/Diagnostics.php:124
 msgid "View details"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:108
+#: src/Admin/Diagnostics.php:126
+#: src/Admin/NotFoundMonitorPage.php:161
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/Diagnostics.php:159
 msgid "Cyrus SEO Toolkit Diagnostics"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:111
+#: src/Admin/Diagnostics.php:162
 msgid "No issues recorded."
 msgstr ""
 
-#: src/Admin/Diagnostics.php:118
+#: src/Admin/Diagnostics.php:169
 #: src/Admin/NotFoundMonitorPage.php:105
 msgid "Clear log"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:123
+#: src/Admin/Diagnostics.php:174
 msgid "Time"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:124
+#: src/Admin/Diagnostics.php:175
 msgid "Where"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:125
+#: src/Admin/Diagnostics.php:176
 msgid "Message"
 msgstr ""
 
-#: src/Admin/Diagnostics.php:179
+#: src/Admin/Diagnostics.php:230
 msgid "Details"
 msgstr ""
 
@@ -429,7 +615,7 @@ msgid "No duplicates found."
 msgstr ""
 
 #: src/Admin/DuplicateChecker.php:177
-#: src/Admin/Settings.php:1430
+#: src/Admin/Settings.php:1548
 msgid "Value"
 msgstr ""
 
@@ -437,8 +623,8 @@ msgstr ""
 msgid "Posts"
 msgstr ""
 
-#: src/Admin/DuplicateChecker.php:210
-#: src/Admin/LinkAudit.php:842
+#: src/Admin/DuplicateChecker.php:213
+#: src/Admin/LinkAudit.php:855
 msgid "A scan is already in progress."
 msgstr ""
 
@@ -453,6 +639,12 @@ msgstr ""
 
 #: src/Admin/GoogleIndexingPage.php:112
 msgid "Pings Google's Indexing API on publish, update and delete using a Google Cloud service account. Google supports this API only for pages with job postings (JobPosting) and live streams (a video with a BroadcastEvent) — use it for those, and see Sitemaps and Search Console for everything else. For Bing, Yandex, Seznam and Naver, see the separate Instant Indexing (IndexNow) page instead — Google does not participate in IndexNow."
+msgstr ""
+
+#: src/Admin/GoogleIndexingPage.php:115
+#: src/Admin/ImageSeo.php:154
+#: src/Admin/IndexNowPage.php:182
+msgid "Settings saved."
 msgstr ""
 
 #: src/Admin/GoogleIndexingPage.php:133
@@ -672,7 +864,7 @@ msgstr ""
 msgid "Images without alt"
 msgstr ""
 
-#: src/Admin/ImageSeo.php:546
+#: src/Admin/ImageSeo.php:554
 msgid "The AI returned no usable text."
 msgstr ""
 
@@ -691,12 +883,12 @@ msgid "Deactivating…"
 msgstr ""
 
 #: src/Admin/ImportWizard.php:114
-#: src/Admin/ImportWizard.php:275
+#: src/Admin/ImportWizard.php:298
 msgid "Deactivated."
 msgstr ""
 
 #: src/Admin/ImportWizard.php:115
-#: src/Admin/ImportWizard.php:272
+#: src/Admin/ImportWizard.php:295
 msgid "Could not deactivate it automatically — deactivate it from the Plugins screen."
 msgstr ""
 
@@ -736,17 +928,27 @@ msgstr ""
 #. translators: %s: plugin name, e.g. "Yoast SEO".
 #: src/Admin/ImportWizard.php:179
 #, php-format
+msgid "%s is active for the whole network, so it is not switched off from here. Deactivate it in the Network Admin when you are ready; that affects every site of the network."
+msgstr ""
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:190
+#, php-format
 msgid "Deactivate %s now"
 msgstr ""
 
-#: src/Admin/ImportWizard.php:207
-#: src/Admin/ImportWizard.php:268
+#: src/Admin/ImportWizard.php:221
+#: src/Admin/ImportWizard.php:287
 msgid "Unknown source."
+msgstr ""
+
+#: src/Admin/ImportWizard.php:291
+msgid "This plugin is active for the whole network. Deactivate it in the Network Admin."
 msgstr ""
 
 #: src/Admin/IndexNowPage.php:108
 #: src/Admin/IndexNowPage.php:109
-#: src/Admin/Settings.php:1095
+#: src/Admin/Settings.php:1204
 msgid "Instant Indexing"
 msgstr ""
 
@@ -796,13 +998,6 @@ msgstr ""
 msgid "No valid URLs found in the pasted list."
 msgstr ""
 
-#: src/Admin/IndexNowPage.php:226
-#: src/Admin/RoleManager.php:275
-#: src/Admin/Settings.php:255
-#: src/Admin/Settings.php:256
-msgid "Settings"
-msgstr ""
-
 #: src/Admin/IndexNowPage.php:237
 msgid "Automatically ping IndexNow on publish, update and delete"
 msgstr ""
@@ -820,7 +1015,7 @@ msgid "Current key file"
 msgstr ""
 
 #: src/Admin/IndexNowPage.php:252
-#: src/Admin/Settings.php:925
+#: src/Admin/Settings.php:951
 msgid "open"
 msgstr ""
 
@@ -872,7 +1067,7 @@ msgid "URLs"
 msgstr ""
 
 #: src/Admin/IndexNowPage.php:347
-#: src/Admin/Settings.php:1593
+#: src/Admin/Settings.php:1711
 #: src/Schema/ContentTypes.php:104
 #: src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
@@ -890,23 +1085,23 @@ msgstr ""
 msgid "Manual paste"
 msgstr ""
 
-#: src/Admin/IndexNowPage.php:503
+#: src/Admin/IndexNowPage.php:506
 msgid "Unknown batch kind."
 msgstr ""
 
-#: src/Admin/IndexNowPage.php:516
+#: src/Admin/IndexNowPage.php:521
 msgid "Unknown post type."
 msgstr ""
 
 #. translators: %s: post type label, e.g. "Products".
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/IndexNowPage.php:547
-#: src/Admin/IndexNowPage.php:596
+#: src/Admin/IndexNowPage.php:552
+#: src/Admin/IndexNowPage.php:601
 #, php-format
 msgid "Bulk: %s"
 msgstr ""
 
-#: src/Admin/IndexNowPage.php:559
+#: src/Admin/IndexNowPage.php:564
 msgid "Unknown taxonomy."
 msgstr ""
 
@@ -1033,38 +1228,38 @@ msgstr ""
 msgid "Checked"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:552
+#: src/Admin/LinkAudit.php:555
 msgid "Preparing content scan…"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:721
-#: src/Admin/LinkAudit.php:872
-#: src/Admin/LinkAudit.php:1129
+#: src/Admin/LinkAudit.php:731
+#: src/Admin/LinkAudit.php:885
+#: src/Admin/LinkAudit.php:1144
 msgid "(no title)"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:761
+#: src/Admin/LinkAudit.php:771
 msgid "Preparing link checks…"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:1108
+#: src/Admin/LinkAudit.php:1123
 msgid "Template / rendered element"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:1109
+#: src/Admin/LinkAudit.php:1124
 msgid "Navigation menu"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:1110
-#: src/Admin/LinkAudit.php:1133
+#: src/Admin/LinkAudit.php:1125
+#: src/Admin/LinkAudit.php:1148
 msgid "Widget"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:1131
+#: src/Admin/LinkAudit.php:1146
 msgid "Menu"
 msgstr ""
 
-#: src/Admin/LinkAudit.php:1335
+#: src/Admin/LinkAudit.php:1355
 msgid "More than 10 redirects"
 msgstr ""
 
@@ -1105,7 +1300,7 @@ msgid "No image set"
 msgstr ""
 
 #: src/Admin/Metabox.php:424
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:613
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr ""
@@ -1241,8 +1436,74 @@ msgstr ""
 msgid "Create redirect"
 msgstr ""
 
-#: src/Admin/NotFoundMonitorPage.php:161
-msgid "Dismiss"
+#: src/Admin/RecommendedSetupSection.php:144
+msgid "Recommended setup"
+msgstr ""
+
+#. translators: %d: number of settings changed.
+#: src/Admin/RecommendedSetupSection.php:148
+#, php-format
+msgid "%d setting changed."
+msgid_plural "%d settings changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecommendedSetupSection.php:151
+msgid "The previous values are back."
+msgstr ""
+
+#: src/Admin/RecommendedSetupSection.php:157
+msgid "Everything on the list is already set as recommended."
+msgstr ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:163
+#, php-format
+msgid "%d recommended setting is not switched on yet. It is safe on practically every site; you can undo it with one click."
+msgid_plural "%d recommended settings are not switched on yet. They are safe on practically every site; you can undo them with one click."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:177
+#, php-format
+msgid "Apply %d recommended setting"
+msgid_plural "Apply all %d recommended settings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecommendedSetupSection.php:185
+msgid "Choose one by one"
+msgstr ""
+
+#: src/Admin/RecommendedSetupSection.php:186
+msgid "Not on this list on purpose, because they can break a layout, a function or the reachability of a site: combining, minifying or deferring files, critical CSS, HSTS, Content-Security-Policy, rules written to .htaccess, indexing pings, blocking crawlers, restricting the REST API and switching comments off. Set those yourself once you have checked them on your site."
+msgstr ""
+
+#: src/Admin/RecommendedSetupSection.php:191
+msgid "Apply ticked settings"
+msgstr ""
+
+#: src/Admin/RecommendedSetupSection.php:195
+msgid "Already set as recommended"
+msgstr ""
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:210
+#, php-format
+msgid "The last run changed %d setting."
+msgid_plural "The last run changed %d settings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RecommendedSetupSection.php:214
+msgid "Undo the last run"
+msgstr ""
+
+#. translators: %s: names of active SEO plugins.
+#: src/Admin/RecommendedSetupSection.php:243
+#, php-format
+msgid "Also active: %s. Both plugins would print titles, meta tags and schema. Import its data with the Import Wizard and deactivate it, or switch on Coexistence Mode (Settings > General) before relying on this plugin's output."
 msgstr ""
 
 #: src/Admin/RedirectsPage.php:81
@@ -1409,7 +1670,7 @@ msgid "auto-deactivated: unsafe pattern"
 msgstr ""
 
 #: src/Admin/RedirectsPage.php:367
-#: src/Admin/Settings.php:1011
+#: src/Admin/Settings.php:1037
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr ""
@@ -1424,11 +1685,6 @@ msgstr ""
 
 #: src/Admin/RedirectsPage.php:374
 msgid "Delete this redirect?"
-msgstr ""
-
-#: src/Admin/RedirectsPage.php:375
-#: src/Crawl/IndexNow.php:149
-msgid "Delete"
 msgstr ""
 
 #: src/Admin/RedirectsPage.php:390
@@ -1486,237 +1742,243 @@ msgid "Save roles"
 msgstr ""
 
 #: src/Admin/Settings.php:48
-#: src/Admin/Settings.php:596
+#: src/Admin/Settings.php:615
 msgid "Sitemaps"
 msgstr ""
 
 #: src/Admin/Settings.php:49
-#: src/Admin/Settings.php:600
-#: src/Admin/Settings.php:1707
+#: src/Admin/Settings.php:620
+#: src/Admin/Settings.php:1825
 msgid "Security Headers"
 msgstr ""
 
 #: src/Admin/Settings.php:50
-#: src/Admin/Settings.php:599
-#: src/Admin/Settings.php:1222
+#: src/Admin/Settings.php:619
+#: src/Admin/Settings.php:1327
 msgid "WordPress Cleanup"
 msgstr ""
 
-#: src/Admin/Settings.php:309
+#: src/Admin/Settings.php:51
+#: src/Admin/Settings.php:617
+#: src/Admin/Settings.php:1183
+msgid "Webmaster Verification"
+msgstr ""
+
+#: src/Admin/Settings.php:314
 msgid "Scanning your home page and a few sample pages…"
 msgstr ""
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:311
+#: src/Admin/Settings.php:316
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr ""
 
-#: src/Admin/Settings.php:313
+#: src/Admin/Settings.php:318
 msgid "No external resources found — nothing to suggest."
 msgstr ""
 
-#: src/Admin/Settings.php:314
+#: src/Admin/Settings.php:319
 msgid "Origin"
 msgstr ""
 
-#: src/Admin/Settings.php:315
+#: src/Admin/Settings.php:320
 msgid "What loads from it"
 msgstr ""
 
-#: src/Admin/Settings.php:316
+#: src/Admin/Settings.php:321
 msgid "Pages"
 msgstr ""
 
-#: src/Admin/Settings.php:317
+#: src/Admin/Settings.php:322
 msgid "Suggested hint"
 msgstr ""
 
-#: src/Admin/Settings.php:318
+#: src/Admin/Settings.php:323
 msgid "already in your hints"
 msgstr ""
 
-#: src/Admin/Settings.php:319
+#: src/Admin/Settings.php:324
 msgid "Add checked to Resource Hints"
 msgstr ""
 
-#: src/Admin/Settings.php:320
+#: src/Admin/Settings.php:325
 msgid "preconnect opens the connection early (use it for the few origins that block rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name and suits images and embeds; preload fetches a specific file (a font) before the browser would find it. Keep the list short — a handful of well-chosen hints beats many."
 msgstr ""
 
-#: src/Admin/Settings.php:554
+#: src/Admin/Settings.php:573
 msgid "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-age of at least 31536000 seconds (one year)."
 msgstr ""
 
-#: src/Admin/Settings.php:595
+#: src/Admin/Settings.php:614
 msgid "Content Types"
 msgstr ""
 
-#: src/Admin/Settings.php:597
+#: src/Admin/Settings.php:616
 msgid "Crawl"
 msgstr ""
 
-#: src/Admin/Settings.php:598
+#: src/Admin/Settings.php:618
 msgid "Performance"
 msgstr ""
 
-#: src/Admin/Settings.php:601
+#: src/Admin/Settings.php:621
 msgid "Server"
 msgstr ""
 
-#: src/Admin/Settings.php:607
+#: src/Admin/Settings.php:627
 msgid "Cyrus SEO Toolkit Settings"
 msgstr ""
 
-#: src/Admin/Settings.php:712
+#: src/Admin/Settings.php:738
 msgid "Coexistence with another SEO plugin"
 msgstr ""
 
-#: src/Admin/Settings.php:712
+#: src/Admin/Settings.php:738
 msgid "Cyrus SEO Toolkit is meant to replace Yoast SEO or Rank Math, not run alongside them. If you need to keep one of them active anyway (e.g. for a feature Cyrus SEO Toolkit doesn't have), set this to stop Cyrus SEO Toolkit printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output — leaving all of that to the other plugin, so you never get duplicate tags. The Bulk Editor's Title/Description/Canonical columns then read and write that plugin's own fields instead of Cyrus SEO Toolkit's. Everything else (sitemaps, hreflang, redirects, 404 monitor, IndexNow, Link Audit, Duplicate Checker, Role Manager, Performance) is unaffected."
 msgstr ""
 
-#: src/Admin/Settings.php:715
+#: src/Admin/Settings.php:741
 msgid "Leave title/meta output to"
 msgstr ""
 
-#: src/Admin/Settings.php:717
+#: src/Admin/Settings.php:743
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr ""
 
-#: src/Admin/Settings.php:718
+#: src/Admin/Settings.php:744
 msgid "Yoast SEO"
 msgstr ""
 
-#: src/Admin/Settings.php:719
+#: src/Admin/Settings.php:745
 msgid "Rank Math"
 msgstr ""
 
-#: src/Admin/Settings.php:724
-#: src/Admin/Settings.php:746
+#: src/Admin/Settings.php:750
+#: src/Admin/Settings.php:772
 msgid "Separator"
 msgstr ""
 
-#: src/Admin/Settings.php:725
+#: src/Admin/Settings.php:751
 msgid "Home title template"
 msgstr ""
 
-#: src/Admin/Settings.php:726
+#: src/Admin/Settings.php:752
 msgid "Home description template"
 msgstr ""
 
-#: src/Admin/Settings.php:729
+#: src/Admin/Settings.php:755
 msgid "Site represents"
 msgstr ""
 
-#: src/Admin/Settings.php:731
+#: src/Admin/Settings.php:757
 msgid "An organization"
 msgstr ""
 
-#: src/Admin/Settings.php:732
+#: src/Admin/Settings.php:758
 msgid "A person"
 msgstr ""
 
-#: src/Admin/Settings.php:733
+#: src/Admin/Settings.php:759
 msgid "A local business"
 msgstr ""
 
-#: src/Admin/Settings.php:737
+#: src/Admin/Settings.php:763
 msgid "Organization/person/business name"
 msgstr ""
 
-#: src/Admin/Settings.php:738
+#: src/Admin/Settings.php:764
 msgid "Twitter/X @handle for the site"
 msgstr ""
 
-#: src/Admin/Settings.php:739
+#: src/Admin/Settings.php:765
 msgid "Default Twitter/X @handle for authors"
 msgstr ""
 
-#: src/Admin/Settings.php:742
+#: src/Admin/Settings.php:768
 #: src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr ""
 
-#: src/Admin/Settings.php:743
+#: src/Admin/Settings.php:769
 msgid "Show the trail from the home page to the current page with the \"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or seooptimierung_breadcrumbs() in your theme. The same trail is written into the structured data (BreadcrumbList)."
 msgstr ""
 
-#: src/Admin/Settings.php:745
+#: src/Admin/Settings.php:771
 msgid "Label of the first crumb"
 msgstr ""
 
-#: src/Admin/Settings.php:747
+#: src/Admin/Settings.php:773
 msgid "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 
-#: src/Admin/Settings.php:748
+#: src/Admin/Settings.php:774
 msgid "Link the current page in the trail"
 msgstr ""
 
-#: src/Admin/Settings.php:750
+#: src/Admin/Settings.php:776
 msgid "Local business details"
 msgstr ""
 
-#: src/Admin/Settings.php:750
+#: src/Admin/Settings.php:776
 msgid "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 
-#: src/Admin/Settings.php:753
+#: src/Admin/Settings.php:779
 #: src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr ""
 
-#: src/Admin/Settings.php:754
+#: src/Admin/Settings.php:780
 #: src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244
 #: src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr ""
 
-#: src/Admin/Settings.php:755
+#: src/Admin/Settings.php:781
 msgid "State/region"
 msgstr ""
 
-#: src/Admin/Settings.php:756
+#: src/Admin/Settings.php:782
 #: src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr ""
 
-#: src/Admin/Settings.php:757
+#: src/Admin/Settings.php:783
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr ""
 
-#: src/Admin/Settings.php:758
+#: src/Admin/Settings.php:784
 msgid "Telephone"
 msgstr ""
 
-#: src/Admin/Settings.php:759
+#: src/Admin/Settings.php:785
 msgid "Price range (e.g. $$ or €€)"
 msgstr ""
 
-#: src/Admin/Settings.php:760
+#: src/Admin/Settings.php:786
 #: src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436
 #: src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr ""
 
-#: src/Admin/Settings.php:761
+#: src/Admin/Settings.php:787
 #: src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437
 #: src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr ""
 
-#: src/Admin/Settings.php:763
+#: src/Admin/Settings.php:789
 msgid "Opening hours — one line per rule: comma-separated two-letter days, a space, then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa 10:00-14:00\" on two lines."
 msgstr ""
 
-#: src/Admin/Settings.php:764
+#: src/Admin/Settings.php:790
 #: src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
@@ -1724,974 +1986,1080 @@ msgstr ""
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:780
-#: src/Admin/Settings.php:795
+#: src/Admin/Settings.php:806
+#: src/Admin/Settings.php:821
 #, php-format
 msgid "%s title template"
 msgstr ""
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:812
 #, php-format
 msgid "%s description template"
 msgstr ""
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:837
 msgid "Title template"
 msgstr ""
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:838
 msgid "Description template"
 msgstr ""
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:873
+#: src/Admin/Settings.php:899
 #, php-format
 msgid "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google Search Console and Bing Webmaster Tools — it lists every sitemap switched on below."
 msgstr ""
 
-#: src/Admin/Settings.php:881
+#: src/Admin/Settings.php:907
 msgid "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace it)"
 msgstr ""
 
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:913
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr ""
 
-#: src/Admin/Settings.php:891
+#: src/Admin/Settings.php:917
 msgid "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this plugin's sitemaps normally list them as xhtml:link entries alongside the per-page <link rel=\"alternate\"> tags in the document head. Turn this off to have hreflang live only on the pages themselves — some setups prefer one single source of truth rather than two places search engines could theoretically disagree on."
 msgstr ""
 
-#: src/Admin/Settings.php:896
+#: src/Admin/Settings.php:922
 msgid "On"
 msgstr ""
 
-#: src/Admin/Settings.php:897
+#: src/Admin/Settings.php:923
 msgid "Sitemap"
 msgstr ""
 
-#: src/Admin/Settings.php:898
+#: src/Admin/Settings.php:924
 msgid "File name"
 msgstr ""
 
-#: src/Admin/Settings.php:904
+#: src/Admin/Settings.php:930
 msgid "Sitemap index"
 msgstr ""
 
-#: src/Admin/Settings.php:931
+#: src/Admin/Settings.php:957
 msgid "Leave a file name empty to use its default (shown greyed out). Names may contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with another sitemap is replaced by the default. Pages beyond the first one get a number appended automatically (sitemap_posts_2.xml)."
 msgstr ""
 
-#: src/Admin/Settings.php:934
+#: src/Admin/Settings.php:960
 msgid "Images: switching the image sitemap on moves the image entries out of the page/post sitemaps into sitemap_images.xml; switching it off keeps them inside the page/post sitemaps. Videos: the video sitemap lists self-hosted <video poster> elements and YouTube embeds, but only with a real thumbnail (Vimeo currently doesn't qualify); switched off, no video entries are written anywhere."
 msgstr ""
 
-#: src/Admin/Settings.php:937
+#: src/Admin/Settings.php:963
 msgid "Google News: a separate sitemap listing only article-like content (non-hierarchical public post types) published in the last 48 hours, capped at 1000 URLs. It disappears from the index automatically whenever nothing currently qualifies — Google News enrollment itself is a separate application."
 msgstr ""
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:996
 #, php-format
 msgid "%s (content type)"
 msgstr ""
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:973
+#: src/Admin/Settings.php:999
 #, php-format
 msgid "%s (taxonomy)"
 msgstr ""
 
-#: src/Admin/Settings.php:1000
+#: src/Admin/Settings.php:1026
 msgid "Detected environment"
 msgstr ""
 
-#: src/Admin/Settings.php:1002
+#: src/Admin/Settings.php:1028
 msgid "Looks like staging/development"
 msgstr ""
 
-#: src/Admin/Settings.php:1003
+#: src/Admin/Settings.php:1029
 msgid "Looks like production"
 msgstr ""
 
-#: src/Admin/Settings.php:1009
+#: src/Admin/Settings.php:1035
 msgid "Currently indexable by search engines"
 msgstr ""
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1015
+#: src/Admin/Settings.php:1041
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr ""
 
-#: src/Admin/Settings.php:1035
+#: src/Admin/Settings.php:1061
 msgid "this plugin's staging override, and WordPress' own \"Discourage search engines\" setting"
 msgstr ""
 
-#: src/Admin/Settings.php:1039
+#: src/Admin/Settings.php:1065
 msgid "this plugin's staging override, above"
 msgstr ""
 
-#: src/Admin/Settings.php:1042
+#: src/Admin/Settings.php:1068
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 
-#: src/Admin/Settings.php:1064
-msgid "A staging/development site is also automatically flagged with a dismissible admin notice suggesting this same setting — this checkbox is the same override, just reachable without waiting for that notice."
+#: src/Admin/Settings.php:1090
+msgid "Paste either the code or the whole meta tag the service gives you; the tag is printed in the head of every page. Use these fields when the service lets you verify with an HTML tag."
 msgstr ""
 
-#: src/Admin/Settings.php:1065
-msgid "Noindex this entire site (staging/development override) — overrides every other robots setting on every page"
+#: src/Admin/Settings.php:1093
+msgid "Google Search Console"
 msgstr ""
 
-#: src/Admin/Settings.php:1067
-msgid "Custom robots.txt rules"
+#: src/Admin/Settings.php:1093
+msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr ""
 
-#: src/Admin/Settings.php:1068
-msgid "Block known AI training crawlers"
+#: src/Admin/Settings.php:1094
+msgid "Bing Webmaster Tools"
 msgstr ""
 
-#: src/Admin/Settings.php:1069
-msgid "Enable /llms.txt (links plus each page's meta description)"
+#: src/Admin/Settings.php:1094
+msgid "Add a site > HTML Meta Tag."
 msgstr ""
 
-#: src/Admin/Settings.php:1070
-msgid "Enable /llms-full.txt (additionally includes each page's body text)"
+#: src/Admin/Settings.php:1095
+msgid "Pinterest"
 msgstr ""
 
-#: src/Admin/Settings.php:1071
-msgid "Custom llms.txt content (appended after the generated list)"
+#: src/Admin/Settings.php:1095
+msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr ""
 
-#: src/Admin/Settings.php:1072
-msgid "Google verification code"
+#: src/Admin/Settings.php:1096
+msgid "Yandex Webmaster"
 msgstr ""
 
-#: src/Admin/Settings.php:1072
-#: src/Admin/Settings.php:1073
-#: src/Admin/Settings.php:1074
-#: src/Admin/Settings.php:1075
-#: src/Admin/Settings.php:1076
+#: src/Admin/Settings.php:1096
+#: src/Admin/Settings.php:1101
+msgid "Add site > Meta tag."
+msgstr ""
+
+#: src/Admin/Settings.php:1097
+msgid "Baidu Webmaster"
+msgstr ""
+
+#: src/Admin/Settings.php:1097
+msgid "Site verification > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php:1098
+msgid "Facebook / Meta"
+msgstr ""
+
+#: src/Admin/Settings.php:1098
+msgid "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
+msgstr ""
+
+#: src/Admin/Settings.php:1099
+msgid "Ahrefs Webmaster Tools"
+msgstr ""
+
+#: src/Admin/Settings.php:1099
+msgid "Project > Ownership verification > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php:1100
+msgid "Naver Search Advisor"
+msgstr ""
+
+#: src/Admin/Settings.php:1100
+msgid "Site registration > HTML tag."
+msgstr ""
+
+#: src/Admin/Settings.php:1101
+msgid "Seznam Webmaster"
+msgstr ""
+
+#: src/Admin/Settings.php:1106
 msgid "Code or the whole meta tag"
 msgstr ""
 
-#: src/Admin/Settings.php:1073
-msgid "Bing verification code"
+#: src/Admin/Settings.php:1110
+msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr ""
 
-#: src/Admin/Settings.php:1074
-msgid "Baidu verification code"
+#: src/Admin/Settings.php:1111
+msgid "Paste the meta tags exactly as the service shows them, one per line. Only <meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags are used; scripts, files and other markup are dropped when you save, and a tag one of the fields above already prints is not printed twice. If a service wants a script or a file instead, use its own method."
 msgstr ""
 
-#: src/Admin/Settings.php:1075
-msgid "Pinterest verification code"
+#: src/Admin/Settings.php:1122
+msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
 msgstr ""
 
-#: src/Admin/Settings.php:1076
-msgid "Yandex verification code"
+#: src/Admin/Settings.php:1148
+msgid "Open the files"
 msgstr ""
 
-#: src/Admin/Settings.php:1077
+#: src/Admin/Settings.php:1157
+msgid "(save first to see changes)"
+msgstr ""
+
+#: src/Admin/Settings.php:1166
+msgid "A staging/development site is also automatically flagged with a dismissible admin notice suggesting this same setting — this checkbox is the same override, just reachable without waiting for that notice."
+msgstr ""
+
+#: src/Admin/Settings.php:1167
+msgid "Noindex this entire site (staging/development override) — overrides every other robots setting on every page"
+msgstr ""
+
+#: src/Admin/Settings.php:1169
+msgid "Custom robots.txt rules"
+msgstr ""
+
+#: src/Admin/Settings.php:1170
+msgid "Block known AI training crawlers"
+msgstr ""
+
+#: src/Admin/Settings.php:1171
+msgid "Enable /llms.txt (links plus each page's meta description)"
+msgstr ""
+
+#: src/Admin/Settings.php:1172
+msgid "Enable /llms-full.txt (additionally includes each page's body text)"
+msgstr ""
+
+#: src/Admin/Settings.php:1173
+msgid "Custom llms.txt content (appended after the generated list)"
+msgstr ""
+
+#: src/Admin/Settings.php:1174
+msgid "Custom llms-full.txt content (appended after the generated list; while empty, the llms.txt text above is used)"
+msgstr ""
+
+#: src/Admin/Settings.php:1176
+msgid "Enable /humans.txt (a plain-text note about the people and the site behind it)"
+msgstr ""
+
+#: src/Admin/Settings.php:1177
+msgid "Text of humans.txt (while empty, only a few facts about the site are listed)"
+msgstr ""
+
+#: src/Admin/Settings.php:1179
+msgid "Webmaster verification"
+msgstr ""
+
+#. translators: %s: link to the Webmaster Verification settings tab.
+#: src/Admin/Settings.php:1182
+#, php-format
+msgid "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others moved to %s."
+msgstr ""
+
+#: src/Admin/Settings.php:1186
 msgid "When a published page's address changes, redirect the old address to the new one (301)"
 msgstr ""
 
-#: src/Admin/Settings.php:1078
+#: src/Admin/Settings.php:1187
 msgid "...and change links to the old address in your content and menus to the new one"
 msgstr ""
 
-#: src/Admin/Settings.php:1079
+#: src/Admin/Settings.php:1188
 msgid "Disable author archives"
 msgstr ""
 
-#: src/Admin/Settings.php:1080
+#: src/Admin/Settings.php:1189
 msgid "Disable date archives"
 msgstr ""
 
-#: src/Admin/Settings.php:1083
+#: src/Admin/Settings.php:1192
 msgid "Attachment pages"
 msgstr ""
 
-#: src/Admin/Settings.php:1085
+#: src/Admin/Settings.php:1194
 msgid "Redirect to the parent post (recommended)"
 msgstr ""
 
-#: src/Admin/Settings.php:1086
+#: src/Admin/Settings.php:1195
 msgid "Keep accessible, but noindex them"
 msgstr ""
 
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1196
 msgid "Leave to WordPress core"
 msgstr ""
 
-#: src/Admin/Settings.php:1091
+#: src/Admin/Settings.php:1200
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr ""
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1094
+#: src/Admin/Settings.php:1203
 #, php-format
 msgid "Moved to the %s page — enable it, optionally set a custom API key, and submit URLs manually or in one click there."
 msgstr ""
 
-#: src/Admin/Settings.php:1100
+#: src/Admin/Settings.php:1209
 msgid "x-default hreflang"
 msgstr ""
 
-#: src/Admin/Settings.php:1104
+#: src/Admin/Settings.php:1213
 msgid "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-hreflang) actually provides alternate-language URLs — with none active, no hreflang or x-default tags are output at all."
 msgstr ""
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1226
 #: src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr ""
 
-#: src/Admin/Settings.php:1136
+#: src/Admin/Settings.php:1245
 msgid "The Schema.org type written into your structured data (the name in brackets is the exact value). Pick the most specific one that fits; \"Local business (generic)\" if none does."
 msgstr ""
 
-#: src/Admin/Settings.php:1147
+#: src/Admin/Settings.php:1256
 msgid "WPML/Polylang's default language"
 msgstr ""
 
-#: src/Admin/Settings.php:1148
+#: src/Admin/Settings.php:1257
 msgid "Off"
 msgstr ""
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1171
+#: src/Admin/Settings.php:1280
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr ""
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1300
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr ""
 
-#: src/Admin/Settings.php:1202
-msgid "Load all other stylesheets non-blocking"
+#. translators: %s: link to the Critical CSS screen.
+#: src/Admin/Settings.php:1304
+#, php-format
+msgid "Everything about critical CSS, including loading the other stylesheets non-blocking, is on its own screen: %s."
 msgstr ""
 
-#: src/Admin/Settings.php:1204
+#: src/Admin/Settings.php:1309
 msgid "Resource hints"
 msgstr ""
 
-#: src/Admin/Settings.php:1204
+#: src/Admin/Settings.php:1309
 msgid "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and optional as=…, type=… and crossorigin — e.g. the two lines below cover a typical Google Fonts setup."
 msgstr ""
 
-#: src/Admin/Settings.php:1209
+#: src/Admin/Settings.php:1314
 msgid "Resource hints (output early in <head>)"
 msgstr ""
 
-#: src/Admin/Settings.php:1212
+#: src/Admin/Settings.php:1317
 msgid "Scan site for suggestions"
 msgstr ""
 
-#: src/Admin/Settings.php:1214
+#: src/Admin/Settings.php:1319
 msgid "Loads your home page and the newest post of a few content types, plus the stylesheets they use, and lists every external origin they pull scripts, styles, fonts, images, embeds and media from — with how often, on how many pages, and whether a hint already exists. Pick which suggested hints to add; nothing is inserted or saved automatically."
 msgstr ""
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1221
+#: src/Admin/Settings.php:1326
 #, php-format
 msgid "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other \"unused WordPress features\" switches now have their own page: %s."
 msgstr ""
 
-#: src/Admin/Settings.php:1233
+#: src/Admin/Settings.php:1338
 msgid "The cache was cleared."
 msgstr ""
 
-#: src/Admin/Settings.php:1237
+#: src/Admin/Settings.php:1342
 msgid "Combine and minify stylesheets and scripts"
 msgstr ""
 
-#: src/Admin/Settings.php:1238
+#: src/Admin/Settings.php:1343
 msgid "Files of this site that load next to each other are written into one cached file, optionally minified, so the browser needs fewer requests. The order WordPress decided on is kept; files that cannot be combined safely (other sites' files, conditional stylesheets, scripts with inline code or translations, scripts starting with \"use strict\") stay as they are. Everything is off by default — switch one thing on, open your site in a private window and look through the important pages. Add ?seo_wp_no_optimize=1 to any address to see that page without any of this."
 msgstr ""
 
-#: src/Admin/Settings.php:1241
+#: src/Admin/Settings.php:1346
 msgid "Combine stylesheets (CSS) into one file"
 msgstr ""
 
-#: src/Admin/Settings.php:1242
+#: src/Admin/Settings.php:1347
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr ""
 
-#: src/Admin/Settings.php:1243
-msgid "Loading stylesheets non-blocking (\"defer\") is the checkbox further down, below the critical CSS box, and applies to the combined files too."
+#: src/Admin/Settings.php:1348
+msgid "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS screen and applies to the combined files too."
 msgstr ""
 
-#: src/Admin/Settings.php:1244
+#: src/Admin/Settings.php:1349
 msgid "Never touch these stylesheets"
 msgstr ""
 
-#: src/Admin/Settings.php:1245
+#: src/Admin/Settings.php:1350
 msgid "One entry per line: a handle (e.g. elementor-frontend) or a part of the file address (e.g. /plugins/slider/). Lines starting with # are comments."
 msgstr ""
 
-#: src/Admin/Settings.php:1247
+#: src/Admin/Settings.php:1352
 msgid "Combine scripts (JavaScript) into one file"
 msgstr ""
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1353
 msgid "Minify scripts (careful: removes comments and extra spaces; files ending in .min.js are left as they are)"
 msgstr ""
 
-#: src/Admin/Settings.php:1249
+#: src/Admin/Settings.php:1354
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr ""
 
-#: src/Admin/Settings.php:1250
+#: src/Admin/Settings.php:1355
 msgid "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 
-#: src/Admin/Settings.php:1251
+#: src/Admin/Settings.php:1356
 msgid "Defer and async use WordPress's own script loading, which keeps dependencies and inline code intact. What it cannot see is code printed by hand into a page that expects a script to be there already — typically inline jQuery(…) code. That is why jQuery is excluded below until you change the list. If something stops working, add the script's handle to the list or switch the option off."
 msgstr ""
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1362
 msgid "Never touch these scripts"
 msgstr ""
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1266
+#: src/Admin/Settings.php:1371
 #, php-format
 msgid "Generated files: %1$s (%2$s). They are rebuilt automatically when a file changes and removed when the theme or a plugin changes."
 msgstr ""
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1375
 msgid "Clear the cache now"
 msgstr ""
 
-#: src/Admin/Settings.php:1333
+#: src/Admin/Settings.php:1450
 msgid "WordPress ships with features that many sites never use but that still add markup, requests or attack surface. Every switch below is off by default — turn on only what your site genuinely does without, and read the \"only needed if\" note first."
 msgstr ""
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1453
 msgid "Page source (<head> and headers)"
 msgstr ""
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1453
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr ""
 
-#: src/Admin/Settings.php:1337
+#: src/Admin/Settings.php:1454
 msgid "Remove the WordPress version (generator tag)"
 msgstr ""
 
-#: src/Admin/Settings.php:1337
+#: src/Admin/Settings.php:1454
 msgid "Harmless to remove. The version can still leak through \"?ver=\" asset URLs unless you also strip those below."
 msgstr ""
 
-#: src/Admin/Settings.php:1338
+#: src/Admin/Settings.php:1455
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr ""
 
-#: src/Admin/Settings.php:1338
+#: src/Admin/Settings.php:1455
 msgid "Only needed if you publish with an old desktop blogging client or XML-RPC based tool."
 msgstr ""
 
-#: src/Admin/Settings.php:1339
+#: src/Admin/Settings.php:1456
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr ""
 
-#: src/Admin/Settings.php:1339
+#: src/Admin/Settings.php:1456
 msgid "Windows Live Writer is discontinued; there is practically no case where this is still needed."
 msgstr ""
 
-#: src/Admin/Settings.php:1340
+#: src/Admin/Settings.php:1457
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr ""
 
-#: src/Admin/Settings.php:1340
+#: src/Admin/Settings.php:1457
 msgid "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 
-#: src/Admin/Settings.php:1341
+#: src/Admin/Settings.php:1458
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr ""
 
-#: src/Admin/Settings.php:1341
+#: src/Admin/Settings.php:1458
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 
-#: src/Admin/Settings.php:1342
+#: src/Admin/Settings.php:1459
 msgid "Remove RSS feed auto-discovery links"
 msgstr ""
 
-#: src/Admin/Settings.php:1342
+#: src/Admin/Settings.php:1459
 msgid "Only needed if visitors subscribe by pasting your site address into a feed reader; the feeds themselves keep working."
 msgstr ""
 
-#: src/Admin/Settings.php:1343
+#: src/Admin/Settings.php:1460
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr ""
 
-#: src/Admin/Settings.php:1343
+#: src/Admin/Settings.php:1460
 msgid "Only needed if an app or tool finds your REST API by discovery; the API itself stays reachable."
 msgstr ""
 
-#: src/Admin/Settings.php:1344
+#: src/Admin/Settings.php:1461
+#: src/Support/RecommendedSetup.php:95
 msgid "Remove the X-Pingback header"
 msgstr ""
 
-#: src/Admin/Settings.php:1344
+#: src/Admin/Settings.php:1461
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr ""
 
-#: src/Admin/Settings.php:1345
+#: src/Admin/Settings.php:1462
 msgid "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 
-#: src/Admin/Settings.php:1345
+#: src/Admin/Settings.php:1462
 msgid "Only needed if other sites embed your posts as preview cards, or you paste links to your own posts into the editor and expect a card."
 msgstr ""
 
-#: src/Admin/Settings.php:1346
+#: src/Admin/Settings.php:1463
+#: src/Support/RecommendedSetup.php:96
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr ""
 
-#: src/Admin/Settings.php:1346
+#: src/Admin/Settings.php:1463
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1465
 msgid "Scripts and styles loaded on every page"
 msgstr ""
 
-#: src/Admin/Settings.php:1349
+#: src/Admin/Settings.php:1466
 msgid "Disable emoji scripts and styles"
 msgstr ""
 
-#: src/Admin/Settings.php:1349
+#: src/Admin/Settings.php:1466
 msgid "Modern browsers draw emoji natively; only very old browsers lose the emoji images."
 msgstr ""
 
-#: src/Admin/Settings.php:1350
+#: src/Admin/Settings.php:1467
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr ""
 
-#: src/Admin/Settings.php:1350
+#: src/Admin/Settings.php:1467
 msgid "Only needed if your theme or a plugin shows Dashicons icons on the public site."
 msgstr ""
 
-#: src/Admin/Settings.php:1351
+#: src/Admin/Settings.php:1468
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr ""
 
-#: src/Admin/Settings.php:1351
+#: src/Admin/Settings.php:1468
 msgid "Only for classic themes whose content does not use block styling. Block themes and block-built pages need these styles — test before enabling."
 msgstr ""
 
-#: src/Admin/Settings.php:1352
+#: src/Admin/Settings.php:1469
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr ""
 
-#: src/Admin/Settings.php:1352
+#: src/Admin/Settings.php:1469
 msgid "Only for classic themes without theme.json. Block themes build their whole look from these styles — leave off there."
 msgstr ""
 
-#: src/Admin/Settings.php:1353
+#: src/Admin/Settings.php:1470
 msgid "Remove jQuery Migrate"
 msgstr ""
 
-#: src/Admin/Settings.php:1353
+#: src/Admin/Settings.php:1470
 msgid "Only needed if an old theme or plugin still uses jQuery functions that were removed from current jQuery. If something on the page breaks, switch it back off."
 msgstr ""
 
-#: src/Admin/Settings.php:1354
+#: src/Admin/Settings.php:1471
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr ""
 
-#: src/Admin/Settings.php:1354
+#: src/Admin/Settings.php:1471
 msgid "Some caches and CDNs then store assets more aggressively, but browsers also no longer re-download a file automatically after a plugin or theme update — purge your cache after updates."
 msgstr ""
 
-#: src/Admin/Settings.php:1355
+#: src/Admin/Settings.php:1472
 msgid "Block Google Maps scripts from loading"
 msgstr ""
 
-#: src/Admin/Settings.php:1355
+#: src/Admin/Settings.php:1472
 msgid "Only needed if a theme or plugin shows a Google map. Use it when a plugin loads the Maps API on pages that have no map."
 msgstr ""
 
-#: src/Admin/Settings.php:1357
+#: src/Admin/Settings.php:1474
 #: src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr ""
 
-#: src/Admin/Settings.php:1358
+#: src/Admin/Settings.php:1475
+#: src/Support/RecommendedSetup.php:99
 msgid "Don't link inserted images to their attachment page"
 msgstr ""
 
-#: src/Admin/Settings.php:1358
+#: src/Admin/Settings.php:1475
 msgid "Stops images in content from linking to a thin attachment page. Only needed if you actually want visitors to land on attachment pages."
 msgstr ""
 
-#: src/Admin/Settings.php:1360
+#: src/Admin/Settings.php:1477
 msgid "Features and endpoints"
 msgstr ""
 
-#: src/Admin/Settings.php:1360
+#: src/Admin/Settings.php:1477
 msgid "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 
-#: src/Admin/Settings.php:1361
+#: src/Admin/Settings.php:1478
 msgid "Disable XML-RPC"
 msgstr ""
 
-#: src/Admin/Settings.php:1361
+#: src/Admin/Settings.php:1478
 msgid "Only needed for Jetpack, some old mobile/desktop publishing apps and pingbacks."
 msgstr ""
 
-#: src/Admin/Settings.php:1362
+#: src/Admin/Settings.php:1479
 msgid "Disable self-pingbacks"
 msgstr ""
 
-#: src/Admin/Settings.php:1362
+#: src/Admin/Settings.php:1479
 msgid "Linking to your own posts no longer pings them. There is rarely a reason to want those pings."
 msgstr ""
 
-#: src/Admin/Settings.php:1363
+#: src/Admin/Settings.php:1480
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr ""
 
-#: src/Admin/Settings.php:1363
+#: src/Admin/Settings.php:1480
 msgid "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 
-#: src/Admin/Settings.php:1364
+#: src/Admin/Settings.php:1481
 msgid "Restrict the REST API to logged-in users"
 msgstr ""
 
-#: src/Admin/Settings.php:1364
-msgid "Careful: many themes, page builders and the block editor itself rely on the REST API, including for visitors who aren't logged in — test thoroughly before relying on this in production. This also blocks the slim-hreflang companion plugin's multisite manifest route, so hreflang sync between your sites stops unless you exempt that route yourself."
+#: src/Admin/Settings.php:1481
+msgid "Careful: many themes, page builders and the block editor itself rely on the REST API, including for visitors who aren't logged in — test thoroughly before relying on this in production. It also stops server-to-server callbacks that sign in with a secret of their own instead of a WordPress session; list those below."
 msgstr ""
 
-#: src/Admin/Settings.php:1365
+#: src/Admin/Settings.php:1482
+msgid "Routes that stay open"
+msgstr ""
+
+#: src/Admin/Settings.php:1482
+msgid "One route per line, and everything below it stays reachable — wopcart/v1/connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for hreflang sync between your sites. Only routes listed here are open; everything else stays locked. Leave empty if nothing on this site is called from outside."
+msgstr ""
+
+#: src/Admin/Settings.php:1483
 msgid "Disable application passwords"
 msgstr ""
 
-#: src/Admin/Settings.php:1365
+#: src/Admin/Settings.php:1483
 msgid "Only needed if an app, script or integration logs in to the REST API with an application password (e.g. a headless front end or an automation tool)."
 msgstr ""
 
-#: src/Admin/Settings.php:1366
+#: src/Admin/Settings.php:1484
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 
-#: src/Admin/Settings.php:1366
+#: src/Admin/Settings.php:1484
 msgid "Only needed if a front end or app reads author data from the public REST API. Author archive pages keep working at their normal URLs."
 msgstr ""
 
-#: src/Admin/Settings.php:1367
+#: src/Admin/Settings.php:1485
+#: src/Support/RecommendedSetup.php:101
 msgid "Show one neutral login error message"
 msgstr ""
 
-#: src/Admin/Settings.php:1367
+#: src/Admin/Settings.php:1485
 msgid "Replaces \"unknown username\" / \"wrong password\" with a single message so the login form doesn't reveal which usernames exist."
 msgstr ""
 
-#: src/Admin/Settings.php:1369
+#: src/Admin/Settings.php:1487
 msgid "Comments"
 msgstr ""
 
-#: src/Admin/Settings.php:1370
+#: src/Admin/Settings.php:1488
 msgid "Disable comments sitewide (closes comments and pings, hides the Comments admin menu)"
 msgstr ""
 
-#: src/Admin/Settings.php:1370
+#: src/Admin/Settings.php:1488
 msgid "Only needed if your site has a discussion. Existing comments are kept in the database."
 msgstr ""
 
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1489
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr ""
 
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1489
 msgid "Takes away the main incentive for link-spam comments; commenters' links are only ever useful on a very open community blog."
 msgstr ""
 
-#: src/Admin/Settings.php:1373
+#: src/Admin/Settings.php:1491
 msgid "Database and admin load"
 msgstr ""
 
-#: src/Admin/Settings.php:1374
+#: src/Admin/Settings.php:1492
 msgid "Post revisions to keep"
 msgstr ""
 
-#: src/Admin/Settings.php:1374
+#: src/Admin/Settings.php:1492
 msgid "Leave empty for WordPress' own default (unlimited). 0 disables revisions entirely — only do that if nobody ever needs to roll back an edit."
 msgstr ""
 
-#: src/Admin/Settings.php:1375
+#: src/Admin/Settings.php:1493
 msgid "Autosave interval (seconds)"
 msgstr ""
 
-#: src/Admin/Settings.php:1375
+#: src/Admin/Settings.php:1493
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr ""
 
-#: src/Admin/Settings.php:1378
+#: src/Admin/Settings.php:1496
 msgid "Heartbeat API"
 msgstr ""
 
-#: src/Admin/Settings.php:1380
-#: src/Admin/Settings.php:1683
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1498
+#: src/Admin/Settings.php:1801
+#: src/Admin/Settings.php:1811
 msgid "Leave as-is"
 msgstr ""
 
-#: src/Admin/Settings.php:1381
+#: src/Admin/Settings.php:1499
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr ""
 
-#: src/Admin/Settings.php:1382
+#: src/Admin/Settings.php:1500
 msgid "Disable on the public site"
 msgstr ""
 
-#: src/Admin/Settings.php:1383
+#: src/Admin/Settings.php:1501
 msgid "Disable everywhere"
 msgstr ""
 
-#: src/Admin/Settings.php:1387
+#: src/Admin/Settings.php:1505
 msgid "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and the dashboard widgets. Only needed in the editor: switching it off elsewhere saves server load, switching it off there too means no post-lock warning when two people edit the same post."
 msgstr ""
 
-#: src/Admin/Settings.php:1388
+#: src/Admin/Settings.php:1506
 msgid "Heartbeat frequency (seconds)"
 msgstr ""
 
-#: src/Admin/Settings.php:1388
+#: src/Admin/Settings.php:1506
 msgid "Leave empty for WordPress' own default. Ignored when Heartbeat is fully disabled above."
 msgstr ""
 
-#: src/Admin/Settings.php:1389
+#: src/Admin/Settings.php:1507
 msgid "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 
-#: src/Admin/Settings.php:1389
+#: src/Admin/Settings.php:1507
 msgid "Only affects the admin dashboard; the boxes load external content on every dashboard visit."
 msgstr ""
 
-#: src/Admin/Settings.php:1392
+#: src/Admin/Settings.php:1510
 msgid "WooCommerce"
 msgstr ""
 
-#: src/Admin/Settings.php:1393
+#: src/Admin/Settings.php:1511
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr ""
 
-#: src/Admin/Settings.php:1393
+#: src/Admin/Settings.php:1511
 msgid "Only needed if a mini-cart or cart counter must update live on every page without a reload."
 msgstr ""
 
-#: src/Admin/Settings.php:1394
+#: src/Admin/Settings.php:1512
 msgid "Only load WooCommerce scripts/styles on shop, cart, checkout and account pages"
 msgstr ""
 
-#: src/Admin/Settings.php:1394
+#: src/Admin/Settings.php:1512
 msgid "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart buttons) on other pages."
 msgstr ""
 
-#: src/Admin/Settings.php:1409
+#: src/Admin/Settings.php:1527
 msgid "Response headers that tell browsers how to treat your pages. Each one can be switched on individually. Use \"Check headers now\" below the Save button to see what your site actually sends — including headers sent twice because a security plugin or the web server sends the same ones."
 msgstr ""
 
-#: src/Admin/Settings.php:1413
+#: src/Admin/Settings.php:1531
+#: src/Support/RecommendedSetup.php:104
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr ""
 
-#: src/Admin/Settings.php:1414
+#: src/Admin/Settings.php:1532
 msgid "Stops browsers from guessing a file's type against the declared Content-Type. Safe to enable on practically every site."
 msgstr ""
 
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1535
 msgid "Send the Referrer-Policy header"
 msgstr ""
 
-#: src/Admin/Settings.php:1420
-#: src/Admin/Settings.php:1443
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1538
+#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1587
 msgid "Policy"
 msgstr ""
 
-#: src/Admin/Settings.php:1424
+#: src/Admin/Settings.php:1542
 msgid "How much of the page address is passed on when a visitor follows a link. \"strict-origin-when-cross-origin\" is the current browser default and a sensible choice; analytics or affiliate partners that need the full address on cross-site links may need a looser value."
 msgstr ""
 
-#: src/Admin/Settings.php:1427
+#: src/Admin/Settings.php:1545
 msgid "Send the X-Frame-Options header"
 msgstr ""
 
-#: src/Admin/Settings.php:1432
+#: src/Admin/Settings.php:1550
 msgid "SAMEORIGIN (recommended)"
 msgstr ""
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1551
 msgid "DENY"
 msgstr ""
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1555
 msgid "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; DENY blocks all framing, which also stops your own page builder's or customizer's preview from working on the front end."
 msgstr ""
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1558
 msgid "Send the Permissions-Policy header"
 msgstr ""
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1565
 msgid "Switches off browser features for your pages. The default turns off geolocation, camera and microphone — remove an entry if your site uses it (e.g. a store locator needs geolocation)."
 msgstr ""
 
-#: src/Admin/Settings.php:1450
+#: src/Admin/Settings.php:1568
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr ""
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1571
 msgid "max-age (seconds)"
 msgstr ""
 
-#: src/Admin/Settings.php:1456
+#: src/Admin/Settings.php:1574
 msgid "How long browsers remember to use HTTPS only. 31536000 = one year (recommended once HTTPS works everywhere)."
 msgstr ""
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1576
 msgid "Include subdomains (includeSubDomains)"
 msgstr ""
 
-#: src/Admin/Settings.php:1459
+#: src/Admin/Settings.php:1577
 msgid "Applies HSTS to every subdomain. Only enable it if every subdomain serves HTTPS."
 msgstr ""
 
-#: src/Admin/Settings.php:1460
+#: src/Admin/Settings.php:1578
 msgid "Allow preloading (preload)"
 msgstr ""
 
-#: src/Admin/Settings.php:1461
+#: src/Admin/Settings.php:1579
 msgid "Marks the domain for the browsers' built-in HSTS list; needs includeSubDomains and a max-age of at least one year, and is hard to undo — submit the domain at hstspreload.org afterwards. HSTS itself is cached by browsers for the whole max-age, so make sure HTTPS works sitewide first."
 msgstr ""
 
-#: src/Admin/Settings.php:1464
+#: src/Admin/Settings.php:1582
 msgid "Send the Content-Security-Policy header (public pages only, never wp-admin or the login screen)"
 msgstr ""
 
-#: src/Admin/Settings.php:1465
+#: src/Admin/Settings.php:1583
 msgid "Report-only mode (recommended while tuning)"
 msgstr ""
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1584
 msgid "In report-only mode the browser only logs violations in its developer console and blocks nothing. Switch it off once you have confirmed that nothing on your site is reported."
 msgstr ""
 
-#: src/Admin/Settings.php:1472
+#: src/Admin/Settings.php:1590
 msgid "The default suits a typical WordPress site (inline scripts/styles allowed, https images and embeds). Add the hosts you really load from, e.g. fonts.googleapis.com in style-src and fonts.gstatic.com in font-src for Google Fonts, or your analytics and video providers."
 msgstr ""
 
-#: src/Admin/Settings.php:1476
+#: src/Admin/Settings.php:1594
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr ""
 
-#: src/Admin/Settings.php:1477
+#: src/Admin/Settings.php:1595
 msgid "The headers above are sent by PHP, but the web server answers CSS, JavaScript, WebP and other images, fonts and media files on its own, without running PHP — so they never get these headers. Switch this on to send the headers above (except the Content-Security-Policy, which only governs pages) with those files too."
 msgstr ""
 
-#: src/Admin/Settings.php:1479
+#: src/Admin/Settings.php:1597
 msgid "Also send the headers above with static files"
 msgstr ""
 
-#: src/Admin/Settings.php:1480
+#: src/Admin/Settings.php:1598
 msgid "This needs web-server configuration. On Apache and LiteSpeed the rules are written to .htaccess with the button below the Save button; on nginx you copy the shown block into the server configuration. Save the checkbox first."
 msgstr ""
 
-#: src/Admin/Settings.php:1491
+#: src/Admin/Settings.php:1609
 msgid "Check headers now"
 msgstr ""
 
-#: src/Admin/Settings.php:1523
+#: src/Admin/Settings.php:1641
 msgid "Home page"
 msgstr ""
 
-#: src/Admin/Settings.php:1547
+#: src/Admin/Settings.php:1665
 msgid "The check requests your home page and one stylesheet, one script and one image from the server itself; a CDN or caching layer in front of the site may add or remove headers that this request does or doesn't see. For pages only one of the two CSP rows is expected to be sent; static files never get a CSP from this plugin."
 msgstr ""
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1679
 msgid "Stylesheet (CSS)"
 msgstr ""
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1680
 msgid "Script (JavaScript)"
 msgstr ""
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1681
 msgid "Image (WebP, PNG, JPEG)"
 msgstr ""
 
-#: src/Admin/Settings.php:1593
+#: src/Admin/Settings.php:1711
 msgid "Header"
 msgstr ""
 
-#: src/Admin/Settings.php:1593
+#: src/Admin/Settings.php:1711
 msgid "Value sent"
 msgstr ""
 
-#: src/Admin/Settings.php:1598
+#: src/Admin/Settings.php:1716
 msgid "sent, as configured"
 msgstr ""
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1719
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr ""
 
-#: src/Admin/Settings.php:1604
+#: src/Admin/Settings.php:1722
 msgid "arrives with a different value than configured — a CDN, proxy or the web server replaces it"
 msgstr ""
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1725
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr ""
 
-#: src/Admin/Settings.php:1610
+#: src/Admin/Settings.php:1728
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 
-#: src/Admin/Settings.php:1613
+#: src/Admin/Settings.php:1731
 msgid "not configured, not sent"
 msgstr ""
 
-#: src/Admin/Settings.php:1629
+#: src/Admin/Settings.php:1747
 msgid "Headers for static files"
 msgstr ""
 
-#: src/Admin/Settings.php:1632
+#: src/Admin/Settings.php:1750
 msgid "Switched off. Tick \"Also send the headers above with static files\", save, and the rules for CSS, JavaScript, WebP and other files appear here."
 msgstr ""
 
-#: src/Admin/Settings.php:1638
-#: src/Admin/Settings.php:1743
+#: src/Admin/Settings.php:1756
+#: src/Admin/Settings.php:1861
 msgid ".htaccess updated."
 msgstr ""
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1768
 msgid "None of the headers above is switched on, so there is nothing to send with static files."
 msgstr ""
 
-#: src/Admin/Settings.php:1655
+#: src/Admin/Settings.php:1773
 msgid "Apache/LiteSpeed: these rules are part of the block this plugin keeps in .htaccess (together with the Server tab's compression and caching rules). Needs mod_headers, which most hosts have."
 msgstr ""
 
-#: src/Admin/Settings.php:1661
-#: src/Admin/Settings.php:1733
-#: src/Admin/Settings.php:1764
+#: src/Admin/Settings.php:1779
+#: src/Admin/Settings.php:1851
+#: src/Admin/Settings.php:1882
 msgid "Apply to .htaccess"
 msgstr ""
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1784
 msgid "This server does not look like Apache or LiteSpeed, so .htaccess has no effect. For nginx, add this block to the server configuration and reload nginx. Note that nginx drops the headers of the surrounding block inside a location with its own add_header, so repeat any others here (for example Cache-Control)."
 msgstr ""
 
-#: src/Admin/Settings.php:1676
+#: src/Admin/Settings.php:1794
 msgid "Redirects & URL normalization"
 msgstr ""
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1796
 msgid "Redirect HTTP to HTTPS"
 msgstr ""
 
-#: src/Admin/Settings.php:1681
+#: src/Admin/Settings.php:1799
 msgid "WWW ↔ non-WWW"
 msgstr ""
 
-#: src/Admin/Settings.php:1684
+#: src/Admin/Settings.php:1802
 msgid "Redirect to www."
 msgstr ""
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1803
 msgid "Redirect to the bare domain (non-www)"
 msgstr ""
 
-#: src/Admin/Settings.php:1691
+#: src/Admin/Settings.php:1809
 msgid "Trailing slash"
 msgstr ""
 
-#: src/Admin/Settings.php:1694
+#: src/Admin/Settings.php:1812
 msgid "Force a trailing slash"
 msgstr ""
 
-#: src/Admin/Settings.php:1695
+#: src/Admin/Settings.php:1813
 msgid "Remove the trailing slash"
 msgstr ""
 
-#: src/Admin/Settings.php:1699
+#: src/Admin/Settings.php:1817
 msgid "Collapse duplicate slashes in the URL path"
 msgstr ""
 
-#: src/Admin/Settings.php:1701
+#: src/Admin/Settings.php:1819
 msgid "Response headers"
 msgstr ""
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1706
+#: src/Admin/Settings.php:1824
 #, php-format
 msgid "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, HSTS and the Content-Security-Policy are configured on their own page: %s."
 msgstr ""
 
-#: src/Admin/Settings.php:1710
+#: src/Admin/Settings.php:1828
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr ""
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1829
 msgid "Allowed origin"
 msgstr ""
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1829
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 
-#: src/Admin/Settings.php:1712
+#: src/Admin/Settings.php:1830
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr ""
 
-#: src/Admin/Settings.php:1714
+#: src/Admin/Settings.php:1832
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 
-#: src/Admin/Settings.php:1714
+#: src/Admin/Settings.php:1832
 msgid "these need actual web-server configuration, not just a PHP hook — see below the Save button for how they're applied."
 msgstr ""
 
-#: src/Admin/Settings.php:1716
+#: src/Admin/Settings.php:1834
 msgid "Gzip compression"
 msgstr ""
 
-#: src/Admin/Settings.php:1717
+#: src/Admin/Settings.php:1835
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr ""
 
-#: src/Admin/Settings.php:1718
+#: src/Admin/Settings.php:1836
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr ""
 
-#: src/Admin/Settings.php:1719
+#: src/Admin/Settings.php:1837
 msgid "Hotlink protection for images"
 msgstr ""
 
-#: src/Admin/Settings.php:1720
+#: src/Admin/Settings.php:1838
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr ""
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1854
 msgid "This server doesn't look like Apache or LiteSpeed, so .htaccess has no effect here (this is normal on Nginx). Paste the rules below into your server's own configuration and reload it instead — this plugin can't do that part for you."
 msgstr ""
 
-#: src/Admin/Settings.php:1738
+#: src/Admin/Settings.php:1856
 msgid "Writes the rules below into a marked block in this site's .htaccess (only that block is ever touched), using the checkboxes above — save them first, then apply."
 msgstr ""
 
-#: src/Admin/Settings.php:1757
+#: src/Admin/Settings.php:1875
 msgid "(No .htaccess-backed toggle is currently enabled — save the checkboxes above first.)"
 msgstr ""
 
@@ -2710,16 +3078,16 @@ msgid "This content is no longer available."
 msgstr ""
 
 #. translators: %s: detected hostname.
-#: src/Crawl/StagingProtection.php:117
+#: src/Crawl/StagingProtection.php:123
 #, php-format
 msgid "Cyrus SEO Toolkit: \"%s\" looks like a staging or development site. If it is, search engines could index it and compete with your real site."
 msgstr ""
 
-#: src/Crawl/StagingProtection.php:125
+#: src/Crawl/StagingProtection.php:131
 msgid "Noindex this entire site now"
 msgstr ""
 
-#: src/Crawl/StagingProtection.php:127
+#: src/Crawl/StagingProtection.php:133
 msgid "Dismiss (this is fine)"
 msgstr ""
 
@@ -2743,29 +3111,29 @@ msgstr ""
 msgid "Redirects were found but are not migrated by this plugin."
 msgstr ""
 
-#: src/Meta/TitleDescription.php:277
+#: src/Meta/TitleDescription.php:284
 msgid "Page not found"
 msgstr ""
 
 #. translators: %d: page number.
-#: src/Meta/TitleDescription.php:282
+#: src/Meta/TitleDescription.php:289
 #, php-format
 msgid "Page %d"
 msgstr ""
 
-#: src/Performance/Htaccess.php:194
+#: src/Performance/Htaccess.php:196
 msgid "This server doesn't appear to be Apache or LiteSpeed — .htaccess has no effect here. Use the shown snippet in your server's own configuration instead."
 msgstr ""
 
-#: src/Performance/Htaccess.php:205
+#: src/Performance/Htaccess.php:207
 msgid ".htaccess doesn't exist and its directory isn't writable by PHP — create the file manually and try again."
 msgstr ""
 
-#: src/Performance/Htaccess.php:211
+#: src/Performance/Htaccess.php:213
 msgid ".htaccess isn't writable by PHP — fix its file permissions and try again."
 msgstr ""
 
-#: src/Performance/Htaccess.php:223
+#: src/Performance/Htaccess.php:225
 msgid "Writing to .htaccess failed for an unknown reason."
 msgstr ""
 
@@ -2773,11 +3141,11 @@ msgstr ""
 msgid "No feed available, please visit our homepage."
 msgstr ""
 
-#: src/Performance/Optimizations.php:566
+#: src/Performance/Optimizations.php:575
 msgid "The REST API is restricted to logged-in users on this site."
 msgstr ""
 
-#: src/Performance/Optimizations.php:669
+#: src/Performance/Optimizations.php:758
 msgid "The username or password is incorrect."
 msgstr ""
 
@@ -5259,24 +5627,220 @@ msgstr ""
 msgid "Google News"
 msgstr ""
 
-#: src/Support/Ai.php:41
+#: src/Support/Ai.php:35
 msgid "WordPress AI"
 msgstr ""
 
-#: src/Support/Ai.php:134
+#: src/Support/Ai.php:89
+msgid "No AI provider available — connect one in WordPress under Settings → Connectors (WordPress 7.0 or later)."
+msgstr ""
+
+#: src/Support/Ai.php:149
 msgid "WordPress has no AI provider connected."
 msgstr ""
 
-#: src/Support/Ai.php:155
+#: src/Support/Ai.php:170
 msgid "WordPress AI returned no text."
 msgstr ""
 
-#: src/Support/Ajax.php:107
+#: src/Support/Ajax.php:118
 msgid "PHP printed unexpected output during an AJAX request (typically a warning, notice or deprecation) — it was stripped from the JSON response so the request could still complete, but is recorded here for diagnosis."
 msgstr ""
 
 #: src/Support/Breadcrumbs.php:103
 msgid "Breadcrumb"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:77
+msgid "Search engines"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:78
+msgid "WordPress cleanup"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:79
+msgid "Security headers"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:82
+msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:82
+msgid "Avoids two sitemaps listing the same pages."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:83
+msgid "Publish /llms.txt"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:83
+msgid "A short overview of your pages for AI assistants; costs nothing when nobody requests it."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:84
+msgid "Redirect the old address when a published page's address changes (301)"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:84
+msgid "Keeps links and rankings when you rename a page."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:85
+msgid "Change internal links to the new address as well"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:85
+msgid "Saves a redirect for every internal link."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:86
+msgid "Redirect attachment pages to the post they belong to"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:86
+msgid "Attachment pages hold only an image and count as thin content."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Switch off author archives"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Only one person publishes here, so the author archive repeats the blog."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:87
+msgid "Several people publish here; keep author archives if readers use them."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:88
+msgid "Switch off date archives"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:88
+msgid "They repeat the blog by month and year; keep them if your theme links to them."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Remove the WordPress version from the page source"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Nothing on the site needs it."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:91
+msgid "Remove the RSD link"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:91
+msgid "Only old desktop publishing tools used it."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:92
+msgid "Remove the Windows Live Writer link"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:92
+msgid "The program no longer exists."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:93
+msgid "Remove the shortlink"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:93
+msgid "The ?p= address duplicates the real one."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:94
+msgid "Remove rel=\"prev\"/\"next\" links between posts"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:94
+msgid "Search engines no longer use them."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Mostly used by spam pingbacks."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:96
+msgid "Themes style the widget themselves."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Switch off the emoji script"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Browsers show emoji themselves; saves a script on every page."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Switch off self-pingbacks"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Linking to your own post no longer creates a comment on it."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Fits the attachment redirect above."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Block username lookups (?author=1 and the public user list)"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Hides login names from bots."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:101
+msgid "The login no longer reveals whether a username exists."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Switch off XML-RPC"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Jetpack is active and needs XML-RPC — leave this off."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Only Jetpack and some old apps use it; a frequent target of login attacks."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Safe on practically every site."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:105
+msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:105
+msgid "The browsers' own default, now stated explicitly."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Send X-Frame-Options: SAMEORIGIN"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Other sites can no longer frame your pages; your own previews keep working."
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
+msgstr ""
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Leave this off if the site uses one of them, e.g. a store locator."
 msgstr ""
 
 #: assets/admin/link-suggestions.js:132
@@ -5326,645 +5890,3 @@ msgstr ""
 #: assets/blocks/blocks.js:51
 msgid "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr ""
-
-#: src/Admin/BulkEditor.php
-msgid "Output (automatic):"
-msgstr ""
-
-#: src/Admin/BulkEditor.php
-msgid "Output:"
-msgstr ""
-
-#: src/Admin/BulkEditor.php
-msgid "Slug"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Custom llms-full.txt content (appended after the generated list; while empty, the llms.txt text above is used)"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Open the files"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "(save first to see changes)"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Webmaster Verification"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others moved to %s."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Webmaster verification"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Paste either the code or the whole meta tag the service gives you; the tag is printed in the head of every page. Use these fields when the service lets you verify with an HTML tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Google Search Console"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Bing Webmaster Tools"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Pinterest"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Yandex Webmaster"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Baidu Webmaster"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Facebook / Meta"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Ahrefs Webmaster Tools"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Naver Search Advisor"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Seznam Webmaster"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Add a site > HTML Meta Tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Add site > Meta tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Site verification > HTML tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Project > Ownership verification > HTML tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Site registration > HTML tag."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Paste the meta tags exactly as the service shows them, one per line. Only <meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags are used; scripts, files and other markup are dropped when you save, and a tag one of the fields above already prints is not printed twice. If a service wants a script or a file instead, use its own method."
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Enable /humans.txt (a plain-text note about the people and the site behind it)"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Text of humans.txt (while empty, only a few facts about the site are listed)"
-msgstr ""
-
-#: src/Admin/Settings.php
-msgid "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to publish; nothing is filled in for you."
-msgstr ""
-
-#: src/Admin/BulkEditor.php:121 src/Admin/BulkEditor.php:505
-msgid ""
-"WordPress has no AI provider connected — connect one under Settings → "
-"Connectors (WordPress 7.0 or later)."
-msgstr ""
-
-#: src/Admin/AiSettings.php:84
-msgid ""
-"The AI actions need WordPress 7.0 or later, which can connect an AI provider "
-"once for the whole site. This site runs an older version, so the AI actions "
-"are not available here."
-msgstr ""
-
-#: src/Admin/AiSettings.php:80
-msgid "WordPress has an AI provider connected. The AI actions are available."
-msgstr ""
-
-#: src/Admin/AiSettings.php:82
-msgid ""
-"This WordPress supports AI, but no provider is connected yet. Connect one "
-"under Settings → Connectors in WordPress; the AI actions then appear in the "
-"Bulk Editor and on the Image SEO screen."
-msgstr ""
-
-#: src/Admin/AiSettings.php:77
-msgid ""
-"AI is used only when you explicitly click an AI action (Bulk Editor "
-"suggestions and translations, image alt text). Nothing is called "
-"automatically. The requests go through the AI client built into WordPress; "
-"this plugin stores no API key and does not contact any AI service itself."
-msgstr ""
-
-#: src/Admin/AiSettings.php:76
-msgid "Cyrus SEO Toolkit AI"
-msgstr ""
-
-#: src/Admin/ImportWizard.php:291
-msgid ""
-"This plugin is active for the whole network. Deactivate it in the Network "
-"Admin."
-msgstr ""
-
-#: src/Support/Ai.php:89
-msgid ""
-"No AI provider available — connect one in WordPress under Settings → "
-"Connectors (WordPress 7.0 or later)."
-msgstr ""
-
-#: src/Admin/ImportWizard.php:179
-msgid ""
-"%s is active for the whole network, so it is not switched off from here. "
-"Deactivate it in the Network Admin when you are ready; that affects every "
-"site of the network."
-msgstr ""
-
-#. translators: %d: number of settings changed.
-#: src/Admin/RecommendedSetupPage.php:136
-msgid "%d setting changed."
-msgid_plural "%d settings changed."
-msgstr[0] ""
-msgstr[1] ""
-
-#: src/Support/RecommendedSetup.php:83
-msgid ""
-"A short overview of your pages for AI assistants; costs nothing when nobody "
-"requests it."
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:171
-msgid "Already set as recommended"
-msgstr ""
-
-#. translators: %s: names of active SEO plugins.
-#: src/Admin/RecommendedSetupPage.php:203
-msgid ""
-"Also active: %s. Both plugins would print titles, meta tags and schema. "
-"Import its data with the Import Wizard and deactivate it, or switch on "
-"Coexistence Mode (Settings > General) before relying on this plugin's output."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:350
-msgid "Always include"
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:155
-msgid "Apply ticked settings"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:86
-msgid "Attachment pages hold only an image and count as thin content."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:82
-msgid "Avoids two sitemaps listing the same pages."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:100
-msgid "Block username lookups (?author=1 and the public user list)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:97
-msgid "Browsers show emoji themselves; saves a script on every page."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:85
-msgid "Change internal links to the new address as well"
-msgstr ""
-
-#: src/Admin/Settings.php:1312 src/Admin/CriticalCssPage.php:61
-#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:220
-msgid "Critical CSS"
-msgstr ""
-
-#. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1311
-msgid ""
-"Critical CSS is generated per template on its own screen: %s. The field "
-"below is a fallback for templates that have no generated critical CSS; leave "
-"it empty if you don't write critical CSS by hand."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:227
-msgid ""
-"Critical CSS is the part of your stylesheets that the first screen of a page "
-"needs. It is placed directly in the page, so the visible part can be drawn "
-"before the stylesheet files have loaded. It depends on the template your "
-"theme uses for a page, so it is generated per template."
-msgstr ""
-
-#. translators: %d: number of templates.
-#: src/Admin/CriticalCssPage.php:100
-msgid "Done: critical CSS saved for %d template(s). Reloading…"
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:149
-msgid "Everything on the list is already set as recommended."
-msgstr ""
-
-#: src/Admin/Settings.php:1316
-msgid "Fallback critical CSS (inlined in <head>)"
-msgstr ""
-
-#. translators: 1: number of sample pages, 2: pages done so far.
-#: src/Admin/CriticalCssPage.php:96
-msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:99
-msgid "Fits the attachment redirect above."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:316
-msgid "Generate again"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:230
-msgid "Generate critical CSS for all templates"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:283
-msgid "Generated from"
-msgstr ""
-
-#. translators: 1: template key, 2: number done, 3: number in total.
-#: src/Admin/CriticalCssPage.php:98
-msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:100
-msgid "Hides login names from bots."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:300
-msgid "In use"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:102
-msgid "Jetpack is active and needs XML-RPC — leave this off."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:84
-msgid "Keeps links and rankings when you rename a page."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:107
-msgid "Leave this off if the site uses one of them, e.g. a store locator."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:98
-msgid "Linking to your own post no longer creates a comment on it."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:95
-msgid "Mostly used by spam pingbacks."
-msgstr ""
-
-#. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:105
-msgid "No CSS found for %s (its stylesheets may come from another domain)."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:277
-msgid "No critical CSS generated yet."
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:146
-msgid ""
-"Not on this list on purpose, because they can break a layout, a function or "
-"the reachability of a site: combining, minifying or deferring files, "
-"critical CSS, HSTS, Content-Security-Policy, rules written to .htaccess, "
-"indexing pings, blocking crawlers, restricting the REST API and switching "
-"comments off. Set those yourself once you have checked them on your site."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:90
-msgid "Nothing on the site needs it."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:383
-msgid "Nothing to save."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:355
-msgid ""
-"One CSS selector per line, for example .site-header or .main-navigation. "
-"Rules for these elements are always taken into the critical CSS, even when "
-"they were not visible while the page was measured — useful for menus, "
-"sliders or banners that a script shows after loading. Generate again after "
-"changing this list."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:102
-msgid ""
-"Only Jetpack and some old apps use it; a frequent target of login attacks."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:91
-msgid "Only old desktop publishing tools used it."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:87
-msgid "Only one person publishes here, so the author archive repeats the blog."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:106
-msgid ""
-"Other sites can no longer frame your pages; your own previews keep working."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:296
-msgid "Outdated (theme changed) — not used; generate again"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:83
-msgid "Publish /llms.txt"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:86
-msgid "Redirect attachment pages to the post they belong to"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:84
-msgid "Redirect the old address when a published page's address changes (301)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:94
-msgid "Remove rel=\"prev\"/\"next\" links between posts"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:91
-msgid "Remove the RSD link"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:92
-msgid "Remove the Windows Live Writer link"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:90
-msgid "Remove the WordPress version from the page source"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:93
-msgid "Remove the shortlink"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:104
-msgid "Safe on practically every site."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:357
-msgid "Save list"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:224
-msgid "Saved."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:85
-msgid "Saves a redirect for every internal link."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:77
-msgid "Search engines"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:94
-msgid "Search engines no longer use them."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:79
-msgid "Security headers"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:107
-msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:105
-msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:106
-msgid "Send X-Frame-Options: SAMEORIGIN"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:248
-msgid "Settings > Performance"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:87
-msgid "Several people publish here; keep author archives if readers use them."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:284
-msgid "Size"
-msgstr ""
-
-#. translators: %s: error message or address.
-#: src/Admin/CriticalCssPage.php:107
-msgid "Something went wrong: %s"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:285
-msgid "State"
-msgstr ""
-
-#: src/Admin/Settings.php:1319
-msgid ""
-"Stylesheets are only loaded non-blocking on pages that have critical CSS "
-"(generated for their template, or the fallback above); every other page "
-"loads them as before. Check a few pages after switching this on — menus, "
-"sliders and page builders are the most likely to look wrong for a moment."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:318
-msgid "Switch off"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:102
-msgid "Switch off XML-RPC"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:87
-msgid "Switch off author archives"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:88
-msgid "Switch off date archives"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:98
-msgid "Switch off self-pingbacks"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:97
-msgid "Switch off the emoji script"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:318
-msgid "Switch on"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:298
-msgid "Switched off"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:282
-msgid "Template"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:274
-msgid "Templates"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:93
-msgid "The ?p= address duplicates the real one."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:105
-msgid "The browsers' own default, now stated explicitly."
-msgstr ""
-
-#. translators: %s: link to the performance settings.
-#: src/Admin/CriticalCssPage.php:260
-msgid ""
-"The critical CSS is placed in the page; the other stylesheets still load as "
-"before. To load them non-blocking on pages that have critical CSS, switch on "
-"\"Load all other stylesheets non-blocking\" in %s — after checking a few "
-"pages."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:228
-msgid ""
-"The generator loads sample pages of your site in this browser window "
-"(hidden), at a desktop and a phone width, and keeps the rules that apply to "
-"what is visible. Nothing is sent to another service. Stylesheets from other "
-"domains (for example web fonts from a font service) cannot be read and keep "
-"loading as before."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:101
-msgid "The login no longer reveals whether a username exists."
-msgstr ""
-
-#. translators: %s: link to the performance settings.
-#: src/Admin/CriticalCssPage.php:254
-msgid ""
-"The other stylesheets load non-blocking on pages that have critical CSS "
-"(switch in %s). Pages without critical CSS load them as before."
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:101
-msgid ""
-"The page did not report its template. Is the plugin active on the front end, "
-"and are you still logged in?"
-msgstr ""
-
-#: src/Admin/CriticalCssPage.php:387
-msgid "The page is not part of this site."
-msgstr ""
-
-#. translators: %s: page address.
-#: src/Admin/CriticalCssPage.php:109
-msgid "The page took too long to load: %s"
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:139
-msgid "The previous values are back."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:92
-msgid "The program no longer exists."
-msgstr ""
-
-#. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:103
-msgid "The result is larger than the limit and was not saved: %s"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:96
-msgid "Themes style the widget themselves."
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:88
-msgid ""
-"They repeat the blog by month and year; keep them if your theme links to "
-"them."
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:166
-msgid "Undo the last run"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:82
-msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
-msgstr ""
-
-#: src/Support/RecommendedSetup.php:78
-msgid "WordPress cleanup"
-msgstr ""
-
-#: src/Admin/RecommendedSetupPage.php:74 src/Admin/RecommendedSetupPage.php:122
-msgid "Recommended setup"
-msgstr ""
-
-#. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupPage.php:126
-msgid ""
-"%d recommended setting is not switched on yet. It is safe on practically "
-"every site; you can undo it with one click."
-msgid_plural ""
-"%d recommended settings are not switched on yet. They are safe on "
-"practically every site; you can undo them with one click."
-msgstr[0] ""
-msgstr[1] ""
-
-#. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupPage.php:139
-msgid "Apply %d recommended setting"
-msgid_plural "Apply all %d recommended settings"
-msgstr[0] ""
-msgstr[1] ""
-
-#: src/Admin/RecommendedSetupSection.php:185
-msgid "Choose one by one"
-msgstr ""
-
-#. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:210
-msgid "The last run changed %d setting."
-msgid_plural "The last run changed %d settings."
-msgstr[0] ""
-msgstr[1] ""

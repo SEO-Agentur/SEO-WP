@@ -45,7 +45,7 @@ final class Secrets {
 	 * Reads a stored secret, or '' when unset in both the current and
 	 * legacy storage location.
 	 *
-	 * @param string $key Secret key, e.g. 'ai_anthropic_key'.
+	 * @param string $key Secret key, e.g. 'google_indexing_key'.
 	 */
 	public static function get( string $key ): string {
 		$secrets = get_option( self::OPTION_KEY, array() );

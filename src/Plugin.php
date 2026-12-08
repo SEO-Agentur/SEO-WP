@@ -9,7 +9,6 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit;
 
-use Seooptimierung\Toolkit\Admin\AiSettings;
 use Seooptimierung\Toolkit\Admin\CriticalCssPage;
 use Seooptimierung\Toolkit\Admin\RecommendedSetupSection;
 use Seooptimierung\Toolkit\Admin\AuthorFields;
@@ -93,7 +92,7 @@ final class Plugin {
 		// Runs after every other init callback has registered its rules.
 		add_action( 'init', array( self::class, 'maybe_flush_rewrite_rules' ), 99 );
 
-		// Version 1.13.1 dropped the direct Anthropic/OpenAI/DeepL connections;
+		// Version 1.13.1 dropped the direct AI and translation provider connections;
 		// keys saved by an earlier version are deleted once.
 		add_action( 'admin_init', array( self::class, 'maybe_remove_provider_keys' ) );
 
@@ -141,7 +140,6 @@ final class Plugin {
 			( new IndexNowPage() )->register();
 			( new DuplicateChecker() )->register();
 			( new ContentFreshness() )->register();
-			( new AiSettings() )->register();
 			( new RecommendedSetupSection() )->register();
 			( new CriticalCssPage() )->register();
 		}

@@ -80,7 +80,6 @@ final class Settings {
 			'auto_update_internal_links',
 		),
 		'performance' => array(
-			'defer_noncritical_css',
 			'css_combine',
 			'css_minify',
 			'js_combine',
@@ -469,10 +468,6 @@ final class Settings {
 
 		if ( array_key_exists( 'llms_full_txt_custom', $input ) ) {
 			$clean['llms_full_txt_custom'] = sanitize_textarea_field( wp_unslash( (string) $input['llms_full_txt_custom'] ) );
-		}
-
-		if ( array_key_exists( 'critical_css', $input ) ) {
-			$clean['critical_css'] = sanitize_textarea_field( wp_unslash( (string) $input['critical_css'] ) );
 		}
 
 		foreach ( array( 'css_exclude', 'js_exclude' ) as $exclude_key ) {
@@ -1296,8 +1291,8 @@ final class Settings {
 	}
 
 	/**
-	 * Renders the Performance tab: manually-supplied critical CSS and an
-	 * independent toggle to load every other stylesheet non-blocking.
+	 * Renders the Performance tab: combining and minifying, and resource
+	 * hints. Critical CSS has its own screen (CriticalCssPage).
 	 */
 	private function render_performance_tab(): void {
 		$this->render_asset_optimizer_fields();
@@ -1306,18 +1301,10 @@ final class Settings {
 		echo '<tr><td colspan="2"><p class="description">';
 		printf(
 			/* translators: %s: link to the Critical CSS screen. */
-			esc_html__( 'Critical CSS is generated per template on its own screen: %s. The field below is a fallback for templates that have no generated critical CSS; leave it empty if you don\'t write critical CSS by hand.', 'cyrus-seo-toolkit' ),
+			esc_html__( 'Everything about critical CSS, including loading the other stylesheets non-blocking, is on its own screen: %s.', 'cyrus-seo-toolkit' ),
 			'<a href="' . esc_url( admin_url( 'admin.php?page=' . CriticalCssPage::PAGE_SLUG ) ) . '">' . esc_html__( 'Critical CSS', 'cyrus-seo-toolkit' ) . '</a>'
 		);
 		echo '</p></td></tr>';
-
-		$this->textarea_field( 'critical_css', __( 'Fallback critical CSS (inlined in <head>)', 'cyrus-seo-toolkit' ) );
-
-		echo '<tr><td colspan="2"><p class="description">';
-		echo esc_html__( 'Stylesheets are only loaded non-blocking on pages that have critical CSS (generated for their template, or the fallback above); every other page loads them as before. Check a few pages after switching this on — menus, sliders and page builders are the most likely to look wrong for a moment.', 'cyrus-seo-toolkit' );
-		echo '</p></td></tr>';
-
-		$this->checkbox_field( 'defer_noncritical_css', __( 'Load all other stylesheets non-blocking', 'cyrus-seo-toolkit' ), false );
 
 		echo '<tr><td colspan="2"><hr /><p class="description"><strong>' . esc_html__( 'Resource hints', 'cyrus-seo-toolkit' ) . '</strong> — ' . esc_html__( 'one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and optional as=…, type=… and crossorigin — e.g. the two lines below cover a typical Google Fonts setup.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
 		printf(
@@ -1358,7 +1345,7 @@ final class Settings {
 
 		$this->checkbox_field( 'css_combine', __( 'Combine stylesheets (CSS) into one file', 'cyrus-seo-toolkit' ), false );
 		$this->checkbox_field( 'css_minify', __( 'Minify stylesheets (removes comments and extra spaces)', 'cyrus-seo-toolkit' ), false );
-		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'Loading stylesheets non-blocking ("defer") is the checkbox further down, below the critical CSS box, and applies to the combined files too.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'Loading stylesheets non-blocking ("defer") is switched on the Critical CSS screen and applies to the combined files too.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
 		$this->textarea_field( 'css_exclude', __( 'Never touch these stylesheets', 'cyrus-seo-toolkit' ) );
 		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'One entry per line: a handle (e.g. elementor-frontend) or a part of the file address (e.g. /plugins/slider/). Lines starting with # are comments.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
 

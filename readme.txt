@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.15.0
+Stable tag: 1.15.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,7 +79,24 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 **Resource Hint Scanner** — contacted only when you click "Scan site for suggestions" under Settings > Performance. Fetches your *own* site's pages (the home page and the newest post of a few content types) and your *own* stylesheets — never a third-party URL — to detect which external origins they load scripts, styles, fonts, images and media from. The result is a list of suggested lines you may choose to add to your own settings — nothing is applied automatically and nothing is sent anywhere else.
 
+== Screenshots ==
+
+1. Settings with the recommended setup box on the General tab.
+2. Bulk Editor: slug, title, description, canonical and robots of many pages in one table.
+3. Critical CSS, generated per theme template in your own browser.
+4. XML sitemaps: switch each one on or off and choose its file name.
+5. Redirects, with CSV import and export.
+6. Image SEO: find images without alt text and fix them.
+7. Instant Indexing with IndexNow.
+8. Crawl settings: indexing status, robots.txt rules and llms.txt.
+9. Security headers, each one switched on individually.
+
 == Changelog ==
+
+= 1.15.1 =
+* Changed: all critical CSS settings are on the Critical CSS screen, with one save button. The Performance tab only links there.
+* Changed: the "AI" menu entry is gone. AI controls in the Bulk Editor appear only when WordPress has an AI provider connected.
+* Changed: "Diagnostics" appears in the menu only while something is logged.
 
 = 1.15.0 =
 * New: **Routes that stay open** (Cyrus SEO Toolkit > WordPress Cleanup). While "Restrict the REST API to logged-in users" is on, the routes listed here still answer anonymous requests. One route per line; everything below a listed route is covered, matched on whole path segments. Needed for server-to-server callbacks that sign in with a secret of their own rather than a WordPress session — connecting Stripe through WopCart (wopcart/v1/connect) and hreflang sync between sites (slim-hreflang/v1/manifest) both failed silently before, with nothing on the screen to let them through.

@@ -231,37 +231,11 @@ final class CriticalCssPage {
 		echo '<span class="seo-wp-critical-status" aria-live="polite"></span></p>';
 		echo '<ul class="seo-wp-critical-log"></ul>';
 
-		$this->render_defer_state( $defer );
 		$this->render_table( $stored['templates'], $theme );
-		$this->render_force_form( $stored['force'] );
+		$this->render_settings_form( $defer, $stored['force'], isset( $settings['critical_css'] ) ? (string) $settings['critical_css'] : '' );
 
 		echo '<div class="seo-wp-critical-frame-host" aria-hidden="true"></div>';
 		echo '</div>';
-	}
-
-	/**
-	 * Explains whether the other stylesheets are loaded non-blocking.
-	 *
-	 * @param bool $defer Whether the switch is on.
-	 */
-	private function render_defer_state( bool $defer ): void {
-		$link = '<a href="' . esc_url( admin_url( 'admin.php?page=' . Settings::PAGE_SLUG . '&tab=performance' ) ) . '">' . esc_html__( 'Settings > Performance', 'cyrus-seo-toolkit' ) . '</a>';
-
-		echo '<p class="description">';
-		if ( $defer ) {
-			printf(
-				/* translators: %s: link to the performance settings. */
-				esc_html__( 'The other stylesheets load non-blocking on pages that have critical CSS (switch in %s). Pages without critical CSS load them as before.', 'cyrus-seo-toolkit' ),
-				$link // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_url()/esc_html__() above.
-			);
-		} else {
-			printf(
-				/* translators: %s: link to the performance settings. */
-				esc_html__( 'The critical CSS is placed in the page; the other stylesheets still load as before. To load them non-blocking on pages that have critical CSS, switch on "Load all other stylesheets non-blocking" in %s — after checking a few pages.', 'cyrus-seo-toolkit' ),
-				$link // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_url()/esc_html__() above.
-			);
-		}
-		echo '</p>';
 	}
 
 	/**
@@ -342,19 +316,38 @@ final class CriticalCssPage {
 	}
 
 	/**
-	 * Renders the form for the always-included selectors.
+	 * Renders every critical CSS setting in one form with one save button:
+	 * non-blocking loading, the always-included selectors and the
+	 * hand-written fallback.
 	 *
-	 * @param string $force Stored selector list.
+	 * @param bool   $defer    Whether the other stylesheets load non-blocking.
+	 * @param string $force    Stored selector list.
+	 * @param string $fallback Hand-written critical CSS.
 	 */
-	private function render_force_form( string $force ): void {
-		echo '<h2>' . esc_html__( 'Always include', 'cyrus-seo-toolkit' ) . '</h2>';
+	private function render_settings_form( bool $defer, string $force, string $fallback ): void {
+		echo '<h2>' . esc_html__( 'Settings', 'cyrus-seo-toolkit' ) . '</h2>';
 		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
 		echo '<input type="hidden" name="action" value="seo_wp_critical_css_manage" />';
-		echo '<input type="hidden" name="operation" value="force" />';
+		echo '<input type="hidden" name="operation" value="settings" />';
 		wp_nonce_field( self::NONCE_ACTION );
+
+		printf(
+			'<p><label><input type="checkbox" name="defer" value="1" %1$s /> <strong>%2$s</strong></label></p>',
+			checked( $defer, true, false ),
+			esc_html__( 'Load all other stylesheets non-blocking', 'cyrus-seo-toolkit' )
+		);
+		echo '<p class="description">' . esc_html__( 'Applies only to pages that have critical CSS; every other page loads its stylesheets as before. Check a few pages after switching this on — menus, sliders and page builders are the most likely to look wrong for a moment.', 'cyrus-seo-toolkit' ) . '</p>';
+
+		echo '<h3>' . esc_html__( 'Always include', 'cyrus-seo-toolkit' ) . '</h3>';
 		echo '<p class="description">' . esc_html__( 'One CSS selector per line, for example .site-header or .main-navigation. Rules for these elements are always taken into the critical CSS, even when they were not visible while the page was measured — useful for menus, sliders or banners that a script shows after loading. Generate again after changing this list.', 'cyrus-seo-toolkit' ) . '</p>';
-		printf( '<textarea name="force" rows="5" class="large-text code">%s</textarea>', esc_textarea( $force ) );
-		submit_button( __( 'Save list', 'cyrus-seo-toolkit' ), 'secondary' );
+		printf( '<textarea name="force" rows="4" class="large-text code">%s</textarea>', esc_textarea( $force ) );
+
+		printf( '<details%s><summary>%s</summary>', '' === $fallback ? '' : ' open', esc_html__( 'Hand-written fallback', 'cyrus-seo-toolkit' ) );
+		echo '<p class="description">' . esc_html__( 'Used only for templates that have no generated critical CSS. Leave it empty if you don\'t write critical CSS by hand.', 'cyrus-seo-toolkit' ) . '</p>';
+		printf( '<textarea name="fallback" rows="6" class="large-text code">%s</textarea>', esc_textarea( $fallback ) );
+		echo '</details>';
+
+		submit_button( __( 'Save settings', 'cyrus-seo-toolkit' ) );
 		echo '</form>';
 	}
 
@@ -395,7 +388,7 @@ final class CriticalCssPage {
 	}
 
 	/**
-	 * Switches, deletes or saves the selector list.
+	 * Switches or deletes a template, or saves the settings.
 	 */
 	public function handle_manage(): void {
 		if ( ! current_user_can( self::CAPABILITY ) ) {
@@ -415,8 +408,14 @@ final class CriticalCssPage {
 			case 'delete':
 				CriticalCssStore::delete( $key );
 				break;
-			case 'force':
+			case 'settings':
 				CriticalCssStore::save_force( CriticalCssStore::clean_force( isset( $_POST['force'] ) ? sanitize_textarea_field( wp_unslash( (string) $_POST['force'] ) ) : '' ) );
+
+				$settings                          = get_option( 'seo_wp_settings', array() );
+				$settings                          = is_array( $settings ) ? $settings : array();
+				$settings['defer_noncritical_css'] = ! empty( $_POST['defer'] );
+				$settings['critical_css']          = isset( $_POST['fallback'] ) ? sanitize_textarea_field( wp_unslash( (string) $_POST['fallback'] ) ) : '';
+				update_option( 'seo_wp_settings', $settings );
 				break;
 		}
 

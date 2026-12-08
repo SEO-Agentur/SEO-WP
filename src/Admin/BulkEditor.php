@@ -63,6 +63,13 @@ final class BulkEditor {
 	private const NONCE_NAME = 'seo_wp_bulk_editor_nonce';
 
 	/**
+	 * Whether an AI provider is connected, so AI controls are worth showing.
+	 *
+	 * @var bool
+	 */
+	private bool $show_ai = false;
+
+	/**
 	 * Registers the submenu page, the save handler and its assets.
 	 */
 	public function register(): void {
@@ -163,10 +170,15 @@ final class BulkEditor {
 		$total_pages = (int) $query->max_num_pages;
 		$total_items = (int) $query->found_posts;
 
-		echo '<p>';
-		echo '<button type="button" class="button seo-wp-bulk-ai-suggest-empty">' . esc_html__( 'Suggest AI titles/descriptions for empty fields on this page', 'cyrus-seo-toolkit' ) . '</button> ';
-		echo '<span class="seo-wp-bulk-ai-suggest-empty-status"></span>';
-		echo '</p>';
+		$this->show_ai = array() !== Ai::providers();
+		if ( $this->show_ai ) {
+			echo '<p>';
+			echo '<button type="button" class="button seo-wp-bulk-ai-suggest-empty">' . esc_html__( 'Suggest AI titles/descriptions for empty fields on this page', 'cyrus-seo-toolkit' ) . '</button> ';
+			echo '<span class="seo-wp-bulk-ai-suggest-empty-status"></span>';
+			echo '</p>';
+		} elseif ( function_exists( 'wp_ai_client_prompt' ) ) {
+			echo '<p class="description">' . esc_html__( 'AI suggestions and translations appear here once an AI provider is connected under Settings → Connectors in WordPress.', 'cyrus-seo-toolkit' ) . '</p>';
+		}
 
 		$this->render_pagination( $paged, $total_pages, $total_items, $per_page, 'top' );
 
@@ -184,7 +196,9 @@ final class BulkEditor {
 		echo '<th>' . esc_html__( 'Description', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '<th>' . esc_html__( 'Canonical', 'cyrus-seo-toolkit' ) . '</th>';
 		echo '<th>' . esc_html__( 'Robots', 'cyrus-seo-toolkit' ) . '</th>';
-		echo '<th>' . esc_html__( 'AI', 'cyrus-seo-toolkit' ) . '</th>';
+		if ( $this->show_ai ) {
+			echo '<th>' . esc_html__( 'AI', 'cyrus-seo-toolkit' ) . '</th>';
+		}
 		echo '</tr></thead><tbody>';
 
 		foreach ( $query->posts as $post ) {
@@ -283,12 +297,14 @@ final class BulkEditor {
 		}
 		echo '</select></td>';
 
-		echo '<td class="seo-wp-bulk-ai-cell">';
-		echo '<select class="seo-wp-bulk-ai-provider"></select> ';
-		echo '<button type="button" class="button seo-wp-bulk-ai-suggest">' . esc_html__( 'Suggest', 'cyrus-seo-toolkit' ) . '</button> ';
-		echo '<button type="button" class="button seo-wp-bulk-ai-translate">' . esc_html__( 'Translate', 'cyrus-seo-toolkit' ) . '</button>';
-		echo '<div class="seo-wp-bulk-ai-status"></div>';
-		echo '</td>';
+		if ( $this->show_ai ) {
+			echo '<td class="seo-wp-bulk-ai-cell">';
+			echo '<select class="seo-wp-bulk-ai-provider"></select> ';
+			echo '<button type="button" class="button seo-wp-bulk-ai-suggest">' . esc_html__( 'Suggest', 'cyrus-seo-toolkit' ) . '</button> ';
+			echo '<button type="button" class="button seo-wp-bulk-ai-translate">' . esc_html__( 'Translate', 'cyrus-seo-toolkit' ) . '</button>';
+			echo '<div class="seo-wp-bulk-ai-status"></div>';
+			echo '</td>';
+		}
 
 		echo '</tr>';
 	}

@@ -44,6 +44,7 @@ final class Diagnostics {
 	 */
 	public function register(): void {
 		add_action( 'admin_menu', array( $this, 'add_menu' ) );
+		add_action( 'admin_head', array( $this, 'hide_menu_when_empty' ) );
 		add_action( 'admin_notices', array( $this, 'maybe_render_notice' ) );
 		add_action( 'admin_post_seo_wp_diagnostics_clear', array( $this, 'handle_clear' ) );
 		add_action( 'admin_post_seo_wp_diagnostics_dismiss', array( $this, 'handle_dismiss' ) );
@@ -62,6 +63,17 @@ final class Diagnostics {
 			self::PAGE_SLUG,
 			array( $this, 'render_page' )
 		);
+	}
+
+	/**
+	 * Takes the menu entry out while the log is empty. Runs on admin_head,
+	 * after WordPress has checked page access and before it prints the menu,
+	 * so the page itself stays reachable (e.g. right after "Clear log").
+	 */
+	public function hide_menu_when_empty(): void {
+		if ( array() === ErrorLog::all() ) {
+			remove_submenu_page( Settings::PAGE_SLUG, self::PAGE_SLUG );
+		}
 	}
 
 	/**
