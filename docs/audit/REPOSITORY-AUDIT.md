@@ -1,7 +1,6 @@
 # SEO-WP — Repository Audit
 
 **Date:** 2026-09-16
-**Auditor:** Claude (Principal Engineer pass), via 5 parallel partition audits + direct inspection
 **Scope:** SEO-WP plugin only. slim-hreflang (companion plugin) referenced only as an external dependency/contract, not separately audited here.
 **Method:** Source code is the ground truth. Every claim below was traced to an actual file/line, not inferred from docblocks or readme.txt.
 

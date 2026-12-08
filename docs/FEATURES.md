@@ -28,7 +28,7 @@ Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 c
 
 **Crawl control**
 
-* A virtual, editable robots.txt with an AI-crawler opt-out toggle (GPTBot, ClaudeBot, CCBot, PerplexityBot and others) and a Sitemap line
+* A virtual, editable robots.txt with an AI-crawler opt-out toggle (GPTBot, CCBot, PerplexityBot and others) and a Sitemap line
 * A virtual `/humans.txt` (opt-in) with text you write yourself, or a short generated block of site facts while the field is empty
 * A virtual `/llms.txt` and optional `/llms-full.txt` — both auto-generated, plus a free-text field each for content you write yourself, appended after the generated list (`/llms-full.txt` uses its own field, or the `/llms.txt` text while that is empty)
 * Site verification meta tags in their own tab: Google, Bing, Baidu, Pinterest, Yandex, Facebook/Meta, Ahrefs, Naver and Seznam, plus a free field for the meta tags of any other service (only plain `<meta>` tags are kept)

@@ -105,7 +105,7 @@ This plan enumerates every Group B item from `docs/release/RELEASE-SCOPE.md`, ea
 
 ### B10 — Missing External Services disclosure
 - **Priority:** P0 (hard submission blocker)
-- **Scope:** Docs-only — one readme.txt subsection per service: Google Indexing API, IndexNow, Anthropic, OpenAI, DeepL, and the Resource Hint Scanner's self-fetch (what's sent, when, to whom, ToS/privacy policy links)
+- **Scope:** Docs-only — one readme.txt subsection per service: Google Indexing API, IndexNow, the AI and translation providers, and the Resource Hint Scanner's self-fetch (what's sent, when, to whom, ToS/privacy policy links)
 - **Definition of done:** readme.txt contains a WP.org-compliant "External services" section covering all 6 integrations, matching the actual BYOK/no-proxy behavior confirmed in the audit.
 
 ### B11 — Plugin header language inconsistency

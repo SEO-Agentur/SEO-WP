@@ -25,7 +25,7 @@ this upload replaces the previously reviewed "SEO-WP" 1.4.8 and addresses the po
 - Google Indexing API (own service-account key; sends the page URL; restricted by default to job-posting and live-stream pages, which is what Google supports)
 - IndexNow (api.indexnow.org; page URLs + the site's own key)
 - WordPress AI client (WordPress 7.0+, whichever provider the site owner connected in WordPress) — used first when available
-- Anthropic and OpenAI (own API key, click only; text, and for alt-text suggestions the selected image) and DeepL (own key, click only)
+- Direct AI providers (own API key, click only; text, and for alt-text suggestions the selected image) and DeepL (own key, click only)
 - The resource-hint scanner only requests the site's own pages and stylesheets, never a third party.
 Nothing is sent without the site owner's explicit action and credentials.
 

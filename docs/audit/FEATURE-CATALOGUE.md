@@ -111,7 +111,7 @@
 
 | ID | Feature | Status | Notes |
 |---|---|---|---|
-| SEO-SUPPORT-001 | AiClient (Anthropic/OpenAI) | NH | Key never logged/echoed, no SSRF surface (hardcoded endpoints). HTTP methods untestable under current harness. |
+| SEO-SUPPORT-001 | AiClient (direct providers) | NH | Key never logged/echoed, no SSRF surface (hardcoded endpoints). HTTP methods untestable under current harness. |
 | SEO-SUPPORT-002 | DeepLClient | NH | Same pattern as AiClient. |
 | SEO-SUPPORT-003 | Ajax output-buffer guard | PR | Used consistently across every batch-style admin screen. |
 | SEO-SUPPORT-004 | ContentRenderer (renders via `the_content` outside main loop) | PR | Correctly restores global `$post` state. |

@@ -41,7 +41,7 @@ Older entries, moved out of readme.txt (WordPress.org truncates the changelog at
 * New: **internal link suggestions** — a block editor panel proposes pages that fit the text and, where a matching phrase already exists, links it with one click. Pages that nothing links to are listed by the existing Link Audit.
 * New: **automatic redirect and link update on address change** — changing the slug of a published page (or of a parent page) creates a 301 redirect, re-points existing redirects instead of chaining them, and rewrites internal links in content and menu links to the new address. Both are switchable under Settings > Crawl; every change is logged on the Redirects screen.
 * New: **Image SEO** screen — lists images without alt text (inline editing, "use title", mark as decorative), optional AI suggestions (the image is sent only when you click), a scan for `<img>` tags without an alt attribute in your content, and two opt-in helpers: fill alt text from the file name on upload, and show the image title where an image has no alt attribute at all.
-* New: **WordPress AI** — on WordPress 7.0 and later the plugin uses the AI provider connected in WordPress (no key stored here); your own Anthropic or OpenAI key remains available.
+* New: **WordPress AI** — on WordPress 7.0 and later the plugin uses the AI provider connected in WordPress (no key stored here); your own provider key remains available.
 * New: German translation (de_DE) and a translation template (.pot).
 * Changed: the Google Indexing API screen now submits only job posting and live-stream pages by default, which is what Google supports; the old behaviour (any page) is one checkbox away.
 * Fixed: **settings saved by the Google Indexing, Instant Indexing, AI Settings and Staging screens were silently dropped** (for example the "Enable Google Instant Indexing" box came back unchecked after saving, and a custom IndexNow key or an imported setting did not stick). The settings whitelist now applies only to the form posted to options.php.
@@ -100,7 +100,7 @@ Older entries, moved out of readme.txt (WordPress.org truncates the changelog at
 
 ## 1.4.5
 * Security: fixed an SSRF in the Link Audit broken-link checker — server-side HTTP requests (including every redirect hop) now go through wp_safe_remote_head()/wp_safe_remote_get(), rejecting loopback/private/reserved/link-local destinations
-* Security: moved the Anthropic, OpenAI, DeepL and Google Indexing API keys off the autoloaded general settings option into their own dedicated, non-autoloaded storage
+* Security: moved the AI provider, translation and Google Indexing API keys off the autoloaded general settings option into their own dedicated, non-autoloaded storage
 * Security: redirect regex patterns are now also checked at match time for PCRE backtrack/recursion-limit errors, not just at save time — a pattern that repeatedly hits the limit against real requests is automatically deactivated and flagged in the Redirects table
 * Security: added file size, row count and field length ceilings to the redirect CSV importer
 * Security: reduced database write amplification from anonymous 404-flooding (path length cap, less frequent log trimming)
@@ -119,7 +119,7 @@ Older entries, moved out of readme.txt (WordPress.org truncates the changelog at
 * Fixed: the block editor's "Seooptimierung Toolkit" sidebar panel threw a JavaScript error on every post-edit screen and never actually rendered; the classic metabox was unaffected throughout
 * Fixed: a WooCommerce product with no price set could emit an invalid `"price": ""` in its Product schema; the offers block is now omitted instead
 * Fixed: uninstalling the plugin left 13 of its own options behind (role matrix, duplicate/link-audit scan state, Google Indexing token/log, IndexNow log, 404 log, redirects, a staging-notice flag, the error log) — all are now removed, matching the plugin's own documented intent. Post/term SEO data remains preserved on uninstall, as before
-* Added a WordPress.org-required "External services" section to the readme, disclosing all 6 outbound integrations (Google Indexing, IndexNow, Anthropic, OpenAI, DeepL, the Resource Hint Scanner)
+* Added a WordPress.org-required "External services" section to the readme, disclosing all 6 outbound integrations (Google Indexing, IndexNow, the AI and translation providers, the Resource Hint Scanner)
 * Documented that Rank Math's Schema.org-type import mapping is best-effort/unverified
 * This release followed a full production-readiness audit — see `docs/audit/` and `docs/release/` for the complete findings and scope decisions
 
