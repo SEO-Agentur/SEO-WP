@@ -150,18 +150,14 @@ final class Plugin {
 	}
 
 	/**
-	 * Loads the translation bundled in languages/ for the current locale; any
-	 * German locale (de_AT, de_CH, ...) falls back to the German file.
+	 * Loads the translation bundled in languages/ for the current locale. A
+	 * variant without its own file (de_AT, es_MX, ...) uses the language's
+	 * main file, see translation_candidates().
 	 */
 	public static function load_bundled_translations(): void {
 		$locale = determine_locale();
 
-		$candidates = array( $locale );
-		if ( 0 === strpos( $locale, 'de_' ) ) {
-			$candidates[] = 'de_DE';
-		}
-
-		foreach ( $candidates as $candidate ) {
+		foreach ( self::translation_candidates( $locale ) as $candidate ) {
 			$file = DIR . '/languages/cyrus-seo-toolkit-' . $candidate . '.mo';
 
 			if ( is_readable( $file ) ) {
@@ -169,6 +165,29 @@ final class Plugin {
 				return;
 			}
 		}
+	}
+
+	/**
+	 * Translation files to try for a locale, best first.
+	 *
+	 * @param string $locale WordPress locale.
+	 * @return string[]
+	 */
+	public static function translation_candidates( string $locale ): array {
+		$main     = array(
+			'ar' => 'ar',
+			'da' => 'da_DK',
+			'de' => 'de_DE',
+			'es' => 'es_ES',
+			'fr' => 'fr_FR',
+			'it' => 'it_IT',
+			'nl' => 'nl_NL',
+			'ru' => 'ru_RU',
+			'sv' => 'sv_SE',
+		);
+		$language = explode( '_', $locale )[0];
+
+		return isset( $main[ $language ] ) && $main[ $language ] !== $locale ? array( $locale, $main[ $language ] ) : array( $locale );
 	}
 
 	/**
