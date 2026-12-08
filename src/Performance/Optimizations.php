@@ -543,15 +543,20 @@ final class Optimizations {
 	 * Rejects anonymous REST API requests when configured; logged-in
 	 * users, and requests another filter already errored, are untouched.
 	 *
-	 * Deliberately blanket, no per-route exceptions: this does mean it
-	 * also blocks the slim-hreflang companion plugin's own multisite
-	 * manifest route (wp-json/slim-hreflang/v1/manifest), since that
-	 * sync is a server-to-server request authenticated by its own secret
-	 * header, never a logged-in WordPress session — documented on the
-	 * Performance tab's own field description rather than silently
-	 * exempted here, since a site owner who explicitly restricts "the
-	 * REST API" should get exactly that, and stay the one who decides
-	 * whether this specific route is an acceptable exception.
+	 * Blanket apart from the routes the site owner names, and nothing is
+	 * exempt out of the box. The owner stays the one who decides, which
+	 * was always the intention — but until there was a field to decide
+	 * in, the field description's own advice to "exempt that route
+	 * yourself" pointed at a lever that did not exist.
+	 *
+	 * What this setting breaks is never a visitor's browser. It is the
+	 * server-to-server callbacks that authenticate with a secret of
+	 * their own and were never going to carry a WordPress session: the
+	 * slim-hreflang companion plugin's multisite manifest, and WopCart's
+	 * Stripe connection handshake, where the platform fetches a one-time
+	 * challenge from the site to prove the request came from there and
+	 * gets 401 instead. Both fail far away from this checkbox, which is
+	 * why the escape hatch has to be beside it.
 	 *
 	 * @param mixed $result Current authentication result, as passed by the filter.
 	 * @return mixed
@@ -561,11 +566,95 @@ final class Optimizations {
 			return $result;
 		}
 
+		if ( self::route_is_exempt( self::current_rest_route(), $this->exempt_rest_routes() ) ) {
+			return $result;
+		}
+
 		return new \WP_Error(
 			'seo_wp_rest_not_logged_in',
 			__( 'The REST API is restricted to logged-in users on this site.', 'cyrus-seo-toolkit' ),
 			array( 'status' => 401 )
 		);
+	}
+
+	/**
+	 * The route the current request is for, as WordPress parsed it.
+	 *
+	 * WordPress fills this query var in `rest_api_loaded()` before it
+	 * hands the request to the server, so it is set by the time the
+	 * authentication filter runs. An empty string means the route could
+	 * not be named, and a route nobody can name is never exempt.
+	 */
+	private static function current_rest_route(): string {
+		$wp = $GLOBALS['wp'] ?? null;
+
+		if ( ! is_object( $wp ) || ! isset( $wp->query_vars['rest_route'] ) ) {
+			return '';
+		}
+
+		return (string) $wp->query_vars['rest_route'];
+	}
+
+	/**
+	 * Route prefixes anonymous requests may still reach, from the
+	 * settings box and from any plugin that exempts its own route.
+	 *
+	 * @return string[]
+	 */
+	private function exempt_rest_routes(): array {
+		$configured = (string) ( $this->settings()['rest_exempt_routes'] ?? '' );
+		$routes     = preg_split( '/\R/', $configured );
+
+		/**
+		 * Filters the REST routes left open while the API is restricted.
+		 *
+		 * For companion plugins whose own server-to-server route would
+		 * otherwise need the site owner to retype it — which is how a
+		 * sync stays broken. Each entry is a route prefix, matched on
+		 * whole path segments.
+		 *
+		 * @param string[] $routes Route prefixes, as typed in the settings box.
+		 */
+		$routes = (array) apply_filters( 'seo_wp_rest_exempt_routes', is_array( $routes ) ? $routes : array() );
+
+		$clean = array();
+
+		foreach ( $routes as $route ) {
+			$route = trim( (string) $route );
+			$route = trim( $route, '/' );
+
+			if ( '' !== $route ) {
+				$clean[] = $route;
+			}
+		}
+
+		return $clean;
+	}
+
+	/**
+	 * Whether a route sits at or below one of the exempted prefixes.
+	 *
+	 * Matched on whole path segments, never as a plain substring: an
+	 * exemption for `wopcart/v1/connect` must not also open a
+	 * `wopcart/v1/connections` route that happens to start the same way.
+	 *
+	 * @param string   $route    Route being requested.
+	 * @param string[] $prefixes Exempted route prefixes, already trimmed.
+	 */
+	private static function route_is_exempt( string $route, array $prefixes ): bool {
+		$route = trim( trim( $route ), '/' );
+
+		if ( '' === $route ) {
+			return false;
+		}
+
+		foreach ( $prefixes as $prefix ) {
+			if ( $route === $prefix || 0 === strpos( $route, $prefix . '/' ) ) {
+				return true;
+			}
+		}
+
+		return false;
 	}
 
 	// -- Further front-end and request clutter -------------------------

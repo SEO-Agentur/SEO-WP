@@ -332,3 +332,91 @@ if ( ! function_exists( 'home_url' ) ) {
 		return 'https://example.com' . $path;
 	}
 }
+
+if ( ! function_exists( 'is_user_logged_in' ) ) {
+	/**
+	 * In-memory stand-in for WordPress core's is_user_logged_in().
+	 */
+	function is_user_logged_in(): bool {
+		return ! empty( $GLOBALS['seo_wp_test_logged_in'] );
+	}
+}
+
+if ( ! class_exists( 'WP_Error' ) ) {
+	/**
+	 * Minimal stand-in for WordPress core's WP_Error.
+	 *
+	 * Carries only what the tests read back: the code, the message and the
+	 * HTTP status, which is what a REST client actually sees.
+	 */
+	class WP_Error { // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedClassFound -- Stand-in for a WordPress core class.
+
+		/**
+		 * Error code.
+		 *
+		 * @var string
+		 */
+		private string $code;
+
+		/**
+		 * Human-readable message.
+		 *
+		 * @var string
+		 */
+		private string $message;
+
+		/**
+		 * Arbitrary error data, conventionally carrying a `status` key.
+		 *
+		 * @var array<string,mixed>
+		 */
+		private array $data;
+
+		/**
+		 * Builds the error.
+		 *
+		 * @param string              $code    Error code.
+		 * @param string              $message Human-readable message.
+		 * @param array<string,mixed> $data    Error data.
+		 */
+		public function __construct( string $code = '', string $message = '', array $data = array() ) {
+			$this->code    = $code;
+			$this->message = $message;
+			$this->data    = $data;
+		}
+
+		/**
+		 * The error code.
+		 */
+		public function get_error_code(): string {
+			return $this->code;
+		}
+
+		/**
+		 * The error message.
+		 */
+		public function get_error_message(): string {
+			return $this->message;
+		}
+
+		/**
+		 * The error data.
+		 *
+		 * @return array<string,mixed>
+		 */
+		public function get_error_data(): array {
+			return $this->data;
+		}
+	}
+}
+
+if ( ! function_exists( 'is_wp_error' ) ) {
+	/**
+	 * In-memory stand-in for WordPress core's is_wp_error().
+	 *
+	 * @param mixed $thing Value to test.
+	 */
+	function is_wp_error( $thing ): bool {
+		return $thing instanceof WP_Error;
+	}
+}

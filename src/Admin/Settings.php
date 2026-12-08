@@ -485,6 +485,10 @@ final class Settings {
 			$clean['resource_hints'] = sanitize_textarea_field( wp_unslash( (string) $input['resource_hints'] ) );
 		}
 
+		if ( array_key_exists( 'rest_exempt_routes', $input ) ) {
+			$clean['rest_exempt_routes'] = sanitize_textarea_field( wp_unslash( (string) $input['rest_exempt_routes'] ) );
+		}
+
 		if ( array_key_exists( 'attachment_handling', $input ) ) {
 			$clean['attachment_handling'] = in_array( $input['attachment_handling'], array( 'redirect', 'noindex', 'off' ), true )
 				? $input['attachment_handling']
@@ -1424,6 +1428,18 @@ final class Settings {
 	}
 
 	/**
+	 * Renders a textarea field row with an explanation under it.
+	 *
+	 * @param string $key   Settings key.
+	 * @param string $label Field label.
+	 * @param string $help  Explanation shown below the box.
+	 */
+	private function textarea_with_help( string $key, string $label, string $help ): void {
+		$this->textarea_field( $key, $label );
+		echo '<tr><td colspan="2"><p class="description">' . esc_html( $help ) . '</p></td></tr>';
+	}
+
+	/**
 	 * Renders a section heading row with an optional intro line.
 	 *
 	 * @param string $title Section title.
@@ -1475,7 +1491,8 @@ final class Settings {
 		$this->checkbox_with_help( 'disable_xmlrpc', __( 'Disable XML-RPC', 'cyrus-seo-toolkit' ), __( 'Only needed for Jetpack, some old mobile/desktop publishing apps and pingbacks.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'disable_self_pingbacks', __( 'Disable self-pingbacks', 'cyrus-seo-toolkit' ), __( 'Linking to your own posts no longer pings them. There is rarely a reason to want those pings.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'disable_rss_feeds', __( 'Disable RSS feeds entirely (visitors get a message instead)', 'cyrus-seo-toolkit' ), __( 'Only needed if you want people or aggregators to subscribe to your content.', 'cyrus-seo-toolkit' ) );
-		$this->checkbox_with_help( 'restrict_rest_api', __( 'Restrict the REST API to logged-in users', 'cyrus-seo-toolkit' ), __( 'Careful: many themes, page builders and the block editor itself rely on the REST API, including for visitors who aren\'t logged in — test thoroughly before relying on this in production. This also blocks the slim-hreflang companion plugin\'s multisite manifest route, so hreflang sync between your sites stops unless you exempt that route yourself.', 'cyrus-seo-toolkit' ) );
+		$this->checkbox_with_help( 'restrict_rest_api', __( 'Restrict the REST API to logged-in users', 'cyrus-seo-toolkit' ), __( 'Careful: many themes, page builders and the block editor itself rely on the REST API, including for visitors who aren\'t logged in — test thoroughly before relying on this in production. It also stops server-to-server callbacks that sign in with a secret of their own instead of a WordPress session; list those below.', 'cyrus-seo-toolkit' ) );
+		$this->textarea_with_help( 'rest_exempt_routes', __( 'Routes that stay open', 'cyrus-seo-toolkit' ), __( 'One route per line, and everything below it stays reachable — wopcart/v1/connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for hreflang sync between your sites. Only routes listed here are open; everything else stays locked. Leave empty if nothing on this site is called from outside.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'disable_application_passwords', __( 'Disable application passwords', 'cyrus-seo-toolkit' ), __( 'Only needed if an app, script or integration logs in to the REST API with an application password (e.g. a headless front end or an automation tool).', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'block_user_enumeration', __( 'Block username enumeration (?author=1 and the public REST user list)', 'cyrus-seo-toolkit' ), __( 'Only needed if a front end or app reads author data from the public REST API. Author archive pages keep working at their normal URLs.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'generic_login_errors', __( 'Show one neutral login error message', 'cyrus-seo-toolkit' ), __( 'Replaces "unknown username" / "wrong password" with a single message so the login form doesn\'t reveal which usernames exist.', 'cyrus-seo-toolkit' ) );

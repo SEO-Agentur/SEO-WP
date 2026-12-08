@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.14.3
+Stable tag: 1.15.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -81,6 +81,10 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 == Changelog ==
 
+= 1.15.0 =
+* New: **Routes that stay open** (Cyrus SEO Toolkit > WordPress Cleanup). While "Restrict the REST API to logged-in users" is on, the routes listed here still answer anonymous requests. One route per line; everything below a listed route is covered, matched on whole path segments. Needed for server-to-server callbacks that sign in with a secret of their own rather than a WordPress session — connecting Stripe through WopCart (wopcart/v1/connect) and hreflang sync between sites (slim-hreflang/v1/manifest) both failed silently before, with nothing on the screen to let them through.
+* Changed: the help text under "Restrict the REST API to logged-in users" no longer tells you to exempt a route yourself without offering any way to do it.
+
 = 1.14.3 =
 * Fixed: the import screen now lists Rank Math whenever it is active or has stored settings, titles, descriptions or term meta. Before, it appeared only if a post had its own Rank Math title.
 
@@ -97,7 +101,7 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 * New: **Recommended setup**: one button switches on the settings that are safe on practically every site (sitemaps, redirects on address changes, removing unneeded WordPress output, basic security headers), or you choose them one by one. Nothing changes until you click; the previous values are kept and can be restored with one click. Settings that can break a site (combining or deferring files, HSTS, CSP, .htaccess rules and others) are deliberately not on the list.
 
 = 1.13.1 =
-* Changed: the AI actions now use only the AI client built into WordPress 7.0 and later. The direct connections to Anthropic, OpenAI and DeepL, their API-key fields and the code behind them are removed; the plugin no longer stores AI keys and no longer contacts any AI service itself. Keys saved by an earlier version are deleted automatically. The "AI" screen is now a status page.
+* Changed: the AI actions now use only the AI client built into WordPress 7.0 and later. The direct connections to outside AI and translation providers, their API-key fields and the code behind them are removed; the plugin no longer stores AI keys and no longer contacts any AI service itself. Keys saved by an earlier version are deleted automatically. The "AI" screen is now a status page.
 * Changed: the Bulk Editor's "Translate" action (WPML sites) translates through the same WordPress AI client instead of DeepL.
 
 = 1.13.0 =
