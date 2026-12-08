@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.15.1
+Stable tag: 1.15.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,9 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 == Changelog ==
 
+= 1.15.2 =
+* Changed: the menu has a fixed order: Settings, the entries that open a settings tab in the same order as the tabs, then the tools grouped by task.
+
 = 1.15.1 =
 * Changed: all critical CSS settings are on the Critical CSS screen, with one save button. The Performance tab only links there.
 * Changed: the "AI" menu entry is gone. AI controls in the Bulk Editor appear only when WordPress has an AI provider connected.
@@ -123,16 +126,5 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 = 1.13.0 =
 * Changed: the plugin is now called **Cyrus SEO Toolkit** (slug `cyrus-seo-toolkit`, text domain, folder and main file match). Settings, content blocks, filters (`seooptimierung/*`) and stored data are unchanged. If the former "Seooptimierung Toolkit" is installed, deactivate it before you activate this one; your settings stay. Do not use "Delete" in the plugins list for the old copy — its uninstaller would remove those settings. Remove the old folder by FTP or in your host's file manager instead.
-
-= 1.12.1 =
-* Changed: the combined stylesheet is now written by changing the `<link>` tag WordPress itself builds for the first stylesheet of a group, instead of printing a tag of our own.
-* Changed: file locations are worked out from the folders WordPress reports (uploads, content, plugins, themes, the WordPress folder and the folder of the home address) rather than assuming every address maps onto `ABSPATH`; the `.htaccess` is found with `get_home_path()`. This affects the file optimizer, the image sitemap check and the uninstall clean-up.
-* Changed: the import wizard never switches off a plugin that is active for a whole multisite network; it points to the Network Admin instead.
-* Changed: AJAX handlers verify their nonce before any output buffer is opened, and the buffer is always closed in the same function.
-* Changed: the Diagnostics notice appears only on this plugin's own screens, and "Dismiss" is remembered per user until a newer entry is recorded.
-* Changed: the plugin package for WordPress.org no longer contains translation files (translate.wordpress.org provides them); the GitHub package still does.
-
-= 1.12.0 =
-* New: **/humans.txt** (Settings > Crawl, off by default). You write the text yourself (team, thanks, site notes, in the humanstxt.org format); while the field is empty only a few facts about the site are listed (name, address, language, date of the last update). Names of people are never filled in for you. A real humans.txt file in the web root takes precedence.
 
 Earlier versions are listed in the changelog on GitHub: https://github.com/SEO-Agentur/SEO-WP/blob/main/docs/CHANGELOG-ARCHIVE.md

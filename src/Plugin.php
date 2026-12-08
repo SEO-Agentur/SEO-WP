@@ -22,6 +22,7 @@ use Seooptimierung\Toolkit\Admin\ImageSeo;
 use Seooptimierung\Toolkit\Admin\IndexNowPage;
 use Seooptimierung\Toolkit\Admin\LinkAudit;
 use Seooptimierung\Toolkit\Admin\LinkSuggestions;
+use Seooptimierung\Toolkit\Admin\MenuOrder;
 use Seooptimierung\Toolkit\Admin\Metabox;
 use Seooptimierung\Toolkit\Admin\NotFoundMonitorPage;
 use Seooptimierung\Toolkit\Admin\RedirectsPage;
@@ -142,6 +143,7 @@ final class Plugin {
 			( new ContentFreshness() )->register();
 			( new RecommendedSetupSection() )->register();
 			( new CriticalCssPage() )->register();
+			( new MenuOrder() )->register();
 		}
 	}
 

@@ -46,9 +46,9 @@ final class Settings {
 	private static function dedicated_pages(): array {
 		return array(
 			'sitemaps'     => __( 'Sitemaps', 'cyrus-seo-toolkit' ),
-			'security'     => __( 'Security Headers', 'cyrus-seo-toolkit' ),
-			'cleanup'      => __( 'WordPress Cleanup', 'cyrus-seo-toolkit' ),
 			'verification' => __( 'Webmaster Verification', 'cyrus-seo-toolkit' ),
+			'cleanup'      => __( 'WordPress Cleanup', 'cyrus-seo-toolkit' ),
+			'security'     => __( 'Security Headers', 'cyrus-seo-toolkit' ),
 		);
 	}
 

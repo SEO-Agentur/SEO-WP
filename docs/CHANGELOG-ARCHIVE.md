@@ -2,6 +2,17 @@
 
 Older entries, moved out of readme.txt (WordPress.org truncates the changelog at 5,000 characters). Recent versions are in readme.txt.
 
+## 1.12.1
+* Changed: the combined stylesheet is now written by changing the `<link>` tag WordPress itself builds for the first stylesheet of a group, instead of printing a tag of our own.
+* Changed: file locations are worked out from the folders WordPress reports (uploads, content, plugins, themes, the WordPress folder and the folder of the home address) rather than assuming every address maps onto `ABSPATH`; the `.htaccess` is found with `get_home_path()`. This affects the file optimizer, the image sitemap check and the uninstall clean-up.
+* Changed: the import wizard never switches off a plugin that is active for a whole multisite network; it points to the Network Admin instead.
+* Changed: AJAX handlers verify their nonce before any output buffer is opened, and the buffer is always closed in the same function.
+* Changed: the Diagnostics notice appears only on this plugin's own screens, and "Dismiss" is remembered per user until a newer entry is recorded.
+* Changed: the plugin package for WordPress.org no longer contains translation files (translate.wordpress.org provides them); the GitHub package still does.
+
+## 1.12.0
+* New: **/humans.txt** (Settings > Crawl, off by default). You write the text yourself (team, thanks, site notes, in the humanstxt.org format); while the field is empty only a few facts about the site are listed (name, address, language, date of the last update). Names of people are never filled in for you. A real humans.txt file in the web root takes precedence.
+
 ## 1.11.0
 * New: **Webmaster Verification** tab. One field each for Google Search Console, Bing, Pinterest, Yandex, Baidu, Facebook/Meta, Ahrefs, Naver and Seznam (the code or the whole meta tag), with a hint where to find it. A free field takes the meta tags of every other service (for example CJ Affiliate or impact.com), one per line; only plain `<meta name/property content>` tags are kept, scripts and other markup are dropped when you save, and a tag one of the fields already prints is not printed twice.
 
