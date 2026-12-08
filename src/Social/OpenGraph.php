@@ -185,7 +185,7 @@ final class OpenGraph {
 	private function title(): string {
 		$override = $this->override( self::META_TITLE );
 
-		return '' !== $override ? $override : ( new TitleDescription() )->resolve_title();
+		return '' !== $override ? ( new TitleDescription() )->render_text( $override ) : ( new TitleDescription() )->resolve_title();
 	}
 
 	/**
@@ -195,7 +195,7 @@ final class OpenGraph {
 	private function description(): string {
 		$override = $this->override( self::META_DESCRIPTION );
 
-		return '' !== $override ? $override : ( new TitleDescription() )->resolve_description();
+		return '' !== $override ? ( new TitleDescription() )->render_text( $override ) : ( new TitleDescription() )->resolve_description();
 	}
 
 	/**

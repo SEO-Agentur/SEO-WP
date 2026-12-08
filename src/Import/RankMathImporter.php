@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Import;
 
+use Seooptimierung\Toolkit\Admin\Metabox;
 use Seooptimierung\Toolkit\Meta\Canonical;
 use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Meta\TitleDescription;
@@ -16,6 +17,7 @@ use Seooptimierung\Toolkit\Schema\GraphBuilder;
 use Seooptimierung\Toolkit\Social\OpenGraph;
 use Seooptimierung\Toolkit\Social\TwitterCards;
 use Seooptimierung\Toolkit\Templates\Tokens;
+use Seooptimierung\Toolkit\Templates\Values;
 
 /**
  * Reads Rank Math's rank_math_* postmeta (unserialising rank_math_robots)
@@ -91,6 +93,16 @@ final class RankMathImporter {
 		$description = (string) get_post_meta( $post_id, 'rank_math_description', true );
 		if ( '' !== $description ) {
 			$target[ TitleDescription::META_DESCRIPTION ] = Tokens::from_rank_math( $description );
+		}
+
+		$keyword = Values::first_keyword( (string) get_post_meta( $post_id, 'rank_math_focus_keyword', true ) );
+		if ( '' !== $keyword ) {
+			$target[ Metabox::META_FOCUS_KEYWORD ] = $keyword;
+		}
+
+		$primary = (int) get_post_meta( $post_id, 'rank_math_primary_category', true );
+		if ( $primary > 0 ) {
+			$target[ Values::META_PRIMARY_CATEGORY ] = (string) $primary;
 		}
 
 		$canonical = (string) get_post_meta( $post_id, 'rank_math_canonical_url', true );

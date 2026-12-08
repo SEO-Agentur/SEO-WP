@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Import;
 
+use Seooptimierung\Toolkit\Admin\Metabox;
 use Seooptimierung\Toolkit\Meta\Canonical;
 use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Meta\TitleDescription;
@@ -16,6 +17,7 @@ use Seooptimierung\Toolkit\Schema\GraphBuilder;
 use Seooptimierung\Toolkit\Social\OpenGraph;
 use Seooptimierung\Toolkit\Social\TwitterCards;
 use Seooptimierung\Toolkit\Templates\Tokens;
+use Seooptimierung\Toolkit\Templates\Values;
 
 /**
  * Reads Yoast's _yoast_wpseo_* postmeta and maps it to this plugin's meta
@@ -40,6 +42,16 @@ final class YoastImporter {
 	 */
 	public function map_post( int $post_id ): array {
 		$target = array();
+
+		$keyword = Values::first_keyword( (string) get_post_meta( $post_id, '_yoast_wpseo_focuskw', true ) );
+		if ( '' !== $keyword ) {
+			$target[ Metabox::META_FOCUS_KEYWORD ] = $keyword;
+		}
+
+		$primary = (int) get_post_meta( $post_id, '_yoast_wpseo_primary_category', true );
+		if ( $primary > 0 ) {
+			$target[ Values::META_PRIMARY_CATEGORY ] = (string) $primary;
+		}
 
 		$title = (string) get_post_meta( $post_id, '_yoast_wpseo_title', true );
 		if ( '' !== $title ) {

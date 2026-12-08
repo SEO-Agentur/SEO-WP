@@ -9,6 +9,8 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Crawl;
 
+use Seooptimierung\Toolkit\Support\PostTypes;
+
 use Seooptimierung\Toolkit\Meta\Robots;
 use WP_Post;
 use WP_Post_Type;
@@ -122,7 +124,7 @@ final class IndexNow {
 	 * @param WP_Post $post       The post being saved.
 	 */
 	public function maybe_ping_on_publish( string $new_status, string $old_status, WP_Post $post ): void { // phpcs:ignore Generic.CodeAnalysis.UnusedFunctionParameter.Found -- $old_status is part of the transition_post_status hook signature.
-		if ( 'publish' !== $new_status || ! $this->enabled() || ! self::is_indexable( $post ) ) {
+		if ( 'publish' !== $new_status || ! $this->enabled() || ! PostTypes::may_announce( $post->post_type ) || ! self::is_indexable( $post ) ) {
 			return;
 		}
 
@@ -140,7 +142,7 @@ final class IndexNow {
 	 */
 	public function ping_before_delete( int $post_id ): void {
 		$post = get_post( $post_id );
-		if ( ! $post instanceof WP_Post || 'publish' !== $post->post_status || ! $this->enabled() || ! self::is_indexable( $post ) ) {
+		if ( ! $post instanceof WP_Post || 'publish' !== $post->post_status || ! $this->enabled() || ! PostTypes::may_announce( $post->post_type ) || ! self::is_indexable( $post ) ) {
 			return;
 		}
 

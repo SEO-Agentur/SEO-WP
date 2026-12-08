@@ -9,6 +9,8 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Sitemaps;
 
+use Seooptimierung\Toolkit\Support\PostTypes;
+
 use Seooptimierung\Toolkit\Meta\Robots;
 use WP_Query;
 
@@ -147,7 +149,7 @@ final class NewsSitemap {
 		$types = array();
 
 		foreach ( get_post_types( array( 'public' => true ), 'objects' ) as $post_type ) {
-			if ( ! $post_type->hierarchical ) {
+			if ( ! $post_type->hierarchical && PostTypes::may_announce( $post_type->name ) ) {
 				$types[] = $post_type->name;
 			}
 		}

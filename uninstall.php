@@ -18,6 +18,8 @@ if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 }
 
 delete_option( 'seo_wp_settings' );
+delete_option( 'seo_wp_private_types_off' );
+delete_option( 'seo_wp_imported_sources' );
 delete_option( 'seo_wp_secrets' );
 delete_option( 'seo_wp_indexnow_key' );
 delete_option( 'seo_wp_indexnow_log' );

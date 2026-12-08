@@ -23,7 +23,7 @@ final class Renderer {
 	 * @param string               $separator The configured separator character, used for cleanup.
 	 */
 	public static function render( string $template, array $values, string $separator = '-' ): string {
-		$rendered = Tokens::resolve( $template, $values );
+		$rendered = Tokens::resolve( Tokens::normalize( $template ), $values );
 
 		return self::clean_separators( $rendered, $separator );
 	}

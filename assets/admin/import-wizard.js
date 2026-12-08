@@ -25,32 +25,36 @@
 		} );
 	}
 
-	function deactivateSource( sourceEl ) {
+	// Saves whether the other plugin is replaced or keeps running alongside.
+	function applyChoice( sourceEl ) {
 		var i18n = window.seoWpImport.i18n;
-		if ( ! window.confirm( i18n.confirmDeactivate ) ) { // eslint-disable-line no-alert
+		var panel = sourceEl.querySelector( '.seo-wp-import-after' );
+		var status = panel.querySelector( '.seo-wp-import-apply-status' );
+		var button = panel.querySelector( '.seo-wp-import-apply' );
+		var choice = panel.querySelector( 'input[type="radio"]:checked' );
+
+		if ( ! choice ) {
+			status.textContent = i18n.chooseFirst;
 			return;
 		}
 
-		var source = sourceEl.getAttribute( 'data-seo-wp-source' );
-		var button = sourceEl.querySelector( '.seo-wp-import-deactivate' );
-		var status = sourceEl.querySelector( '.seo-wp-import-deactivate-status' );
+		if ( 'replace' === choice.value ) {
+			var question = '1' === panel.getAttribute( 'data-seo-wp-redirects' ) ? i18n.confirmRedirects : i18n.confirmReplace;
+			if ( ! window.confirm( question ) ) { // eslint-disable-line no-alert
+				return;
+			}
+		}
 
 		button.disabled = true;
-		status.textContent = i18n.deactivating;
+		status.textContent = i18n.applying;
 
-		post( { source: source }, window.seoWpImport.deactivateAction )
+		post( { source: sourceEl.getAttribute( 'data-seo-wp-source' ), mode: choice.value }, window.seoWpImport.afterAction )
 			.then( function ( response ) {
-				if ( response && response.success ) {
-					status.textContent = i18n.deactivated;
-					button.remove();
-					return;
-				}
-
-				status.textContent = ( response && response.data && response.data.message ) || i18n.deactivateFailed;
+				status.textContent = ( response && response.data && response.data.message ) || i18n.error;
 				button.disabled = false;
 			} )
 			.catch( function () {
-				status.textContent = i18n.deactivateFailed;
+				status.textContent = i18n.error;
 				button.disabled = false;
 			} );
 	}
@@ -129,9 +133,9 @@
 						} );
 
 						if ( ! dryRun ) {
-							var deactivateWrap = sourceEl.querySelector( '.seo-wp-import-deactivate-wrap' );
-							if ( deactivateWrap ) {
-								deactivateWrap.hidden = false;
+							var after = sourceEl.querySelector( '.seo-wp-import-after' );
+							if ( after ) {
+								after.hidden = false;
 							}
 						}
 
@@ -163,12 +167,12 @@
 			return;
 		}
 
-		var deactivateButton = event.target.closest( '.seo-wp-import-deactivate' );
-		if ( deactivateButton ) {
+		var applyButton = event.target.closest( '.seo-wp-import-apply' );
+		if ( applyButton ) {
 			event.preventDefault();
-			var deactivateSourceEl = deactivateButton.closest( '[data-seo-wp-source]' );
-			if ( deactivateSourceEl ) {
-				deactivateSource( deactivateSourceEl );
+			var applySourceEl = applyButton.closest( '[data-seo-wp-source]' );
+			if ( applySourceEl ) {
+				applyChoice( applySourceEl );
 			}
 		}
 	} );

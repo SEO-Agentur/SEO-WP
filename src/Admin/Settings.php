@@ -735,7 +735,7 @@ final class Settings {
 	 * Twitter handles.
 	 */
 	private function render_general_tab(): void {
-		echo '<tr><td colspan="2"><p class="description"><strong>' . esc_html__( 'Coexistence with another SEO plugin', 'cyrus-seo-toolkit' ) . '</strong> — ' . esc_html__( 'Cyrus SEO Toolkit is meant to replace Yoast SEO or Rank Math, not run alongside them. If you need to keep one of them active anyway (e.g. for a feature Cyrus SEO Toolkit doesn\'t have), set this to stop Cyrus SEO Toolkit printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output — leaving all of that to the other plugin, so you never get duplicate tags. The Bulk Editor\'s Title/Description/Canonical columns then read and write that plugin\'s own fields instead of Cyrus SEO Toolkit\'s. Everything else (sitemaps, hreflang, redirects, 404 monitor, IndexNow, Link Audit, Duplicate Checker, Role Manager, Performance) is unaffected.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+		echo '<tr><td colspan="2"><p class="description"><strong>' . esc_html__( 'Coexistence with another SEO plugin', 'cyrus-seo-toolkit' ) . '</strong> — ' . esc_html__( 'Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one of them. To run alongside, choose that plugin here: it keeps printing the title, meta description, canonical, Open Graph, Twitter Card and schema tags, so nothing appears twice, and the Bulk Editor edits its fields. Everything else (sitemaps, redirects, 404 monitor, IndexNow, Link Audit, performance) keeps working.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
 		$this->select_field(
 			'coexistence_source',
 			__( 'Leave title/meta output to', 'cyrus-seo-toolkit' ),
@@ -1983,7 +1983,7 @@ final class Settings {
 		$checked  = array_key_exists( $key, $settings ) ? ! empty( $settings[ $key ] ) : $fallback;
 
 		printf(
-			'<tr><th scope="row">%2$s</th><td><label for="%1$s"><input type="checkbox" id="%1$s" name="%3$s[%4$s]" value="1" %5$s /> %2$s</label></td></tr>',
+			'<tr><th></th><td><label for="%1$s"><input type="checkbox" id="%1$s" name="%3$s[%4$s]" value="1" %5$s /> %2$s</label></td></tr>',
 			esc_attr( $key ),
 			esc_html( $label ),
 			esc_attr( self::OPTION_KEY ),

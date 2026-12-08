@@ -9,6 +9,8 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Sitemaps;
 
+use Seooptimierung\Toolkit\Support\PostTypes;
+
 /**
  * Reads the "sitemap_include_{type}" / "sitemap_include_tax_{taxonomy}"
  * settings that let a post type or taxonomy be excluded from the XML
@@ -30,6 +32,13 @@ final class Inclusion {
 	 * @param string $post_type Post type slug.
 	 */
 	public static function post_type( string $post_type ): bool {
+		$settings = get_option( self::OPTION_KEY, array() );
+
+		// Invoices, orders and the like start switched off.
+		if ( ! array_key_exists( "sitemap_include_{$post_type}", $settings ) && PostTypes::is_private( $post_type ) ) {
+			return false;
+		}
+
 		return self::included( "sitemap_include_{$post_type}" );
 	}
 

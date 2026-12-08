@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.15.2
+Stable tag: 1.16.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,7 +45,7 @@ Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If
 
 = Does this replace Yoast SEO, Rank Math or All in One SEO? =
 
-Normally, yes — use the Import screen to bring over your existing titles, descriptions, robots settings, social meta and (Yoast/Rank Math) global settings, then use the "Deactivate now" button that appears after a real import to turn off the previous plugin (it's never deactivated automatically). If you need to keep Yoast or Rank Math active anyway, Settings > General has a Coexistence Mode: Cyrus SEO Toolkit stops printing its own title/meta description/canonical/Open Graph/Twitter Card/schema output entirely (so you never get duplicate tags), and the Bulk Editor reads and writes that plugin's own fields instead of Cyrus SEO Toolkit's. Everything else Cyrus SEO Toolkit does — sitemaps, hreflang, redirects, the 404 monitor, IndexNow, Link Audit, Duplicate Checker, Content Freshness, Role Manager, Performance — keeps working either way, since none of it duplicates what Yoast/Rank Math already do.
+You choose. The Import screen brings over titles, descriptions, focus keywords, robots settings, social meta and (Yoast/Rank Math) global settings; redirects are not imported. After the import you decide: replace the other plugin (it is switched off, never automatically) or run alongside it. Alongside, Cyrus SEO Toolkit prints no title, meta description, canonical, Open Graph, Twitter Card or schema tags of its own, and the Bulk Editor edits the other plugin's fields. The choice can be changed later under Settings > General. Everything else Cyrus SEO Toolkit does — sitemaps, hreflang, redirects, the 404 monitor, IndexNow, Link Audit, Duplicate Checker, Content Freshness, Role Manager, Performance — keeps working either way, since none of it duplicates what Yoast/Rank Math already do.
 
 = What does the recommended setup change? =
 
@@ -93,6 +93,13 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 == Changelog ==
 
+= 1.16.0 =
+* New: after an import you choose whether this plugin replaces Yoast SEO or Rank Math or runs alongside it.
+* Changed: invoices, quotes, orders and similar content types start switched off in sitemaps, llms.txt and IndexNow.
+* Fixed: placeholders from Rank Math and Yoast (current year, focus keyword, primary category and more) are filled in instead of being printed; unknown ones are removed. The focus keyword and primary category are imported.
+* Fixed: %category% works on posts, and placeholders work in Open Graph and Twitter titles.
+* Changed: checkbox labels appear once.
+
 = 1.15.2 =
 * Changed: the menu has a fixed order: Settings, the entries that open a settings tab in the same order as the tabs, then the tools grouped by task.
 
@@ -119,12 +126,5 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 * New: **Critical CSS per template** (Cyrus SEO Toolkit > Critical CSS). One click loads sample pages of your site in your own browser, finds out which theme template each one uses, and keeps the CSS rules the first screen needs at desktop and phone width. Nothing is sent to another service. The CSS is placed in the page for every page that uses that template; after a theme update it counts as outdated and is no longer used until you generate it again. Each template can be switched off or deleted, and selectors for menus or sliders can be added to always be included.
 * Changed: "Load all other stylesheets non-blocking" now applies only to pages that have critical CSS, so pages without it no longer show unstyled for a moment. The manual critical CSS field became the fallback for templates without generated CSS.
 * New: **Recommended setup**: one button switches on the settings that are safe on practically every site (sitemaps, redirects on address changes, removing unneeded WordPress output, basic security headers), or you choose them one by one. Nothing changes until you click; the previous values are kept and can be restored with one click. Settings that can break a site (combining or deferring files, HSTS, CSP, .htaccess rules and others) are deliberately not on the list.
-
-= 1.13.1 =
-* Changed: the AI actions now use only the AI client built into WordPress 7.0 and later. The direct connections to outside AI and translation providers, their API-key fields and the code behind them are removed; the plugin no longer stores AI keys and no longer contacts any AI service itself. Keys saved by an earlier version are deleted automatically. The "AI" screen is now a status page.
-* Changed: the Bulk Editor's "Translate" action (WPML sites) translates through the same WordPress AI client instead of DeepL.
-
-= 1.13.0 =
-* Changed: the plugin is now called **Cyrus SEO Toolkit** (slug `cyrus-seo-toolkit`, text domain, folder and main file match). Settings, content blocks, filters (`seooptimierung/*`) and stored data are unchanged. If the former "Seooptimierung Toolkit" is installed, deactivate it before you activate this one; your settings stay. Do not use "Delete" in the plugins list for the old copy — its uninstaller would remove those settings. Remove the old folder by FTP or in your host's file manager instead.
 
 Earlier versions are listed in the changelog on GitHub: https://github.com/SEO-Agentur/SEO-WP/blob/main/docs/CHANGELOG-ARCHIVE.md

@@ -11,6 +11,7 @@ declare(strict_types=1);
 namespace Seooptimierung\Toolkit\Admin;
 
 use Seooptimierung\Toolkit\Crawl\IndexNow;
+use Seooptimierung\Toolkit\Support\PostTypes;
 use Seooptimierung\Toolkit\Support\Ajax;
 use WP_Post;
 use WP_Term;
@@ -294,9 +295,10 @@ final class IndexNowPage {
 		echo '<tr><th scope="row">' . esc_html__( 'Post types', 'cyrus-seo-toolkit' ) . '</th><td>';
 		foreach ( get_post_types( array( 'public' => true ), 'objects' ) as $post_type ) {
 			printf(
-				'<label style="display:inline-block;margin:0 16px 8px 0;"><input type="checkbox" class="seo-wp-indexnow-bulk-post-type" value="%1$s" checked="checked" /> %2$s</label>',
+				'<label style="display:inline-block;margin:0 16px 8px 0;"><input type="checkbox" class="seo-wp-indexnow-bulk-post-type" value="%1$s" %3$s /> %2$s</label>',
 				esc_attr( $post_type->name ),
-				esc_html( $post_type->labels->name )
+				esc_html( $post_type->labels->name ),
+				checked( PostTypes::may_announce( $post_type->name ), true, false )
 			);
 		}
 		echo '</td></tr>';

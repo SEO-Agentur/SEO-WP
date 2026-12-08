@@ -11,6 +11,7 @@ namespace Seooptimierung\Toolkit\Meta;
 
 use Seooptimierung\Toolkit\Support\CoexistenceMode;
 use Seooptimierung\Toolkit\Templates\Renderer;
+use Seooptimierung\Toolkit\Templates\Values;
 use Seooptimierung\Toolkit\Wpml\StringTranslation;
 use WP_Post;
 use WP_Term;
@@ -207,16 +208,21 @@ final class TitleDescription {
 	 * @return array<string,string>
 	 */
 	private function values_for_post( WP_Post $post ): array {
-		return array(
-			'sitename' => (string) get_bloginfo( 'name' ),
-			'sep'      => (string) $this->option( 'separator', '-' ),
-			'title'    => get_the_title( $post ),
-			'excerpt'  => wp_strip_all_tags( (string) get_the_excerpt( $post ) ),
-			'category' => '',
-			'date'     => (string) get_the_date( '', $post ),
-			'page'     => '',
-			'year'     => gmdate( 'Y' ),
-		);
+		return array_merge( Values::base( (string) $this->option( 'separator', '-' ) ), Values::for_post( $post ) );
+	}
+
+	/**
+	 * Fills the placeholders of a text of the current request, e.g. an Open
+	 * Graph title. Text without placeholders is returned unchanged.
+	 *
+	 * @param string $text Stored text.
+	 */
+	public function render_text( string $text ): string {
+		if ( false === strpbrk( $text, '{%' ) ) {
+			return $text;
+		}
+
+		return Renderer::render( $text, $this->values_for_current_context(), (string) $this->option( 'separator', '-' ) );
 	}
 
 	/**
@@ -249,30 +255,18 @@ final class TitleDescription {
 	 * @return array<string,string>
 	 */
 	private function values_for_current_context(): array {
-		$values = array(
-			'sitename' => (string) get_bloginfo( 'name' ),
-			'sep'      => (string) $this->option( 'separator', '-' ),
-			'title'    => '',
-			'excerpt'  => '',
-			'category' => '',
-			'date'     => '',
-			'page'     => '',
-			// Always today's year (an evergreen "{title} {year}" pattern),
-			// not the post's publish year — {date} already covers that.
-			'year'     => gmdate( 'Y' ),
-		);
+		$values = Values::base( (string) $this->option( 'separator', '-' ) );
 
 		if ( is_singular() ) {
 			$post = get_queried_object();
 			if ( $post instanceof WP_Post ) {
-				$values['title']   = get_the_title( $post );
-				$values['excerpt'] = wp_strip_all_tags( (string) get_the_excerpt( $post ) );
-				$values['date']    = (string) get_the_date( '', $post );
+				$values = array_merge( $values, Values::for_post( $post ) );
 			}
 		} elseif ( is_category() || is_tag() || is_tax() ) {
 			$term = get_queried_object();
 			if ( $term instanceof WP_Term ) {
-				$values['category'] = $term->name;
+				// {title} stays empty on term pages, as before.
+				$values = array_merge( $values, array_diff_key( Values::for_term( $term ), array( 'title' => '' ) ) );
 			}
 		} elseif ( is_post_type_archive() ) {
 			$values['title'] = (string) post_type_archive_title( '', false );

@@ -26,14 +26,29 @@ final class Tokens {
 	 * @var array<string,string>
 	 */
 	private const YOAST_MAP = array(
-		'%%title%%'       => 'title',
-		'%%sitename%%'    => 'sitename',
-		'%%sep%%'         => 'sep',
-		'%%excerpt%%'     => 'excerpt',
-		'%%category%%'    => 'category',
-		'%%date%%'        => 'date',
-		'%%page%%'        => 'page',
-		'%%currentyear%%' => 'year',
+		'%%title%%'                => 'title',
+		'%%sitename%%'             => 'sitename',
+		'%%sep%%'                  => 'sep',
+		'%%excerpt%%'              => 'excerpt',
+		'%%category%%'             => 'category',
+		'%%date%%'                 => 'date',
+		'%%page%%'                 => 'page',
+		'%%currentyear%%'          => 'year',
+		'%%currentmonth%%'         => 'month',
+		'%%currentday%%'           => 'day',
+		'%%currentdate%%'          => 'currentdate',
+		'%%modified%%'             => 'modified',
+		'%%focuskw%%'              => 'focuskw',
+		'%%primary_category%%'     => 'primary_category',
+		'%%sitedesc%%'             => 'sitedesc',
+		'%%tag%%'                  => 'tags',
+		'%%name%%'                 => 'author',
+		'%%term_title%%'           => 'category',
+		'%%term_description%%'     => 'term_description',
+		'%%category_description%%' => 'term_description',
+		'%%tag_description%%'      => 'term_description',
+		'%%pt_single%%'            => 'pt_single',
+		'%%pt_plural%%'            => 'pt_plural',
 	);
 
 	/**
@@ -42,14 +57,35 @@ final class Tokens {
 	 * @var array<string,string>
 	 */
 	private const RANK_MATH_MAP = array(
-		'%title%'    => 'title',
-		'%sitename%' => 'sitename',
-		'%sep%'      => 'sep',
-		'%excerpt%'  => 'excerpt',
-		'%category%' => 'category',
-		'%date%'     => 'date',
-		'%page%'     => 'page',
-		'%year%'     => 'year',
+		'%title%'            => 'title',
+		'%sitename%'         => 'sitename',
+		'%sep%'              => 'sep',
+		'%excerpt%'          => 'excerpt',
+		'%category%'         => 'category',
+		'%date%'             => 'date',
+		'%page%'             => 'page',
+		'%year%'             => 'year',
+		'%month%'            => 'month',
+		'%day%'              => 'day',
+		'%currentdate%'      => 'currentdate',
+		'%modified%'         => 'modified',
+		'%focuskw%'          => 'focuskw',
+		'%primary_category%' => 'primary_category',
+		'%categories%'       => 'categories',
+		'%tags%'             => 'tags',
+		'%sitedesc%'         => 'sitedesc',
+		'%author%'           => 'author',
+		'%term_description%' => 'term_description',
+		'%pt_single%'        => 'pt_single',
+		'%pt_plural%'        => 'pt_plural',
+		// Other names Rank Math uses for the same things.
+		'%currentyear%'      => 'year',
+		'%currentmonth%'     => 'month',
+		'%currentday%'       => 'day',
+		'%term%'             => 'category',
+		'%name%'             => 'author',
+		'%post_author%'      => 'author',
+		'%tag%'              => 'tags',
 	);
 
 	/**
@@ -83,6 +119,20 @@ final class Tokens {
 			},
 			$template
 		);
+	}
+
+	/**
+	 * Prepares a stored title or description for output: placeholders still
+	 * written in Yoast or Rank Math syntax become {token}, and ones nobody
+	 * knows are removed so they never show up as text.
+	 *
+	 * @param string $template Stored text.
+	 */
+	public static function normalize( string $template ): string {
+		$template = self::convert( $template, self::YOAST_MAP, '', null );
+		$template = self::convert( $template, self::RANK_MATH_MAP, '', null );
+
+		return (string) preg_replace( '/%%[a-z][a-z_]*(?:\([^()]*\))?%%|%[a-z][a-z_]{2,}(?:\([^()]*\))?%/', '', $template );
 	}
 
 	/**

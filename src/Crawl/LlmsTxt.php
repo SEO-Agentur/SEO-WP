@@ -9,6 +9,8 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Crawl;
 
+use Seooptimierung\Toolkit\Support\PostTypes;
+
 use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Meta\TitleDescription;
 use WP_Post;
@@ -130,6 +132,10 @@ final class LlmsTxt {
 		}
 
 		foreach ( get_post_types( array( 'public' => true ), 'objects' ) as $post_type ) {
+			if ( ! PostTypes::may_announce( $post_type->name ) ) {
+				continue;
+			}
+
 			$items = $this->recent_items( $post_type->name, $full );
 			if ( array() === $items ) {
 				continue;

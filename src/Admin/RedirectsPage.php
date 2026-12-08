@@ -259,8 +259,7 @@ final class RedirectsPage {
 		echo '</select></td></tr>';
 
 		printf(
-			'<tr><th scope="row">%1$s</th><td><label for="seo_wp_redirect_active"><input type="checkbox" id="seo_wp_redirect_active" name="active" value="1" %2$s /> %3$s</label></td></tr>',
-			esc_html__( 'Active', 'cyrus-seo-toolkit' ),
+			'<tr><th></th><td><label for="seo_wp_redirect_active"><input type="checkbox" id="seo_wp_redirect_active" name="active" value="1" %1$s /> %2$s</label></td></tr>',
 			checked( $active, true, false ),
 			esc_html__( 'Active', 'cyrus-seo-toolkit' )
 		);

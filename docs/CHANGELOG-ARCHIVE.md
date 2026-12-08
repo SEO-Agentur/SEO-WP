@@ -2,6 +2,13 @@
 
 Older entries, moved out of readme.txt (WordPress.org truncates the changelog at 5,000 characters). Recent versions are in readme.txt.
 
+## 1.13.1
+* Changed: the AI actions now use only the AI client built into WordPress 7.0 and later. The direct connections to outside AI and translation providers, their API-key fields and the code behind them are removed; the plugin no longer stores AI keys and no longer contacts any AI service itself. Keys saved by an earlier version are deleted automatically. The "AI" screen is now a status page.
+* Changed: the Bulk Editor's "Translate" action (WPML sites) translates through the same WordPress AI client instead of DeepL.
+
+## 1.13.0
+* Changed: the plugin is now called **Cyrus SEO Toolkit** (slug `cyrus-seo-toolkit`, text domain, folder and main file match). Settings, content blocks, filters (`seooptimierung/*`) and stored data are unchanged. If the former "Seooptimierung Toolkit" is installed, deactivate it before you activate this one; your settings stay. Do not use "Delete" in the plugins list for the old copy — its uninstaller would remove those settings. Remove the old folder by FTP or in your host's file manager instead.
+
 ## 1.12.1
 * Changed: the combined stylesheet is now written by changing the `<link>` tag WordPress itself builds for the first stylesheet of a group, instead of printing a tag of our own.
 * Changed: file locations are worked out from the folders WordPress reports (uploads, content, plugins, themes, the WordPress folder and the folder of the home address) rather than assuming every address maps onto `ABSPATH`; the `.htaccess` is found with `get_home_path()`. This affects the file optimizer, the image sitemap check and the uninstall clean-up.

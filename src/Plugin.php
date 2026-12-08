@@ -48,6 +48,7 @@ use Seooptimierung\Toolkit\Performance\Optimizations;
 use Seooptimierung\Toolkit\Performance\ServerHeaders;
 use Seooptimierung\Toolkit\Sitemaps\Router;
 use Seooptimierung\Toolkit\Wpml\StringTranslation;
+use Seooptimierung\Toolkit\Support\PostTypes;
 use Seooptimierung\Toolkit\Support\Secrets;
 
 /**
@@ -96,6 +97,7 @@ final class Plugin {
 		// Version 1.13.1 dropped the direct AI and translation provider connections;
 		// keys saved by an earlier version are deleted once.
 		add_action( 'admin_init', array( self::class, 'maybe_remove_provider_keys' ) );
+		add_action( 'admin_init', array( self::class, 'maybe_switch_off_private_types' ) );
 
 		( new Head() )->register();
 		( new AltText() )->register();
@@ -192,6 +194,35 @@ final class Plugin {
 
 		Secrets::purge( array( 'ai_anthropic_key', 'ai_openai_key', 'ai_deepl_key', 'ai_anthropic_model', 'ai_openai_model' ) );
 		update_option( 'seo_wp_provider_keys_removed', 1, false );
+	}
+
+	/**
+	 * Until 1.15.2 every public post type started switched on, so a saved
+	 * Sitemaps tab holds "on" for invoices and the like without anyone
+	 * having chosen it. Clears that once; switching a type on afterwards
+	 * stays.
+	 */
+	public static function maybe_switch_off_private_types(): void {
+		if ( get_option( 'seo_wp_private_types_off' ) ) {
+			return;
+		}
+
+		$settings = get_option( 'seo_wp_settings', array() );
+
+		if ( is_array( $settings ) ) {
+			$changed = false;
+			foreach ( get_post_types( array( 'public' => true ), 'names' ) as $post_type ) {
+				if ( array_key_exists( "sitemap_include_{$post_type}", $settings ) && PostTypes::is_private( $post_type ) ) {
+					unset( $settings[ "sitemap_include_{$post_type}" ] );
+					$changed = true;
+				}
+			}
+			if ( $changed ) {
+				update_option( 'seo_wp_settings', $settings );
+			}
+		}
+
+		update_option( 'seo_wp_private_types_off', 1, false );
 	}
 
 	/**

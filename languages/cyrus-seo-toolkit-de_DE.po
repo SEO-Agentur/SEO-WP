@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.10.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-08T06:00:14+00:00\n"
+"POT-Creation-Date: 2026-12-08T11:10:19+00:00\n"
 "PO-Revision-Date: 2026-10-20 00:30+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: German\n"
@@ -77,14 +77,14 @@ msgid "Translating…"
 msgstr "Wird übersetzt …"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
-#: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:112
+#: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
 #: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:317
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Etwas ist schiefgelaufen."
 
-#: src/Admin/BulkEditor.php:127 src/Admin/ImportWizard.php:111
-#: src/Admin/IndexNowPage.php:139 src/Admin/LinkAudit.php:324
+#: src/Admin/BulkEditor.php:127 src/Admin/ImportWizard.php:117
+#: src/Admin/IndexNowPage.php:140 src/Admin/LinkAudit.php:324
 msgid "Done."
 msgstr "Fertig."
 
@@ -210,17 +210,18 @@ msgstr "Ausgabe:"
 #: src/Admin/GoogleIndexingPage.php:226 src/Admin/GoogleIndexingPage.php:277
 #: src/Admin/ImageSeo.php:295 src/Admin/ImageSeo.php:499
 #: src/Admin/ImageSeo.php:531 src/Admin/ImageSeo.php:573
-#: src/Admin/ImportWizard.php:212 src/Admin/ImportWizard.php:282
-#: src/Admin/IndexNowPage.php:375 src/Admin/IndexNowPage.php:417
-#: src/Admin/IndexNowPage.php:468 src/Admin/IndexNowPage.php:494
-#: src/Admin/LinkAudit.php:239 src/Admin/LinkAudit.php:526
-#: src/Admin/LinkAudit.php:573 src/Admin/LinkAudit.php:850
-#: src/Admin/LinkAudit.php:1164 src/Admin/LinkSuggestions.php:78
-#: src/Admin/NotFoundMonitorPage.php:171 src/Admin/NotFoundMonitorPage.php:188
+#: src/Admin/ImportWizard.php:196 src/Admin/ImportWizard.php:332
+#: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
+#: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
+#: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
+#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
+#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
+#: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:295
-#: src/Admin/RecommendedSetupSection.php:330 src/Admin/RedirectsPage.php:403
-#: src/Admin/RedirectsPage.php:438 src/Admin/RedirectsPage.php:455
-#: src/Admin/RedirectsPage.php:483 src/Admin/RoleManager.php:348
+#: src/Admin/RecommendedSetupSection.php:330 src/Admin/RedirectsPage.php:402
+#: src/Admin/RedirectsPage.php:437 src/Admin/RedirectsPage.php:454
+#: src/Admin/RedirectsPage.php:482 src/Admin/RoleManager.php:348
 #: src/Admin/Settings.php:369 src/Admin/Settings.php:1384
 #: src/Admin/Settings.php:1892 src/Crawl/StagingProtection.php:143
 #: src/Crawl/StagingProtection.php:162
@@ -310,7 +311,7 @@ msgid "Post"
 msgstr "Beitrag"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
-#: src/Admin/RedirectsPage.php:255 src/Admin/RedirectsPage.php:320
+#: src/Admin/RedirectsPage.php:255 src/Admin/RedirectsPage.php:319
 #: src/Admin/Settings.php:836 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Typ"
@@ -460,12 +461,12 @@ msgstr "Ausschalten"
 msgid "Switch on"
 msgstr "Einschalten"
 
-#: src/Admin/CriticalCssPage.php:293 src/Admin/RedirectsPage.php:375
-#: src/Crawl/IndexNow.php:149
+#: src/Admin/CriticalCssPage.php:293 src/Admin/RedirectsPage.php:374
+#: src/Crawl/IndexNow.php:151
 msgid "Delete"
 msgstr "Löschen"
 
-#: src/Admin/CriticalCssPage.php:328 src/Admin/IndexNowPage.php:226
+#: src/Admin/CriticalCssPage.php:328 src/Admin/IndexNowPage.php:227
 #: src/Admin/RoleManager.php:275 src/Admin/Settings.php:260
 #: src/Admin/Settings.php:261
 msgid "Settings"
@@ -515,7 +516,7 @@ msgstr ""
 "wenn du kein Critical CSS von Hand schreibst."
 
 #: src/Admin/CriticalCssPage.php:350 src/Admin/GoogleIndexingPage.php:179
-#: src/Admin/IndexNowPage.php:258
+#: src/Admin/IndexNowPage.php:259
 msgid "Save settings"
 msgstr "Einstellungen speichern"
 
@@ -662,7 +663,7 @@ msgstr ""
 "nicht teil."
 
 #: src/Admin/GoogleIndexingPage.php:115 src/Admin/ImageSeo.php:154
-#: src/Admin/IndexNowPage.php:182
+#: src/Admin/IndexNowPage.php:183
 msgid "Settings saved."
 msgstr "Einstellungen gespeichert."
 
@@ -682,7 +683,7 @@ msgstr ""
 "Füge den vollständigen Inhalt der Schlüsseldatei des Dienstkontos ein, die "
 "du in der Google Cloud Console heruntergeladen hast."
 
-#: src/Admin/GoogleIndexingPage.php:147 src/Admin/IndexNowPage.php:235
+#: src/Admin/GoogleIndexingPage.php:147 src/Admin/IndexNowPage.php:236
 msgid "Enable"
 msgstr "Aktivieren"
 
@@ -707,7 +708,7 @@ msgstr ""
 "ein. Er wird nach dem Speichern nie wieder angezeigt – lass das Feld leer, "
 "um den vorhandenen Schlüssel zu behalten."
 
-#: src/Admin/GoogleIndexingPage.php:159 src/Admin/IndexNowPage.php:294
+#: src/Admin/GoogleIndexingPage.php:159 src/Admin/IndexNowPage.php:295
 msgid "Post types"
 msgstr "Beitragstypen"
 
@@ -735,15 +736,15 @@ msgstr ""
 "wird jede Seite der gewählten Beitragstypen gesendet – das unterstützt "
 "Google nicht."
 
-#: src/Admin/GoogleIndexingPage.php:189 src/Admin/IndexNowPage.php:330
+#: src/Admin/GoogleIndexingPage.php:189 src/Admin/IndexNowPage.php:332
 msgid "Submission history"
 msgstr "Übermittlungsverlauf"
 
-#: src/Admin/GoogleIndexingPage.php:192 src/Admin/IndexNowPage.php:333
+#: src/Admin/GoogleIndexingPage.php:192 src/Admin/IndexNowPage.php:335
 msgid "No submissions yet."
 msgstr "Noch keine Übermittlungen."
 
-#: src/Admin/GoogleIndexingPage.php:199 src/Admin/IndexNowPage.php:340
+#: src/Admin/GoogleIndexingPage.php:199 src/Admin/IndexNowPage.php:342
 msgid "Clear history"
 msgstr "Verlauf leeren"
 
@@ -752,7 +753,7 @@ msgstr "Verlauf leeren"
 msgid "URL"
 msgstr "URL"
 
-#: src/Admin/GoogleIndexingPage.php:206 src/Admin/IndexNowPage.php:348
+#: src/Admin/GoogleIndexingPage.php:206 src/Admin/IndexNowPage.php:350
 msgid "Submitted"
 msgstr "Übermittelt"
 
@@ -760,7 +761,7 @@ msgstr "Übermittelt"
 msgid "Image SEO"
 msgstr "Bilder-SEO"
 
-#: src/Admin/ImageSeo.php:119
+#: src/Admin/ImageSeo.php:119 src/Admin/ImportWizard.php:119
 msgid "Saving…"
 msgstr "Wird gespeichert …"
 
@@ -928,51 +929,48 @@ msgstr "Bilder ohne Alt-Text"
 msgid "The AI returned no usable text."
 msgstr "Die KI hat keinen verwertbaren Text geliefert."
 
-#: src/Admin/ImportWizard.php:79 src/Admin/ImportWizard.php:80
+#: src/Admin/ImportWizard.php:85 src/Admin/ImportWizard.php:86
 #: src/Admin/RoleManager.php:278
 msgid "Import"
 msgstr "Import"
 
-#: src/Admin/ImportWizard.php:110
+#: src/Admin/ImportWizard.php:116
 msgid "Processing…"
 msgstr "Wird verarbeitet …"
 
-#: src/Admin/ImportWizard.php:113
-msgid "Deactivating…"
-msgstr "Wird deaktiviert …"
+#: src/Admin/ImportWizard.php:120
+msgid "Choose one of the two options first."
+msgstr "Wähle zuerst eine der beiden Möglichkeiten."
 
-#: src/Admin/ImportWizard.php:114 src/Admin/ImportWizard.php:298
-msgid "Deactivated."
-msgstr "Deaktiviert."
-
-#: src/Admin/ImportWizard.php:115 src/Admin/ImportWizard.php:295
-msgid ""
-"Could not deactivate it automatically — deactivate it from the Plugins "
-"screen."
+#: src/Admin/ImportWizard.php:121
+msgid "Switch the other plugin off now? Its data stays in the database."
 msgstr ""
-"Konnte nicht automatisch deaktiviert werden – deaktiviere es auf der Seite "
-"„Plugins“."
+"Das andere Plugin jetzt deaktivieren? Seine Daten bleiben in der Datenbank."
 
-#: src/Admin/ImportWizard.php:116
-msgid "Deactivate this plugin now?"
-msgstr "Dieses Plugin jetzt deaktivieren?"
+#: src/Admin/ImportWizard.php:122
+msgid ""
+"Its redirects are NOT imported and stop working once it is switched off. "
+"Switch it off anyway?"
+msgstr ""
+"Seine Weiterleitungen werden NICHT importiert und funktionieren nach dem "
+"Deaktivieren nicht mehr. Trotzdem deaktivieren?"
 
 #. translators: {{processed}} and {{found}} are placeholders filled in by JavaScript, not sprintf() — keep them exactly as-is.
-#: src/Admin/ImportWizard.php:118
+#: src/Admin/ImportWizard.php:124
 msgid "{{processed}} checked, {{found}} with data"
 msgstr "{{processed}} geprüft, {{found}} mit Daten"
 
-#: src/Admin/ImportWizard.php:136
+#: src/Admin/ImportWizard.php:142
 msgid "Cyrus SEO Toolkit Import"
 msgstr "Cyrus SEO Toolkit Import"
 
-#: src/Admin/ImportWizard.php:139
+#: src/Admin/ImportWizard.php:145
 msgid "No supported SEO plugin data was detected on this site."
 msgstr ""
 "Auf dieser Website wurden keine Daten eines unterstützten SEO-Plugins "
 "gefunden."
 
-#: src/Admin/ImportWizard.php:143
+#: src/Admin/ImportWizard.php:149
 msgid ""
 "Data was found from the plugins below. Object meta, term meta and (Yoast/"
 "Rank Math) global settings are imported; redirects are never migrated. Safe "
@@ -987,22 +985,54 @@ msgstr ""
 "einem früheren Import oder von Hand – wird nie überschrieben, ein erneuter "
 "Lauf übernimmt also nur neue oder bisher leere Inhalte."
 
-#: src/Admin/ImportWizard.php:163
+#: src/Admin/ImportWizard.php:169
 msgid "Redirects were also found for this plugin and will not be imported."
 msgstr ""
 "Für dieses Plugin wurden auch Weiterleitungen gefunden; sie werden nicht "
 "importiert."
 
-#: src/Admin/ImportWizard.php:167
+#: src/Admin/ImportWizard.php:173
 msgid "Dry run (preview only)"
 msgstr "Testlauf (nur Vorschau)"
 
-#: src/Admin/ImportWizard.php:168
+#: src/Admin/ImportWizard.php:174
 msgid "Import now"
 msgstr "Jetzt importieren"
 
+#: src/Admin/ImportWizard.php:205 src/Admin/ImportWizard.php:338
+msgid "Unknown source."
+msgstr "Unbekannte Quelle."
+
 #. translators: %s: plugin name, e.g. "Yoast SEO".
-#: src/Admin/ImportWizard.php:179
+#: src/Admin/ImportWizard.php:276
+#, php-format
+msgid "What happens with %s now?"
+msgstr "Wie geht es mit %s weiter?"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:280
+#, php-format
+msgid "%s is switched off. Cyrus SEO Toolkit prints the title and meta tags."
+msgstr "%s ist deaktiviert. Cyrus SEO Toolkit gibt Titel und Meta-Tags aus."
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:291
+#, php-format
+msgid "Run alongside %s"
+msgstr "Neben %s laufen"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:293
+#, php-format
+msgid ""
+"%s keeps printing titles, meta tags and schema; Cyrus SEO Toolkit adds "
+"everything else without duplicates."
+msgstr ""
+"%s gibt weiter Titel, Meta-Tags und Schema aus; Cyrus SEO Toolkit ergänzt "
+"alles andere ohne Dopplungen."
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:299
 #, php-format
 msgid ""
 "%s is active for the whole network, so it is not switched off from here. "
@@ -1014,16 +1044,34 @@ msgstr ""
 "bist; das betrifft alle Websites des Netzwerks."
 
 #. translators: %s: plugin name, e.g. "Yoast SEO".
-#: src/Admin/ImportWizard.php:190
+#: src/Admin/ImportWizard.php:305
 #, php-format
-msgid "Deactivate %s now"
-msgstr "%s jetzt deaktivieren"
+msgid "Replace %s"
+msgstr "%s ersetzen"
 
-#: src/Admin/ImportWizard.php:221 src/Admin/ImportWizard.php:287
-msgid "Unknown source."
-msgstr "Unbekannte Quelle."
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:307
+#, php-format
+msgid ""
+"%s is switched off and Cyrus SEO Toolkit prints titles, meta tags and schema."
+msgstr ""
+"%s wird deaktiviert, und Cyrus SEO Toolkit gibt Titel, Meta-Tags und Schema "
+"aus."
 
-#: src/Admin/ImportWizard.php:291
+#: src/Admin/ImportWizard.php:312
+msgid ""
+"Redirects are not imported. If you replace the plugin, export them there "
+"first and add them under Redirects (CSV import)."
+msgstr ""
+"Weiterleitungen werden nicht importiert. Wenn du das Plugin ersetzt, "
+"exportiere sie dort zuerst und füge sie unter Weiterleitungen (CSV-Import) "
+"hinzu."
+
+#: src/Admin/ImportWizard.php:315
+msgid "Apply"
+msgstr "Übernehmen"
+
+#: src/Admin/ImportWizard.php:346
 msgid ""
 "This plugin is active for the whole network. Deactivate it in the Network "
 "Admin."
@@ -1031,34 +1079,50 @@ msgstr ""
 "Dieses Plugin ist für das ganze Netzwerk aktiv. Deaktiviere es in der "
 "Netzwerkverwaltung."
 
-#: src/Admin/IndexNowPage.php:108 src/Admin/IndexNowPage.php:109
+#: src/Admin/ImportWizard.php:349
+msgid ""
+"Could not deactivate it automatically — deactivate it from the Plugins "
+"screen."
+msgstr ""
+"Konnte nicht automatisch deaktiviert werden – deaktiviere es auf der Seite "
+"„Plugins“."
+
+#: src/Admin/ImportWizard.php:361
+msgid "Saved: both run side by side."
+msgstr "Gespeichert: Beide laufen nebeneinander."
+
+#: src/Admin/ImportWizard.php:362
+msgid "Saved: the other plugin is switched off."
+msgstr "Gespeichert: Das andere Plugin ist deaktiviert."
+
+#: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
 #: src/Admin/Settings.php:1204
 msgid "Instant Indexing"
 msgstr "Sofort-Indexierung"
 
-#: src/Admin/IndexNowPage.php:138
+#: src/Admin/IndexNowPage.php:139
 msgid "Starting…"
 msgstr "Wird gestartet …"
 
-#: src/Admin/IndexNowPage.php:140
+#: src/Admin/IndexNowPage.php:141
 msgid "Something went wrong — stopped early."
 msgstr "Etwas ist schiefgelaufen – vorzeitig abgebrochen."
 
-#: src/Admin/IndexNowPage.php:141
+#: src/Admin/IndexNowPage.php:142
 msgid "Pick at least one post type or taxonomy first."
 msgstr "Wähle zuerst mindestens einen Beitragstyp oder eine Taxonomie."
 
 #. translators: 1: number of URLs submitted so far, 2: label of the content type currently being processed.
-#: src/Admin/IndexNowPage.php:143
+#: src/Admin/IndexNowPage.php:144
 #, php-format
 msgid "%1$d URLs submitted so far — working through %2$s…"
 msgstr "Bisher %1$d URLs übermittelt – bearbeite %2$s …"
 
-#: src/Admin/IndexNowPage.php:162
+#: src/Admin/IndexNowPage.php:163
 msgid "Cyrus SEO Toolkit Instant Indexing (IndexNow)"
 msgstr "Cyrus SEO Toolkit Sofort-Indexierung (IndexNow)"
 
-#: src/Admin/IndexNowPage.php:163
+#: src/Admin/IndexNowPage.php:164
 msgid ""
 "Pings the IndexNow protocol on publish, update and delete, and lets you "
 "trigger a submission on demand. Supported by Bing, Yandex, Seznam and Naver. "
@@ -1070,7 +1134,7 @@ msgstr ""
 "Yandex, Seznam und Naver. Google nimmt an IndexNow nicht teil – dafür siehe "
 "die separate Seite „Google Indexing API“."
 
-#: src/Admin/IndexNowPage.php:187
+#: src/Admin/IndexNowPage.php:188
 msgid ""
 "That API key was not saved — it must be 16-64 hexadecimal characters (0-9, a-"
 "f) so it matches the /{key}.txt verification URL. The previous key was kept."
@@ -1080,14 +1144,14 @@ msgstr ""
 "passt. Der vorherige Schlüssel wurde beibehalten."
 
 #. translators: %d: number of URLs submitted.
-#: src/Admin/IndexNowPage.php:201
+#: src/Admin/IndexNowPage.php:202
 #, php-format
 msgid "%d URL submitted to IndexNow."
 msgid_plural "%d URLs submitted to IndexNow."
 msgstr[0] "%d URL an IndexNow übermittelt."
 msgstr[1] "%d URLs an IndexNow übermittelt."
 
-#: src/Admin/IndexNowPage.php:204
+#: src/Admin/IndexNowPage.php:205
 msgid ""
 "IndexNow submission failed — see the history table below for the error, or "
 "the Diagnostics page."
@@ -1095,21 +1159,21 @@ msgstr ""
 "Die IndexNow-Übermittlung ist fehlgeschlagen – den Fehler findest du in der "
 "Verlaufstabelle unten oder auf der Seite „Diagnose“."
 
-#: src/Admin/IndexNowPage.php:210
+#: src/Admin/IndexNowPage.php:211
 msgid "No valid URLs found in the pasted list."
 msgstr "In der eingefügten Liste wurden keine gültigen URLs gefunden."
 
-#: src/Admin/IndexNowPage.php:237
+#: src/Admin/IndexNowPage.php:238
 msgid "Automatically ping IndexNow on publish, update and delete"
 msgstr ""
 "IndexNow bei Veröffentlichung, Aktualisierung und Löschen automatisch "
 "benachrichtigen"
 
-#: src/Admin/IndexNowPage.php:242
+#: src/Admin/IndexNowPage.php:243
 msgid "API key (optional)"
 msgstr "API-Schlüssel (optional)"
 
-#: src/Admin/IndexNowPage.php:245
+#: src/Admin/IndexNowPage.php:246
 msgid ""
 "Leave blank to use an automatically generated key, or paste your own 16-64 "
 "character hexadecimal key (e.g. one already registered with Bing Webmaster "
@@ -1119,15 +1183,15 @@ msgstr ""
 "füge einen eigenen hexadezimalen Schlüssel mit 16–64 Zeichen ein (z. B. "
 "einen, der bereits in den Bing Webmaster Tools registriert ist)."
 
-#: src/Admin/IndexNowPage.php:248
+#: src/Admin/IndexNowPage.php:249
 msgid "Current key file"
 msgstr "Aktuelle Schlüsseldatei"
 
-#: src/Admin/IndexNowPage.php:252 src/Admin/Settings.php:951
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:951
 msgid "open"
 msgstr "öffnen"
 
-#: src/Admin/IndexNowPage.php:254
+#: src/Admin/IndexNowPage.php:255
 msgid ""
 "This file must return your key as plain text for IndexNow to accept "
 "submissions — it is served automatically by this plugin."
@@ -1135,17 +1199,17 @@ msgstr ""
 "Diese Datei muss deinen Schlüssel als reinen Text zurückgeben, damit "
 "IndexNow Übermittlungen akzeptiert – das Plugin liefert sie automatisch aus."
 
-#: src/Admin/IndexNowPage.php:266
+#: src/Admin/IndexNowPage.php:267
 msgid "Submit specific URLs"
 msgstr "Bestimmte URLs übermitteln"
 
-#: src/Admin/IndexNowPage.php:267
+#: src/Admin/IndexNowPage.php:268
 msgid "One URL per line. Works even if automatic pinging above is disabled."
 msgstr ""
 "Eine URL pro Zeile. Funktioniert auch, wenn das automatische Benachrichtigen "
 "oben ausgeschaltet ist."
 
-#: src/Admin/IndexNowPage.php:275
+#: src/Admin/IndexNowPage.php:276
 msgid ""
 "https://example.com/page-one/\n"
 "https://example.com/page-two/"
@@ -1153,15 +1217,15 @@ msgstr ""
 "https://example.com/page-one/\n"
 "https://example.com/page-two/"
 
-#: src/Admin/IndexNowPage.php:278
+#: src/Admin/IndexNowPage.php:279
 msgid "Submit URLs to IndexNow"
 msgstr "URLs an IndexNow übermitteln"
 
-#: src/Admin/IndexNowPage.php:289
+#: src/Admin/IndexNowPage.php:290
 msgid "Index everything (one click)"
 msgstr "Alles indexieren (ein Klick)"
 
-#: src/Admin/IndexNowPage.php:290
+#: src/Admin/IndexNowPage.php:291
 msgid ""
 "Submits every published URL of the checked types, in small batches so the "
 "browser tab stays responsive. Untick anything you don't want included."
@@ -1170,55 +1234,55 @@ msgstr ""
 "Paketen, damit der Browser-Tab reaktionsfähig bleibt. Entferne den Haken bei "
 "allem, was nicht dabei sein soll."
 
-#: src/Admin/IndexNowPage.php:304
+#: src/Admin/IndexNowPage.php:306
 msgid "Taxonomies"
 msgstr "Taxonomien"
 
-#: src/Admin/IndexNowPage.php:316
+#: src/Admin/IndexNowPage.php:318
 msgid "Start bulk indexing"
 msgstr "Massen-Indexierung starten"
 
-#: src/Admin/IndexNowPage.php:345 src/Admin/RedirectsPage.php:318
+#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:317
 msgid "Source"
 msgstr "Quelle"
 
-#: src/Admin/IndexNowPage.php:346
+#: src/Admin/IndexNowPage.php:348
 msgid "URLs"
 msgstr "URLs"
 
-#: src/Admin/IndexNowPage.php:347 src/Admin/Settings.php:1711
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1711
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Status"
 
-#: src/Admin/IndexNowPage.php:354
+#: src/Admin/IndexNowPage.php:356
 msgid "OK"
 msgstr "OK"
 
-#: src/Admin/IndexNowPage.php:354
+#: src/Admin/IndexNowPage.php:356
 msgid "Error"
 msgstr "Fehler"
 
-#: src/Admin/IndexNowPage.php:448
+#: src/Admin/IndexNowPage.php:450
 msgid "Manual paste"
 msgstr "Manuell eingefügt"
 
-#: src/Admin/IndexNowPage.php:506
+#: src/Admin/IndexNowPage.php:508
 msgid "Unknown batch kind."
 msgstr "Unbekannte Paketart."
 
-#: src/Admin/IndexNowPage.php:521
+#: src/Admin/IndexNowPage.php:523
 msgid "Unknown post type."
 msgstr "Unbekannter Beitragstyp."
 
 #. translators: %s: post type label, e.g. "Products".
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/IndexNowPage.php:552 src/Admin/IndexNowPage.php:601
+#: src/Admin/IndexNowPage.php:554 src/Admin/IndexNowPage.php:603
 #, php-format
 msgid "Bulk: %s"
 msgstr "Bulk: %s"
 
-#: src/Admin/IndexNowPage.php:564
+#: src/Admin/IndexNowPage.php:566
 msgid "Unknown taxonomy."
 msgstr "Unbekannte Taxonomie."
 
@@ -1540,7 +1604,7 @@ msgstr "Cyrus SEO Toolkit 404-Monitor"
 msgid "No 404s recorded."
 msgstr "Keine 404-Fehler aufgezeichnet."
 
-#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:322
+#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:321
 msgid "Hits"
 msgstr "Aufrufe"
 
@@ -1552,7 +1616,7 @@ msgstr "Referrer"
 msgid "Last seen"
 msgstr "Zuletzt gesehen"
 
-#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:323
+#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:322
 msgid "Actions"
 msgstr "Aktionen"
 
@@ -1736,7 +1800,7 @@ msgstr ""
 msgid "Edit redirect"
 msgstr "Weiterleitung bearbeiten"
 
-#: src/Admin/RedirectsPage.php:221 src/Admin/RedirectsPage.php:269
+#: src/Admin/RedirectsPage.php:221 src/Admin/RedirectsPage.php:268
 msgid "Add redirect"
 msgstr "Weiterleitung hinzufügen"
 
@@ -1780,21 +1844,20 @@ msgstr ""
 "Dieses Muster ist kein gültiger regulärer Ausdruck und wird nie etwas "
 "treffen – prüfe es noch einmal."
 
-#: src/Admin/RedirectsPage.php:263 src/Admin/RedirectsPage.php:265
-#: src/Admin/RedirectsPage.php:321
+#: src/Admin/RedirectsPage.php:264 src/Admin/RedirectsPage.php:320
 msgid "Active"
 msgstr "Aktiv"
 
-#: src/Admin/RedirectsPage.php:269
+#: src/Admin/RedirectsPage.php:268
 msgid "Update redirect"
 msgstr "Weiterleitung aktualisieren"
 
-#: src/Admin/RedirectsPage.php:282
+#: src/Admin/RedirectsPage.php:281
 msgid "Import / export"
 msgstr "Import / Export"
 
 #. translators: %s: CSV column list.
-#: src/Admin/RedirectsPage.php:286
+#: src/Admin/RedirectsPage.php:285
 #, php-format
 msgid ""
 "CSV columns: %s. Importing always adds new rows — it never overwrites or "
@@ -1804,43 +1867,43 @@ msgstr ""
 "vorhandene werden nie überschrieben oder zusammengeführt, prüfe die Liste "
 "also anschließend."
 
-#: src/Admin/RedirectsPage.php:291
+#: src/Admin/RedirectsPage.php:290
 msgid "Export CSV"
 msgstr "CSV exportieren"
 
-#: src/Admin/RedirectsPage.php:297
+#: src/Admin/RedirectsPage.php:296
 msgid "Import CSV"
 msgstr "CSV importieren"
 
-#: src/Admin/RedirectsPage.php:307
+#: src/Admin/RedirectsPage.php:306
 msgid "Existing redirects"
 msgstr "Vorhandene Weiterleitungen"
 
-#: src/Admin/RedirectsPage.php:310
+#: src/Admin/RedirectsPage.php:309
 msgid "No redirects yet."
 msgstr "Noch keine Weiterleitungen."
 
-#: src/Admin/RedirectsPage.php:319
+#: src/Admin/RedirectsPage.php:318
 msgid "Target"
 msgstr "Ziel"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:352
 msgid "Regular expression"
 msgstr "Regulärer Ausdruck"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:352
 msgid "Invalid pattern — never matches"
 msgstr "Ungültiges Muster – trifft nie"
 
-#: src/Admin/RedirectsPage.php:354
+#: src/Admin/RedirectsPage.php:353
 msgid "regex"
 msgstr "Regex"
 
-#: src/Admin/RedirectsPage.php:354
+#: src/Admin/RedirectsPage.php:353
 msgid "invalid regex"
 msgstr "ungültiger Regex"
 
-#: src/Admin/RedirectsPage.php:360
+#: src/Admin/RedirectsPage.php:359
 msgid ""
 "Deactivated automatically: this pattern repeatedly hit PHP's PCRE backtrack/"
 "recursion limit against real requests, a sign it may be exploitable for "
@@ -1852,44 +1915,44 @@ msgstr ""
 "für Denial-of-Service missbraucht werden könnte. Schreibe es um (vermeide "
 "verschachtelte Quantifizierer wie (a+)+), bevor du es wieder aktivierst."
 
-#: src/Admin/RedirectsPage.php:361
+#: src/Admin/RedirectsPage.php:360
 msgid "auto-deactivated: unsafe pattern"
 msgstr "automatisch deaktiviert: unsicheres Muster"
 
-#: src/Admin/RedirectsPage.php:367 src/Admin/Settings.php:1037
+#: src/Admin/RedirectsPage.php:366 src/Admin/Settings.php:1037
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Ja"
 
-#: src/Admin/RedirectsPage.php:367
+#: src/Admin/RedirectsPage.php:366
 msgid "No"
 msgstr "Nein"
 
-#: src/Admin/RedirectsPage.php:372
+#: src/Admin/RedirectsPage.php:371
 msgid "Edit"
 msgstr "Bearbeiten"
 
-#: src/Admin/RedirectsPage.php:374
+#: src/Admin/RedirectsPage.php:373
 msgid "Delete this redirect?"
 msgstr "Diese Weiterleitung löschen?"
 
-#: src/Admin/RedirectsPage.php:390
+#: src/Admin/RedirectsPage.php:389
 msgid "301 Permanent Redirect"
 msgstr "301 Dauerhafte Weiterleitung"
 
-#: src/Admin/RedirectsPage.php:391
+#: src/Admin/RedirectsPage.php:390
 msgid "302 Temporary Redirect"
 msgstr "302 Temporäre Weiterleitung"
 
-#: src/Admin/RedirectsPage.php:392
+#: src/Admin/RedirectsPage.php:391
 msgid "307 Temporary Redirect (method preserved)"
 msgstr "307 Temporäre Weiterleitung (Methode bleibt erhalten)"
 
-#: src/Admin/RedirectsPage.php:393
+#: src/Admin/RedirectsPage.php:392
 msgid "410 Gone"
 msgstr "410 Gone (dauerhaft entfernt)"
 
-#: src/Admin/RedirectsPage.php:394
+#: src/Admin/RedirectsPage.php:393
 msgid "451 Unavailable For Legal Reasons"
 msgstr "451 Aus rechtlichen Gründen nicht verfügbar"
 
@@ -1934,20 +1997,20 @@ msgstr "Rollen speichern"
 msgid "Sitemaps"
 msgstr "Sitemaps"
 
-#: src/Admin/Settings.php:49 src/Admin/Settings.php:620
-#: src/Admin/Settings.php:1825
-msgid "Security Headers"
-msgstr "Sicherheits-Header"
+#: src/Admin/Settings.php:49 src/Admin/Settings.php:617
+#: src/Admin/Settings.php:1183
+msgid "Webmaster Verification"
+msgstr "Webmaster-Verifizierung"
 
 #: src/Admin/Settings.php:50 src/Admin/Settings.php:619
 #: src/Admin/Settings.php:1327
 msgid "WordPress Cleanup"
 msgstr "WordPress-Aufräumen"
 
-#: src/Admin/Settings.php:51 src/Admin/Settings.php:617
-#: src/Admin/Settings.php:1183
-msgid "Webmaster Verification"
-msgstr "Webmaster-Verifizierung"
+#: src/Admin/Settings.php:51 src/Admin/Settings.php:620
+#: src/Admin/Settings.php:1825
+msgid "Security Headers"
+msgstr "Sicherheits-Header"
 
 #: src/Admin/Settings.php:314
 msgid "Scanning your home page and a few sample pages…"
@@ -2035,26 +2098,19 @@ msgstr "Koexistenz mit einem anderen SEO-Plugin"
 
 #: src/Admin/Settings.php:738
 msgid ""
-"Cyrus SEO Toolkit is meant to replace Yoast SEO or Rank Math, not run "
-"alongside them. If you need to keep one of them active anyway (e.g. for a "
-"feature Cyrus SEO Toolkit doesn't have), set this to stop Cyrus SEO Toolkit "
-"printing its own title/meta description/canonical/Open Graph/Twitter Card/"
-"schema output — leaving all of that to the other plugin, so you never get "
-"duplicate tags. The Bulk Editor's Title/Description/Canonical columns then "
-"read and write that plugin's own fields instead of Cyrus SEO Toolkit's. "
-"Everything else (sitemaps, hreflang, redirects, 404 monitor, IndexNow, Link "
-"Audit, Duplicate Checker, Role Manager, Performance) is unaffected."
+"Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
+"of them. To run alongside, choose that plugin here: it keeps printing the "
+"title, meta description, canonical, Open Graph, Twitter Card and schema "
+"tags, so nothing appears twice, and the Bulk Editor edits its fields. "
+"Everything else (sitemaps, redirects, 404 monitor, IndexNow, Link Audit, "
+"performance) keeps working."
 msgstr ""
-"Cyrus SEO Toolkit soll Yoast SEO oder Rank Math ersetzen, nicht neben ihnen "
-"laufen. Wenn du eines davon trotzdem aktiv lassen musst (z. B. für eine "
-"Funktion, die Cyrus SEO Toolkit nicht hat), verhindert diese Einstellung, "
-"dass Cyrus SEO Toolkit eigene Titel-/Meta-Beschreibungs-/Canonical-/Open-"
-"Graph-/Twitter-Card-/Schema-Ausgaben schreibt – das überlässt du dem anderen "
-"Plugin, sodass keine doppelten Tags entstehen. Die Spalten Titel/"
-"Beschreibung/Canonical im Bulk-Editor lesen und schreiben dann die Felder "
-"dieses Plugins statt die von Cyrus SEO Toolkit. Alles andere (Sitemaps, "
-"hreflang, Weiterleitungen, 404-Monitor, IndexNow, Link-Audit, Duplikat-"
-"Prüfung, Rollenverwaltung, Performance) bleibt unberührt."
+"Cyrus SEO Toolkit kann Yoast SEO oder Rank Math ersetzen oder neben einem "
+"der beiden laufen. Für den Parallelbetrieb wählst du das Plugin hier aus: Es "
+"gibt dann weiter Titel, Meta-Beschreibung, Canonical, Open Graph, Twitter "
+"Card und Schema aus, damit nichts doppelt erscheint, und der Bulk Editor "
+"bearbeitet dessen Felder. Alles andere (Sitemaps, Weiterleitungen, 404-"
+"Monitor, IndexNow, Link-Audit, Performance) funktioniert weiter."
 
 #: src/Admin/Settings.php:741
 msgid "Leave title/meta output to"
@@ -3831,12 +3887,12 @@ msgstr ""
 "(Derzeit ist kein .htaccess-gestützter Schalter aktiv – speichere zuerst die "
 "Checkboxen oben.)"
 
-#: src/Crawl/IndexNow.php:131
+#: src/Crawl/IndexNow.php:133
 msgid "Publish/update"
 msgstr "Veröffentlichen/Aktualisieren"
 
 #. translators: %d: HTTP status code returned by the IndexNow endpoint.
-#: src/Crawl/IndexNow.php:247
+#: src/Crawl/IndexNow.php:249
 #, php-format
 msgid "IndexNow responded with HTTP %d."
 msgstr "IndexNow hat mit HTTP %d geantwortet."
@@ -3888,12 +3944,12 @@ msgstr ""
 "Weiterleitungen wurden gefunden, werden von diesem Plugin aber nicht "
 "übernommen."
 
-#: src/Meta/TitleDescription.php:284
+#: src/Meta/TitleDescription.php:278
 msgid "Page not found"
 msgstr "Seite nicht gefunden"
 
 #. translators: %d: page number.
-#: src/Meta/TitleDescription.php:289
+#: src/Meta/TitleDescription.php:283
 #, php-format
 msgid "Page %d"
 msgstr "Seite %d"
@@ -6755,6 +6811,43 @@ msgid ""
 msgstr ""
 "Breadcrumbs erscheinen hier auf Seiten, die einen Pfad haben (nicht auf der "
 "Startseite)."
+
+#~ msgid "Deactivating…"
+#~ msgstr "Wird deaktiviert …"
+
+#~ msgid "Deactivated."
+#~ msgstr "Deaktiviert."
+
+#~ msgid "Deactivate this plugin now?"
+#~ msgstr "Dieses Plugin jetzt deaktivieren?"
+
+#, php-format
+#~ msgid "Deactivate %s now"
+#~ msgstr "%s jetzt deaktivieren"
+
+#~ msgid ""
+#~ "Cyrus SEO Toolkit is meant to replace Yoast SEO or Rank Math, not run "
+#~ "alongside them. If you need to keep one of them active anyway (e.g. for a "
+#~ "feature Cyrus SEO Toolkit doesn't have), set this to stop Cyrus SEO "
+#~ "Toolkit printing its own title/meta description/canonical/Open Graph/"
+#~ "Twitter Card/schema output — leaving all of that to the other plugin, so "
+#~ "you never get duplicate tags. The Bulk Editor's Title/Description/"
+#~ "Canonical columns then read and write that plugin's own fields instead of "
+#~ "Cyrus SEO Toolkit's. Everything else (sitemaps, hreflang, redirects, 404 "
+#~ "monitor, IndexNow, Link Audit, Duplicate Checker, Role Manager, "
+#~ "Performance) is unaffected."
+#~ msgstr ""
+#~ "Cyrus SEO Toolkit soll Yoast SEO oder Rank Math ersetzen, nicht neben "
+#~ "ihnen laufen. Wenn du eines davon trotzdem aktiv lassen musst (z. B. für "
+#~ "eine Funktion, die Cyrus SEO Toolkit nicht hat), verhindert diese "
+#~ "Einstellung, dass Cyrus SEO Toolkit eigene Titel-/Meta-Beschreibungs-/"
+#~ "Canonical-/Open-Graph-/Twitter-Card-/Schema-Ausgaben schreibt – das "
+#~ "überlässt du dem anderen Plugin, sodass keine doppelten Tags entstehen. "
+#~ "Die Spalten Titel/Beschreibung/Canonical im Bulk-Editor lesen und "
+#~ "schreiben dann die Felder dieses Plugins statt die von Cyrus SEO Toolkit. "
+#~ "Alles andere (Sitemaps, hreflang, Weiterleitungen, 404-Monitor, IndexNow, "
+#~ "Link-Audit, Duplikat-Prüfung, Rollenverwaltung, Performance) bleibt "
+#~ "unberührt."
 
 #~ msgid "Google verification code"
 #~ msgstr "Google-Verifizierungscode"
