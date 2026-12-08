@@ -176,6 +176,7 @@ final class Metabox {
 			\Seooptimierung\Toolkit\VERSION,
 			true
 		);
+		wp_set_script_translations( 'seo-wp-editor-sidebar', 'cyrus-seo-toolkit', \Seooptimierung\Toolkit\DIR . '/languages' );
 	}
 
 	/**

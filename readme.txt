@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.16.1
+Stable tag: 1.16.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -92,6 +92,10 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 9. Security headers, each one switched on individually.
 
 == Changelog ==
+
+= 1.16.2 =
+* Fixed: the block editor sidebar showed the old name and stayed in English; it now says Cyrus SEO Toolkit and is translated.
+* Changed: Dutch (Belgium) follows the locale glossary.
 
 = 1.16.1 =
 * New: translation files for Arabic, Danish, Dutch, French, Hindi, Italian, Norwegian (Bokmål), Polish, Portuguese (Brazil), Russian, Serbian, Spanish, Swedish and Ukrainian, next to German. They are machine-made and not yet reviewed by native speakers; the WordPress.org package gets its languages from translate.wordpress.org.

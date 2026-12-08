@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.10.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-08T11:10:19+00:00\n"
+"POT-Creation-Date: 2026-12-08T16:01:05+00:00\n"
 "PO-Revision-Date: 2026-10-20 00:30+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: German\n"
@@ -19,9 +19,10 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
-#: src/Admin/Metabox.php:112 src/Admin/Metabox.php:217
+#: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
 #: src/Admin/Settings.php:249 src/Admin/Settings.php:250
-#: src/Frontend/Blocks.php:48
+#: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
+#: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
 msgstr "Cyrus SEO Toolkit"
 
@@ -132,7 +133,7 @@ msgstr "Inhalt"
 msgid "Slug"
 msgstr "Slug"
 
-#: src/Admin/BulkEditor.php:195 src/Admin/Metabox.php:430
+#: src/Admin/BulkEditor.php:195 src/Admin/Metabox.php:431
 #: src/Schema/ContentTypes.php:64 src/Schema/ContentTypes.php:252
 #: src/Schema/ExtraContentTypes.php:158 src/Schema/ExtraContentTypes.php:205
 #: src/Schema/ExtraContentTypes.php:641 src/Schema/ExtraContentTypes.php:705
@@ -175,15 +176,15 @@ msgstr "KI"
 msgid "Save changes"
 msgstr "Änderungen speichern"
 
-#: src/Admin/BulkEditor.php:291 src/Admin/Metabox.php:569
+#: src/Admin/BulkEditor.php:291 src/Admin/Metabox.php:570
 msgid "Default"
 msgstr "Standard"
 
-#: src/Admin/BulkEditor.php:292 src/Admin/Metabox.php:570
+#: src/Admin/BulkEditor.php:292 src/Admin/Metabox.php:571
 msgid "Index"
 msgstr "Index"
 
-#: src/Admin/BulkEditor.php:293 src/Admin/Metabox.php:571
+#: src/Admin/BulkEditor.php:293 src/Admin/Metabox.php:572
 msgid "Noindex"
 msgstr "Noindex"
 
@@ -1468,17 +1469,17 @@ msgstr "Kein Snippet"
 msgid "No image index"
 msgstr "Kein Bildindex"
 
-#: src/Admin/Metabox.php:140 src/Admin/Metabox.php:691
+#: src/Admin/Metabox.php:140 src/Admin/Metabox.php:692
 #: src/Frontend/Blocks.php:77 src/Schema/ExtraContentTypes.php:542
 msgid "Question"
 msgstr "Frage"
 
-#: src/Admin/Metabox.php:141 src/Admin/Metabox.php:692
+#: src/Admin/Metabox.php:141 src/Admin/Metabox.php:693
 #: src/Frontend/Blocks.php:78 src/Schema/ExtraContentTypes.php:546
 msgid "Answer"
 msgstr "Antwort"
 
-#: src/Admin/Metabox.php:142 src/Admin/Metabox.php:694
+#: src/Admin/Metabox.php:142 src/Admin/Metabox.php:695
 #: src/Frontend/Blocks.php:76
 msgid "Remove"
 msgstr "Entfernen"
@@ -1487,76 +1488,76 @@ msgstr "Entfernen"
 msgid "No image set"
 msgstr "Kein Bild gesetzt"
 
-#: src/Admin/Metabox.php:424 src/Admin/Settings.php:613
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:613
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Allgemein"
 
-#: src/Admin/Metabox.php:425
+#: src/Admin/Metabox.php:426
 msgid "Social"
 msgstr "Social"
 
-#: src/Admin/Metabox.php:426
+#: src/Admin/Metabox.php:427
 msgid "Schema"
 msgstr "Schema"
 
-#: src/Admin/Metabox.php:431
+#: src/Admin/Metabox.php:432 assets/admin/editor-sidebar.js:180
 msgid "Meta description"
 msgstr "Meta-Beschreibung"
 
-#: src/Admin/Metabox.php:432
+#: src/Admin/Metabox.php:433
 msgid "Focus keyword (optional)"
 msgstr "Fokus-Keyword (optional)"
 
-#: src/Admin/Metabox.php:433
+#: src/Admin/Metabox.php:434
 msgid "Canonical URL"
 msgstr "Canonical-URL"
 
-#: src/Admin/Metabox.php:439
+#: src/Admin/Metabox.php:440
 msgid "Open Graph title"
 msgstr "Open-Graph-Titel"
 
-#: src/Admin/Metabox.php:440
+#: src/Admin/Metabox.php:441
 msgid "Open Graph description"
 msgstr "Open-Graph-Beschreibung"
 
-#: src/Admin/Metabox.php:441
+#: src/Admin/Metabox.php:442
 msgid "Open Graph image URL"
 msgstr "Open-Graph-Bild-URL"
 
-#: src/Admin/Metabox.php:442
+#: src/Admin/Metabox.php:443
 msgid "Twitter title"
 msgstr "Twitter-Titel"
 
-#: src/Admin/Metabox.php:443
+#: src/Admin/Metabox.php:444
 msgid "Twitter description"
 msgstr "Twitter-Beschreibung"
 
-#: src/Admin/Metabox.php:444
+#: src/Admin/Metabox.php:445
 msgid "Twitter image URL"
 msgstr "Twitter-Bild-URL"
 
-#: src/Admin/Metabox.php:532
+#: src/Admin/Metabox.php:533
 msgid "Search result preview"
 msgstr "Vorschau in den Suchergebnissen"
 
-#: src/Admin/Metabox.php:548
+#: src/Admin/Metabox.php:549
 msgid "Social share preview"
 msgstr "Social-Share-Vorschau"
 
-#: src/Admin/Metabox.php:588
+#: src/Admin/Metabox.php:589
 msgid "Nofollow"
 msgstr "Nofollow"
 
-#: src/Admin/Metabox.php:625
+#: src/Admin/Metabox.php:626
 msgid "Schema type"
 msgstr "Schema-Typ"
 
-#: src/Admin/Metabox.php:631
+#: src/Admin/Metabox.php:632
 msgid "Automatic"
 msgstr "Automatisch"
 
-#: src/Admin/Metabox.php:640
+#: src/Admin/Metabox.php:641
 msgid ""
 "Leave empty to use the automatic type (Article or WebPage). Any Schema.org "
 "type name works, not just the suggestions."
@@ -1564,30 +1565,30 @@ msgstr ""
 "Leer lassen, um den automatischen Typ (Article oder WebPage) zu verwenden. "
 "Jeder Schema.org-Typname funktioniert, nicht nur die Vorschläge."
 
-#: src/Admin/Metabox.php:654 src/Schema/ExtraContentTypes.php:75
+#: src/Admin/Metabox.php:655 src/Schema/ExtraContentTypes.php:75
 #: src/Schema/ExtraContentTypes.php:1180
 msgid "Brand"
 msgstr "Marke"
 
-#: src/Admin/Metabox.php:655
+#: src/Admin/Metabox.php:656
 msgid "GTIN"
 msgstr "GTIN"
 
-#: src/Admin/Metabox.php:656
+#: src/Admin/Metabox.php:657
 msgid "MPN (manufacturer part number)"
 msgstr "MPN (Herstellerteilenummer)"
 
-#: src/Admin/Metabox.php:661
+#: src/Admin/Metabox.php:662
 msgid "Price valid until"
 msgstr "Preis gültig bis"
 
-#: src/Admin/Metabox.php:663
+#: src/Admin/Metabox.php:664
 msgid "Optional. Leave empty unless the current price is a limited-time offer."
 msgstr ""
 "Optional. Leer lassen, außer der aktuelle Preis ist ein zeitlich begrenztes "
 "Angebot."
 
-#: src/Admin/Metabox.php:678 src/Frontend/Blocks.php:75
+#: src/Admin/Metabox.php:679 src/Frontend/Blocks.php:75
 msgid "Add question"
 msgstr "Frage hinzufügen"
 
@@ -6754,6 +6755,31 @@ msgid "Leave this off if the site uses one of them, e.g. a store locator."
 msgstr ""
 "Lass das aus, wenn die Website eine dieser Funktionen nutzt, z. B. eine "
 "Filialsuche."
+
+#: assets/admin/editor-sidebar.js:140
+msgid "The Cyrus SEO Toolkit fields aren’t available on this screen."
+msgstr ""
+"Die Felder von Cyrus SEO Toolkit sind auf dieser Seite nicht verfügbar."
+
+#: assets/admin/editor-sidebar.js:153
+msgid "Search & Social"
+msgstr "Suche & Social"
+
+#: assets/admin/editor-sidebar.js:166
+msgid "SEO title"
+msgstr "SEO-Titel"
+
+#: assets/admin/editor-sidebar.js:167
+msgid "Falls back to the post title when left empty."
+msgstr "Bleibt das Feld leer, wird der Beitragstitel verwendet."
+
+#: assets/admin/editor-sidebar.js:192
+msgid ""
+"Open Graph, Schema, canonical and robots settings are still in the Cyrus SEO "
+"Toolkit box below the editor."
+msgstr ""
+"Die Einstellungen für Open Graph, Schema, Canonical und Robots stehen "
+"weiterhin in der Box „Cyrus SEO Toolkit“ unter dem Editor."
 
 #: assets/admin/link-suggestions.js:132
 msgid "The phrase was not found in a text block — copy the link instead."

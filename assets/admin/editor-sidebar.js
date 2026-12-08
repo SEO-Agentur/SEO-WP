@@ -1,6 +1,6 @@
 /**
  * Block editor sidebar: a persistently visible panel mirroring the
- * classic SEO-WP metabox's Title/Meta description fields (SERP preview +
+ * classic metabox's Title/Meta description fields (SERP preview +
  * live length traffic light), so the two most frequently edited SEO
  * fields don't require scrolling down to the metabox. This is a UI
  * mirror only — the classic metabox's own <input>/<textarea> elements
@@ -136,8 +136,8 @@
 		if ( ! classicAvailable ) {
 			return el(
 				wp.components.PanelBody,
-				{ title: __( 'SEO-WP', 'seo-wp' ) },
-				el( 'p', {}, __( 'The SEO-WP fields aren’t available on this screen.', 'seo-wp' ) )
+				{ title: __( 'Cyrus SEO Toolkit', 'cyrus-seo-toolkit' ) },
+				el( 'p', {}, __( 'The Cyrus SEO Toolkit fields aren’t available on this screen.', 'cyrus-seo-toolkit' ) )
 			);
 		}
 
@@ -150,7 +150,7 @@
 
 		return el(
 			wp.components.PanelBody,
-			{ title: __( 'Search & Social', 'seo-wp' ), initialOpen: true },
+			{ title: __( 'Search & Social', 'cyrus-seo-toolkit' ), initialOpen: true },
 			el(
 				'div',
 				{ className: 'seo-wp-serp-box', style: { marginBottom: '16px' } },
@@ -163,8 +163,8 @@
 				{ style: { marginBottom: '16px' } },
 				el( LengthBadge, { field: 'title', value: title } ),
 				el( wp.components.TextControl, {
-					label: __( 'SEO title', 'seo-wp' ),
-					help: __( 'Falls back to the post title when left empty.', 'seo-wp' ),
+					label: __( 'SEO title', 'cyrus-seo-toolkit' ),
+					help: __( 'Falls back to the post title when left empty.', 'cyrus-seo-toolkit' ),
 					value: title,
 					onChange: function ( value ) {
 						setTitle( value );
@@ -177,7 +177,7 @@
 				{},
 				el( LengthBadge, { field: 'description', value: description } ),
 				el( wp.components.TextareaControl, {
-					label: __( 'Meta description', 'seo-wp' ),
+					label: __( 'Meta description', 'cyrus-seo-toolkit' ),
 					value: description,
 					rows: 4,
 					onChange: function ( value ) {
@@ -189,7 +189,7 @@
 			el(
 				'p',
 				{ className: 'description' },
-				__( 'Open Graph, Schema, canonical and robots settings are still in the SEO-WP box below the editor.', 'seo-wp' )
+				__( 'Open Graph, Schema, canonical and robots settings are still in the Cyrus SEO Toolkit box below the editor.', 'cyrus-seo-toolkit' )
 			)
 		);
 	}
@@ -201,7 +201,7 @@
 				wp.editPost.PluginSidebar,
 				{
 					name: 'seo-wp-sidebar',
-					title: __( 'SEO-WP', 'seo-wp' ),
+					title: __( 'Cyrus SEO Toolkit', 'cyrus-seo-toolkit' ),
 				},
 				el( SeoSidebar )
 			);
