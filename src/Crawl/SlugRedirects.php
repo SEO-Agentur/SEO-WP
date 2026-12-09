@@ -46,7 +46,7 @@ final class SlugRedirects {
 	/**
 	 * Most posts whose content is rewritten for one URL change.
 	 */
-	private const MAX_POSTS = 1000;
+	public const MAX_POSTS = 1000;
 
 	/**
 	 * Registers the hook.
@@ -109,7 +109,7 @@ final class SlugRedirects {
 			}
 		}
 
-		$updated = $rewrite ? $this->rewrite_links( $pairs ) : 0;
+		$updated = $rewrite ? self::rewrite_links( $pairs ) : 0;
 
 		$this->log( $old, $new, count( $pairs ), $updated, $redirect );
 	}
@@ -201,9 +201,10 @@ final class SlugRedirects {
 	 * Rewrites links to old addresses in other content and in menu custom
 	 * links. Returns how many posts or menu items changed.
 	 *
-	 * @param array<string,string> $pairs Old URL => new URL.
+	 * @param array<string,string> $pairs  Old URL => new URL.
+	 * @param bool                 $strict See replace_links().
 	 */
-	private function rewrite_links( array $pairs ): int {
+	public static function rewrite_links( array $pairs, bool $strict = false ): int {
 		global $wpdb;
 
 		$changed = 0;
@@ -227,7 +228,7 @@ final class SlugRedirects {
 			);
 
 			foreach ( (array) $rows as $row ) {
-				$content = self::replace_links( (string) $row->post_content, $pairs, $home );
+				$content = self::replace_links( (string) $row->post_content, $pairs, $home, $strict );
 				if ( $content !== $row->post_content ) {
 					$wpdb->update( $wpdb->posts, array( 'post_content' => $content ), array( 'ID' => (int) $row->ID ) );
 					clean_post_cache( (int) $row->ID );
@@ -245,7 +246,7 @@ final class SlugRedirects {
 			// phpcs:enable WordPress.DB.DirectDatabaseQuery
 
 			foreach ( (array) $items as $item ) {
-				$url = self::replace_links( (string) $item->meta_value, $pairs, $home );
+				$url = self::replace_links( (string) $item->meta_value, $pairs, $home, $strict );
 				if ( $url !== $item->meta_value ) {
 					update_post_meta( (int) $item->post_id, '_menu_item_url', $url );
 					++$changed;
@@ -266,8 +267,9 @@ final class SlugRedirects {
 	 * @param string               $content Content (HTML, block markup, or a single URL).
 	 * @param array<string,string> $pairs   Old absolute URL => new absolute URL.
 	 * @param string               $home    The site's home URL (used to tell this site's addresses from others').
+	 * @param bool                 $strict  Also refuse a match that is followed by a slash, so an address without a trailing slash does not match the pages below it.
 	 */
-	public static function replace_links( string $content, array $pairs, string $home ): string {
+	public static function replace_links( string $content, array $pairs, string $home, bool $strict = false ): string {
 		$host = (string) parse_url( $home, PHP_URL_HOST ); // phpcs:ignore WordPress.WP.AlternativeFunctions -- pure string parsing, no WordPress dependency needed here.
 
 		uksort(
@@ -284,7 +286,7 @@ final class SlugRedirects {
 				continue;
 			}
 
-			$after = '(?![A-Za-z0-9_\-.%])';
+			$after = $strict ? '(?![A-Za-z0-9_\-.%/])' : '(?![A-Za-z0-9_\-.%])';
 
 			// Absolute, either scheme, and protocol-relative.
 			foreach ( array( 'https://', 'http://', '//' ) as $prefix ) {

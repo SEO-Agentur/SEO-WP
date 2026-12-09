@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Sitemaps;
 
+use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Support\PostTypes;
 
 /**
@@ -32,6 +33,10 @@ final class Inclusion {
 	 * @param string $post_type Post type slug.
 	 */
 	public static function post_type( string $post_type ): bool {
+		if ( Robots::post_type_noindex( $post_type ) ) {
+			return false;
+		}
+
 		$settings = get_option( self::OPTION_KEY, array() );
 
 		// Invoices, orders and the like start switched off.
@@ -48,7 +53,7 @@ final class Inclusion {
 	 * @param string $taxonomy Taxonomy slug.
 	 */
 	public static function taxonomy( string $taxonomy ): bool {
-		return self::included( "sitemap_include_tax_{$taxonomy}" );
+		return ! Robots::taxonomy_noindex( $taxonomy ) && self::included( "sitemap_include_tax_{$taxonomy}" );
 	}
 
 	/**

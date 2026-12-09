@@ -1,0 +1,6977 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
+"toolkit\n"
+"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"PO-Revision-Date: 2026-12-09 00:00+0000\n"
+"Last-Translator: Cyrus Badde\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: cyrus-seo-toolkit\n"
+
+#. Plugin Name of the plugin
+#: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
+#: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
+#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
+#: assets/admin/editor-sidebar.js:204
+msgid "Cyrus SEO Toolkit"
+msgstr "Cyrus SEO Toolkit"
+
+#. Plugin URI of the plugin
+#: cyrus-seo-toolkit.php:4
+msgid "https://seooptimierung.de/seotoolkit/"
+msgstr "https://seooptimierung.de/seotoolkit/"
+
+#. Description of the plugin
+#: cyrus-seo-toolkit.php:5
+msgid ""
+"A slim, page-type-agnostic SEO plugin with full WPML and Polylang "
+"compatibility: meta tags, social meta, JSON-LD schema, XML sitemaps and "
+"crawl control."
+msgstr ""
+"WPML と Polylang に完全対応した、ページタイプを問わない軽量な SEO プラグイ"
+"ン。メタタグ、ソーシャルメタ、JSON-LD スキーマ、XML サイトマップ、クロール制"
+"御を備えています。"
+
+#. Author of the plugin
+#: cyrus-seo-toolkit.php:9
+msgid "Cyrus Badde"
+msgstr "Cyrus Badde"
+
+#: src/Admin/AuthorFields.php:51
+msgid "Author archive"
+msgstr "投稿者アーカイブ"
+
+#: src/Admin/AuthorFields.php:56
+msgid "Noindex this author's archive page"
+msgstr "この投稿者のアーカイブページを noindex にする"
+
+#: src/Admin/AuthorFields.php:58
+msgid ""
+"Keeps the page listing this author's posts out of search results. Useful for "
+"single-author sites or accounts that only exist for technical reasons."
+msgstr ""
+"この投稿者の投稿一覧ページを検索結果に表示させません。投稿者が1人だけのサイト"
+"や、技術的な理由でのみ存在するアカウントに便利です。"
+
+#: src/Admin/BulkEditor.php:89 src/Admin/BulkEditor.php:90
+#: src/Admin/RoleManager.php:277
+msgid "Bulk Editor"
+msgstr "一括エディター"
+
+#: src/Admin/BulkEditor.php:124 src/Admin/ImageSeo.php:121
+msgid "Asking AI…"
+msgstr "AI に問い合わせ中…"
+
+#: src/Admin/BulkEditor.php:125
+msgid "Translating…"
+msgstr "翻訳中…"
+
+#: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
+#: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
+msgid "Something went wrong."
+msgstr "問題が発生しました。"
+
+#: src/Admin/BulkEditor.php:127 src/Admin/ImportWizard.php:117
+#: src/Admin/IndexNowPage.php:140 src/Admin/LinkAudit.php:324
+msgid "Done."
+msgstr "完了しました。"
+
+#: src/Admin/BulkEditor.php:128 src/Admin/BulkEditor.php:521
+msgid ""
+"WordPress has no AI provider connected — connect one under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+"WordPress に AI プロバイダーが接続されていません。設定 → コネクターで接続して"
+"ください (WordPress 7.0 以降)。"
+
+#: src/Admin/BulkEditor.php:129 src/Admin/BulkEditor.php:526
+msgid "WPML is not active."
+msgstr "WPML は有効化されていません。"
+
+#: src/Admin/BulkEditor.php:159
+msgid "Cyrus SEO Toolkit Bulk Editor"
+msgstr "Cyrus SEO Toolkit 一括エディター"
+
+#: src/Admin/BulkEditor.php:162
+msgid "Changes saved."
+msgstr "変更を保存しました。"
+
+#: src/Admin/BulkEditor.php:166
+msgid "No content found."
+msgstr "コンテンツが見つかりません。"
+
+#: src/Admin/BulkEditor.php:176
+msgid "Suggest AI titles/descriptions for empty fields on this page"
+msgstr ""
+"このページの空のフィールドに AI でタイトル / ディスクリプションを提案する"
+
+#: src/Admin/BulkEditor.php:180
+msgid ""
+"AI suggestions and translations appear here once an AI provider is connected "
+"under Settings → Connectors in WordPress."
+msgstr ""
+"WordPress の設定 → コネクターで AI プロバイダーを接続すると、AI による提案と"
+"翻訳がここに表示されます。"
+
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+msgid "Content"
+msgstr "コンテンツ"
+
+#: src/Admin/BulkEditor.php:194
+msgid "Slug"
+msgstr "スラッグ"
+
+#: src/Admin/BulkEditor.php:195 src/Admin/Metabox.php:431
+#: src/Schema/ContentTypes.php:64 src/Schema/ContentTypes.php:252
+#: src/Schema/ExtraContentTypes.php:158 src/Schema/ExtraContentTypes.php:205
+#: src/Schema/ExtraContentTypes.php:641 src/Schema/ExtraContentTypes.php:705
+#: src/Schema/ExtraContentTypes.php:774 src/Schema/ExtraContentTypes.php:859
+#: src/Schema/ExtraContentTypes.php:1018 src/Schema/ExtraContentTypes.php:1273
+#: src/Schema/ExtraContentTypes.php:1451 src/Schema/ExtraContentTypes.php:1490
+msgid "Title"
+msgstr "タイトル"
+
+#: src/Admin/BulkEditor.php:196 src/Schema/ContentTypes.php:202
+#: src/Schema/ContentTypes.php:214 src/Schema/ContentTypes.php:253
+#: src/Schema/ExtraContentTypes.php:73 src/Schema/ExtraContentTypes.php:159
+#: src/Schema/ExtraContentTypes.php:206 src/Schema/ExtraContentTypes.php:236
+#: src/Schema/ExtraContentTypes.php:294 src/Schema/ExtraContentTypes.php:329
+#: src/Schema/ExtraContentTypes.php:367 src/Schema/ExtraContentTypes.php:428
+#: src/Schema/ExtraContentTypes.php:459 src/Schema/ExtraContentTypes.php:495
+#: src/Schema/ExtraContentTypes.php:642 src/Schema/ExtraContentTypes.php:719
+#: src/Schema/ExtraContentTypes.php:775 src/Schema/ExtraContentTypes.php:831
+#: src/Schema/ExtraContentTypes.php:943 src/Schema/ExtraContentTypes.php:1082
+#: src/Schema/ExtraContentTypes.php:1125 src/Schema/ExtraContentTypes.php:1178
+#: src/Schema/ExtraContentTypes.php:1248 src/Schema/ExtraContentTypes.php:1274
+#: src/Schema/ExtraContentTypes.php:1308 src/Schema/ExtraContentTypes.php:1352
+#: src/Schema/ExtraContentTypes.php:1416
+msgid "Description"
+msgstr "ディスクリプション"
+
+#: src/Admin/BulkEditor.php:197
+msgid "Canonical"
+msgstr "Canonical"
+
+#: src/Admin/BulkEditor.php:198
+msgid "Robots"
+msgstr "Robots"
+
+#: src/Admin/BulkEditor.php:200
+msgid "AI"
+msgstr "AI"
+
+#: src/Admin/BulkEditor.php:212
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: src/Admin/BulkEditor.php:291 src/Admin/Metabox.php:570
+msgid "Default"
+msgstr "デフォルト"
+
+#: src/Admin/BulkEditor.php:292 src/Admin/Metabox.php:571
+msgid "Index"
+msgstr "Index"
+
+#: src/Admin/BulkEditor.php:293 src/Admin/Metabox.php:572
+msgid "Noindex"
+msgstr "Noindex"
+
+#: src/Admin/BulkEditor.php:303 src/Admin/ImageSeo.php:447
+msgid "Suggest"
+msgstr "提案"
+
+#: src/Admin/BulkEditor.php:304
+msgid "Translate"
+msgstr "翻訳"
+
+#: src/Admin/BulkEditor.php:350
+msgid "Output (automatic):"
+msgstr "出力 (自動):"
+
+#: src/Admin/BulkEditor.php:351
+msgid "Output:"
+msgstr "出力:"
+
+#: src/Admin/BulkEditor.php:365 src/Admin/BulkEditor.php:422
+#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:367
+#: src/Admin/CriticalCssPage.php:397 src/Admin/Diagnostics.php:136
+#: src/Admin/Diagnostics.php:240 src/Admin/DuplicateChecker.php:209
+#: src/Admin/GoogleIndexingPage.php:226 src/Admin/GoogleIndexingPage.php:277
+#: src/Admin/ImageSeo.php:295 src/Admin/ImageSeo.php:499
+#: src/Admin/ImageSeo.php:531 src/Admin/ImageSeo.php:573
+#: src/Admin/ImportWizard.php:196 src/Admin/ImportWizard.php:332
+#: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
+#: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
+#: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
+#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
+#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
+#: src/Admin/NotFoundMonitorPage.php:188
+#: src/Admin/RecommendedSetupSection.php:355
+#: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
+#: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
+#: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
+msgid "You are not allowed to do this."
+msgstr "この操作を行う権限がありません。"
+
+#: src/Admin/BulkEditor.php:430 src/Admin/BulkEditor.php:513
+msgid "Unknown post."
+msgstr "不明な投稿です。"
+
+#: src/Admin/BulkEditor.php:434 src/Admin/ImageSeo.php:536
+msgid "Unknown provider."
+msgstr "不明なプロバイダーです。"
+
+#: src/Admin/BulkEditor.php:445
+msgid "Could not parse the AI reply."
+msgstr "AI の返答を解析できませんでした。"
+
+#: src/Admin/BulkEditor.php:517
+msgid "Nothing to translate — fill in a title or description first."
+msgstr ""
+"翻訳する内容がありません。先にタイトルまたはディスクリプションを入力してくだ"
+"さい。"
+
+#. translators: 1: first item shown, 2: last item shown, 3: total matching items.
+#: src/Admin/BulkEditor.php:669
+#, php-format
+msgid "%1$d–%2$d of %3$d"
+msgstr "%3$d 件中 %1$d–%2$d 件"
+
+#: src/Admin/BulkEditor.php:678
+msgid "Rows per page"
+msgstr "1ページあたりの行数"
+
+#. translators: %d: number of rows shown per page.
+#: src/Admin/BulkEditor.php:688
+#, php-format
+msgid "%d per page"
+msgstr "1ページあたり %d 件"
+
+#. translators: 1: page-number input, 2: total number of pages.
+#: src/Admin/BulkEditor.php:701
+#, php-format
+msgid "Page %1$s of %2$d"
+msgstr "%1$s / %2$d ページ"
+
+#: src/Admin/ContentFreshness.php:67 src/Admin/ContentFreshness.php:68
+#: src/Admin/RoleManager.php:284
+msgid "Content Freshness"
+msgstr "コンテンツの鮮度"
+
+#: src/Admin/ContentFreshness.php:131
+msgid "Cyrus SEO Toolkit Content Freshness"
+msgstr "Cyrus SEO Toolkit コンテンツの鮮度"
+
+#: src/Admin/ContentFreshness.php:132
+msgid ""
+"Published posts that haven't been updated in a while — a common signal both "
+"search engines and readers use to judge relevance. Purely informational: "
+"nothing here is changed automatically."
+msgstr ""
+"しばらく更新されていない公開済み投稿の一覧です。更新の古さは、検索エンジンと"
+"読者の双方が関連性を判断する際によく使う指標です。情報の表示のみで、ここから"
+"自動的に変更されることはありません。"
+
+#: src/Admin/ContentFreshness.php:170
+msgid "Not updated in the last:"
+msgstr "次の期間更新されていない:"
+
+#. translators: %d: number of months.
+#: src/Admin/ContentFreshness.php:180
+#, php-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%dか月"
+
+#: src/Admin/ContentFreshness.php:187
+msgid "Filter"
+msgstr "絞り込み"
+
+#: src/Admin/ContentFreshness.php:198
+msgid "Nothing found — every post is within this threshold."
+msgstr "該当なし — すべての投稿がこのしきい値の範囲内です。"
+
+#: src/Admin/ContentFreshness.php:204 src/Admin/ImageSeo.php:475
+msgid "Post"
+msgstr "投稿"
+
+#: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
+#: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
+#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+msgid "Type"
+msgstr "タイプ"
+
+#: src/Admin/ContentFreshness.php:206
+msgid "Last updated"
+msgstr "最終更新"
+
+#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+msgid "Critical CSS"
+msgstr "クリティカル CSS"
+
+#. translators: 1: number of sample pages, 2: pages done so far.
+#: src/Admin/CriticalCssPage.php:97
+#, php-format
+msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
+msgstr "%1$d 件のサンプルページのテンプレートを検索中… (%2$d/%1$d)"
+
+#. translators: 1: template key, 2: number done, 3: number in total.
+#: src/Admin/CriticalCssPage.php:99
+#, php-format
+msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
+msgstr "%1$s のクリティカル CSS を生成中… (%2$d/%3$d)"
+
+#. translators: %d: number of templates.
+#: src/Admin/CriticalCssPage.php:101
+#, php-format
+msgid "Done: critical CSS saved for %d template(s). Reloading…"
+msgstr ""
+"完了: %d 件のテンプレートのクリティカル CSS を保存しました。再読み込みしてい"
+"ます…"
+
+#: src/Admin/CriticalCssPage.php:102
+msgid ""
+"The page did not report its template. Is the plugin active on the front end, "
+"and are you still logged in?"
+msgstr ""
+"ページがテンプレートを報告しませんでした。プラグインはフロントエンドで有効に"
+"なっていますか? また、ログインしたままですか?"
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:104
+#, php-format
+msgid "The result is larger than the limit and was not saved: %s"
+msgstr "結果が上限を超えているため保存されませんでした: %s"
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:106
+#, php-format
+msgid "No CSS found for %s (its stylesheets may come from another domain)."
+msgstr ""
+"%s の CSS が見つかりません (スタイルシートが別のドメインから提供されている可"
+"能性があります)。"
+
+#. translators: %s: error message or address.
+#: src/Admin/CriticalCssPage.php:108
+#, php-format
+msgid "Something went wrong: %s"
+msgstr "問題が発生しました: %s"
+
+#. translators: %s: page address.
+#: src/Admin/CriticalCssPage.php:110
+#, php-format
+msgid "The page took too long to load: %s"
+msgstr "ページの読み込みに時間がかかりすぎました: %s"
+
+#: src/Admin/CriticalCssPage.php:226
+msgid "Saved."
+msgstr "保存しました。"
+
+#: src/Admin/CriticalCssPage.php:229
+msgid ""
+"Critical CSS is the part of your stylesheets that the first screen of a page "
+"needs. It is placed directly in the page, so the visible part can be drawn "
+"before the stylesheet files have loaded. It depends on the template your "
+"theme uses for a page, so it is generated per template."
+msgstr ""
+"クリティカル CSS とは、ページの最初の画面の表示に必要なスタイルシートの一部で"
+"す。ページ内に直接埋め込まれるため、スタイルシートファイルの読み込み前に見え"
+"る部分を描画できます。ページに使われるテーマのテンプレートによって異なるた"
+"め、テンプレートごとに生成されます。"
+
+#: src/Admin/CriticalCssPage.php:230
+msgid ""
+"The generator loads sample pages of your site in this browser window "
+"(hidden), at a desktop and a phone width, and keeps the rules that apply to "
+"what is visible. Nothing is sent to another service. Stylesheets from other "
+"domains (for example web fonts from a font service) cannot be read and keep "
+"loading as before."
+msgstr ""
+"ジェネレーターは、このブラウザーウィンドウ内で (非表示のまま) サイトのサンプ"
+"ルページをデスクトップ幅とスマートフォン幅で読み込み、表示されている部分に適"
+"用されるルールを残します。他のサービスには何も送信されません。他のドメインの"
+"スタイルシート (たとえばフォントサービスのウェブフォント) は読み取れず、従来"
+"どおり読み込まれます。"
+
+#: src/Admin/CriticalCssPage.php:232
+msgid "Generate critical CSS for all templates"
+msgstr "すべてのテンプレートのクリティカル CSS を生成"
+
+#: src/Admin/CriticalCssPage.php:250
+msgid "Templates"
+msgstr "テンプレート"
+
+#: src/Admin/CriticalCssPage.php:253
+msgid "No critical CSS generated yet."
+msgstr "クリティカル CSS はまだ生成されていません。"
+
+#: src/Admin/CriticalCssPage.php:258
+msgid "Template"
+msgstr "テンプレート"
+
+#: src/Admin/CriticalCssPage.php:259
+msgid "Generated from"
+msgstr "生成元"
+
+#: src/Admin/CriticalCssPage.php:260
+msgid "Size"
+msgstr "サイズ"
+
+#: src/Admin/CriticalCssPage.php:261
+msgid "State"
+msgstr "状態"
+
+#: src/Admin/CriticalCssPage.php:272
+msgid "Outdated (theme changed) — not used; generate again"
+msgstr "期限切れ (テーマが変更されました) — 使用されません。再生成してください"
+
+#: src/Admin/CriticalCssPage.php:274
+msgid "Switched off"
+msgstr "オフ"
+
+#: src/Admin/CriticalCssPage.php:276
+msgid "In use"
+msgstr "使用中"
+
+#: src/Admin/CriticalCssPage.php:292
+msgid "Generate again"
+msgstr "再生成"
+
+#: src/Admin/CriticalCssPage.php:294
+msgid "Switch off"
+msgstr "オフにする"
+
+#: src/Admin/CriticalCssPage.php:294
+msgid "Switch on"
+msgstr "オンにする"
+
+#: src/Admin/CriticalCssPage.php:295 src/Admin/RedirectsPage.php:397
+#: src/Crawl/IndexNow.php:151
+msgid "Delete"
+msgstr "削除"
+
+#: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
+#: src/Admin/Settings.php:268
+msgid "Settings"
+msgstr "設定"
+
+#: src/Admin/CriticalCssPage.php:339
+msgid "Load all other stylesheets non-blocking"
+msgstr "その他のスタイルシートをすべて非ブロッキングで読み込む"
+
+#: src/Admin/CriticalCssPage.php:341
+msgid ""
+"Applies only to pages that have critical CSS; every other page loads its "
+"stylesheets as before. Check a few pages after switching this on — menus, "
+"sliders and page builders are the most likely to look wrong for a moment."
+msgstr ""
+"クリティカル CSS があるページにのみ適用されます。他のページは従来どおりスタイ"
+"ルシートを読み込みます。オンにしたら数ページを確認してください。メニュー、ス"
+"ライダー、ページビルダーは、一瞬表示が崩れる可能性が最も高い要素です。"
+
+#: src/Admin/CriticalCssPage.php:343
+msgid "Always include"
+msgstr "常に含める"
+
+#: src/Admin/CriticalCssPage.php:344
+msgid ""
+"One CSS selector per line, for example .site-header or .main-navigation. "
+"Rules for these elements are always taken into the critical CSS, even when "
+"they were not visible while the page was measured — useful for menus, "
+"sliders or banners that a script shows after loading. Generate again after "
+"changing this list."
+msgstr ""
+"1行につき1つの CSS セレクターを入力します (例: .site-header や .main-"
+"navigation)。ページの測定時に表示されていなかった場合でも、これらの要素のルー"
+"ルは常にクリティカル CSS に含まれます。読み込み後にスクリプトで表示されるメ"
+"ニュー、スライダー、バナーなどに便利です。このリストを変更したら再生成してく"
+"ださい。"
+
+#: src/Admin/CriticalCssPage.php:347
+msgid "Hand-written fallback"
+msgstr "手書きのフォールバック"
+
+#: src/Admin/CriticalCssPage.php:348
+msgid ""
+"Used only for templates that have no generated critical CSS. Leave it empty "
+"if you don't write critical CSS by hand."
+msgstr ""
+"生成されたクリティカル CSS がないテンプレートにのみ使用されます。クリティカ"
+"ル CSS を手書きしない場合は空のままにしてください。"
+
+#: src/Admin/CriticalCssPage.php:352 src/Admin/GoogleIndexingPage.php:179
+#: src/Admin/IndexNowPage.php:259
+msgid "Save settings"
+msgstr "設定を保存"
+
+#: src/Admin/CriticalCssPage.php:378
+msgid "Nothing to save."
+msgstr "保存する内容がありません。"
+
+#: src/Admin/CriticalCssPage.php:382
+msgid "The page is not part of this site."
+msgstr "このページはこのサイトに属していません。"
+
+#: src/Admin/Diagnostics.php:60 src/Admin/Diagnostics.php:61
+#: src/Admin/RoleManager.php:279
+msgid "Diagnostics"
+msgstr "診断"
+
+#: src/Admin/Diagnostics.php:122
+msgid ""
+"Cyrus SEO Toolkit recorded one or more issues recently (import mapping or a "
+"database check)."
+msgstr ""
+"Cyrus SEO Toolkit が最近1件以上の問題を記録しました (インポートのマッピングま"
+"たはデータベースチェック)。"
+
+#: src/Admin/Diagnostics.php:124
+msgid "View details"
+msgstr "詳細を表示"
+
+#: src/Admin/Diagnostics.php:126 src/Admin/NotFoundMonitorPage.php:161
+msgid "Dismiss"
+msgstr "閉じる"
+
+#: src/Admin/Diagnostics.php:159
+msgid "Cyrus SEO Toolkit Diagnostics"
+msgstr "Cyrus SEO Toolkit 診断"
+
+#: src/Admin/Diagnostics.php:162
+msgid "No issues recorded."
+msgstr "記録された問題はありません。"
+
+#: src/Admin/Diagnostics.php:169 src/Admin/NotFoundMonitorPage.php:105
+msgid "Clear log"
+msgstr "ログを消去"
+
+#: src/Admin/Diagnostics.php:174
+msgid "Time"
+msgstr "日時"
+
+#: src/Admin/Diagnostics.php:175
+msgid "Where"
+msgstr "発生場所"
+
+#: src/Admin/Diagnostics.php:176
+msgid "Message"
+msgstr "メッセージ"
+
+#: src/Admin/Diagnostics.php:230
+msgid "Details"
+msgstr "詳細"
+
+#: src/Admin/DuplicateChecker.php:83 src/Admin/DuplicateChecker.php:84
+msgid "Duplicate Content"
+msgstr "重複コンテンツ"
+
+#: src/Admin/DuplicateChecker.php:113
+msgid "Scanning…"
+msgstr "スキャン中…"
+
+#: src/Admin/DuplicateChecker.php:114
+msgid "Scan complete."
+msgstr "スキャンが完了しました。"
+
+#: src/Admin/DuplicateChecker.php:133
+msgid "Cyrus SEO Toolkit Duplicate Content"
+msgstr "Cyrus SEO Toolkit 重複コンテンツ"
+
+#: src/Admin/DuplicateChecker.php:134
+msgid ""
+"Finds posts sharing the exact same effective title or meta description — the "
+"value actually used on the front end, whether from a manual override or a "
+"rendered template."
+msgstr ""
+"実際に使われるタイトルまたはメタディスクリプションがまったく同じ投稿を検出し"
+"ます。手動での上書きでも、レンダリングされたテンプレートでも、フロントエンド"
+"で実際に使われる値が対象です。"
+
+#: src/Admin/DuplicateChecker.php:137
+msgid "Scan now"
+msgstr "今すぐスキャン"
+
+#. translators: %s: date and time of the last completed scan.
+#: src/Admin/DuplicateChecker.php:147
+#, php-format
+msgid "Last scanned: %s"
+msgstr "最終スキャン: %s"
+
+#: src/Admin/DuplicateChecker.php:153
+msgid "Duplicate titles"
+msgstr "重複したタイトル"
+
+#: src/Admin/DuplicateChecker.php:154
+msgid "Duplicate descriptions"
+msgstr "重複したディスクリプション"
+
+#: src/Admin/DuplicateChecker.php:172
+msgid "No duplicates found."
+msgstr "重複は見つかりませんでした。"
+
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+msgid "Value"
+msgstr "値"
+
+#: src/Admin/DuplicateChecker.php:177
+msgid "Posts"
+msgstr "投稿"
+
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+msgid "A scan is already in progress."
+msgstr "スキャンはすでに実行中です。"
+
+#: src/Admin/GoogleIndexingPage.php:79 src/Admin/GoogleIndexingPage.php:80
+msgid "Google Indexing API"
+msgstr "Google Indexing API"
+
+#: src/Admin/GoogleIndexingPage.php:111
+msgid "Cyrus SEO Toolkit Google Indexing API"
+msgstr "Cyrus SEO Toolkit Google Indexing API"
+
+#: src/Admin/GoogleIndexingPage.php:112
+msgid ""
+"Pings Google's Indexing API on publish, update and delete using a Google "
+"Cloud service account. Google supports this API only for pages with job "
+"postings (JobPosting) and live streams (a video with a BroadcastEvent) — use "
+"it for those, and see Sitemaps and Search Console for everything else. For "
+"Bing, Yandex, Seznam and Naver, see the separate Instant Indexing (IndexNow) "
+"page instead — Google does not participate in IndexNow."
+msgstr ""
+"Google Cloud のサービスアカウントを使い、公開・更新・削除時に Google の "
+"Indexing API へ通知します。Google がこの API をサポートしているのは、求人情"
+"報 (JobPosting) とライブ配信 (BroadcastEvent を含む動画) のページのみです。該"
+"当するページにはこれを使用し、それ以外はサイトマップと Search Console を参照"
+"してください。Bing、Yandex、Seznam、Naver については、別ページの即時インデッ"
+"クス登録 (IndexNow) を参照してください。Google は IndexNow に参加していませ"
+"ん。"
+
+#: src/Admin/GoogleIndexingPage.php:115 src/Admin/ImageSeo.php:154
+#: src/Admin/IndexNowPage.php:183
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: src/Admin/GoogleIndexingPage.php:133
+msgid ""
+"•••••••• (a key is saved — paste a new one to replace it, or leave blank to "
+"keep it)"
+msgstr ""
+"•••••••• (キーは保存済みです。置き換えるには新しいキーを貼り付け、そのままに"
+"するには空欄にしてください)"
+
+#: src/Admin/GoogleIndexingPage.php:134
+msgid ""
+"Paste the full contents of the service account key file downloaded from "
+"Google Cloud Console."
+msgstr ""
+"Google Cloud Console からダウンロードしたサービスアカウントのキーファイルの内"
+"容をすべて貼り付けてください。"
+
+#: src/Admin/GoogleIndexingPage.php:147 src/Admin/IndexNowPage.php:236
+msgid "Enable"
+msgstr "有効化"
+
+#: src/Admin/GoogleIndexingPage.php:149
+msgid "Enable Google Instant Indexing"
+msgstr "Google 即時インデックス登録を有効にする"
+
+#: src/Admin/GoogleIndexingPage.php:154
+msgid "Service account JSON key"
+msgstr "サービスアカウントの JSON キー"
+
+#: src/Admin/GoogleIndexingPage.php:156
+msgid ""
+"Create a service account with the \"Owner\" role on a project with the "
+"Indexing API enabled, add its email as a delegated owner in Search Console, "
+"then paste its JSON key here. Never echoed back once saved — leave the field "
+"blank to keep the existing key."
+msgstr ""
+"Indexing API が有効なプロジェクトで「オーナー」ロールのサービスアカウントを作"
+"成し、そのメールアドレスを Search Console に委任オーナーとして追加してから、"
+"JSON キーをここに貼り付けてください。保存後は再表示されません。既存のキーを保"
+"持するには、フィールドを空欄のままにしてください。"
+
+#: src/Admin/GoogleIndexingPage.php:159 src/Admin/IndexNowPage.php:295
+msgid "Post types"
+msgstr "投稿タイプ"
+
+#: src/Admin/GoogleIndexingPage.php:172
+msgid "Supported pages only"
+msgstr "対応ページのみ"
+
+#: src/Admin/GoogleIndexingPage.php:174
+msgid ""
+"Only submit pages that contain a job posting or a live stream (recommended)"
+msgstr "求人情報またはライブ配信を含むページのみ送信する (推奨)"
+
+#: src/Admin/GoogleIndexingPage.php:175
+msgid ""
+"Recognised: the Job posting and Video (live stream) blocks, a page whose "
+"schema type is set to JobPosting, and anything you add with the "
+"seooptimierung/indexing/google_eligible filter. With this off, every page of "
+"the selected post types is sent, which Google does not support."
+msgstr ""
+"認識対象: 求人情報ブロックと動画 (ライブ配信) ブロック、スキーマタイプが "
+"JobPosting に設定されたページ、および seooptimierung/indexing/"
+"google_eligible フィルターで追加したもの。オフにすると、選択した投稿タイプの"
+"すべてのページが送信されますが、Google はこれをサポートしていません。"
+
+#: src/Admin/GoogleIndexingPage.php:189 src/Admin/IndexNowPage.php:332
+msgid "Submission history"
+msgstr "送信履歴"
+
+#: src/Admin/GoogleIndexingPage.php:192 src/Admin/IndexNowPage.php:335
+msgid "No submissions yet."
+msgstr "送信履歴はまだありません。"
+
+#: src/Admin/GoogleIndexingPage.php:199 src/Admin/IndexNowPage.php:342
+msgid "Clear history"
+msgstr "履歴を消去"
+
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/NotFoundMonitorPage.php:110
+msgid "URL"
+msgstr "URL"
+
+#: src/Admin/GoogleIndexingPage.php:206 src/Admin/IndexNowPage.php:350
+msgid "Submitted"
+msgstr "送信日時"
+
+#: src/Admin/ImageSeo.php:90 src/Admin/ImageSeo.php:91
+msgid "Image SEO"
+msgstr "画像 SEO"
+
+#: src/Admin/ImageSeo.php:119 src/Admin/ImportWizard.php:119
+msgid "Saving…"
+msgstr "保存中…"
+
+#: src/Admin/ImageSeo.php:120
+msgid "Saved"
+msgstr "保存しました"
+
+#: src/Admin/ImageSeo.php:123
+msgid "Scanning content…"
+msgstr "コンテンツをスキャン中…"
+
+#. translators: 1: posts scanned so far, 2: total posts.
+#: src/Admin/ImageSeo.php:125
+#, php-format
+msgid "Scanned %1$s of %2$s…"
+msgstr "%2$s 件中 %1$s 件をスキャンしました…"
+
+#: src/Admin/ImageSeo.php:126
+msgid "Scan finished — reload the page to see the result."
+msgstr ""
+"スキャンが完了しました。結果を表示するにはページを再読み込みしてください。"
+
+#: src/Admin/ImageSeo.php:127
+msgid "Suggesting for all rows…"
+msgstr "すべての行に提案中…"
+
+#: src/Admin/ImageSeo.php:150
+msgid "Cyrus SEO Toolkit Image SEO"
+msgstr "Cyrus SEO Toolkit 画像 SEO"
+
+#. translators: 1: images in the media library, 2: images without alt text, 3: images marked decorative.
+#: src/Admin/ImageSeo.php:162
+#, php-format
+msgid ""
+"%1$s images in the media library — %2$s without alt text, %3$s marked "
+"decorative."
+msgstr ""
+"メディアライブラリの画像 %1$s 枚 — 代替テキストなし %2$s 枚、装飾用に設定 "
+"%3$s 枚。"
+
+#: src/Admin/ImageSeo.php:169
+msgid ""
+"Alt text describes an image for screen readers and search engines. Describe "
+"what is visible, briefly; mark purely decorative images as decorative so "
+"they are not counted as missing."
+msgstr ""
+"代替テキストは、スクリーンリーダーや検索エンジン向けに画像を説明するもので"
+"す。見えるものを簡潔に説明してください。純粋に装飾目的の画像は装飾用に設定す"
+"ると、不足としてカウントされません。"
+
+#: src/Admin/ImageSeo.php:277
+msgid ""
+"Fill in alt text automatically when an image is uploaded (made from the file "
+"name; camera names like IMG_1234 are skipped)"
+msgstr ""
+"画像のアップロード時に代替テキストを自動入力する (ファイル名から作成。"
+"IMG_1234 のようなカメラ名はスキップされます)"
+
+#: src/Admin/ImageSeo.php:282
+msgid ""
+"Show the image title as alt text on the website for images that have no alt "
+"attribute at all"
+msgstr ""
+"alt 属性がまったくない画像について、画像のタイトルを代替テキストとしてサイト"
+"に表示する"
+
+#: src/Admin/ImageSeo.php:283
+msgid ""
+"Only fills a missing attribute — an alt you set (even an empty one) is never "
+"replaced, and decorative images stay as they are. Fixing the alt text itself "
+"below is always better."
+msgstr ""
+"存在しない属性のみを補います。設定済みの alt (空の alt も含む) は置き換えられ"
+"ず、装飾用の画像もそのままです。下で代替テキスト自体を修正するほうが常に望ま"
+"しい方法です。"
+
+#: src/Admin/ImageSeo.php:286 src/Admin/ImageSeo.php:442
+#: src/Admin/LinkAudit.php:413
+msgid "Save"
+msgstr "保存"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:330
+#, php-format
+msgid "Missing alt text (%s)"
+msgstr "代替テキストなし (%s)"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:331
+#, php-format
+msgid "All images (%s)"
+msgstr "すべての画像 (%s)"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:332
+#, php-format
+msgid "Decorative (%s)"
+msgstr "装飾用 (%s)"
+
+#: src/Admin/ImageSeo.php:366
+msgid "Every image has alt text. Nothing to fix here."
+msgstr "すべての画像に代替テキストがあります。修正するものはありません。"
+
+#: src/Admin/ImageSeo.php:366
+msgid "No images in this list."
+msgstr "このリストに画像はありません。"
+
+#: src/Admin/ImageSeo.php:371
+msgid "Suggest alt text for every image on this page"
+msgstr "このページのすべての画像に代替テキストを提案する"
+
+#: src/Admin/ImageSeo.php:375 src/Schema/ContentTypes.php:66
+#: src/Schema/ContentTypes.php:81 src/Schema/ContentTypes.php:133
+#: src/Schema/ContentTypes.php:215 src/Schema/ExtraContentTypes.php:74
+#: src/Schema/ExtraContentTypes.php:330 src/Schema/ExtraContentTypes.php:368
+#: src/Schema/ExtraContentTypes.php:429 src/Schema/ExtraContentTypes.php:643
+#: src/Schema/ExtraContentTypes.php:720 src/Schema/ExtraContentTypes.php:776
+#: src/Schema/ExtraContentTypes.php:858 src/Schema/ExtraContentTypes.php:1179
+#: src/Schema/ExtraContentTypes.php:1309 src/Schema/ExtraContentTypes.php:1373
+msgid "Image"
+msgstr "画像"
+
+#: src/Admin/ImageSeo.php:376
+msgid "File"
+msgstr "ファイル"
+
+#: src/Admin/ImageSeo.php:377
+msgid "Alt text"
+msgstr "代替テキスト"
+
+#: src/Admin/ImageSeo.php:378 src/Admin/ImageSeo.php:439
+msgid "Decorative"
+msgstr "装飾用"
+
+#: src/Admin/ImageSeo.php:444
+msgid "Use title"
+msgstr "タイトルを使用"
+
+#: src/Admin/ImageSeo.php:460
+msgid "Images in content without an alt attribute"
+msgstr "alt 属性のないコンテンツ内の画像"
+
+#: src/Admin/ImageSeo.php:461
+msgid ""
+"Looks through the content of all published posts and pages for <img> tags "
+"that have no alt attribute at all (an empty alt=\"\" counts as a decision "
+"and is fine). Open the post to fix them."
+msgstr ""
+"公開済みのすべての投稿と固定ページのコンテンツから、alt 属性がまったくない "
+"<img> タグを探します (空の alt=\"\" は意図的な指定とみなされ、問題ありませ"
+"ん)。修正するには投稿を開いてください。"
+
+#: src/Admin/ImageSeo.php:462
+msgid "Scan content now"
+msgstr "コンテンツを今すぐスキャン"
+
+#: src/Admin/ImageSeo.php:471
+msgid "The last scan found no image without an alt attribute."
+msgstr "前回のスキャンでは、alt 属性のない画像は見つかりませんでした。"
+
+#: src/Admin/ImageSeo.php:475
+msgid "Images without alt"
+msgstr "alt のない画像"
+
+#: src/Admin/ImageSeo.php:554
+msgid "The AI returned no usable text."
+msgstr "AI が使用可能なテキストを返しませんでした。"
+
+#: src/Admin/ImportWizard.php:85 src/Admin/ImportWizard.php:86
+#: src/Admin/RoleManager.php:278
+msgid "Import"
+msgstr "インポート"
+
+#: src/Admin/ImportWizard.php:116
+msgid "Processing…"
+msgstr "処理中…"
+
+#: src/Admin/ImportWizard.php:120
+msgid "Choose one of the two options first."
+msgstr "先に2つのオプションのどちらかを選択してください。"
+
+#: src/Admin/ImportWizard.php:121
+msgid "Switch the other plugin off now? Its data stays in the database."
+msgstr ""
+"もう一方のプラグインを今すぐオフにしますか? そのデータはデータベースに残りま"
+"す。"
+
+#: src/Admin/ImportWizard.php:122
+msgid ""
+"Its redirects are NOT imported and stop working once it is switched off. "
+"Switch it off anyway?"
+msgstr ""
+"リダイレクトはインポートされず、オフにすると機能しなくなります。それでもオフ"
+"にしますか?"
+
+#. translators: {{processed}} and {{found}} are placeholders filled in by JavaScript, not sprintf() — keep them exactly as-is.
+#: src/Admin/ImportWizard.php:124
+msgid "{{processed}} checked, {{found}} with data"
+msgstr "{{processed}} 件を確認、{{found}} 件にデータあり"
+
+#: src/Admin/ImportWizard.php:142
+msgid "Cyrus SEO Toolkit Import"
+msgstr "Cyrus SEO Toolkit インポート"
+
+#: src/Admin/ImportWizard.php:145
+msgid "No supported SEO plugin data was detected on this site."
+msgstr ""
+"このサイトでは、対応する SEO プラグインのデータが検出されませんでした。"
+
+#: src/Admin/ImportWizard.php:149
+msgid ""
+"Data was found from the plugins below. Object meta, term meta and (Yoast/"
+"Rank Math) global settings are imported; redirects are never migrated. Safe "
+"to re-run: a field already set in Cyrus SEO Toolkit — whether from a "
+"previous import or edited by hand — is never overwritten, so running this "
+"again only picks up new or previously-empty content."
+msgstr ""
+"以下のプラグインのデータが見つかりました。オブジェクトのメタ、タームのメタ、"
+"および (Yoast/Rank Math の) グローバル設定がインポートされます。リダイレクト"
+"は移行されません。再実行しても安全です。Cyrus SEO Toolkit ですでに設定されて"
+"いるフィールドは、以前のインポートによるものでも手動で編集したものでも上書き"
+"されないため、再実行すると新しいコンテンツまたは以前は空だったコンテンツのみ"
+"が取り込まれます。"
+
+#: src/Admin/ImportWizard.php:169
+msgid "Redirects were also found for this plugin and will not be imported."
+msgstr "このプラグインのリダイレクトも見つかりましたが、インポートされません。"
+
+#: src/Admin/ImportWizard.php:173
+msgid "Dry run (preview only)"
+msgstr "ドライラン (プレビューのみ)"
+
+#: src/Admin/ImportWizard.php:174
+msgid "Import now"
+msgstr "今すぐインポート"
+
+#: src/Admin/ImportWizard.php:205 src/Admin/ImportWizard.php:338
+msgid "Unknown source."
+msgstr "不明なソースです。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:276
+#, php-format
+msgid "What happens with %s now?"
+msgstr "%s を今後どうしますか?"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:280
+#, php-format
+msgid "%s is switched off. Cyrus SEO Toolkit prints the title and meta tags."
+msgstr ""
+"%s はオフになっています。タイトルとメタタグは Cyrus SEO Toolkit が出力しま"
+"す。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:291
+#, php-format
+msgid "Run alongside %s"
+msgstr "%s と併用する"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:293
+#, php-format
+msgid ""
+"%s keeps printing titles, meta tags and schema; Cyrus SEO Toolkit adds "
+"everything else without duplicates."
+msgstr ""
+"%s がタイトル、メタタグ、スキーマを引き続き出力し、Cyrus SEO Toolkit はそれ以"
+"外のすべてを重複なしで追加します。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:299
+#, php-format
+msgid ""
+"%s is active for the whole network, so it is not switched off from here. "
+"Deactivate it in the Network Admin when you are ready; that affects every "
+"site of the network."
+msgstr ""
+"%s はネットワーク全体で有効化されているため、ここからはオフにできません。準備"
+"ができたらネットワーク管理画面で停止してください。ネットワークのすべてのサイ"
+"トに影響します。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:305
+#, php-format
+msgid "Replace %s"
+msgstr "%s を置き換える"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:307
+#, php-format
+msgid ""
+"%s is switched off and Cyrus SEO Toolkit prints titles, meta tags and schema."
+msgstr ""
+"%s はオフになり、タイトル、メタタグ、スキーマは Cyrus SEO Toolkit が出力しま"
+"す。"
+
+#: src/Admin/ImportWizard.php:312
+msgid ""
+"Redirects are not imported. If you replace the plugin, export them there "
+"first and add them under Redirects (CSV import)."
+msgstr ""
+"リダイレクトはインポートされません。プラグインを置き換える場合は、先にそちら"
+"でエクスポートし、リダイレクト (CSV インポート) から追加してください。"
+
+#: src/Admin/ImportWizard.php:315
+msgid "Apply"
+msgstr "適用"
+
+#: src/Admin/ImportWizard.php:346
+msgid ""
+"This plugin is active for the whole network. Deactivate it in the Network "
+"Admin."
+msgstr ""
+"このプラグインはネットワーク全体で有効化されています。ネットワーク管理画面で"
+"停止してください。"
+
+#: src/Admin/ImportWizard.php:349
+msgid ""
+"Could not deactivate it automatically — deactivate it from the Plugins "
+"screen."
+msgstr "自動的に停止できませんでした。プラグイン画面から停止してください。"
+
+#: src/Admin/ImportWizard.php:361
+msgid "Saved: both run side by side."
+msgstr "保存しました: 両方を並行して実行します。"
+
+#: src/Admin/ImportWizard.php:362
+msgid "Saved: the other plugin is switched off."
+msgstr "保存しました: もう一方のプラグインをオフにしました。"
+
+#: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
+#: src/Admin/Settings.php:1295
+msgid "Instant Indexing"
+msgstr "即時インデックス登録"
+
+#: src/Admin/IndexNowPage.php:139
+msgid "Starting…"
+msgstr "開始中…"
+
+#: src/Admin/IndexNowPage.php:141
+msgid "Something went wrong — stopped early."
+msgstr "問題が発生したため、途中で停止しました。"
+
+#: src/Admin/IndexNowPage.php:142
+msgid "Pick at least one post type or taxonomy first."
+msgstr "先に投稿タイプまたはタクソノミーを1つ以上選択してください。"
+
+#. translators: 1: number of URLs submitted so far, 2: label of the content type currently being processed.
+#: src/Admin/IndexNowPage.php:144
+#, php-format
+msgid "%1$d URLs submitted so far — working through %2$s…"
+msgstr "これまでに %1$d 件の URL を送信しました — %2$s を処理中…"
+
+#: src/Admin/IndexNowPage.php:163
+msgid "Cyrus SEO Toolkit Instant Indexing (IndexNow)"
+msgstr "Cyrus SEO Toolkit 即時インデックス登録 (IndexNow)"
+
+#: src/Admin/IndexNowPage.php:164
+msgid ""
+"Pings the IndexNow protocol on publish, update and delete, and lets you "
+"trigger a submission on demand. Supported by Bing, Yandex, Seznam and Naver. "
+"Google does not participate in IndexNow — see the separate Google Indexing "
+"API page for that."
+msgstr ""
+"公開・更新・削除時に IndexNow プロトコルへ通知し、必要に応じて手動で送信する"
+"こともできます。Bing、Yandex、Seznam、Naver が対応しています。Google は "
+"IndexNow に参加していません。Google については、別ページの Google Indexing "
+"API を参照してください。"
+
+#: src/Admin/IndexNowPage.php:188
+msgid ""
+"That API key was not saved — it must be 16-64 hexadecimal characters (0-9, a-"
+"f) so it matches the /{key}.txt verification URL. The previous key was kept."
+msgstr ""
+"その API キーは保存されませんでした。/{key}.txt の検証 URL と一致させるため、"
+"16〜64 文字の16進数 (0-9、a-f) である必要があります。以前のキーは保持されてい"
+"ます。"
+
+#. translators: %d: number of URLs submitted.
+#: src/Admin/IndexNowPage.php:202
+#, php-format
+msgid "%d URL submitted to IndexNow."
+msgid_plural "%d URLs submitted to IndexNow."
+msgstr[0] "%d 件の URL を IndexNow に送信しました。"
+
+#: src/Admin/IndexNowPage.php:205
+msgid ""
+"IndexNow submission failed — see the history table below for the error, or "
+"the Diagnostics page."
+msgstr ""
+"IndexNow への送信に失敗しました。エラーについては下の履歴テーブルまたは診断"
+"ページを確認してください。"
+
+#: src/Admin/IndexNowPage.php:211
+msgid "No valid URLs found in the pasted list."
+msgstr "貼り付けたリストに有効な URL が見つかりません。"
+
+#: src/Admin/IndexNowPage.php:238
+msgid "Automatically ping IndexNow on publish, update and delete"
+msgstr "公開・更新・削除時に IndexNow へ自動的に通知する"
+
+#: src/Admin/IndexNowPage.php:243
+msgid "API key (optional)"
+msgstr "API キー (任意)"
+
+#: src/Admin/IndexNowPage.php:246
+msgid ""
+"Leave blank to use an automatically generated key, or paste your own 16-64 "
+"character hexadecimal key (e.g. one already registered with Bing Webmaster "
+"Tools)."
+msgstr ""
+"空欄のままにすると自動生成されたキーを使用します。または、16〜64 文字の独自の"
+"16進数キー (例: Bing Webmaster Tools にすでに登録済みのもの) を貼り付けてくだ"
+"さい。"
+
+#: src/Admin/IndexNowPage.php:249
+msgid "Current key file"
+msgstr "現在のキーファイル"
+
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+msgid "open"
+msgstr "開く"
+
+#: src/Admin/IndexNowPage.php:255
+msgid ""
+"This file must return your key as plain text for IndexNow to accept "
+"submissions — it is served automatically by this plugin."
+msgstr ""
+"IndexNow が送信を受け付けるには、このファイルがキーをプレーンテキストで返す必"
+"要があります。このプラグインが自動的に提供します。"
+
+#: src/Admin/IndexNowPage.php:267
+msgid "Submit specific URLs"
+msgstr "特定の URL を送信"
+
+#: src/Admin/IndexNowPage.php:268
+msgid "One URL per line. Works even if automatic pinging above is disabled."
+msgstr "1行につき1つの URL を入力します。上の自動通知が無効でも機能します。"
+
+#: src/Admin/IndexNowPage.php:276
+msgid ""
+"https://example.com/page-one/\n"
+"https://example.com/page-two/"
+msgstr ""
+"https://example.com/page-one/\n"
+"https://example.com/page-two/"
+
+#: src/Admin/IndexNowPage.php:279
+msgid "Submit URLs to IndexNow"
+msgstr "URL を IndexNow に送信"
+
+#: src/Admin/IndexNowPage.php:290
+msgid "Index everything (one click)"
+msgstr "すべてをインデックス登録 (ワンクリック)"
+
+#: src/Admin/IndexNowPage.php:291
+msgid ""
+"Submits every published URL of the checked types, in small batches so the "
+"browser tab stays responsive. Untick anything you don't want included."
+msgstr ""
+"チェックしたタイプの公開済み URL をすべて、ブラウザータブの応答性が保たれるよ"
+"う小分けにして送信します。含めたくないものはチェックを外してください。"
+
+#: src/Admin/IndexNowPage.php:306
+msgid "Taxonomies"
+msgstr "タクソノミー"
+
+#: src/Admin/IndexNowPage.php:318
+msgid "Start bulk indexing"
+msgstr "一括インデックス登録を開始"
+
+#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:340
+msgid "Source"
+msgstr "ソース"
+
+#: src/Admin/IndexNowPage.php:348
+msgid "URLs"
+msgstr "URL"
+
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
+msgid "Status"
+msgstr "ステータス"
+
+#: src/Admin/IndexNowPage.php:356
+msgid "OK"
+msgstr "OK"
+
+#: src/Admin/IndexNowPage.php:356
+msgid "Error"
+msgstr "エラー"
+
+#: src/Admin/IndexNowPage.php:450
+msgid "Manual paste"
+msgstr "手動で貼り付け"
+
+#: src/Admin/IndexNowPage.php:508
+msgid "Unknown batch kind."
+msgstr "不明なバッチの種類です。"
+
+#: src/Admin/IndexNowPage.php:523
+msgid "Unknown post type."
+msgstr "不明な投稿タイプです。"
+
+#. translators: %s: post type label, e.g. "Products".
+#. translators: %s: taxonomy label, e.g. "Product categories".
+#: src/Admin/IndexNowPage.php:554 src/Admin/IndexNowPage.php:603
+#, php-format
+msgid "Bulk: %s"
+msgstr "一括: %s"
+
+#: src/Admin/IndexNowPage.php:566
+msgid "Unknown taxonomy."
+msgstr "不明なタクソノミーです。"
+
+#: src/Admin/LinkAudit.php:187
+msgid "Weekly (Cyrus SEO Toolkit link checks)"
+msgstr "毎週 (Cyrus SEO Toolkit のリンクチェック)"
+
+#: src/Admin/LinkAudit.php:191
+msgid "Monthly (Cyrus SEO Toolkit link checks)"
+msgstr "毎月 (Cyrus SEO Toolkit のリンクチェック)"
+
+#: src/Admin/LinkAudit.php:287 src/Admin/LinkAudit.php:288
+msgid "Link Audit"
+msgstr "リンク監査"
+
+#: src/Admin/LinkAudit.php:320
+msgid "Scanning"
+msgstr "スキャン中"
+
+#: src/Admin/LinkAudit.php:321
+msgid "Checking link"
+msgstr "リンクを確認中"
+
+#: src/Admin/LinkAudit.php:322
+msgid "Preparing scan…"
+msgstr "スキャンを準備中…"
+
+#: src/Admin/LinkAudit.php:323
+msgid "elapsed"
+msgstr "経過時間"
+
+#: src/Admin/LinkAudit.php:325
+msgid "The audit continues in the background. You may leave this page."
+msgstr ""
+"監査はバックグラウンドで続行されます。このページを離れても問題ありません。"
+
+#: src/Admin/LinkAudit.php:347
+msgid "Cyrus SEO Toolkit Link Audit"
+msgstr "Cyrus SEO Toolkit リンク監査"
+
+#: src/Admin/LinkAudit.php:348
+msgid ""
+"Scans every published page's content and every navigation menu to find pages "
+"nothing links to (orphans), and queues every other link for a broken-link "
+"check — checked on demand with the button below, or automatically on "
+"whatever schedule you choose."
+msgstr ""
+"公開済みのすべてのページのコンテンツとすべてのナビゲーションメニューをスキャ"
+"ンして、どこからもリンクされていないページ (孤立ページ) を検出し、それ以外の"
+"すべてのリンクをリンク切れチェックのキューに追加します。チェックは下のボタン"
+"で随時実行するか、選択したスケジュールで自動的に実行できます。"
+
+#: src/Admin/LinkAudit.php:351
+msgid "Run full link audit"
+msgstr "リンク監査をすべて実行"
+
+#: src/Admin/LinkAudit.php:354
+msgid ""
+"The audit is stored as a persistent background job. It continues after this "
+"tab is closed and resumes automatically after short interruptions."
+msgstr ""
+"監査は永続的なバックグラウンドジョブとして保存されます。このタブを閉じても続"
+"行され、短い中断の後は自動的に再開されます。"
+
+#. translators: %d: number of links still waiting to be checked.
+#: src/Admin/LinkAudit.php:364
+#, php-format
+msgid "%d link is still queued for a background check."
+msgid_plural "%d links are still queued for a background check."
+msgstr[0] "%d 件のリンクがバックグラウンドチェックの待機中です。"
+
+#. translators: %s: date and time of the last completed content scan.
+#: src/Admin/LinkAudit.php:377
+#, php-format
+msgid "Last content scan: %s"
+msgstr "前回のコンテンツスキャン: %s"
+
+#: src/Admin/LinkAudit.php:397
+msgid "Only when a full audit is started manually"
+msgstr "完全な監査を手動で開始したときのみ"
+
+#: src/Admin/LinkAudit.php:398
+msgid "Daily"
+msgstr "毎日"
+
+#: src/Admin/LinkAudit.php:399
+msgid "Weekly"
+msgstr "毎週"
+
+#: src/Admin/LinkAudit.php:400
+msgid "Monthly"
+msgstr "毎月"
+
+#: src/Admin/LinkAudit.php:407
+msgid "Automatic background check"
+msgstr "自動バックグラウンドチェック"
+
+#: src/Admin/LinkAudit.php:426
+msgid "Orphan pages"
+msgstr "孤立ページ"
+
+#: src/Admin/LinkAudit.php:429
+msgid "No orphan pages found."
+msgstr "孤立ページは見つかりませんでした。"
+
+#: src/Admin/LinkAudit.php:434
+msgid "Page"
+msgstr "ページ"
+
+#: src/Admin/LinkAudit.php:455
+msgid "Link findings"
+msgstr "リンクの検出結果"
+
+#: src/Admin/LinkAudit.php:457
+msgid "No broken links or redirects found yet."
+msgstr "リンク切れやリダイレクトはまだ見つかっていません。"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Finding"
+msgstr "検出内容"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Destination / chain"
+msgstr "リンク先 / 経路"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Linked from"
+msgstr "リンク元"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Source area"
+msgstr "ソースエリア"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Checked"
+msgstr "確認日時"
+
+#: src/Admin/LinkAudit.php:555
+msgid "Preparing content scan…"
+msgstr "コンテンツスキャンを準備中…"
+
+#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
+#: src/Admin/LinkAudit.php:1144
+msgid "(no title)"
+msgstr "(タイトルなし)"
+
+#: src/Admin/LinkAudit.php:771
+msgid "Preparing link checks…"
+msgstr "リンクチェックを準備中…"
+
+#: src/Admin/LinkAudit.php:1123
+msgid "Template / rendered element"
+msgstr "テンプレート / レンダリングされた要素"
+
+#: src/Admin/LinkAudit.php:1124
+msgid "Navigation menu"
+msgstr "ナビゲーションメニュー"
+
+#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+msgid "Widget"
+msgstr "ウィジェット"
+
+#: src/Admin/LinkAudit.php:1146
+msgid "Menu"
+msgstr "メニュー"
+
+#: src/Admin/LinkAudit.php:1355
+msgid "More than 10 redirects"
+msgstr "10回を超えるリダイレクト"
+
+#: src/Admin/Metabox.php:74
+msgid "No archive"
+msgstr "アーカイブなし"
+
+#: src/Admin/Metabox.php:75
+msgid "No snippet"
+msgstr "スニペットなし"
+
+#: src/Admin/Metabox.php:76
+msgid "No image index"
+msgstr "画像インデックスなし"
+
+#: src/Admin/Metabox.php:140 src/Admin/Metabox.php:692
+#: src/Frontend/Blocks.php:77 src/Schema/ExtraContentTypes.php:542
+msgid "Question"
+msgstr "質問"
+
+#: src/Admin/Metabox.php:141 src/Admin/Metabox.php:693
+#: src/Frontend/Blocks.php:78 src/Schema/ExtraContentTypes.php:546
+msgid "Answer"
+msgstr "回答"
+
+#: src/Admin/Metabox.php:142 src/Admin/Metabox.php:695
+#: src/Frontend/Blocks.php:76
+msgid "Remove"
+msgstr "削除"
+
+#: src/Admin/Metabox.php:143
+msgid "No image set"
+msgstr "画像が未設定"
+
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Schema/LocalBusinessTypes.php:27
+msgid "General"
+msgstr "一般"
+
+#: src/Admin/Metabox.php:426
+msgid "Social"
+msgstr "ソーシャル"
+
+#: src/Admin/Metabox.php:427
+msgid "Schema"
+msgstr "スキーマ"
+
+#: src/Admin/Metabox.php:432 assets/admin/editor-sidebar.js:180
+msgid "Meta description"
+msgstr "メタディスクリプション"
+
+#: src/Admin/Metabox.php:433
+msgid "Focus keyword (optional)"
+msgstr "フォーカスキーワード (任意)"
+
+#: src/Admin/Metabox.php:434
+msgid "Canonical URL"
+msgstr "Canonical URL"
+
+#: src/Admin/Metabox.php:440
+msgid "Open Graph title"
+msgstr "Open Graph タイトル"
+
+#: src/Admin/Metabox.php:441
+msgid "Open Graph description"
+msgstr "Open Graph ディスクリプション"
+
+#: src/Admin/Metabox.php:442
+msgid "Open Graph image URL"
+msgstr "Open Graph 画像 URL"
+
+#: src/Admin/Metabox.php:443
+msgid "Twitter title"
+msgstr "Twitter タイトル"
+
+#: src/Admin/Metabox.php:444
+msgid "Twitter description"
+msgstr "Twitter ディスクリプション"
+
+#: src/Admin/Metabox.php:445
+msgid "Twitter image URL"
+msgstr "Twitter 画像 URL"
+
+#: src/Admin/Metabox.php:533
+msgid "Search result preview"
+msgstr "検索結果のプレビュー"
+
+#: src/Admin/Metabox.php:549
+msgid "Social share preview"
+msgstr "ソーシャルシェアのプレビュー"
+
+#: src/Admin/Metabox.php:589
+msgid "Nofollow"
+msgstr "Nofollow"
+
+#: src/Admin/Metabox.php:626
+msgid "Schema type"
+msgstr "スキーマタイプ"
+
+#: src/Admin/Metabox.php:632
+msgid "Automatic"
+msgstr "自動"
+
+#: src/Admin/Metabox.php:641
+msgid ""
+"Leave empty to use the automatic type (Article or WebPage). Any Schema.org "
+"type name works, not just the suggestions."
+msgstr ""
+"空欄にすると自動のタイプ (Article または WebPage) が使われます。候補以外に"
+"も、任意の Schema.org のタイプ名を指定できます。"
+
+#: src/Admin/Metabox.php:655 src/Schema/ExtraContentTypes.php:75
+#: src/Schema/ExtraContentTypes.php:1180
+msgid "Brand"
+msgstr "ブランド"
+
+#: src/Admin/Metabox.php:656
+msgid "GTIN"
+msgstr "GTIN"
+
+#: src/Admin/Metabox.php:657
+msgid "MPN (manufacturer part number)"
+msgstr "MPN (メーカー品番)"
+
+#: src/Admin/Metabox.php:662
+msgid "Price valid until"
+msgstr "価格の有効期限"
+
+#: src/Admin/Metabox.php:664
+msgid "Optional. Leave empty unless the current price is a limited-time offer."
+msgstr ""
+"任意。現在の価格が期間限定のオファーである場合を除き、空欄のままにしてくださ"
+"い。"
+
+#: src/Admin/Metabox.php:679 src/Frontend/Blocks.php:75
+msgid "Add question"
+msgstr "質問を追加"
+
+#: src/Admin/NotFoundMonitorPage.php:62 src/Admin/NotFoundMonitorPage.php:63
+#: src/Admin/RoleManager.php:281
+msgid "404 Monitor"
+msgstr "404 モニター"
+
+#: src/Admin/NotFoundMonitorPage.php:95
+msgid "Cyrus SEO Toolkit 404 Monitor"
+msgstr "Cyrus SEO Toolkit 404 モニター"
+
+#: src/Admin/NotFoundMonitorPage.php:98
+msgid "No 404s recorded."
+msgstr "記録された 404 はありません。"
+
+#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:344
+msgid "Hits"
+msgstr "ヒット数"
+
+#: src/Admin/NotFoundMonitorPage.php:112
+msgid "Referrer"
+msgstr "リファラー"
+
+#: src/Admin/NotFoundMonitorPage.php:113
+msgid "Last seen"
+msgstr "最終確認"
+
+#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:345
+#: src/Admin/RedirectsPage.php:449
+msgid "Actions"
+msgstr "操作"
+
+#: src/Admin/NotFoundMonitorPage.php:159
+msgid "Create redirect"
+msgstr "リダイレクトを作成"
+
+#: src/Admin/RecommendedSetupSection.php:203
+msgid "Recommended setup"
+msgstr "推奨設定"
+
+#. translators: %d: number of settings changed.
+#: src/Admin/RecommendedSetupSection.php:207
+#, php-format
+msgid "%d setting changed."
+msgid_plural "%d settings changed."
+msgstr[0] "%d 件の設定を変更しました。"
+
+#: src/Admin/RecommendedSetupSection.php:210
+msgid "The previous values are back."
+msgstr "以前の値に戻しました。"
+
+#: src/Admin/RecommendedSetupSection.php:217
+msgid "Everything on the list is already set as recommended."
+msgstr "リストのすべてがすでに推奨どおりに設定されています。"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:223
+#, php-format
+msgid ""
+"%d recommended setting is not switched on yet. It is safe on practically "
+"every site; you can undo it with one click."
+msgid_plural ""
+"%d recommended settings are not switched on yet. They are safe on "
+"practically every site; you can undo them with one click."
+msgstr[0] ""
+"推奨設定のうち %d 件がまだオンになっていません。ほぼすべてのサイトで安全に使"
+"え、ワンクリックで元に戻せます。"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:237
+#, php-format
+msgid "Apply %d recommended setting"
+msgid_plural "Apply all %d recommended settings"
+msgstr[0] "推奨設定 %d 件を適用"
+
+#: src/Admin/RecommendedSetupSection.php:245
+msgid "Choose one by one"
+msgstr "1つずつ選択"
+
+#: src/Admin/RecommendedSetupSection.php:246
+msgid ""
+"Not on this list on purpose, because they can break a layout, a function or "
+"the reachability of a site: combining, minifying or deferring files, "
+"critical CSS, HSTS, Content-Security-Policy, rules written to .htaccess, "
+"indexing pings, blocking crawlers, restricting the REST API and switching "
+"comments off. Set those yourself once you have checked them on your site."
+msgstr ""
+"レイアウト、機能、サイトへの到達性を壊す可能性があるため、次の項目は意図的に"
+"このリストに含まれていません: ファイルの結合・最小化・遅延読み込み、クリティ"
+"カル CSS、HSTS、Content-Security-Policy、.htaccess に書き込まれるルール、イン"
+"デックス登録の通知、クローラーのブロック、REST API の制限、コメントのオフ。ご"
+"自身のサイトで確認したうえで設定してください。"
+
+#: src/Admin/RecommendedSetupSection.php:251
+msgid "Apply ticked settings"
+msgstr "チェックした設定を適用"
+
+#: src/Admin/RecommendedSetupSection.php:255
+msgid "Already set as recommended"
+msgstr "すでに推奨どおりに設定済み"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:270
+#, php-format
+msgid "The last run changed %d setting."
+msgid_plural "The last run changed %d settings."
+msgstr[0] "前回の実行で %d 件の設定を変更しました。"
+
+#: src/Admin/RecommendedSetupSection.php:274
+msgid "Undo the last run"
+msgstr "前回の実行を元に戻す"
+
+#. translators: %s: names of active SEO plugins.
+#: src/Admin/RecommendedSetupSection.php:303
+#, php-format
+msgid ""
+"Also active: %s. Both plugins would print titles, meta tags and schema. "
+"Import its data with the Import Wizard and deactivate it, or switch on "
+"Coexistence Mode (Settings > General) before relying on this plugin's output."
+msgstr ""
+"次のプラグインも有効です: %s。両方のプラグインがタイトル、メタタグ、スキーマ"
+"を出力してしまいます。インポートウィザードでそのデータをインポートして停止す"
+"るか、このプラグインの出力に頼る前に共存モード (設定 > 一般) をオンにしてくだ"
+"さい。"
+
+#: src/Admin/RedirectsPage.php:89 src/Admin/RedirectsPage.php:90
+#: src/Admin/RoleManager.php:280
+msgid "Redirects"
+msgstr "リダイレクト"
+
+#: src/Admin/RedirectsPage.php:126
+msgid "Cyrus SEO Toolkit Redirects"
+msgstr "Cyrus SEO Toolkit リダイレクト"
+
+#: src/Admin/RedirectsPage.php:129
+msgid "Redirect saved."
+msgstr "リダイレクトを保存しました。"
+
+#. translators: %d: number of posts and menu items whose links were updated.
+#: src/Admin/RedirectsPage.php:139
+#, php-format
+msgid "Links updated in %d post or menu item."
+msgid_plural "Links updated in %d posts and menu items."
+msgstr[0] "%d 件の投稿またはメニュー項目のリンクを更新しました。"
+
+#: src/Admin/RedirectsPage.php:164
+msgid "Automatic changes after an address change"
+msgstr "アドレス変更後の自動変更"
+
+#: src/Admin/RedirectsPage.php:165
+msgid ""
+"When you change the address of a published page, the plugin redirects the "
+"old address and updates internal links to it (switch either off under "
+"Settings > Crawl)."
+msgstr ""
+"公開済みページのアドレスを変更すると、プラグインは旧アドレスをリダイレクト"
+"し、そのアドレスへの内部リンクを更新します (どちらも設定 > クロールでオフにで"
+"きます)。"
+
+#: src/Admin/RedirectsPage.php:168
+msgid "Nothing yet."
+msgstr "まだありません。"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "When"
+msgstr "日時"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Old address"
+msgstr "旧アドレス"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "New address"
+msgstr "新アドレス"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Addresses"
+msgstr "アドレス"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Posts/menu items with links updated"
+msgstr "リンクを更新した投稿 / メニュー項目"
+
+#. translators: %s: maximum accepted upload size, e.g. "2 MB".
+#: src/Admin/RedirectsPage.php:197
+#, php-format
+msgid ""
+"Import stopped: the uploaded file is larger than the %s limit. Split it into "
+"smaller files and import them one at a time."
+msgstr ""
+"インポートを中止しました: アップロードしたファイルが %s の上限を超えていま"
+"す。小さなファイルに分割して、1つずつインポートしてください。"
+
+#. translators: 1: number of rows imported, 2: number of rows skipped, 3: maximum field length, 4: maximum rows read per file.
+#: src/Admin/RedirectsPage.php:220
+#, php-format
+msgid ""
+"Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing "
+"source, or a field over the %3$s length limit). At most %4$d rows are read "
+"from one file — split a larger export into multiple files if needed."
+msgstr ""
+"インポートが完了しました: リダイレクト %1$d 件をインポートし、%2$d 行をスキッ"
+"プしました (ソースがない、またはフィールドが %3$s の長さ制限を超えている)。1"
+"つのファイルから読み込まれるのは最大 %4$d 行です。大きなエクスポートは必要に"
+"応じて複数のファイルに分割してください。"
+
+#: src/Admin/RedirectsPage.php:244
+msgid "Edit redirect"
+msgstr "リダイレクトを編集"
+
+#: src/Admin/RedirectsPage.php:244 src/Admin/RedirectsPage.php:291
+msgid "Add redirect"
+msgstr "リダイレクトを追加"
+
+#: src/Admin/RedirectsPage.php:255
+msgid "Source path"
+msgstr "ソースパス"
+
+#: src/Admin/RedirectsPage.php:257
+msgid "The exact site-relative path to match, e.g. /old-page/."
+msgstr "一致させるサイト相対パスそのもの。例: /old-page/"
+
+#: src/Admin/RedirectsPage.php:261
+msgid "Target URL"
+msgstr "ターゲット URL"
+
+#: src/Admin/RedirectsPage.php:263
+msgid "Can reference capture groups from the pattern above as $1, $2, …"
+msgstr "上のパターンのキャプチャグループを $1、$2、… として参照できます"
+
+#: src/Admin/RedirectsPage.php:268
+msgid "Pattern"
+msgstr "パターン"
+
+#: src/Admin/RedirectsPage.php:270
+msgid "This is a regular expression, not a fixed path"
+msgstr "固定パスではなく正規表現です"
+
+#: src/Admin/RedirectsPage.php:271
+msgid ""
+"E.g. ^/blog/(.+)$ — no delimiters needed, they're added automatically. An "
+"invalid pattern is saved but will never match anything, and is flagged below."
+msgstr ""
+"例: ^/blog/(.+)$ — 区切り文字は不要で、自動的に追加されます。無効なパターンは"
+"保存されますが何にも一致せず、下で警告が表示されます。"
+
+#: src/Admin/RedirectsPage.php:275
+msgid "This pattern is not valid regex and will never match — double-check it."
+msgstr ""
+"このパターンは有効な正規表現ではなく、何にも一致しません。もう一度確認してく"
+"ださい。"
+
+#: src/Admin/RedirectsPage.php:287 src/Admin/RedirectsPage.php:343
+msgid "Active"
+msgstr "有効"
+
+#: src/Admin/RedirectsPage.php:291
+msgid "Update redirect"
+msgstr "リダイレクトを更新"
+
+#: src/Admin/RedirectsPage.php:304
+msgid "Import / export"
+msgstr "インポート / エクスポート"
+
+#. translators: %s: CSV column list.
+#: src/Admin/RedirectsPage.php:308
+#, php-format
+msgid ""
+"CSV columns: %s. Importing always adds new rows — it never overwrites or "
+"deduplicates existing ones, so review the list afterwards."
+msgstr ""
+"CSV の列: %s。インポートは常に新しい行を追加します。既存の行を上書きしたり重"
+"複を排除したりすることはないため、あとでリストを確認してください。"
+
+#: src/Admin/RedirectsPage.php:313
+msgid "Export CSV"
+msgstr "CSV をエクスポート"
+
+#: src/Admin/RedirectsPage.php:319
+msgid "Import CSV"
+msgstr "CSV をインポート"
+
+#: src/Admin/RedirectsPage.php:329
+msgid "Existing redirects"
+msgstr "既存のリダイレクト"
+
+#: src/Admin/RedirectsPage.php:332
+msgid "No redirects yet."
+msgstr "リダイレクトはまだありません。"
+
+#: src/Admin/RedirectsPage.php:341
+msgid "Target"
+msgstr "ターゲット"
+
+#: src/Admin/RedirectsPage.php:375
+msgid "Regular expression"
+msgstr "正規表現"
+
+#: src/Admin/RedirectsPage.php:375
+msgid "Invalid pattern — never matches"
+msgstr "無効なパターン — 一致しません"
+
+#: src/Admin/RedirectsPage.php:376
+msgid "regex"
+msgstr "正規表現"
+
+#: src/Admin/RedirectsPage.php:376
+msgid "invalid regex"
+msgstr "無効な正規表現"
+
+#: src/Admin/RedirectsPage.php:382
+msgid ""
+"Deactivated automatically: this pattern repeatedly hit PHP's PCRE backtrack/"
+"recursion limit against real requests, a sign it may be exploitable for "
+"denial-of-service. Rewrite it (avoid nested quantifiers like (a+)+) before "
+"reactivating."
+msgstr ""
+"自動的に無効化されました: このパターンは実際のリクエストに対して PHP の PCRE "
+"のバックトラック / 再帰の上限に繰り返し達しており、サービス拒否攻撃に悪用され"
+"る可能性があります。再度有効にする前に、(a+)+ のような入れ子の量指定子を避け"
+"て書き直してください。"
+
+#: src/Admin/RedirectsPage.php:383
+msgid "auto-deactivated: unsafe pattern"
+msgstr "自動無効化: 安全でないパターン"
+
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Schema/ExtraContentTypes.php:2164
+msgid "Yes"
+msgstr "はい"
+
+#: src/Admin/RedirectsPage.php:389
+msgid "No"
+msgstr "いいえ"
+
+#: src/Admin/RedirectsPage.php:394
+msgid "Edit"
+msgstr "編集"
+
+#: src/Admin/RedirectsPage.php:396
+msgid "Delete this redirect?"
+msgstr "このリダイレクトを削除しますか?"
+
+#: src/Admin/RedirectsPage.php:416
+msgid "Links that still go through a redirect"
+msgstr "まだリダイレクトを経由するリンク"
+
+#: src/Admin/RedirectsPage.php:417
+msgid ""
+"Pages and menus that link to an address you have redirected make visitors "
+"and search engines take an extra step. Check which ones do, then point them "
+"straight at the final address. Only permanent (301) redirects to a page on "
+"this site are offered; temporary redirects, patterns and redirects to other "
+"sites are left out."
+msgstr ""
+"リダイレクト済みのアドレスにリンクしているページやメニューは、訪問者や検索エ"
+"ンジンに余計な手順を踏ませます。該当するものを確認し、最終的なアドレスを直接"
+"指すように変更してください。対象は、このサイト内のページへの恒久的 (301) リダ"
+"イレクトのみです。一時的なリダイレクト、パターン、他サイトへのリダイレクトは"
+"除外されます。"
+
+#: src/Admin/RedirectsPage.php:438
+msgid "Check links now"
+msgstr "リンクを今すぐチェック"
+
+#: src/Admin/RedirectsPage.php:445
+msgid "No page or menu links to a redirected address. Nothing to do."
+msgstr ""
+"リダイレクト済みのアドレスにリンクしているページやメニューはありません。対応"
+"は不要です。"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Redirected address"
+msgstr "リダイレクト元のアドレス"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Final address"
+msgstr "最終アドレス"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Posts and menu items"
+msgstr "投稿とメニュー項目"
+
+#: src/Admin/RedirectsPage.php:453 src/Admin/RedirectsPage.php:468
+msgid "Update links"
+msgstr "リンクを更新"
+
+#: src/Admin/RedirectsPage.php:462
+msgid ""
+"Links without the trailing slash that WordPress redirects to the address "
+"with it"
+msgstr ""
+"末尾のスラッシュがなく、WordPress が末尾にスラッシュのあるアドレスへリダイレ"
+"クトするリンク"
+
+#: src/Admin/RedirectsPage.php:463
+msgid ""
+"Links with a trailing slash that WordPress redirects to the address without "
+"it"
+msgstr ""
+"末尾にスラッシュがあり、WordPress が末尾にスラッシュのないアドレスへリダイレ"
+"クトするリンク"
+
+#: src/Admin/RedirectsPage.php:474
+msgid ""
+"The check stopped early on a large site. Update once, then check again to "
+"find the rest."
+msgstr ""
+"大規模なサイトのため、チェックが途中で停止しました。一度更新してから再度"
+"チェックし、残りを見つけてください。"
+
+#: src/Admin/RedirectsPage.php:478
+msgid "Update all links"
+msgstr "すべてのリンクを更新"
+
+#: src/Admin/RedirectsPage.php:480
+msgid ""
+"This rewrites the stored text of the posts and menu links concerned. Make a "
+"backup first if the site is important to you."
+msgstr ""
+"該当する投稿とメニューリンクの保存済みテキストが書き換えられます。サイトが重"
+"要な場合は、先にバックアップを作成してください。"
+
+#: src/Admin/RedirectsPage.php:544
+msgid "301 Permanent Redirect"
+msgstr "301 恒久的なリダイレクト"
+
+#: src/Admin/RedirectsPage.php:545
+msgid "302 Temporary Redirect"
+msgstr "302 一時的なリダイレクト"
+
+#: src/Admin/RedirectsPage.php:546
+msgid "307 Temporary Redirect (method preserved)"
+msgstr "307 一時的なリダイレクト (メソッドを保持)"
+
+#: src/Admin/RedirectsPage.php:547
+msgid "410 Gone"
+msgstr "410 Gone"
+
+#: src/Admin/RedirectsPage.php:548
+msgid "451 Unavailable For Legal Reasons"
+msgstr "451 法的理由により利用不可"
+
+#: src/Admin/RoleManager.php:247 src/Admin/RoleManager.php:248
+#: src/Admin/RoleManager.php:285
+msgid "Role Manager"
+msgstr "ロールマネージャー"
+
+#: src/Admin/RoleManager.php:276
+msgid "Edit SEO metabox fields"
+msgstr "SEO メタボックスのフィールドを編集"
+
+#: src/Admin/RoleManager.php:282
+msgid "Duplicate Content Checker"
+msgstr "重複コンテンツチェッカー"
+
+#: src/Admin/RoleManager.php:283
+msgid "Link Audit (Broken Links / Orphan Pages)"
+msgstr "リンク監査 (リンク切れ / 孤立ページ)"
+
+#: src/Admin/RoleManager.php:306
+msgid "Cyrus SEO Toolkit Role Manager"
+msgstr "Cyrus SEO Toolkit ロールマネージャー"
+
+#: src/Admin/RoleManager.php:307
+msgid ""
+"Control which roles can access which parts of Cyrus SEO Toolkit. The "
+"Administrator role always keeps access to this page."
+msgstr ""
+"どのロールが Cyrus SEO Toolkit のどの部分にアクセスできるかを制御します。管理"
+"者ロールは常にこのページへのアクセス権を保持します。"
+
+#: src/Admin/RoleManager.php:310
+msgid "Roles saved."
+msgstr "ロールを保存しました。"
+
+#: src/Admin/RoleManager.php:338
+msgid "Save roles"
+msgstr "ロールを保存"
+
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+msgid "Sitemaps"
+msgstr "サイトマップ"
+
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
+#: src/Admin/Settings.php:1274
+msgid "Webmaster Verification"
+msgstr "ウェブマスター認証"
+
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1418
+msgid "WordPress Cleanup"
+msgstr "WordPress のクリーンアップ"
+
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
+#: src/Admin/Settings.php:1920
+msgid "Security Headers"
+msgstr "セキュリティヘッダー"
+
+#: src/Admin/Settings.php:321
+msgid "Scanning your home page and a few sample pages…"
+msgstr "ホームページといくつかのサンプルページをスキャン中…"
+
+#. translators: %d: number of pages scanned.
+#: src/Admin/Settings.php:323
+#, php-format
+msgid "Scanned %d page(s)."
+msgstr "%d ページをスキャンしました。"
+
+#: src/Admin/Settings.php:325
+msgid "No external resources found — nothing to suggest."
+msgstr "外部リソースが見つかりません — 提案はありません。"
+
+#: src/Admin/Settings.php:326
+msgid "Origin"
+msgstr "オリジン"
+
+#: src/Admin/Settings.php:327
+msgid "What loads from it"
+msgstr "読み込まれるもの"
+
+#: src/Admin/Settings.php:328
+msgid "Pages"
+msgstr "ページ"
+
+#: src/Admin/Settings.php:329
+msgid "Suggested hint"
+msgstr "推奨ヒント"
+
+#: src/Admin/Settings.php:330
+msgid "already in your hints"
+msgstr "すでにヒントに含まれています"
+
+#: src/Admin/Settings.php:331
+msgid "Add checked to Resource Hints"
+msgstr "チェックしたものをリソースヒントに追加"
+
+#: src/Admin/Settings.php:332
+msgid ""
+"preconnect opens the connection early (use it for the few origins that block "
+"rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
+"and suits images and embeds; preload fetches a specific file (a font) before "
+"the browser would find it. Keep the list short — a handful of well-chosen "
+"hints beats many."
+msgstr ""
+"preconnect は接続を早めに開きます (スタイルシート、スクリプト、フォントなど、"
+"レンダリングをブロックする少数のオリジンに使用)。dns-prefetch は名前解決のみ"
+"を行い、画像や埋め込みに適しています。preload は、ブラウザーが見つける前に特"
+"定のファイル (フォントなど) を取得します。リストは短くしてください。多数のヒ"
+"ントより、厳選した少数のヒントのほうが効果的です。"
+
+#: src/Admin/Settings.php:594
+msgid ""
+"HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
+"age of at least 31536000 seconds (one year)."
+msgstr ""
+"HSTS preload をオフにしました。\"includeSubDomains\" と 31536000 秒 (1年) 以"
+"上の max-age が必要です。"
+
+#: src/Admin/Settings.php:655
+msgid "Content Types"
+msgstr "コンテンツタイプ"
+
+#: src/Admin/Settings.php:657
+msgid "Crawl"
+msgstr "クロール"
+
+#: src/Admin/Settings.php:659
+msgid "Performance"
+msgstr "パフォーマンス"
+
+#: src/Admin/Settings.php:662
+msgid "Server"
+msgstr "サーバー"
+
+#: src/Admin/Settings.php:668
+msgid "Cyrus SEO Toolkit Settings"
+msgstr "Cyrus SEO Toolkit 設定"
+
+#: src/Admin/Settings.php:783
+msgid "Coexistence with another SEO plugin"
+msgstr "他の SEO プラグインとの共存"
+
+#: src/Admin/Settings.php:783
+msgid ""
+"Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
+"of them. To run alongside, choose that plugin here: it keeps printing the "
+"title, meta description, canonical, Open Graph, Twitter Card and schema "
+"tags, so nothing appears twice, and the Bulk Editor edits its fields. "
+"Everything else (sitemaps, redirects, 404 monitor, IndexNow, Link Audit, "
+"performance) keeps working."
+msgstr ""
+"Cyrus SEO Toolkit は Yoast SEO や Rank Math を置き換えることも、どちらかと並"
+"行して動作させることもできます。並行して動作させる場合は、ここでそのプラグイ"
+"ンを選択してください。そのプラグインがタイトル、メタディスクリプション、"
+"canonical、Open Graph、Twitter Card、スキーマの各タグを引き続き出力するため、"
+"重複して表示されることはなく、一括エディターもそのフィールドを編集します。そ"
+"れ以外のすべて (サイトマップ、リダイレクト、404 モニター、IndexNow、リンク監"
+"査、パフォーマンス) は引き続き動作します。"
+
+#: src/Admin/Settings.php:786
+msgid "Leave title/meta output to"
+msgstr "タイトル / メタの出力を任せる対象"
+
+#: src/Admin/Settings.php:788
+msgid "Cyrus SEO Toolkit itself (default)"
+msgstr "Cyrus SEO Toolkit 自身 (デフォルト)"
+
+#: src/Admin/Settings.php:789
+msgid "Yoast SEO"
+msgstr "Yoast SEO"
+
+#: src/Admin/Settings.php:790
+msgid "Rank Math"
+msgstr "Rank Math"
+
+#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+msgid "Separator"
+msgstr "区切り文字"
+
+#: src/Admin/Settings.php:796
+msgid "Home title template"
+msgstr "ホームのタイトルテンプレート"
+
+#: src/Admin/Settings.php:797
+msgid "Home description template"
+msgstr "ホームのディスクリプションテンプレート"
+
+#: src/Admin/Settings.php:800
+msgid "Site represents"
+msgstr "サイトの主体"
+
+#: src/Admin/Settings.php:802
+msgid "An organization"
+msgstr "組織"
+
+#: src/Admin/Settings.php:803
+msgid "A person"
+msgstr "個人"
+
+#: src/Admin/Settings.php:804
+msgid "A local business"
+msgstr "ローカルビジネス"
+
+#: src/Admin/Settings.php:808
+msgid "Organization/person/business name"
+msgstr "組織 / 個人 / ビジネスの名前"
+
+#: src/Admin/Settings.php:809
+msgid "Profile addresses (one per line)"
+msgstr "プロフィールのアドレス (1行に1つ)"
+
+#: src/Admin/Settings.php:810
+msgid ""
+"Pages elsewhere that are about you, for example LinkedIn, your Google "
+"Business Profile or Wikipedia. They are written into the structured data as "
+"sameAs, together with the contact details below, so search engines and AI "
+"assistants can tell who is behind the site."
+msgstr ""
+"LinkedIn、Google ビジネス プロフィール、Wikipedia など、あなたについての外部"
+"ページです。下の連絡先情報とともに sameAs として構造化データに書き込まれ、検"
+"索エンジンや AI アシスタントがサイトの運営者を把握できるようになります。"
+
+#: src/Admin/Settings.php:811
+msgid "Founder (organizations and businesses)"
+msgstr "創業者 (組織とビジネス)"
+
+#: src/Admin/Settings.php:812
+msgid "Public contact email"
+msgstr "公開用の連絡先メールアドレス"
+
+#: src/Admin/Settings.php:813
+msgid "Public contact telephone"
+msgstr "公開用の連絡先電話番号"
+
+#: src/Admin/Settings.php:814
+msgid "Twitter/X @handle for the site"
+msgstr "サイトの Twitter/X @ハンドル"
+
+#: src/Admin/Settings.php:815
+msgid "Default Twitter/X @handle for authors"
+msgstr "投稿者のデフォルトの Twitter/X @ハンドル"
+
+#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: assets/blocks/blocks.js:37
+msgid "Breadcrumbs"
+msgstr "パンくずリスト"
+
+#: src/Admin/Settings.php:819
+msgid ""
+"Show the trail from the home page to the current page with the "
+"\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
+"seooptimierung_breadcrumbs() in your theme. The same trail is written into "
+"the structured data (BreadcrumbList)."
+msgstr ""
+"「パンくずリスト」ブロック、ショートコード [seooptimierung_breadcrumbs]、また"
+"はテーマ内の seooptimierung_breadcrumbs() を使って、ホームページから現在の"
+"ページまでの経路を表示します。同じ経路が構造化データ (BreadcrumbList) にも書"
+"き込まれます。"
+
+#: src/Admin/Settings.php:821
+msgid "Label of the first crumb"
+msgstr "最初のパンくずのラベル"
+
+#: src/Admin/Settings.php:823
+msgid ""
+"For posts and products, include the category (deepest one and its parents)"
+msgstr "投稿と商品では、カテゴリー (最も深い階層のものとその親) を含める"
+
+#: src/Admin/Settings.php:824
+msgid "Link the current page in the trail"
+msgstr "経路内で現在のページにリンクする"
+
+#: src/Admin/Settings.php:826
+msgid "Local business details"
+msgstr "ローカルビジネスの詳細"
+
+#: src/Admin/Settings.php:826
+msgid ""
+"only used when \"Site represents\" above is set to \"A local business\"."
+msgstr ""
+"上の「サイトの主体」が「ローカルビジネス」に設定されている場合にのみ使用され"
+"ます。"
+
+#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Schema/ExtraContentTypes.php:1556
+msgid "Street address"
+msgstr "番地"
+
+#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
+msgid "City"
+msgstr "市区町村"
+
+#: src/Admin/Settings.php:831
+msgid "State/region"
+msgstr "都道府県 / 地域"
+
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Schema/ExtraContentTypes.php:1557
+msgid "Postal code"
+msgstr "郵便番号"
+
+#: src/Admin/Settings.php:833
+msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
+msgstr "国 (ISO 3166-1 alpha-2。例: DE、CH、US)"
+
+#: src/Admin/Settings.php:834
+msgid "Telephone"
+msgstr "電話番号"
+
+#: src/Admin/Settings.php:835
+msgid "Price range (e.g. $$ or €€)"
+msgstr "価格帯 (例: $$ または €€)"
+
+#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
+msgid "Latitude"
+msgstr "緯度"
+
+#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
+msgid "Longitude"
+msgstr "経度"
+
+#: src/Admin/Settings.php:839
+msgid ""
+"Opening hours — one line per rule: comma-separated two-letter days, a space, "
+"then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
+"10:00-14:00\" on two lines."
+msgstr ""
+"営業時間 — ルールごとに1行: カンマ区切りの2文字の曜日、スペース、続けて "
+"HH:MM-HH:MM。例: 「Mo,Tu,We,Th,Fr 09:00-18:00」と「Sa 10:00-14:00」を2行に分"
+"けて入力します。"
+
+#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Schema/ExtraContentTypes.php:431
+msgid "Opening hours"
+msgstr "営業時間"
+
+#. translators: %s: post type label.
+#. translators: %s: taxonomy label.
+#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#, php-format
+msgid "%s title template"
+msgstr "%s のタイトルテンプレート"
+
+#. translators: %s: post type label.
+#: src/Admin/Settings.php:862
+#, php-format
+msgid "%s description template"
+msgstr "%s のディスクリプションテンプレート"
+
+#. translators: %s: content type or taxonomy label, e.g. "Tags".
+#: src/Admin/Settings.php:887
+#, php-format
+msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
+msgstr "「%s」を検索結果 (noindex) とサイトマップから除外する"
+
+#: src/Admin/Settings.php:900
+msgid "Title template"
+msgstr "タイトルテンプレート"
+
+#: src/Admin/Settings.php:901
+msgid "Description template"
+msgstr "ディスクリプションテンプレート"
+
+#. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
+#: src/Admin/Settings.php:962
+#, php-format
+msgid ""
+"Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
+"Search Console and Bing Webmaster Tools — it lists every sitemap switched on "
+"below."
+msgstr ""
+"サイトマップインデックス: %1$s (%2$s からもアクセスできます)。このインデック"
+"スを Google Search Console と Bing Webmaster Tools に送信してください。下でオ"
+"ンにしているすべてのサイトマップが一覧に含まれます。"
+
+#: src/Admin/Settings.php:970
+msgid ""
+"Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
+"it)"
+msgstr ""
+"WordPress コア標準の /wp-sitemap.xml を無効にする (このプラグインのサイトマッ"
+"プが代わりになります)"
+
+#: src/Admin/Settings.php:976
+msgid "Include hreflang alternates (xhtml:link) in sitemaps"
+msgstr "サイトマップに hreflang の代替言語 (xhtml:link) を含める"
+
+#: src/Admin/Settings.php:980
+msgid ""
+"When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
+"plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
+"page <link rel=\"alternate\"> tags in the document head. Turn this off to "
+"have hreflang live only on the pages themselves — some setups prefer one "
+"single source of truth rather than two places search engines could "
+"theoretically disagree on."
+msgstr ""
+"WPML、Polylang、または slim-hreflang が代替言語の URL を提供している場合、こ"
+"のプラグインのサイトマップは通常、ドキュメントの head 内にあるページごとの "
+"<link rel=\"alternate\"> タグに加えて、それらを xhtml:link エントリーとして掲"
+"載します。これをオフにすると、hreflang は各ページ自体にのみ存在することになり"
+"ます。検索エンジンの判断が食い違う可能性のある場所を2つ持つより、情報源を1つ"
+"にしたい構成もあります。"
+
+#: src/Admin/Settings.php:985
+msgid "On"
+msgstr "オン"
+
+#: src/Admin/Settings.php:986
+msgid "Sitemap"
+msgstr "サイトマップ"
+
+#: src/Admin/Settings.php:987
+msgid "File name"
+msgstr "ファイル名"
+
+#: src/Admin/Settings.php:993
+msgid "Sitemap index"
+msgstr "サイトマップインデックス"
+
+#: src/Admin/Settings.php:1012
+msgid "Set to noindex under Content Types, so it is not listed."
+msgstr "コンテンツタイプで noindex に設定されているため、掲載されません。"
+
+#: src/Admin/Settings.php:1034
+msgid ""
+"Leave a file name empty to use its default (shown greyed out). Names may "
+"contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
+"another sitemap is replaced by the default. Pages beyond the first one get a "
+"number appended automatically (sitemap_posts_2.xml)."
+msgstr ""
+"ファイル名を空欄にするとデフォルト (グレーで表示) が使われます。名前には小文"
+"字、数字、「-」、「_」を使用できます。他のサイトマップと重複する名前はデフォ"
+"ルトに置き換えられます。2ページ目以降は番号が自動的に付加されます "
+"(sitemap_posts_2.xml)。"
+
+#: src/Admin/Settings.php:1037
+msgid ""
+"Images: switching the image sitemap on moves the image entries out of the "
+"page/post sitemaps into sitemap_images.xml; switching it off keeps them "
+"inside the page/post sitemaps. Videos: the video sitemap lists self-hosted "
+"<video poster> elements and YouTube embeds, but only with a real thumbnail "
+"(Vimeo currently doesn't qualify); switched off, no video entries are "
+"written anywhere."
+msgstr ""
+"画像: 画像サイトマップをオンにすると、画像エントリーが固定ページ / 投稿のサイ"
+"トマップから sitemap_images.xml に移動します。オフにすると、固定ページ / 投稿"
+"のサイトマップ内に残ります。動画: 動画サイトマップには、自サイトでホストして"
+"いる <video poster> 要素と YouTube の埋め込みが掲載されますが、実際のサムネイ"
+"ルがあるものに限ります (Vimeo は現在対象外)。オフにすると、動画エントリーはど"
+"こにも書き込まれません。"
+
+#: src/Admin/Settings.php:1040
+msgid ""
+"Google News: a separate sitemap listing only article-like content (non-"
+"hierarchical public post types) published in the last 48 hours, capped at "
+"1000 URLs. It disappears from the index automatically whenever nothing "
+"currently qualifies — Google News enrollment itself is a separate "
+"application."
+msgstr ""
+"Google ニュース: 過去48時間以内に公開された記事型のコンテンツ (階層のない公開"
+"投稿タイプ) のみを掲載する別のサイトマップで、上限は 1000 URL です。該当する"
+"ものがない間は、インデックスから自動的に消えます。Google ニュースへの登録自体"
+"は別の申請です。"
+
+#. translators: %s: post type label, e.g. "Products".
+#: src/Admin/Settings.php:1087
+#, php-format
+msgid "%s (content type)"
+msgstr "%s (コンテンツタイプ)"
+
+#. translators: %s: taxonomy label, e.g. "Product categories".
+#: src/Admin/Settings.php:1090
+#, php-format
+msgid "%s (taxonomy)"
+msgstr "%s (タクソノミー)"
+
+#: src/Admin/Settings.php:1117
+msgid "Detected environment"
+msgstr "検出された環境"
+
+#: src/Admin/Settings.php:1119
+msgid "Looks like staging/development"
+msgstr "ステージング / 開発環境のようです"
+
+#: src/Admin/Settings.php:1120
+msgid "Looks like production"
+msgstr "本番環境のようです"
+
+#: src/Admin/Settings.php:1126
+msgid "Currently indexable by search engines"
+msgstr "現在、検索エンジンにインデックスされる状態"
+
+#. translators: %s: reason the site is noindexed.
+#: src/Admin/Settings.php:1132
+#, php-format
+msgid "No — noindexed (%s)"
+msgstr "いいえ — noindex です (%s)"
+
+#: src/Admin/Settings.php:1152
+msgid ""
+"this plugin's staging override, and WordPress' own \"Discourage search "
+"engines\" setting"
+msgstr ""
+"このプラグインのステージング用の上書き設定と、WordPress 標準の「検索エンジン"
+"がサイトをインデックスしないようにする」設定"
+
+#: src/Admin/Settings.php:1156
+msgid "this plugin's staging override, above"
+msgstr "上にあるこのプラグインのステージング用の上書き設定"
+
+#: src/Admin/Settings.php:1159
+msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
+msgstr ""
+"WordPress 標準の 設定 > 表示設定 > 「検索エンジンがサイトをインデックスしない"
+"ようにする」"
+
+#: src/Admin/Settings.php:1181
+msgid ""
+"Paste either the code or the whole meta tag the service gives you; the tag "
+"is printed in the head of every page. Use these fields when the service lets "
+"you verify with an HTML tag."
+msgstr ""
+"サービスから提供されたコード、または meta タグ全体のどちらかを貼り付けてくだ"
+"さい。タグはすべてのページの head 内に出力されます。サービス側で HTML タグに"
+"よる認証が可能な場合に、これらのフィールドを使用します。"
+
+#: src/Admin/Settings.php:1184
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: src/Admin/Settings.php:1184
+msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
+msgstr "設定 > 所有権の確認 > HTML タグ (URL プレフィックスのプロパティ)。"
+
+#: src/Admin/Settings.php:1185
+msgid "Bing Webmaster Tools"
+msgstr "Bing Webmaster Tools"
+
+#: src/Admin/Settings.php:1185
+msgid "Add a site > HTML Meta Tag."
+msgstr "サイトを追加 > HTML メタタグ。"
+
+#: src/Admin/Settings.php:1186
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: src/Admin/Settings.php:1186
+msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
+msgstr "設定 > 申請済みアカウント > ウェブサイトを申請 > HTML タグを追加。"
+
+#: src/Admin/Settings.php:1187
+msgid "Yandex Webmaster"
+msgstr "Yandex Webmaster"
+
+#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+msgid "Add site > Meta tag."
+msgstr "サイトを追加 > メタタグ。"
+
+#: src/Admin/Settings.php:1188
+msgid "Baidu Webmaster"
+msgstr "Baidu Webmaster"
+
+#: src/Admin/Settings.php:1188
+msgid "Site verification > HTML tag."
+msgstr "サイトの認証 > HTML タグ。"
+
+#: src/Admin/Settings.php:1189
+msgid "Facebook / Meta"
+msgstr "Facebook / Meta"
+
+#: src/Admin/Settings.php:1189
+msgid ""
+"Business Settings > Brand safety > Domains > Add > Meta-tag verification."
+msgstr ""
+"ビジネス設定 > ブランドセーフティ > ドメイン > 追加 > メタタグによる認証。"
+
+#: src/Admin/Settings.php:1190
+msgid "Ahrefs Webmaster Tools"
+msgstr "Ahrefs Webmaster Tools"
+
+#: src/Admin/Settings.php:1190
+msgid "Project > Ownership verification > HTML tag."
+msgstr "プロジェクト > 所有権の確認 > HTML タグ。"
+
+#: src/Admin/Settings.php:1191
+msgid "Naver Search Advisor"
+msgstr "Naver Search Advisor"
+
+#: src/Admin/Settings.php:1191
+msgid "Site registration > HTML tag."
+msgstr "サイト登録 > HTML タグ。"
+
+#: src/Admin/Settings.php:1192
+msgid "Seznam Webmaster"
+msgstr "Seznam Webmaster"
+
+#: src/Admin/Settings.php:1197
+msgid "Code or the whole meta tag"
+msgstr "コードまたは meta タグ全体"
+
+#: src/Admin/Settings.php:1201
+msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
+msgstr "その他の認証タグ (CJ Affiliate、impact.com、Awin、TikTok など)"
+
+#: src/Admin/Settings.php:1202
+msgid ""
+"Paste the meta tags exactly as the service shows them, one per line. Only "
+"<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
+"are used; scripts, files and other markup are dropped when you save, and a "
+"tag one of the fields above already prints is not printed twice. If a "
+"service wants a script or a file instead, use its own method."
+msgstr ""
+"サービスが表示するとおりに meta タグを1行に1つずつ貼り付けてください。使用さ"
+"れるのは <meta name=\"…\" content=\"…\"> と <meta property=\"…\" content=\"…"
+"\"> のタグのみです。スクリプト、ファイル、その他のマークアップは保存時に削除"
+"され、上のフィールドですでに出力されるタグは重複して出力されません。サービス"
+"がスクリプトやファイルを求める場合は、そのサービス独自の方法を使用してくださ"
+"い。"
+
+#: src/Admin/Settings.php:1213
+msgid ""
+"Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
+"as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
+"publish; nothing is filled in for you."
+msgstr ""
+"形式 (humanstxt.org): 「/* TEAM */」のような見出しの後に、「Name: Jane Doe」"
+"や「Role: Editor」のような行を続けます。公開したい内容だけを書いてください。"
+"自動で入力されるものはありません。"
+
+#: src/Admin/Settings.php:1239
+msgid "Open the files"
+msgstr "ファイルを開く"
+
+#: src/Admin/Settings.php:1248
+msgid "(save first to see changes)"
+msgstr "(変更を確認するには先に保存してください)"
+
+#: src/Admin/Settings.php:1257
+msgid ""
+"A staging/development site is also automatically flagged with a dismissible "
+"admin notice suggesting this same setting — this checkbox is the same "
+"override, just reachable without waiting for that notice."
+msgstr ""
+"ステージング / 開発サイトには、この同じ設定を提案する、閉じることのできる管理"
+"画面の通知も自動的に表示されます。このチェックボックスはそれと同じ上書き設定"
+"で、通知を待たずに利用できます。"
+
+#: src/Admin/Settings.php:1258
+msgid ""
+"Noindex this entire site (staging/development override) — overrides every "
+"other robots setting on every page"
+msgstr ""
+"サイト全体を noindex にする (ステージング / 開発用の上書き) — すべてのページ"
+"で他のすべての robots 設定を上書きします"
+
+#: src/Admin/Settings.php:1260
+msgid "Custom robots.txt rules"
+msgstr "カスタム robots.txt ルール"
+
+#: src/Admin/Settings.php:1261
+msgid "Block known AI training crawlers"
+msgstr "既知の AI 学習用クローラーをブロックする"
+
+#: src/Admin/Settings.php:1262
+msgid "Enable /llms.txt (links plus each page's meta description)"
+msgstr "/llms.txt を有効にする (リンクと各ページのメタディスクリプション)"
+
+#: src/Admin/Settings.php:1263
+msgid "Enable /llms-full.txt (additionally includes each page's body text)"
+msgstr "/llms-full.txt を有効にする (さらに各ページの本文も含む)"
+
+#: src/Admin/Settings.php:1264
+msgid "Custom llms.txt content (appended after the generated list)"
+msgstr "カスタム llms.txt コンテンツ (生成されたリストの後に追加されます)"
+
+#: src/Admin/Settings.php:1265
+msgid ""
+"Custom llms-full.txt content (appended after the generated list; while "
+"empty, the llms.txt text above is used)"
+msgstr ""
+"カスタム llms-full.txt コンテンツ (生成されたリストの後に追加されます。空の場"
+"合は、上の llms.txt のテキストが使われます)"
+
+#: src/Admin/Settings.php:1267
+msgid ""
+"Enable /humans.txt (a plain-text note about the people and the site behind "
+"it)"
+msgstr ""
+"/humans.txt を有効にする (サイトとその運営に関わる人々についてのプレーンテキ"
+"ストのメモ)"
+
+#: src/Admin/Settings.php:1268
+msgid ""
+"Text of humans.txt (while empty, only a few facts about the site are listed)"
+msgstr ""
+"humans.txt のテキスト (空の場合は、サイトに関する少数の事実のみが記載されま"
+"す)"
+
+#: src/Admin/Settings.php:1270
+msgid "Webmaster verification"
+msgstr "ウェブマスター認証"
+
+#. translators: %s: link to the Webmaster Verification settings tab.
+#: src/Admin/Settings.php:1273
+#, php-format
+msgid ""
+"The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
+"others moved to %s."
+msgstr ""
+"Google、Bing、Pinterest、Yandex、Ahrefs などの認証コードは %s に移動しまし"
+"た。"
+
+#: src/Admin/Settings.php:1277
+msgid ""
+"When a published page's address changes, redirect the old address to the new "
+"one (301)"
+msgstr ""
+"公開済みページのアドレスが変更されたら、旧アドレスを新アドレスにリダイレクト"
+"する (301)"
+
+#: src/Admin/Settings.php:1278
+msgid ""
+"...and change links to the old address in your content and menus to the new "
+"one"
+msgstr ""
+"…そして、コンテンツとメニュー内の旧アドレスへのリンクを新アドレスに変更する"
+
+#: src/Admin/Settings.php:1279
+msgid "Disable author archives"
+msgstr "投稿者アーカイブを無効にする"
+
+#: src/Admin/Settings.php:1280
+msgid "Disable date archives"
+msgstr "日付アーカイブを無効にする"
+
+#: src/Admin/Settings.php:1283
+msgid "Attachment pages"
+msgstr "添付ファイルページ"
+
+#: src/Admin/Settings.php:1285
+msgid "Redirect to the parent post (recommended)"
+msgstr "親投稿にリダイレクトする (推奨)"
+
+#: src/Admin/Settings.php:1286
+msgid "Keep accessible, but noindex them"
+msgstr "アクセス可能なままにして noindex にする"
+
+#: src/Admin/Settings.php:1287
+msgid "Leave to WordPress core"
+msgstr "WordPress コアの設定に任せる"
+
+#: src/Admin/Settings.php:1291
+msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
+msgstr "IndexNow (Bing、Yandex、Seznam、Naver)"
+
+#. translators: %s: link to the Instant Indexing admin page.
+#: src/Admin/Settings.php:1294
+#, php-format
+msgid ""
+"Moved to the %s page — enable it, optionally set a custom API key, and "
+"submit URLs manually or in one click there."
+msgstr ""
+"%s ページに移動しました。有効化、任意のカスタム API キーの設定、手動またはワ"
+"ンクリックでの URL 送信はそちらで行います。"
+
+#: src/Admin/Settings.php:1300
+msgid "x-default hreflang"
+msgstr "x-default hreflang"
+
+#: src/Admin/Settings.php:1304
+msgid ""
+"Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
+"hreflang) actually provides alternate-language URLs — with none active, no "
+"hreflang or x-default tags are output at all."
+msgstr ""
+"WPML、Polylang、または互換性のあるプラグイン (例: slim-hreflang) が実際に代替"
+"言語の URL を提供している場合にのみ有効です。いずれも有効でない場合、"
+"hreflang や x-default タグはまったく出力されません。"
+
+#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+msgid "Business type"
+msgstr "ビジネスタイプ"
+
+#: src/Admin/Settings.php:1336
+msgid ""
+"The Schema.org type written into your structured data (the name in brackets "
+"is the exact value). Pick the most specific one that fits; \"Local business "
+"(generic)\" if none does."
+msgstr ""
+"構造化データに書き込まれる Schema.org のタイプです (括弧内の名前が正確な値で"
+"す)。当てはまるもののうち最も具体的なものを選んでください。該当するものがない"
+"場合は「ローカルビジネス (一般)」を選択します。"
+
+#: src/Admin/Settings.php:1347
+msgid "WPML/Polylang's default language"
+msgstr "WPML/Polylang のデフォルト言語"
+
+#: src/Admin/Settings.php:1348
+msgid "Off"
+msgstr "オフ"
+
+#. translators: 1: language name, 2: language code.
+#: src/Admin/Settings.php:1371
+#, php-format
+msgid "Always %1$s (%2$s)"
+msgstr "常に %1$s (%2$s)"
+
+#: src/Admin/Settings.php:1391
+msgid "Critical CSS and non-blocking stylesheets"
+msgstr "クリティカル CSS と非ブロッキングのスタイルシート"
+
+#. translators: %s: link to the Critical CSS screen.
+#: src/Admin/Settings.php:1395
+#, php-format
+msgid ""
+"Everything about critical CSS, including loading the other stylesheets non-"
+"blocking, is on its own screen: %s."
+msgstr ""
+"他のスタイルシートを非ブロッキングで読み込む設定を含め、クリティカル CSS に関"
+"するすべては専用の画面にあります: %s。"
+
+#: src/Admin/Settings.php:1400
+msgid "Resource hints"
+msgstr "リソースヒント"
+
+#: src/Admin/Settings.php:1400
+msgid ""
+"one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
+"optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
+"typical Google Fonts setup."
+msgstr ""
+"1行に1つ: preconnect / dns-prefetch / preload / prefetch / prerender、URL、お"
+"よび任意の as=…、type=…、crossorigin。例: 下の2行で一般的な Google Fonts の構"
+"成をカバーできます。"
+
+#: src/Admin/Settings.php:1405
+msgid "Resource hints (output early in <head>)"
+msgstr "リソースヒント (<head> の先頭で出力)"
+
+#: src/Admin/Settings.php:1408
+msgid "Scan site for suggestions"
+msgstr "サイトをスキャンして提案を取得"
+
+#: src/Admin/Settings.php:1410
+msgid ""
+"Loads your home page and the newest post of a few content types, plus the "
+"stylesheets they use, and lists every external origin they pull scripts, "
+"styles, fonts, images, embeds and media from — with how often, on how many "
+"pages, and whether a hint already exists. Pick which suggested hints to add; "
+"nothing is inserted or saved automatically."
+msgstr ""
+"ホームページといくつかのコンテンツタイプの最新の投稿、およびそれらが使用する"
+"スタイルシートを読み込み、スクリプト、スタイル、フォント、画像、埋め込み、メ"
+"ディアの取得元となるすべての外部オリジンを、その頻度、ページ数、すでにヒント"
+"が存在するかどうかとともに一覧表示します。追加する推奨ヒントを選択してくださ"
+"い。自動的に挿入または保存されるものはありません。"
+
+#. translators: %s: link to the WordPress Cleanup page.
+#: src/Admin/Settings.php:1417
+#, php-format
+msgid ""
+"Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
+"\"unused WordPress features\" switches now have their own page: %s."
+msgstr ""
+"絵文字、埋め込み、Dashicons、リビジョン、Heartbeat、コメントなど、その他の"
+"「未使用の WordPress 機能」のスイッチは、専用のページに移動しました: %s。"
+
+#: src/Admin/Settings.php:1429
+msgid "The cache was cleared."
+msgstr "キャッシュを消去しました。"
+
+#: src/Admin/Settings.php:1433
+msgid "Combine and minify stylesheets and scripts"
+msgstr "スタイルシートとスクリプトを結合して最小化"
+
+#: src/Admin/Settings.php:1434
+msgid ""
+"Files of this site that load next to each other are written into one cached "
+"file, optionally minified, so the browser needs fewer requests. The order "
+"WordPress decided on is kept; files that cannot be combined safely (other "
+"sites' files, conditional stylesheets, scripts with inline code or "
+"translations, scripts starting with \"use strict\") stay as they are. "
+"Everything is off by default — switch one thing on, open your site in a "
+"private window and look through the important pages. Add ?"
+"seo_wp_no_optimize=1 to any address to see that page without any of this."
+msgstr ""
+"隣り合って読み込まれるこのサイトのファイルを1つのキャッシュファイルにまとめ "
+"(必要に応じて最小化も可能)、ブラウザーのリクエスト数を減らします。WordPress "
+"が決めた順序は保持されます。安全に結合できないファイル (他サイトのファイル、"
+"条件付きスタイルシート、インラインコードや翻訳を含むスクリプト、「use "
+"strict」で始まるスクリプト) はそのままです。すべてデフォルトでオフです。1つず"
+"つオンにして、プライベートウィンドウでサイトを開き、重要なページを確認してく"
+"ださい。任意のアドレスに ?seo_wp_no_optimize=1 を付けると、これらをすべて適用"
+"しない状態のページを表示できます。"
+
+#: src/Admin/Settings.php:1437
+msgid "Combine stylesheets (CSS) into one file"
+msgstr "スタイルシート (CSS) を1つのファイルに結合する"
+
+#: src/Admin/Settings.php:1438
+msgid "Minify stylesheets (removes comments and extra spaces)"
+msgstr "スタイルシートを最小化する (コメントと余分なスペースを削除)"
+
+#: src/Admin/Settings.php:1439
+msgid ""
+"Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
+"screen and applies to the combined files too."
+msgstr ""
+"スタイルシートの非ブロッキング読み込み (「defer」) はクリティカル CSS 画面で"
+"切り替えます。結合されたファイルにも適用されます。"
+
+#: src/Admin/Settings.php:1440
+msgid "Never touch these stylesheets"
+msgstr "これらのスタイルシートには手を加えない"
+
+#: src/Admin/Settings.php:1441
+msgid ""
+"One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
+"address (e.g. /plugins/slider/). Lines starting with # are comments."
+msgstr ""
+"1行に1エントリー: ハンドル (例: elementor-frontend) またはファイルアドレスの"
+"一部 (例: /plugins/slider/)。# で始まる行はコメントです。"
+
+#: src/Admin/Settings.php:1443
+msgid "Combine scripts (JavaScript) into one file"
+msgstr "スクリプト (JavaScript) を1つのファイルに結合する"
+
+#: src/Admin/Settings.php:1444
+msgid ""
+"Minify scripts (careful: removes comments and extra spaces; files ending "
+"in .min.js are left as they are)"
+msgstr ""
+"スクリプトを最小化する (注意: コメントと余分なスペースを削除します。.min.js "
+"で終わるファイルはそのままです)"
+
+#: src/Admin/Settings.php:1445
+msgid "Load scripts with defer (they run after the page is parsed)"
+msgstr "スクリプトを defer で読み込む (ページの解析後に実行されます)"
+
+#: src/Admin/Settings.php:1446
+msgid ""
+"Load independent scripts with async (they run as soon as they have loaded)"
+msgstr ""
+"独立したスクリプトを async で読み込む (読み込み完了後すぐに実行されます)"
+
+#: src/Admin/Settings.php:1447
+msgid ""
+"Defer and async use WordPress's own script loading, which keeps dependencies "
+"and inline code intact. What it cannot see is code printed by hand into a "
+"page that expects a script to be there already — typically inline jQuery(…) "
+"code. That is why jQuery is excluded below until you change the list. If "
+"something stops working, add the script's handle to the list or switch the "
+"option off."
+msgstr ""
+"defer と async は WordPress 標準のスクリプト読み込みを使用するため、依存関係"
+"とインラインコードは保たれます。見えないのは、スクリプトがすでに存在すること"
+"を前提としてページに手書きで出力されたコード (典型的にはインラインの "
+"jQuery(…) コード) です。そのため、リストを変更するまで jQuery は下で除外され"
+"ています。何かが動作しなくなった場合は、そのスクリプトのハンドルをリストに追"
+"加するか、オプションをオフにしてください。"
+
+#: src/Admin/Settings.php:1453
+msgid "Never touch these scripts"
+msgstr "これらのスクリプトには手を加えない"
+
+#. translators: 1: number of cached files, 2: their size.
+#: src/Admin/Settings.php:1462
+#, php-format
+msgid ""
+"Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
+"changes and removed when the theme or a plugin changes."
+msgstr ""
+"生成されたファイル: %1$s (%2$s)。ファイルが変更されると自動的に再構築され、"
+"テーマまたはプラグインが変更されると削除されます。"
+
+#: src/Admin/Settings.php:1466
+msgid "Clear the cache now"
+msgstr "キャッシュを今すぐ消去"
+
+#: src/Admin/Settings.php:1541
+msgid ""
+"WordPress ships with features that many sites never use but that still add "
+"markup, requests or attack surface. Every switch below is off by default — "
+"turn on only what your site genuinely does without, and read the \"only "
+"needed if\" note first."
+msgstr ""
+"WordPress には、多くのサイトで使われないのにマークアップ、リクエスト、攻撃対"
+"象領域を増やす機能が含まれています。以下のスイッチはすべてデフォルトでオフで"
+"す。サイトが本当に必要としないものだけをオンにし、先に「必要になるのは次の場"
+"合のみ」の注記をお読みください。"
+
+#: src/Admin/Settings.php:1544
+msgid "Page source (<head> and headers)"
+msgstr "ページソース (<head> とヘッダー)"
+
+#: src/Admin/Settings.php:1544
+msgid "Invisible clutter that crawlers and visitors never need."
+msgstr "クローラーにも訪問者にも不要な、目に見えない余分なもの。"
+
+#: src/Admin/Settings.php:1545
+msgid "Remove the WordPress version (generator tag)"
+msgstr "WordPress のバージョン (generator タグ) を削除する"
+
+#: src/Admin/Settings.php:1545
+msgid ""
+"Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
+"unless you also strip those below."
+msgstr ""
+"削除しても問題ありません。下で「?ver=」を含むアセット URL も削除しない限り、"
+"バージョンはそこから漏れる可能性があります。"
+
+#: src/Admin/Settings.php:1548
+msgid "Remove the generator tags of plugins and themes as well"
+msgstr "プラグインとテーマの generator タグも削除する"
+
+#: src/Admin/Settings.php:1548
+msgid ""
+"Takes every <meta name=\"generator\"> out of the page head, for example "
+"those of Site Kit, page builders or shop plugins, so the page no longer "
+"lists which tools and versions it uses."
+msgstr ""
+"Site Kit、ページビルダー、ショッププラグインなどのものを含め、ページの head "
+"からすべての <meta name=\"generator\"> を削除し、ページが使用しているツールや"
+"バージョンを公開しないようにします。"
+
+#: src/Admin/Settings.php:1550
+msgid "Remove the RSD (Really Simple Discovery) link"
+msgstr "RSD (Really Simple Discovery) リンクを削除する"
+
+#: src/Admin/Settings.php:1550
+msgid ""
+"Only needed if you publish with an old desktop blogging client or XML-RPC "
+"based tool."
+msgstr ""
+"古いデスクトップのブログクライアントや XML-RPC ベースのツールで投稿する場合に"
+"のみ必要です。"
+
+#: src/Admin/Settings.php:1551
+msgid "Remove the wlwmanifest (Windows Live Writer) link"
+msgstr "wlwmanifest (Windows Live Writer) リンクを削除する"
+
+#: src/Admin/Settings.php:1551
+msgid ""
+"Windows Live Writer is discontinued; there is practically no case where this "
+"is still needed."
+msgstr ""
+"Windows Live Writer は提供終了しており、これが必要になるケースはほぼありませ"
+"ん。"
+
+#: src/Admin/Settings.php:1552
+msgid "Remove the shortlink (<head> tag and Link header)"
+msgstr "ショートリンクを削除する (<head> タグと Link ヘッダー)"
+
+#: src/Admin/Settings.php:1552
+msgid ""
+"Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
+msgstr ""
+"自分またはツールが投稿の「?p=123」形式の短縮 URL に依存している場合にのみ必要"
+"です。"
+
+#: src/Admin/Settings.php:1553
+msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
+msgstr "隣接する投稿への rel=\"prev\" / \"next\" リンクを削除する"
+
+#: src/Admin/Settings.php:1553
+msgid "Search engines and browsers no longer use these for ordinary posts."
+msgstr ""
+"検索エンジンやブラウザーは、通常の投稿についてこれらをもう使用していません。"
+
+#: src/Admin/Settings.php:1554
+msgid "Remove RSS feed auto-discovery links"
+msgstr "RSS フィードの自動検出リンクを削除する"
+
+#: src/Admin/Settings.php:1554
+msgid ""
+"Only needed if visitors subscribe by pasting your site address into a feed "
+"reader; the feeds themselves keep working."
+msgstr ""
+"訪問者がサイトのアドレスをフィードリーダーに貼り付けて購読する場合にのみ必要"
+"です。フィード自体は引き続き動作します。"
+
+#: src/Admin/Settings.php:1555
+msgid "Remove REST API discovery links (<head> and HTTP headers)"
+msgstr "REST API の検出リンクを削除する (<head> と HTTP ヘッダー)"
+
+#: src/Admin/Settings.php:1555
+msgid ""
+"Only needed if an app or tool finds your REST API by discovery; the API "
+"itself stays reachable."
+msgstr ""
+"アプリやツールが検出によって REST API を見つける場合にのみ必要です。API 自体"
+"には引き続きアクセスできます。"
+
+#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+msgid "Remove the X-Pingback header"
+msgstr "X-Pingback ヘッダーを削除する"
+
+#: src/Admin/Settings.php:1556
+msgid "Only needed if other blogs should be able to send you pingbacks."
+msgstr "他のブログからピンバックを受け取る必要がある場合にのみ必要です。"
+
+#: src/Admin/Settings.php:1557
+msgid ""
+"Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
+msgstr ""
+"埋め込みを無効にする (oEmbed の検出、oEmbed JSON エンドポイント、wp-embed.js)"
+
+#: src/Admin/Settings.php:1557
+msgid ""
+"Only needed if other sites embed your posts as preview cards, or you paste "
+"links to your own posts into the editor and expect a card."
+msgstr ""
+"他のサイトがあなたの投稿をプレビューカードとして埋め込む場合や、自分の投稿へ"
+"のリンクをエディターに貼り付けてカードが表示されることを期待する場合にのみ必"
+"要です。"
+
+#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+msgid "Remove the inline style of the \"Recent Comments\" widget"
+msgstr "「最近のコメント」ウィジェットのインラインスタイルを削除する"
+
+#: src/Admin/Settings.php:1558
+msgid "Only matters if you use that widget and rely on its default spacing."
+msgstr ""
+"そのウィジェットを使用し、デフォルトの余白に依存している場合にのみ関係しま"
+"す。"
+
+#: src/Admin/Settings.php:1560
+msgid "Scripts and styles loaded on every page"
+msgstr "すべてのページで読み込まれるスクリプトとスタイル"
+
+#: src/Admin/Settings.php:1561
+msgid "Disable emoji scripts and styles"
+msgstr "絵文字のスクリプトとスタイルを無効にする"
+
+#: src/Admin/Settings.php:1561
+msgid ""
+"Modern browsers draw emoji natively; only very old browsers lose the emoji "
+"images."
+msgstr ""
+"最新のブラウザーは絵文字をネイティブに描画します。絵文字の画像が表示されなく"
+"なるのは、非常に古いブラウザーのみです。"
+
+#: src/Admin/Settings.php:1562
+msgid "Disable Dashicons for visitors who aren't logged in"
+msgstr "ログインしていない訪問者に対して Dashicons を無効にする"
+
+#: src/Admin/Settings.php:1562
+msgid ""
+"Only needed if your theme or a plugin shows Dashicons icons on the public "
+"site."
+msgstr ""
+"テーマまたはプラグインが公開サイトで Dashicons のアイコンを表示する場合にのみ"
+"必要です。"
+
+#: src/Admin/Settings.php:1563
+msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
+msgstr ""
+"ブロックエディターのフロントエンド用スタイルシート (wp-block-library) を削除"
+"する"
+
+#: src/Admin/Settings.php:1563
+msgid ""
+"Only for classic themes whose content does not use block styling. Block "
+"themes and block-built pages need these styles — test before enabling."
+msgstr ""
+"コンテンツでブロックのスタイルを使用していないクラシックテーマのみが対象で"
+"す。ブロックテーマやブロックで作成したページにはこれらのスタイルが必要です。"
+"有効にする前にテストしてください。"
+
+#: src/Admin/Settings.php:1564
+msgid "Remove inline \"global styles\" and SVG duotone filters"
+msgstr ""
+"インラインの「グローバルスタイル」と SVG デュオトーンフィルターを削除する"
+
+#: src/Admin/Settings.php:1564
+msgid ""
+"Only for classic themes without theme.json. Block themes build their whole "
+"look from these styles — leave off there."
+msgstr ""
+"theme.json のないクラシックテーマのみが対象です。ブロックテーマはこれらのスタ"
+"イルから見た目全体を構築するため、オフのままにしてください。"
+
+#: src/Admin/Settings.php:1565
+msgid "Remove jQuery Migrate"
+msgstr "jQuery Migrate を削除する"
+
+#: src/Admin/Settings.php:1565
+msgid ""
+"Only needed if an old theme or plugin still uses jQuery functions that were "
+"removed from current jQuery. If something on the page breaks, switch it back "
+"off."
+msgstr ""
+"古いテーマやプラグインが、現在の jQuery から削除された jQuery の関数をまだ使"
+"用している場合にのみ必要です。ページ上で何かが壊れた場合は、オフに戻してくだ"
+"さい。"
+
+#: src/Admin/Settings.php:1566
+msgid "Remove \"?ver=\" from script and style URLs"
+msgstr "スクリプトとスタイルの URL から「?ver=」を削除する"
+
+#: src/Admin/Settings.php:1566
+msgid ""
+"Some caches and CDNs then store assets more aggressively, but browsers also "
+"no longer re-download a file automatically after a plugin or theme update — "
+"purge your cache after updates."
+msgstr ""
+"一部のキャッシュや CDN はアセットをより積極的に保存するようになりますが、ブラ"
+"ウザーもプラグインやテーマの更新後にファイルを自動的に再ダウンロードしなくな"
+"ります。更新後はキャッシュを消去してください。"
+
+#: src/Admin/Settings.php:1567
+msgid "Block Google Maps scripts from loading"
+msgstr "Google Maps のスクリプトの読み込みをブロックする"
+
+#: src/Admin/Settings.php:1567
+msgid ""
+"Only needed if a theme or plugin shows a Google map. Use it when a plugin "
+"loads the Maps API on pages that have no map."
+msgstr ""
+"テーマまたはプラグインが Google マップを表示する場合にのみ必要です。マップの"
+"ないページでプラグインが Maps API を読み込んでいる場合に使用してください。"
+
+#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+msgid "Images"
+msgstr "画像"
+
+#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+msgid "Don't link inserted images to their attachment page"
+msgstr "挿入した画像を添付ファイルページにリンクしない"
+
+#: src/Admin/Settings.php:1570
+msgid ""
+"Stops images in content from linking to a thin attachment page. Only needed "
+"if you actually want visitors to land on attachment pages."
+msgstr ""
+"コンテンツ内の画像が、内容の薄い添付ファイルページにリンクされるのを防ぎま"
+"す。訪問者に添付ファイルページへアクセスさせたい場合にのみ必要です。"
+
+#: src/Admin/Settings.php:1572
+msgid "Features and endpoints"
+msgstr "機能とエンドポイント"
+
+#: src/Admin/Settings.php:1572
+msgid ""
+"Interfaces WordPress exposes by default; several are common attack targets."
+msgstr ""
+"WordPress がデフォルトで公開しているインターフェースです。そのうち複数は攻撃"
+"の標的になりやすいものです。"
+
+#: src/Admin/Settings.php:1573
+msgid "Disable XML-RPC"
+msgstr "XML-RPC を無効にする"
+
+#: src/Admin/Settings.php:1573
+msgid ""
+"Only needed for Jetpack, some old mobile/desktop publishing apps and "
+"pingbacks."
+msgstr ""
+"Jetpack、一部の古いモバイル / デスクトップの投稿アプリ、ピンバックにのみ必要"
+"です。"
+
+#: src/Admin/Settings.php:1574
+msgid "Disable self-pingbacks"
+msgstr "セルフピンバックを無効にする"
+
+#: src/Admin/Settings.php:1574
+msgid ""
+"Linking to your own posts no longer pings them. There is rarely a reason to "
+"want those pings."
+msgstr ""
+"自分の投稿へのリンクが、その投稿に ping を送らなくなります。その ping が必要"
+"になることはほとんどありません。"
+
+#: src/Admin/Settings.php:1575
+msgid "Disable RSS feeds entirely (visitors get a message instead)"
+msgstr "RSS フィードを完全に無効にする (訪問者にはメッセージが表示されます)"
+
+#: src/Admin/Settings.php:1575
+msgid ""
+"Only needed if you want people or aggregators to subscribe to your content."
+msgstr ""
+"ユーザーやアグリゲーターにコンテンツを購読してもらいたい場合にのみ必要です。"
+
+#: src/Admin/Settings.php:1576
+msgid "Restrict the REST API to logged-in users"
+msgstr "REST API をログイン中のユーザーに制限する"
+
+#: src/Admin/Settings.php:1576
+msgid ""
+"Careful: many themes, page builders and the block editor itself rely on the "
+"REST API, including for visitors who aren't logged in — test thoroughly "
+"before relying on this in production. It also stops server-to-server "
+"callbacks that sign in with a secret of their own instead of a WordPress "
+"session; list those below."
+msgstr ""
+"注意: 多くのテーマ、ページビルダー、ブロックエディター自体が、ログインしてい"
+"ない訪問者に対しても REST API を利用しています。本番環境で使用する前に十分に"
+"テストしてください。また、WordPress のセッションではなく独自のシークレットで"
+"サインインするサーバー間のコールバックも停止されます。その場合は下に記載して"
+"ください。"
+
+#: src/Admin/Settings.php:1577
+msgid "Routes that stay open"
+msgstr "開放したままにするルート"
+
+#: src/Admin/Settings.php:1577
+msgid ""
+"One route per line, and everything below it stays reachable — wopcart/v1/"
+"connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
+"hreflang sync between your sites. Only routes listed here are open; "
+"everything else stays locked. Leave empty if nothing on this site is called "
+"from outside."
+msgstr ""
+"1行に1つのルートを指定すると、その配下はすべてアクセス可能なままになります。"
+"例: WopCart 経由で Stripe に接続するための wopcart/v1/connect、サイト間の "
+"hreflang 同期のための slim-hreflang/v1/manifest。ここに記載されたルートのみが"
+"開放され、それ以外はロックされたままです。このサイトで外部から呼び出されるも"
+"のがない場合は、空欄のままにしてください。"
+
+#: src/Admin/Settings.php:1578
+msgid "Disable application passwords"
+msgstr "アプリケーションパスワードを無効にする"
+
+#: src/Admin/Settings.php:1578
+msgid ""
+"Only needed if an app, script or integration logs in to the REST API with an "
+"application password (e.g. a headless front end or an automation tool)."
+msgstr ""
+"アプリ、スクリプト、連携ツールがアプリケーションパスワードで REST API にログ"
+"インする場合 (例: ヘッドレスのフロントエンドや自動化ツール) にのみ必要です。"
+
+#: src/Admin/Settings.php:1579
+msgid "Block username enumeration (?author=1 and the public REST user list)"
+msgstr "ユーザー名の列挙をブロックする (?author=1 と公開 REST のユーザー一覧)"
+
+#: src/Admin/Settings.php:1579
+msgid ""
+"Only needed if a front end or app reads author data from the public REST "
+"API. Author archive pages keep working at their normal URLs."
+msgstr ""
+"フロントエンドやアプリが公開 REST API から投稿者データを読み取る場合にのみ必"
+"要です。投稿者アーカイブページは通常の URL で引き続き動作します。"
+
+#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+msgid "Show one neutral login error message"
+msgstr "中立的なログインエラーメッセージを1つだけ表示する"
+
+#: src/Admin/Settings.php:1580
+msgid ""
+"Replaces \"unknown username\" / \"wrong password\" with a single message so "
+"the login form doesn't reveal which usernames exist."
+msgstr ""
+"「ユーザー名が不明」「パスワードが違う」というメッセージを1つのメッセージに置"
+"き換え、ログインフォームがどのユーザー名が存在するかを明かさないようにしま"
+"す。"
+
+#: src/Admin/Settings.php:1582
+msgid "Comments"
+msgstr "コメント"
+
+#: src/Admin/Settings.php:1583
+msgid ""
+"Disable comments sitewide (closes comments and pings, hides the Comments "
+"admin menu)"
+msgstr ""
+"サイト全体でコメントを無効にする (コメントとピンバックを受け付けず、管理メ"
+"ニューのコメントを非表示にします)"
+
+#: src/Admin/Settings.php:1583
+msgid ""
+"Only needed if your site has a discussion. Existing comments are kept in the "
+"database."
+msgstr ""
+"サイトにディスカッションがある場合にのみ必要です。既存のコメントはデータベー"
+"スに残ります。"
+
+#: src/Admin/Settings.php:1584
+msgid "Show comment author names as plain text, without a link to their URL"
+msgstr "コメント投稿者名を、URL へのリンクなしのプレーンテキストで表示する"
+
+#: src/Admin/Settings.php:1584
+msgid ""
+"Takes away the main incentive for link-spam comments; commenters' links are "
+"only ever useful on a very open community blog."
+msgstr ""
+"リンクスパムコメントの主な動機をなくします。コメント投稿者のリンクが役立つの"
+"は、非常にオープンなコミュニティブログだけです。"
+
+#: src/Admin/Settings.php:1586
+msgid "Database and admin load"
+msgstr "データベースと管理画面の負荷"
+
+#: src/Admin/Settings.php:1587
+msgid "Post revisions to keep"
+msgstr "保持する投稿リビジョン数"
+
+#: src/Admin/Settings.php:1587
+msgid ""
+"Leave empty for WordPress' own default (unlimited). 0 disables revisions "
+"entirely — only do that if nobody ever needs to roll back an edit."
+msgstr ""
+"空欄にすると WordPress 標準のデフォルト (無制限) になります。0 にするとリビ"
+"ジョンが完全に無効になります。編集内容を元に戻す必要が誰にもない場合にのみ設"
+"定してください。"
+
+#: src/Admin/Settings.php:1588
+msgid "Autosave interval (seconds)"
+msgstr "自動保存の間隔 (秒)"
+
+#: src/Admin/Settings.php:1588
+msgid "Leave empty for WordPress' own default (60 seconds)."
+msgstr "空欄にすると WordPress 標準のデフォルト (60秒) になります。"
+
+#: src/Admin/Settings.php:1591
+msgid "Heartbeat API"
+msgstr "Heartbeat API"
+
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1906
+msgid "Leave as-is"
+msgstr "そのままにする"
+
+#: src/Admin/Settings.php:1594
+msgid "Disable everywhere in wp-admin except the post editor"
+msgstr "投稿エディター以外の wp-admin 全体で無効にする"
+
+#: src/Admin/Settings.php:1595
+msgid "Disable on the public site"
+msgstr "公開サイトで無効にする"
+
+#: src/Admin/Settings.php:1596
+msgid "Disable everywhere"
+msgstr "すべての場所で無効にする"
+
+#: src/Admin/Settings.php:1600
+msgid ""
+"The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
+"the dashboard widgets. Only needed in the editor: switching it off elsewhere "
+"saves server load, switching it off there too means no post-lock warning "
+"when two people edit the same post."
+msgstr ""
+"Heartbeat は、投稿のロック、自動保存、ダッシュボードウィジェットのために、タ"
+"イマーで admin-ajax.php をポーリングします。必要なのはエディターだけです。他"
+"の場所でオフにするとサーバー負荷が減ります。エディターでもオフにすると、2人が"
+"同じ投稿を編集していても投稿ロックの警告が表示されません。"
+
+#: src/Admin/Settings.php:1601
+msgid "Heartbeat frequency (seconds)"
+msgstr "Heartbeat の頻度 (秒)"
+
+#: src/Admin/Settings.php:1601
+msgid ""
+"Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
+"disabled above."
+msgstr ""
+"空欄にすると WordPress 標準のデフォルトになります。上で Heartbeat が完全に無"
+"効になっている場合は無視されます。"
+
+#: src/Admin/Settings.php:1602
+msgid ""
+"Remove the WordPress news, events and Quick Draft boxes from the dashboard"
+msgstr ""
+"ダッシュボードから WordPress ニュース、イベント、クイックドラフトのボックスを"
+"削除する"
+
+#: src/Admin/Settings.php:1602
+msgid ""
+"Only affects the admin dashboard; the boxes load external content on every "
+"dashboard visit."
+msgstr ""
+"管理ダッシュボードにのみ影響します。これらのボックスは、ダッシュボードを開く"
+"たびに外部コンテンツを読み込みます。"
+
+#: src/Admin/Settings.php:1605
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: src/Admin/Settings.php:1606
+msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
+msgstr ""
+"カートフラグメントを無効にする (wc-ajax=get_refreshed_fragments リクエスト)"
+
+#: src/Admin/Settings.php:1606
+msgid ""
+"Only needed if a mini-cart or cart counter must update live on every page "
+"without a reload."
+msgstr ""
+"ミニカートやカートの個数表示を、再読み込みなしですべてのページでリアルタイム"
+"に更新する必要がある場合にのみ必要です。"
+
+#: src/Admin/Settings.php:1607
+msgid ""
+"Only load WooCommerce scripts/styles on shop, cart, checkout and account "
+"pages"
+msgstr ""
+"ショップ、カート、チェックアウト、アカウントのページでのみ WooCommerce のスク"
+"リプト / スタイルを読み込む"
+
+#: src/Admin/Settings.php:1607
+msgid ""
+"Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
+"buttons) on other pages."
+msgstr ""
+"他のページで WooCommerce のブロックやショートコード (例: カートに追加ボタン) "
+"を使用する場合にのみ必要です。"
+
+#: src/Admin/Settings.php:1622
+msgid ""
+"Response headers that tell browsers how to treat your pages. Each one can be "
+"switched on individually. Use \"Check headers now\" below the Save button to "
+"see what your site actually sends — including headers sent twice because a "
+"security plugin or the web server sends the same ones."
+msgstr ""
+"ブラウザーにページの扱い方を伝えるレスポンスヘッダーです。それぞれ個別にオン"
+"にできます。保存ボタンの下にある「ヘッダーを今すぐチェック」を使うと、サイト"
+"が実際に送信している内容を確認できます。セキュリティプラグインとウェブサー"
+"バーが同じヘッダーを送信するために二重に送信されているヘッダーも確認できま"
+"す。"
+
+#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+msgid "Send X-Content-Type-Options: nosniff"
+msgstr "X-Content-Type-Options: nosniff を送信する"
+
+#: src/Admin/Settings.php:1627
+msgid ""
+"Stops browsers from guessing a file's type against the declared Content-"
+"Type. Safe to enable on practically every site."
+msgstr ""
+"ブラウザーが宣言された Content-Type に反してファイルの種類を推測するのを防ぎ"
+"ます。ほぼすべてのサイトで安全に有効にできます。"
+
+#: src/Admin/Settings.php:1630
+msgid "Send the Referrer-Policy header"
+msgstr "Referrer-Policy ヘッダーを送信する"
+
+#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
+#: src/Admin/Settings.php:1682
+msgid "Policy"
+msgstr "ポリシー"
+
+#: src/Admin/Settings.php:1637
+msgid ""
+"How much of the page address is passed on when a visitor follows a link. "
+"\"strict-origin-when-cross-origin\" is the current browser default and a "
+"sensible choice; analytics or affiliate partners that need the full address "
+"on cross-site links may need a looser value."
+msgstr ""
+"訪問者がリンクをたどったときに、ページのアドレスのどこまでが渡されるかを指定"
+"します。「strict-origin-when-cross-origin」は現在のブラウザーのデフォルトで、"
+"妥当な選択です。サイト間リンクで完全なアドレスを必要とする解析ツールやアフィ"
+"リエイトパートナーには、より緩い値が必要な場合があります。"
+
+#: src/Admin/Settings.php:1640
+msgid "Send the X-Frame-Options header"
+msgstr "X-Frame-Options ヘッダーを送信する"
+
+#: src/Admin/Settings.php:1645
+msgid "SAMEORIGIN (recommended)"
+msgstr "SAMEORIGIN (推奨)"
+
+#: src/Admin/Settings.php:1646
+msgid "DENY"
+msgstr "DENY"
+
+#: src/Admin/Settings.php:1650
+msgid ""
+"Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
+"DENY blocks all framing, which also stops your own page builder's or "
+"customizer's preview from working on the front end."
+msgstr ""
+"クリックジャッキングから保護します。SAMEORIGIN は自サイトによるフレーム表示を"
+"許可し、DENY はすべてのフレーム表示をブロックします。後者では、ページビルダー"
+"やカスタマイザーのフロントエンドでのプレビューも動作しなくなります。"
+
+#: src/Admin/Settings.php:1653
+msgid "Send the Permissions-Policy header"
+msgstr "Permissions-Policy ヘッダーを送信する"
+
+#: src/Admin/Settings.php:1660
+msgid ""
+"Switches off browser features for your pages. The default turns off "
+"geolocation, camera and microphone — remove an entry if your site uses it "
+"(e.g. a store locator needs geolocation)."
+msgstr ""
+"ページでブラウザー機能をオフにします。デフォルトでは位置情報、カメラ、マイク"
+"がオフになります。サイトで使用する場合は、そのエントリーを削除してください "
+"(例: 店舗検索には位置情報が必要です)。"
+
+#: src/Admin/Settings.php:1663
+msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
+msgstr "Strict-Transport-Security ヘッダーを送信する (HTTPS 経由でのみ送信)"
+
+#: src/Admin/Settings.php:1666
+msgid "max-age (seconds)"
+msgstr "max-age (秒)"
+
+#: src/Admin/Settings.php:1669
+msgid ""
+"How long browsers remember to use HTTPS only. 31536000 = one year "
+"(recommended once HTTPS works everywhere)."
+msgstr ""
+"ブラウザーが HTTPS のみを使用することを記憶する期間です。31536000 = 1年 (すべ"
+"ての場所で HTTPS が動作するようになったら推奨)。"
+
+#: src/Admin/Settings.php:1671
+msgid "Include subdomains (includeSubDomains)"
+msgstr "サブドメインを含める (includeSubDomains)"
+
+#: src/Admin/Settings.php:1672
+msgid ""
+"Applies HSTS to every subdomain. Only enable it if every subdomain serves "
+"HTTPS."
+msgstr ""
+"HSTS をすべてのサブドメインに適用します。すべてのサブドメインが HTTPS を提供"
+"している場合にのみ有効にしてください。"
+
+#: src/Admin/Settings.php:1673
+msgid "Allow preloading (preload)"
+msgstr "プリロードを許可する (preload)"
+
+#: src/Admin/Settings.php:1674
+msgid ""
+"Marks the domain for the browsers' built-in HSTS list; needs "
+"includeSubDomains and a max-age of at least one year, and is hard to undo — "
+"submit the domain at hstspreload.org afterwards. HSTS itself is cached by "
+"browsers for the whole max-age, so make sure HTTPS works sitewide first."
+msgstr ""
+"ドメインをブラウザー組み込みの HSTS リストの対象にします。includeSubDomains "
+"と1年以上の max-age が必要で、元に戻すのは困難です。その後 hstspreload.org で"
+"ドメインを申請してください。HSTS 自体は max-age の全期間にわたってブラウザー"
+"にキャッシュされるため、まずサイト全体で HTTPS が動作することを確認してくださ"
+"い。"
+
+#: src/Admin/Settings.php:1677
+msgid ""
+"Send the Content-Security-Policy header (public pages only, never wp-admin "
+"or the login screen)"
+msgstr ""
+"Content-Security-Policy ヘッダーを送信する (公開ページのみ。wp-admin とログイ"
+"ン画面には送信しません)"
+
+#: src/Admin/Settings.php:1678
+msgid "Report-only mode (recommended while tuning)"
+msgstr "レポート専用モード (調整中は推奨)"
+
+#: src/Admin/Settings.php:1679
+msgid ""
+"In report-only mode the browser only logs violations in its developer "
+"console and blocks nothing. Switch it off once you have confirmed that "
+"nothing on your site is reported."
+msgstr ""
+"レポート専用モードでは、ブラウザーは違反を開発者コンソールに記録するだけで、"
+"何もブロックしません。サイト上で報告されるものがないことを確認したらオフにし"
+"てください。"
+
+#: src/Admin/Settings.php:1685
+msgid ""
+"The default suits a typical WordPress site (inline scripts/styles allowed, "
+"https images and embeds). Add the hosts you really load from, e.g. "
+"fonts.googleapis.com in style-src and fonts.gstatic.com in font-src for "
+"Google Fonts, or your analytics and video providers."
+msgstr ""
+"デフォルトは一般的な WordPress サイトに適しています (インラインのスクリプ"
+"ト / スタイルを許可、https の画像と埋め込み)。実際に読み込むホストを追加して"
+"ください。たとえば Google Fonts では style-src に fonts.googleapis.com、font-"
+"src に fonts.gstatic.com、あるいは解析や動画の提供元などです。"
+
+#: src/Admin/Settings.php:1689
+msgid "Static files (CSS, JavaScript, images, fonts)"
+msgstr "静的ファイル (CSS、JavaScript、画像、フォント)"
+
+#: src/Admin/Settings.php:1690
+msgid ""
+"The headers above are sent by PHP, but the web server answers CSS, "
+"JavaScript, WebP and other images, fonts and media files on its own, without "
+"running PHP — so they never get these headers. Switch this on to send the "
+"headers above (except the Content-Security-Policy, which only governs pages) "
+"with those files too."
+msgstr ""
+"上記のヘッダーは PHP が送信しますが、ウェブサーバーは CSS、JavaScript、WebP "
+"などの画像、フォント、メディアファイルに PHP を実行せずに直接応答するため、こ"
+"れらのファイルにはヘッダーが付きません。これをオンにすると、それらのファイル"
+"にも上記のヘッダーが送信されます (ページにのみ適用される Content-Security-"
+"Policy を除く)。"
+
+#: src/Admin/Settings.php:1692
+msgid "Also send the headers above with static files"
+msgstr "静的ファイルにも上記のヘッダーを送信する"
+
+#: src/Admin/Settings.php:1693
+msgid ""
+"This needs web-server configuration. On Apache and LiteSpeed the rules are "
+"written to .htaccess with the button below the Save button; on nginx you "
+"copy the shown block into the server configuration. Save the checkbox first."
+msgstr ""
+"ウェブサーバーの設定が必要です。Apache と LiteSpeed では、保存ボタンの下のボ"
+"タンでルールが .htaccess に書き込まれます。nginx では、表示されたブロックを"
+"サーバー設定にコピーします。先にチェックボックスを保存してください。"
+
+#: src/Admin/Settings.php:1704
+msgid "Check headers now"
+msgstr "ヘッダーを今すぐチェック"
+
+#: src/Admin/Settings.php:1736
+msgid "Home page"
+msgstr "ホームページ"
+
+#: src/Admin/Settings.php:1760
+msgid ""
+"The check requests your home page and one stylesheet, one script and one "
+"image from the server itself; a CDN or caching layer in front of the site "
+"may add or remove headers that this request does or doesn't see. For pages "
+"only one of the two CSP rows is expected to be sent; static files never get "
+"a CSP from this plugin."
+msgstr ""
+"このチェックでは、サーバー自身にホームページと、スタイルシート、スクリプト、"
+"画像を1つずつリクエストします。サイトの前段にある CDN やキャッシュ層が、この"
+"リクエストで見える (または見えない) ヘッダーを追加または削除する場合がありま"
+"す。ページについては、2つの CSP の行のうち一方のみが送信される想定です。静的"
+"ファイルには、このプラグインから CSP が送信されることはありません。"
+
+#: src/Admin/Settings.php:1774
+msgid "Stylesheet (CSS)"
+msgstr "スタイルシート (CSS)"
+
+#: src/Admin/Settings.php:1775
+msgid "Script (JavaScript)"
+msgstr "スクリプト (JavaScript)"
+
+#: src/Admin/Settings.php:1776
+msgid "Image (WebP, PNG, JPEG)"
+msgstr "画像 (WebP、PNG、JPEG)"
+
+#: src/Admin/Settings.php:1806
+msgid "Header"
+msgstr "ヘッダー"
+
+#: src/Admin/Settings.php:1806
+msgid "Value sent"
+msgstr "送信された値"
+
+#: src/Admin/Settings.php:1811
+msgid "sent, as configured"
+msgstr "設定どおりに送信されています"
+
+#: src/Admin/Settings.php:1814
+msgid "sent more than once — another plugin or the server sends it too"
+msgstr "複数回送信されています — 他のプラグインまたはサーバーも送信しています"
+
+#: src/Admin/Settings.php:1817
+msgid ""
+"arrives with a different value than configured — a CDN, proxy or the web "
+"server replaces it"
+msgstr ""
+"設定とは異なる値で届いています — CDN、プロキシ、またはウェブサーバーが置き換"
+"えています"
+
+#: src/Admin/Settings.php:1820
+msgid "configured, but not arriving — a cache or the server strips it"
+msgstr ""
+"設定されていますが、届いていません — キャッシュまたはサーバーが取り除いていま"
+"す"
+
+#: src/Admin/Settings.php:1823
+msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
+msgstr ""
+"送信されていますが、このプラグインによるものではありません (他のプラグイン、"
+"サーバー、または CDN)"
+
+#: src/Admin/Settings.php:1826
+msgid "not configured, not sent"
+msgstr "未設定で、送信されていません"
+
+#: src/Admin/Settings.php:1842
+msgid "Headers for static files"
+msgstr "静的ファイル用のヘッダー"
+
+#: src/Admin/Settings.php:1845
+msgid ""
+"Switched off. Tick \"Also send the headers above with static files\", save, "
+"and the rules for CSS, JavaScript, WebP and other files appear here."
+msgstr ""
+"オフになっています。「静的ファイルにも上記のヘッダーを送信する」にチェックし"
+"て保存すると、CSS、JavaScript、WebP などのファイル用のルールがここに表示され"
+"ます。"
+
+#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
+msgid ".htaccess updated."
+msgstr ".htaccess を更新しました。"
+
+#: src/Admin/Settings.php:1863
+msgid ""
+"None of the headers above is switched on, so there is nothing to send with "
+"static files."
+msgstr ""
+"上記のヘッダーはどれもオンになっていないため、静的ファイルに送信するものがあ"
+"りません。"
+
+#: src/Admin/Settings.php:1868
+msgid ""
+"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+"in .htaccess (together with the Server tab's compression and caching rules). "
+"Needs mod_headers, which most hosts have."
+msgstr ""
+"Apache/LiteSpeed: これらのルールは、このプラグインが .htaccess に保持するブ"
+"ロックの一部です (サーバータブの圧縮とキャッシュのルールとともに)。ほとんどの"
+"ホストにある mod_headers が必要です。"
+
+#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1977
+msgid "Apply to .htaccess"
+msgstr ".htaccess に適用"
+
+#: src/Admin/Settings.php:1879
+msgid ""
+"This server does not look like Apache or LiteSpeed, so .htaccess has no "
+"effect. For nginx, add this block to the server configuration and reload "
+"nginx. Note that nginx drops the headers of the surrounding block inside a "
+"location with its own add_header, so repeat any others here (for example "
+"Cache-Control)."
+msgstr ""
+"このサーバーは Apache または LiteSpeed ではないようなので、.htaccess は効果が"
+"ありません。nginx の場合は、このブロックをサーバー設定に追加して nginx を再読"
+"み込みしてください。nginx では、独自の add_header を持つ location 内で外側の"
+"ブロックのヘッダーが破棄されるため、他のもの (例: Cache-Control) もここで繰り"
+"返し指定してください。"
+
+#: src/Admin/Settings.php:1889
+msgid "Redirects & URL normalization"
+msgstr "リダイレクトと URL の正規化"
+
+#: src/Admin/Settings.php:1891
+msgid "Redirect HTTP to HTTPS"
+msgstr "HTTP を HTTPS にリダイレクトする"
+
+#: src/Admin/Settings.php:1894
+msgid "WWW ↔ non-WWW"
+msgstr "WWW ↔ non-WWW"
+
+#: src/Admin/Settings.php:1897
+msgid "Redirect to www."
+msgstr "www. にリダイレクトする"
+
+#: src/Admin/Settings.php:1898
+msgid "Redirect to the bare domain (non-www)"
+msgstr "ドメイン単体 (non-www) にリダイレクトする"
+
+#: src/Admin/Settings.php:1904
+msgid "Trailing slash"
+msgstr "末尾のスラッシュ"
+
+#: src/Admin/Settings.php:1907
+msgid "Force a trailing slash"
+msgstr "末尾のスラッシュを強制する"
+
+#: src/Admin/Settings.php:1908
+msgid "Remove the trailing slash"
+msgstr "末尾のスラッシュを削除する"
+
+#: src/Admin/Settings.php:1912
+msgid "Collapse duplicate slashes in the URL path"
+msgstr "URL パス内の連続したスラッシュをまとめる"
+
+#: src/Admin/Settings.php:1914
+msgid "Response headers"
+msgstr "レスポンスヘッダー"
+
+#. translators: %s: link to the Security Headers page.
+#: src/Admin/Settings.php:1919
+#, php-format
+msgid ""
+"X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
+"Policy, HSTS and the Content-Security-Policy are configured on their own "
+"page: %s."
+msgstr ""
+"X-Content-Type-Options、X-Frame-Options、Referrer-Policy、Permissions-"
+"Policy、HSTS、Content-Security-Policy は専用のページで設定します: %s。"
+
+#: src/Admin/Settings.php:1923
+msgid "Send Access-Control-Allow-Origin (CORS)"
+msgstr "Access-Control-Allow-Origin (CORS) を送信する"
+
+#: src/Admin/Settings.php:1924
+msgid "Allowed origin"
+msgstr "許可するオリジン"
+
+#: src/Admin/Settings.php:1924
+msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
+msgstr ""
+"例: https://example.com — 空欄の場合、CORS ヘッダーはまったく送信されません"
+
+#: src/Admin/Settings.php:1925
+msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
+msgstr "WebP、AVIF、WOFF/WOFF2、JSON ファイルのアップロードを許可する"
+
+#: src/Admin/Settings.php:1927
+msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
+msgstr ""
+"Gzip、Brotli、ブラウザーキャッシュ、ホットリンク保護、ディレクトリ一覧表示"
+
+#: src/Admin/Settings.php:1927
+msgid ""
+"these need actual web-server configuration, not just a PHP hook — see below "
+"the Save button for how they're applied."
+msgstr ""
+"これらには PHP のフックだけでなく、実際のウェブサーバーの設定が必要です。適用"
+"方法は保存ボタンの下を参照してください。"
+
+#: src/Admin/Settings.php:1929
+msgid "Gzip compression"
+msgstr "Gzip 圧縮"
+
+#: src/Admin/Settings.php:1930
+msgid "Brotli compression (only takes effect if the server supports it)"
+msgstr "Brotli 圧縮 (サーバーが対応している場合のみ有効)"
+
+#: src/Admin/Settings.php:1931
+msgid "Browser caching (Expires / Cache-Control) for static assets"
+msgstr "静的アセットのブラウザーキャッシュ (Expires / Cache-Control)"
+
+#: src/Admin/Settings.php:1932
+msgid "Hotlink protection for images"
+msgstr "画像のホットリンク保護"
+
+#: src/Admin/Settings.php:1933
+msgid "Disable directory browsing (Options -Indexes)"
+msgstr "ディレクトリ一覧表示を無効にする (Options -Indexes)"
+
+#: src/Admin/Settings.php:1949
+msgid ""
+"This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
+"effect here (this is normal on Nginx). Paste the rules below into your "
+"server's own configuration and reload it instead — this plugin can't do that "
+"part for you."
+msgstr ""
+"このサーバーは Apache または LiteSpeed ではないようなので、ここで"
+"は .htaccess は効果がありません (Nginx では通常のことです)。代わりに、下の"
+"ルールをサーバー自体の設定に貼り付けて再読み込みしてください。この部分はプラ"
+"グインでは行えません。"
+
+#: src/Admin/Settings.php:1951
+msgid ""
+"Writes the rules below into a marked block in this site's .htaccess (only "
+"that block is ever touched), using the checkboxes above — save them first, "
+"then apply."
+msgstr ""
+"上のチェックボックスの設定に基づき、下のルールをこのサイトの .htaccess 内の目"
+"印付きブロックに書き込みます (変更されるのはそのブロックのみです)。先にチェッ"
+"クボックスを保存してから適用してください。"
+
+#: src/Admin/Settings.php:1970
+msgid ""
+"(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
+"first.)"
+msgstr ""
+"(現在、.htaccess を使用するトグルは有効になっていません。先に上のチェックボッ"
+"クスを保存してください。)"
+
+#: src/Crawl/IndexNow.php:133
+msgid "Publish/update"
+msgstr "公開 / 更新"
+
+#. translators: %d: HTTP status code returned by the IndexNow endpoint.
+#: src/Crawl/IndexNow.php:249
+#, php-format
+msgid "IndexNow responded with HTTP %d."
+msgstr "IndexNow が HTTP %d で応答しました。"
+
+#: src/Crawl/Redirects.php:81
+msgid "This content is no longer available."
+msgstr "このコンテンツは利用できなくなりました。"
+
+#. translators: %s: detected hostname.
+#: src/Crawl/StagingProtection.php:123
+#, php-format
+msgid ""
+"Cyrus SEO Toolkit: \"%s\" looks like a staging or development site. If it "
+"is, search engines could index it and compete with your real site."
+msgstr ""
+"Cyrus SEO Toolkit: 「%s」はステージングまたは開発サイトのようです。そうである"
+"場合、検索エンジンにインデックスされ、本番サイトと競合する可能性があります。"
+
+#: src/Crawl/StagingProtection.php:131
+msgid "Noindex this entire site now"
+msgstr "サイト全体を今すぐ noindex にする"
+
+#: src/Crawl/StagingProtection.php:133
+msgid "Dismiss (this is fine)"
+msgstr "閉じる (問題ありません)"
+
+#: src/Frontend/Blocks.php:74
+msgid "Add item"
+msgstr "項目を追加"
+
+#: src/Frontend/Blocks.php:79
+msgid "Choose image"
+msgstr "画像を選択"
+
+#: src/Frontend/Blocks.php:80
+msgid "Shown on the page and added to the structured data (JSON-LD)."
+msgstr "ページに表示され、構造化データ (JSON-LD) にも追加されます。"
+
+#: src/Frontend/Blocks.php:90
+msgid "The trail from the home page to the current page."
+msgstr "ホームページから現在のページまでの経路。"
+
+#: src/Import/Batch.php:349
+msgid "Redirects were found but are not migrated by this plugin."
+msgstr "リダイレクトが見つかりましたが、このプラグインでは移行されません。"
+
+#: src/Meta/TitleDescription.php:278
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#. translators: %d: page number.
+#: src/Meta/TitleDescription.php:283
+#, php-format
+msgid "Page %d"
+msgstr "%d ページ"
+
+#: src/Performance/Htaccess.php:196
+msgid ""
+"This server doesn't appear to be Apache or LiteSpeed — .htaccess has no "
+"effect here. Use the shown snippet in your server's own configuration "
+"instead."
+msgstr ""
+"このサーバーは Apache または LiteSpeed ではないようです。ここでは .htaccess "
+"は効果がありません。代わりに、表示されたスニペットをサーバー自体の設定で使用"
+"してください。"
+
+#: src/Performance/Htaccess.php:207
+msgid ""
+".htaccess doesn't exist and its directory isn't writable by PHP — create the "
+"file manually and try again."
+msgstr ""
+".htaccess が存在せず、そのディレクトリも PHP から書き込めません。ファイルを手"
+"動で作成してから、もう一度お試しください。"
+
+#: src/Performance/Htaccess.php:213
+msgid ""
+".htaccess isn't writable by PHP — fix its file permissions and try again."
+msgstr ""
+".htaccess は PHP から書き込めません。ファイルのパーミッションを修正してから、"
+"もう一度お試しください。"
+
+#: src/Performance/Htaccess.php:225
+msgid "Writing to .htaccess failed for an unknown reason."
+msgstr "不明な理由により、.htaccess への書き込みに失敗しました。"
+
+#: src/Performance/Optimizations.php:557
+msgid "No feed available, please visit our homepage."
+msgstr "利用できるフィードがありません。ホームページをご覧ください。"
+
+#: src/Performance/Optimizations.php:615
+msgid "The REST API is restricted to logged-in users on this site."
+msgstr "このサイトでは、REST API はログイン中のユーザーに制限されています。"
+
+#: src/Performance/Optimizations.php:798
+msgid "The username or password is incorrect."
+msgstr "ユーザー名またはパスワードが正しくありません。"
+
+#. translators: %d: HTTP status code.
+#: src/Performance/ResourceHintScanner.php:75
+#, php-format
+msgid "The homepage returned HTTP %d."
+msgstr "ホームページが HTTP %d を返しました。"
+
+#: src/Schema/ContentTypes.php:51
+msgid "FAQ (structured data)"
+msgstr "FAQ (構造化データ)"
+
+#: src/Schema/ContentTypes.php:52
+msgid "Questions and answers, shown on the page and marked up as FAQ."
+msgstr "ページに表示され、FAQ としてマークアップされる質問と回答。"
+
+#: src/Schema/ContentTypes.php:55
+msgid "Questions and answers"
+msgstr "質問と回答"
+
+#: src/Schema/ContentTypes.php:60
+msgid "How-to (structured data)"
+msgstr "ハウツー (構造化データ)"
+
+#: src/Schema/ContentTypes.php:61
+msgid "Step-by-step instructions, shown on the page and marked up as HowTo."
+msgstr "ページに表示され、HowTo としてマークアップされる手順ごとの説明。"
+
+#: src/Schema/ContentTypes.php:65 src/Schema/ContentTypes.php:80
+#: src/Schema/ContentTypes.php:99
+msgid "Short description"
+msgstr "短い説明"
+
+#: src/Schema/ContentTypes.php:67
+msgid "Total time (minutes)"
+msgstr "所要時間の合計 (分)"
+
+#: src/Schema/ContentTypes.php:68 src/Schema/ContentTypes.php:1154
+msgid "Materials"
+msgstr "材料"
+
+#: src/Schema/ContentTypes.php:69 src/Schema/ContentTypes.php:1157
+msgid "Tools"
+msgstr "道具"
+
+#: src/Schema/ContentTypes.php:70 src/Schema/ContentTypes.php:1160
+msgid "Steps"
+msgstr "手順"
+
+#: src/Schema/ContentTypes.php:70 src/Schema/ContentTypes.php:89
+msgid "One step per entry, in order."
+msgstr "1エントリーにつき1つの手順を、順番に入力します。"
+
+#: src/Schema/ContentTypes.php:75
+msgid "Recipe (structured data)"
+msgstr "レシピ (構造化データ)"
+
+#: src/Schema/ContentTypes.php:76
+msgid "A recipe card, shown on the page and marked up as Recipe."
+msgstr "ページに表示され、Recipe としてマークアップされるレシピカード。"
+
+#: src/Schema/ContentTypes.php:79
+msgid "Recipe name"
+msgstr "レシピ名"
+
+#: src/Schema/ContentTypes.php:82
+msgid "Preparation time (minutes)"
+msgstr "準備時間 (分)"
+
+#: src/Schema/ContentTypes.php:83
+msgid "Cooking time (minutes)"
+msgstr "調理時間 (分)"
+
+#: src/Schema/ContentTypes.php:84
+msgid "Yield"
+msgstr "分量"
+
+#: src/Schema/ContentTypes.php:84
+msgid "e.g. 4 servings"
+msgstr "例: 4人分"
+
+#: src/Schema/ContentTypes.php:85 src/Schema/ContentTypes.php:218
+msgid "Category"
+msgstr "カテゴリー"
+
+#: src/Schema/ContentTypes.php:85
+msgid "e.g. Main course"
+msgstr "例: メインディッシュ"
+
+#: src/Schema/ContentTypes.php:86 src/Schema/ExtraContentTypes.php:335
+msgid "Cuisine"
+msgstr "料理のジャンル"
+
+#: src/Schema/ContentTypes.php:86 src/Schema/ExtraContentTypes.php:335
+msgid "e.g. Italian"
+msgstr "例: イタリアン"
+
+#: src/Schema/ContentTypes.php:87
+msgid "Calories per serving"
+msgstr "1人分のカロリー"
+
+#: src/Schema/ContentTypes.php:87
+msgid "e.g. 320 calories"
+msgstr "例: 320 kcal"
+
+#: src/Schema/ContentTypes.php:88 src/Schema/ContentTypes.php:1189
+msgid "Ingredients"
+msgstr "材料"
+
+#: src/Schema/ContentTypes.php:89 src/Schema/ContentTypes.php:1192
+msgid "Instructions"
+msgstr "作り方"
+
+#: src/Schema/ContentTypes.php:94
+msgid "Event (structured data)"
+msgstr "イベント (構造化データ)"
+
+#: src/Schema/ContentTypes.php:95
+msgid ""
+"Date, place and tickets of an event, shown on the page and marked up as "
+"Event."
+msgstr ""
+"ページに表示され、Event としてマークアップされるイベントの日時、場所、チケッ"
+"ト。"
+
+#: src/Schema/ContentTypes.php:98 src/Schema/ExtraContentTypes.php:1351
+msgid "Event name"
+msgstr "イベント名"
+
+#: src/Schema/ContentTypes.php:100 src/Schema/ContentTypes.php:1210
+#: src/Schema/ExtraContentTypes.php:1356
+msgid "Starts"
+msgstr "開始"
+
+#: src/Schema/ContentTypes.php:101 src/Schema/ContentTypes.php:1211
+#: src/Schema/ExtraContentTypes.php:1357
+msgid "Ends"
+msgstr "終了"
+
+#: src/Schema/ContentTypes.php:108 src/Schema/ExtraContentTypes.php:1364
+msgid "Scheduled"
+msgstr "予定どおり開催"
+
+#: src/Schema/ContentTypes.php:109 src/Schema/ExtraContentTypes.php:1365
+msgid "Cancelled"
+msgstr "中止"
+
+#: src/Schema/ContentTypes.php:110 src/Schema/ExtraContentTypes.php:1366
+msgid "Postponed"
+msgstr "延期"
+
+#: src/Schema/ContentTypes.php:111 src/Schema/ExtraContentTypes.php:1367
+msgid "Rescheduled"
+msgstr "日程変更"
+
+#: src/Schema/ContentTypes.php:112
+msgid "Moved online"
+msgstr "オンラインに変更"
+
+#: src/Schema/ContentTypes.php:118
+msgid "Attendance"
+msgstr "参加形式"
+
+#: src/Schema/ContentTypes.php:122
+msgid "In person"
+msgstr "対面"
+
+#: src/Schema/ContentTypes.php:123 src/Schema/ContentTypes.php:1213
+msgid "Online"
+msgstr "オンライン"
+
+#: src/Schema/ContentTypes.php:124
+msgid "In person and online"
+msgstr "対面とオンライン"
+
+#: src/Schema/ContentTypes.php:128 src/Schema/ExtraContentTypes.php:1371
+msgid "Venue name"
+msgstr "会場名"
+
+#: src/Schema/ContentTypes.php:129 src/Schema/ExtraContentTypes.php:1372
+msgid "Venue address"
+msgstr "会場の住所"
+
+#: src/Schema/ContentTypes.php:130
+msgid "Online link"
+msgstr "オンラインのリンク"
+
+#: src/Schema/ContentTypes.php:131 src/Schema/ContentTypes.php:1214
+msgid "Organizer"
+msgstr "主催者"
+
+#: src/Schema/ContentTypes.php:132
+msgid "Organizer website"
+msgstr "主催者のウェブサイト"
+
+#: src/Schema/ContentTypes.php:134 src/Schema/ExtraContentTypes.php:1374
+msgid "Ticket price"
+msgstr "チケット価格"
+
+#: src/Schema/ContentTypes.php:134 src/Schema/ExtraContentTypes.php:1374
+msgid "e.g. 25 (0 for free)"
+msgstr "例: 25 (無料の場合は 0)"
+
+#: src/Schema/ContentTypes.php:135 src/Schema/ContentTypes.php:240
+#: src/Schema/ExtraContentTypes.php:80 src/Schema/ExtraContentTypes.php:181
+#: src/Schema/ExtraContentTypes.php:373 src/Schema/ExtraContentTypes.php:658
+#: src/Schema/ExtraContentTypes.php:731 src/Schema/ExtraContentTypes.php:931
+#: src/Schema/ExtraContentTypes.php:1127 src/Schema/ExtraContentTypes.php:1249
+#: src/Schema/ExtraContentTypes.php:1375
+msgid "Currency"
+msgstr "通貨"
+
+#: src/Schema/ContentTypes.php:136 src/Schema/ExtraContentTypes.php:1376
+msgid "Ticket link"
+msgstr "チケットのリンク"
+
+#: src/Schema/ContentTypes.php:141
+msgid "Job posting (structured data)"
+msgstr "求人情報 (構造化データ)"
+
+#: src/Schema/ContentTypes.php:142
+msgid "A job ad, shown on the page and marked up as JobPosting."
+msgstr "ページに表示され、JobPosting としてマークアップされる求人広告。"
+
+#: src/Schema/ContentTypes.php:145 src/Schema/ExtraContentTypes.php:235
+#: src/Schema/ExtraContentTypes.php:1084
+msgid "Job title"
+msgstr "職種名"
+
+#: src/Schema/ContentTypes.php:146
+msgid "Job description"
+msgstr "仕事内容"
+
+#: src/Schema/ContentTypes.php:147
+msgid "Posted on"
+msgstr "掲載日"
+
+#: src/Schema/ContentTypes.php:148 src/Schema/ContentTypes.php:1248
+msgid "Apply until"
+msgstr "応募締切"
+
+#: src/Schema/ContentTypes.php:151
+msgid "Employment type"
+msgstr "雇用形態"
+
+#: src/Schema/ContentTypes.php:155
+msgid "Full time"
+msgstr "フルタイム"
+
+#: src/Schema/ContentTypes.php:156
+msgid "Part time"
+msgstr "パートタイム"
+
+#: src/Schema/ContentTypes.php:157
+msgid "Contractor"
+msgstr "業務委託"
+
+#: src/Schema/ContentTypes.php:158
+msgid "Temporary"
+msgstr "臨時"
+
+#: src/Schema/ContentTypes.php:159
+msgid "Internship"
+msgstr "インターン"
+
+#: src/Schema/ContentTypes.php:160
+msgid "Volunteer"
+msgstr "ボランティア"
+
+#: src/Schema/ContentTypes.php:161
+msgid "Per diem"
+msgstr "日給"
+
+#: src/Schema/ContentTypes.php:162 src/Schema/ExtraContentTypes.php:123
+msgid "Other"
+msgstr "その他"
+
+#: src/Schema/ContentTypes.php:166
+msgid "Hiring company"
+msgstr "採用企業"
+
+#: src/Schema/ContentTypes.php:167
+msgid "Company website"
+msgstr "企業のウェブサイト"
+
+#: src/Schema/ContentTypes.php:168
+msgid "Company logo"
+msgstr "企業ロゴ"
+
+#: src/Schema/ContentTypes.php:169
+msgid "Fully remote"
+msgstr "完全リモート"
+
+#: src/Schema/ContentTypes.php:173 src/Schema/ExtraContentTypes.php:1559
+msgid "State / region"
+msgstr "都道府県 / 地域"
+
+#: src/Schema/ContentTypes.php:174 src/Schema/ExtraContentTypes.php:245
+#: src/Schema/ExtraContentTypes.php:1560
+msgid "Country (2-letter code)"
+msgstr "国 (2文字のコード)"
+
+#: src/Schema/ContentTypes.php:175
+msgid "Salary from"
+msgstr "給与の下限"
+
+#: src/Schema/ContentTypes.php:176
+msgid "Salary up to"
+msgstr "給与の上限"
+
+#: src/Schema/ContentTypes.php:177
+msgid "Salary currency"
+msgstr "給与の通貨"
+
+#: src/Schema/ContentTypes.php:180 src/Schema/ExtraContentTypes.php:1130
+msgid "Salary per"
+msgstr "給与の単位"
+
+#: src/Schema/ContentTypes.php:184 src/Schema/ExtraContentTypes.php:1134
+msgid "Year"
+msgstr "年"
+
+#: src/Schema/ContentTypes.php:185 src/Schema/ExtraContentTypes.php:1135
+msgid "Month"
+msgstr "月"
+
+#: src/Schema/ContentTypes.php:186 src/Schema/ExtraContentTypes.php:1136
+msgid "Week"
+msgstr "週"
+
+#: src/Schema/ContentTypes.php:187 src/Schema/ExtraContentTypes.php:1137
+msgid "Day"
+msgstr "日"
+
+#: src/Schema/ContentTypes.php:188 src/Schema/ExtraContentTypes.php:1138
+msgid "Hour"
+msgstr "時間"
+
+#: src/Schema/ContentTypes.php:192
+msgid "Application link"
+msgstr "応募リンク"
+
+#: src/Schema/ContentTypes.php:197
+msgid "Course (structured data)"
+msgstr "コース (構造化データ)"
+
+#: src/Schema/ContentTypes.php:198
+msgid "A course or training, shown on the page and marked up as Course."
+msgstr "ページに表示され、Course としてマークアップされる講座や研修。"
+
+#: src/Schema/ContentTypes.php:201
+msgid "Course name"
+msgstr "コース名"
+
+#: src/Schema/ContentTypes.php:203 src/Schema/ContentTypes.php:1264
+#: src/Schema/ExtraContentTypes.php:369 src/Schema/ExtraContentTypes.php:1311
+msgid "Provider"
+msgstr "提供元"
+
+#: src/Schema/ContentTypes.php:204 src/Schema/ExtraContentTypes.php:370
+#: src/Schema/ExtraContentTypes.php:1312
+msgid "Provider website"
+msgstr "提供元のウェブサイト"
+
+#: src/Schema/ContentTypes.php:209
+msgid "Software (structured data)"
+msgstr "ソフトウェア (構造化データ)"
+
+#: src/Schema/ContentTypes.php:210
+msgid ""
+"An app or program, shown on the page and marked up as SoftwareApplication."
+msgstr ""
+"ページに表示され、SoftwareApplication としてマークアップされるアプリやプログ"
+"ラム。"
+
+#: src/Schema/ContentTypes.php:213 src/Schema/ExtraContentTypes.php:72
+#: src/Schema/ExtraContentTypes.php:234 src/Schema/ExtraContentTypes.php:276
+#: src/Schema/ExtraContentTypes.php:327 src/Schema/ExtraContentTypes.php:365
+#: src/Schema/ExtraContentTypes.php:411 src/Schema/ExtraContentTypes.php:494
+#: src/Schema/ExtraContentTypes.php:942 src/Schema/ExtraContentTypes.php:1047
+#: src/Schema/ExtraContentTypes.php:1080 src/Schema/ExtraContentTypes.php:1177
+#: src/Schema/ExtraContentTypes.php:1247 src/Schema/ExtraContentTypes.php:1307
+#: src/Schema/ExtraContentTypes.php:1415
+msgid "Name"
+msgstr "名前"
+
+#: src/Schema/ContentTypes.php:222
+msgid "Business"
+msgstr "ビジネス"
+
+#: src/Schema/ContentTypes.php:223
+msgid "Developer tools"
+msgstr "開発者ツール"
+
+#: src/Schema/ContentTypes.php:224
+msgid "Design"
+msgstr "デザイン"
+
+#: src/Schema/ContentTypes.php:225
+msgid "Education"
+msgstr "教育"
+
+#: src/Schema/ContentTypes.php:226
+msgid "Entertainment"
+msgstr "エンターテインメント"
+
+#: src/Schema/ContentTypes.php:227
+msgid "Finance"
+msgstr "金融"
+
+#: src/Schema/ContentTypes.php:228
+msgid "Game"
+msgstr "ゲーム"
+
+#: src/Schema/ContentTypes.php:229
+msgid "Health"
+msgstr "ヘルス"
+
+#: src/Schema/ContentTypes.php:230
+msgid "Lifestyle"
+msgstr "ライフスタイル"
+
+#: src/Schema/ContentTypes.php:231
+msgid "Multimedia"
+msgstr "マルチメディア"
+
+#: src/Schema/ContentTypes.php:232
+msgid "Security"
+msgstr "セキュリティ"
+
+#: src/Schema/ContentTypes.php:233
+msgid "Shopping"
+msgstr "ショッピング"
+
+#: src/Schema/ContentTypes.php:234
+msgid "Utilities"
+msgstr "ユーティリティ"
+
+#: src/Schema/ContentTypes.php:238 src/Schema/ContentTypes.php:1281
+msgid "Operating system"
+msgstr "オペレーティングシステム"
+
+#: src/Schema/ContentTypes.php:239 src/Schema/ContentTypes.php:1215
+#: src/Schema/ContentTypes.php:1282 src/Schema/ExtraContentTypes.php:79
+#: src/Schema/ExtraContentTypes.php:180 src/Schema/ExtraContentTypes.php:372
+#: src/Schema/ExtraContentTypes.php:657 src/Schema/ExtraContentTypes.php:730
+#: src/Schema/ExtraContentTypes.php:930
+msgid "Price"
+msgstr "価格"
+
+#: src/Schema/ContentTypes.php:239 src/Schema/ExtraContentTypes.php:79
+msgid "0 for free"
+msgstr "無料の場合は 0"
+
+#: src/Schema/ContentTypes.php:241 src/Schema/ExtraContentTypes.php:501
+msgid "Download link"
+msgstr "ダウンロードリンク"
+
+#: src/Schema/ContentTypes.php:242 src/Schema/ExtraContentTypes.php:84
+#: src/Schema/ExtraContentTypes.php:970
+msgid "Average rating"
+msgstr "平均評価"
+
+#: src/Schema/ContentTypes.php:242
+msgid ""
+"Only if you really collect ratings — never invent them. Google shows a rich "
+"result for software only with a rating or review."
+msgstr ""
+"実際に評価を収集している場合のみ入力してください。評価を捏造してはいけませ"
+"ん。Google がソフトウェアのリッチリザルトを表示するのは、評価またはレビューが"
+"ある場合のみです。"
+
+#: src/Schema/ContentTypes.php:243 src/Schema/ExtraContentTypes.php:85
+#: src/Schema/ExtraContentTypes.php:971
+msgid "Number of ratings"
+msgstr "評価の件数"
+
+#: src/Schema/ContentTypes.php:248
+msgid "Video (structured data)"
+msgstr "動画 (構造化データ)"
+
+#: src/Schema/ContentTypes.php:249
+msgid ""
+"A video with its details, shown on the page and marked up as VideoObject."
+msgstr ""
+"詳細情報付きの動画。ページに表示され、VideoObject としてマークアップされま"
+"す。"
+
+#: src/Schema/ContentTypes.php:254
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: src/Schema/ContentTypes.php:255 src/Schema/ExtraContentTypes.php:130
+#: src/Schema/ExtraContentTypes.php:164 src/Schema/ExtraContentTypes.php:463
+#: src/Schema/ExtraContentTypes.php:499 src/Schema/ExtraContentTypes.php:603
+#: src/Schema/ExtraContentTypes.php:783 src/Schema/ExtraContentTypes.php:1454
+msgid "Published"
+msgstr "公開日"
+
+#: src/Schema/ContentTypes.php:256
+msgid "Video file URL"
+msgstr "動画ファイルの URL"
+
+#: src/Schema/ContentTypes.php:257
+msgid "Embed URL"
+msgstr "埋め込み URL"
+
+#: src/Schema/ContentTypes.php:257
+msgid "e.g. https://www.youtube.com/embed/… — shown as the player."
+msgstr "例: https://www.youtube.com/embed/… — プレーヤーとして表示されます。"
+
+#: src/Schema/ContentTypes.php:258
+msgid "Length (seconds)"
+msgstr "長さ (秒)"
+
+#: src/Schema/ContentTypes.php:259
+msgid "Live stream"
+msgstr "ライブ配信"
+
+#: src/Schema/ContentTypes.php:259
+msgid "Marks the page as a live broadcast (BroadcastEvent)."
+msgstr "このページをライブ配信 (BroadcastEvent) としてマークします。"
+
+#: src/Schema/ContentTypes.php:260
+msgid "Live stream starts"
+msgstr "ライブ配信の開始"
+
+#: src/Schema/ContentTypes.php:261
+msgid "Live stream ends"
+msgstr "ライブ配信の終了"
+
+#: src/Schema/ContentTypes.php:1151
+msgid "Time:"
+msgstr "所要時間:"
+
+#: src/Schema/ContentTypes.php:1174
+msgid "Prep:"
+msgstr "準備:"
+
+#: src/Schema/ContentTypes.php:1175
+msgid "Cook:"
+msgstr "調理:"
+
+#: src/Schema/ContentTypes.php:1176
+msgid "Yield:"
+msgstr "分量:"
+
+#: src/Schema/ContentTypes.php:1177
+msgid "Calories:"
+msgstr "カロリー:"
+
+#: src/Schema/ContentTypes.php:1204 src/Schema/ContentTypes.php:1216
+msgid "Tickets"
+msgstr "チケット"
+
+#: src/Schema/ContentTypes.php:1212
+msgid "Venue"
+msgstr "会場"
+
+#: src/Schema/ContentTypes.php:1229
+msgid "Remote"
+msgstr "リモート"
+
+#: src/Schema/ContentTypes.php:1239
+msgid "Apply now"
+msgstr "今すぐ応募"
+
+#: src/Schema/ContentTypes.php:1243 src/Schema/ExtraContentTypes.php:284
+msgid "Company"
+msgstr "企業"
+
+#: src/Schema/ContentTypes.php:1244
+msgid "Location"
+msgstr "勤務地"
+
+#: src/Schema/ContentTypes.php:1246
+msgid "Salary"
+msgstr "給与"
+
+#: src/Schema/ContentTypes.php:1247 src/Schema/ExtraContentTypes.php:887
+msgid "Posted"
+msgstr "掲載日"
+
+#: src/Schema/ContentTypes.php:1275 src/Schema/ContentTypes.php:1284
+msgid "Download"
+msgstr "ダウンロード"
+
+#: src/Schema/ContentTypes.php:1283 src/Schema/ExtraContentTypes.php:131
+msgid "Rating"
+msgstr "評価"
+
+#: src/Schema/ExtraContentTypes.php:68
+msgid "Product (structured data)"
+msgstr "商品 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:69
+msgid ""
+"A product with price and availability, shown on the page and marked up as "
+"Product."
+msgstr ""
+"ページに表示され、Product としてマークアップされる、価格と在庫状況を持つ商"
+"品。"
+
+#: src/Schema/ExtraContentTypes.php:76
+msgid "SKU"
+msgstr "SKU"
+
+#: src/Schema/ExtraContentTypes.php:77
+msgid "GTIN / EAN"
+msgstr "GTIN / EAN"
+
+#: src/Schema/ExtraContentTypes.php:78
+msgid "Manufacturer part number"
+msgstr "メーカー品番"
+
+#: src/Schema/ExtraContentTypes.php:81
+msgid "Availability"
+msgstr "在庫状況"
+
+#: src/Schema/ExtraContentTypes.php:82 src/Schema/ExtraContentTypes.php:729
+msgid "Condition"
+msgstr "状態"
+
+#: src/Schema/ExtraContentTypes.php:83 src/Schema/ExtraContentTypes.php:182
+msgid "Buy link"
+msgstr "購入リンク"
+
+#: src/Schema/ExtraContentTypes.php:102
+msgid "Review (structured data)"
+msgstr "レビュー (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:103
+msgid ""
+"Your own review of a product, book, film or business, marked up as Review."
+msgstr ""
+"商品、書籍、映画、ビジネスについてのあなた自身のレビュー。Review としてマーク"
+"アップされます。"
+
+#: src/Schema/ExtraContentTypes.php:106 src/Schema/ExtraContentTypes.php:883
+msgid "Headline"
+msgstr "見出し"
+
+#: src/Schema/ExtraContentTypes.php:109
+msgid "What is reviewed"
+msgstr "レビュー対象"
+
+#: src/Schema/ExtraContentTypes.php:113
+msgid "Product"
+msgstr "商品"
+
+#: src/Schema/ExtraContentTypes.php:114
+msgid "Book"
+msgstr "書籍"
+
+#: src/Schema/ExtraContentTypes.php:115
+msgid "Movie"
+msgstr "映画"
+
+#: src/Schema/ExtraContentTypes.php:116 src/Schema/LocalBusinessTypes.php:43
+msgid "Restaurant"
+msgstr "レストラン"
+
+#: src/Schema/ExtraContentTypes.php:117
+msgid "Local business"
+msgstr "ローカルビジネス"
+
+#: src/Schema/ExtraContentTypes.php:118
+msgid "Organization"
+msgstr "組織"
+
+#: src/Schema/ExtraContentTypes.php:119
+msgid "Software"
+msgstr "ソフトウェア"
+
+#: src/Schema/ExtraContentTypes.php:120
+msgid "Course"
+msgstr "コース"
+
+#: src/Schema/ExtraContentTypes.php:121
+msgid "Event"
+msgstr "イベント"
+
+#: src/Schema/ExtraContentTypes.php:122
+msgid "Recipe"
+msgstr "レシピ"
+
+#: src/Schema/ExtraContentTypes.php:127
+msgid "Name of the reviewed item"
+msgstr "レビュー対象の名前"
+
+#: src/Schema/ExtraContentTypes.php:128
+msgid "Review text"
+msgstr "レビュー本文"
+
+#: src/Schema/ExtraContentTypes.php:129
+msgid "Reviewer"
+msgstr "レビュー担当者"
+
+#: src/Schema/ExtraContentTypes.php:131
+msgid "Your own verdict for this item, for example 4 out of 5."
+msgstr "この対象についてのあなた自身の評価。例: 5段階中4。"
+
+#: src/Schema/ExtraContentTypes.php:132
+msgid "Best possible rating"
+msgstr "評価の最高値"
+
+#: src/Schema/ExtraContentTypes.php:154
+msgid "Book (structured data)"
+msgstr "書籍 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:155
+msgid "A book with author and publisher, marked up as Book."
+msgstr "著者と出版社を持つ書籍。Book としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:160 src/Schema/ExtraContentTypes.php:460
+#: src/Schema/ExtraContentTypes.php:807
+msgid "Cover"
+msgstr "カバー"
+
+#: src/Schema/ExtraContentTypes.php:161 src/Schema/ExtraContentTypes.php:782
+#: src/Schema/ExtraContentTypes.php:885
+msgid "Author"
+msgstr "著者"
+
+#: src/Schema/ExtraContentTypes.php:162
+msgid "ISBN"
+msgstr "ISBN"
+
+#: src/Schema/ExtraContentTypes.php:163
+msgid "Publisher"
+msgstr "出版社"
+
+#: src/Schema/ExtraContentTypes.php:165
+msgid "Number of pages"
+msgstr "ページ数"
+
+#: src/Schema/ExtraContentTypes.php:168
+msgid "Format"
+msgstr "形式"
+
+#: src/Schema/ExtraContentTypes.php:172
+msgid "Hardcover"
+msgstr "ハードカバー"
+
+#: src/Schema/ExtraContentTypes.php:173
+msgid "Paperback"
+msgstr "ペーパーバック"
+
+#: src/Schema/ExtraContentTypes.php:174
+msgid "E-book"
+msgstr "電子書籍"
+
+#: src/Schema/ExtraContentTypes.php:175
+msgid "Audiobook"
+msgstr "オーディオブック"
+
+#: src/Schema/ExtraContentTypes.php:179 src/Schema/ExtraContentTypes.php:781
+#: src/Schema/ExtraContentTypes.php:1050 src/Schema/ExtraContentTypes.php:1283
+#: src/Schema/ExtraContentTypes.php:1509
+msgid "Language (code)"
+msgstr "言語 (コード)"
+
+#: src/Schema/ExtraContentTypes.php:201
+msgid "Movie (structured data)"
+msgstr "映画 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:202
+msgid "A film with director and cast, marked up as Movie."
+msgstr "監督とキャストを持つ映画。Movie としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:207 src/Schema/ExtraContentTypes.php:1275
+msgid "Poster"
+msgstr "ポスター"
+
+#: src/Schema/ExtraContentTypes.php:208
+msgid "Director"
+msgstr "監督"
+
+#: src/Schema/ExtraContentTypes.php:209 src/Schema/ExtraContentTypes.php:1278
+msgid "Cast"
+msgstr "キャスト"
+
+#: src/Schema/ExtraContentTypes.php:210 src/Schema/ExtraContentTypes.php:808
+msgid "Release date"
+msgstr "公開日"
+
+#: src/Schema/ExtraContentTypes.php:211 src/Schema/ExtraContentTypes.php:462
+msgid "Length (minutes)"
+msgstr "長さ (分)"
+
+#: src/Schema/ExtraContentTypes.php:212 src/Schema/ExtraContentTypes.php:809
+#: src/Schema/ExtraContentTypes.php:1276
+msgid "Genre"
+msgstr "ジャンル"
+
+#: src/Schema/ExtraContentTypes.php:213 src/Schema/ExtraContentTypes.php:1282
+msgid "Age rating"
+msgstr "年齢制限"
+
+#: src/Schema/ExtraContentTypes.php:230
+msgid "Person (structured data)"
+msgstr "人物 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:231
+msgid "A person with job title and profiles, marked up as Person."
+msgstr "役職とプロフィールを持つ人物。Person としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:237 src/Schema/ExtraContentTypes.php:1083
+msgid "Photo"
+msgstr "写真"
+
+#: src/Schema/ExtraContentTypes.php:238
+msgid "Employer"
+msgstr "勤務先"
+
+#: src/Schema/ExtraContentTypes.php:239 src/Schema/ExtraContentTypes.php:295
+#: src/Schema/ExtraContentTypes.php:331
+msgid "Website"
+msgstr "ウェブサイト"
+
+#: src/Schema/ExtraContentTypes.php:240 src/Schema/ExtraContentTypes.php:301
+#: src/Schema/ExtraContentTypes.php:1085
+msgid "Profiles on other sites"
+msgstr "他サイトのプロフィール"
+
+#: src/Schema/ExtraContentTypes.php:240 src/Schema/ExtraContentTypes.php:301
+#: src/Schema/ExtraContentTypes.php:1085
+msgid "One address per entry, for example a LinkedIn or Wikipedia page."
+msgstr ""
+"1エントリーにつき1つのアドレスを入力します。例: LinkedIn や Wikipedia のペー"
+"ジ。"
+
+#: src/Schema/ExtraContentTypes.php:241
+msgid "Topics"
+msgstr "トピック"
+
+#: src/Schema/ExtraContentTypes.php:242 src/Schema/ExtraContentTypes.php:299
+#: src/Schema/ExtraContentTypes.php:333
+msgid "Email"
+msgstr "メール"
+
+#: src/Schema/ExtraContentTypes.php:243 src/Schema/ExtraContentTypes.php:300
+#: src/Schema/ExtraContentTypes.php:332 src/Schema/ExtraContentTypes.php:430
+msgid "Phone"
+msgstr "電話"
+
+#: src/Schema/ExtraContentTypes.php:271
+msgid "Organization (structured data)"
+msgstr "組織 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:272
+msgid ""
+"A company, club or institution with contact details, marked up as "
+"Organization."
+msgstr ""
+"連絡先を持つ企業、クラブ、機関。Organization としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:279
+msgid "Kind of organization"
+msgstr "組織の種類"
+
+#: src/Schema/ExtraContentTypes.php:283
+msgid "Organization (generic)"
+msgstr "組織 (一般)"
+
+#: src/Schema/ExtraContentTypes.php:285
+msgid "Non-profit"
+msgstr "非営利団体"
+
+#: src/Schema/ExtraContentTypes.php:286
+msgid "School or university"
+msgstr "学校または大学"
+
+#: src/Schema/ExtraContentTypes.php:287
+msgid "Government body"
+msgstr "政府機関"
+
+#: src/Schema/ExtraContentTypes.php:288 src/Schema/LocalBusinessTypes.php:89
+msgid "Sports club"
+msgstr "スポーツクラブ"
+
+#: src/Schema/ExtraContentTypes.php:289
+msgid "Medical organization"
+msgstr "医療機関"
+
+#: src/Schema/ExtraContentTypes.php:293
+msgid "Legal name"
+msgstr "正式名称"
+
+#: src/Schema/ExtraContentTypes.php:296
+msgid "Logo"
+msgstr "ロゴ"
+
+#: src/Schema/ExtraContentTypes.php:297
+msgid "Founded"
+msgstr "設立"
+
+#: src/Schema/ExtraContentTypes.php:298
+msgid "VAT ID"
+msgstr "VAT ID"
+
+#: src/Schema/ExtraContentTypes.php:322
+msgid "Local business (structured data)"
+msgstr "ローカルビジネス (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:323
+msgid ""
+"A shop, restaurant or practice with address and opening hours, marked up as "
+"LocalBusiness."
+msgstr ""
+"住所と営業時間を持つ店舗、レストラン、診療所。LocalBusiness としてマークアッ"
+"プされます。"
+
+#: src/Schema/ExtraContentTypes.php:334
+msgid "Price range"
+msgstr "価格帯"
+
+#: src/Schema/ExtraContentTypes.php:336 src/Schema/ExtraContentTypes.php:431
+msgid "One entry per line, for example Mo-Fr 09:00-18:00."
+msgstr "1行に1エントリー。例: Mo-Fr 09:00-18:00。"
+
+#: src/Schema/ExtraContentTypes.php:361
+msgid "Service (structured data)"
+msgstr "サービス (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:362
+msgid "A service you offer, with provider and area, marked up as Service."
+msgstr ""
+"提供元と対象エリアを持つ、あなたが提供するサービス。Service としてマークアッ"
+"プされます。"
+
+#: src/Schema/ExtraContentTypes.php:366
+msgid "Kind of service"
+msgstr "サービスの種類"
+
+#: src/Schema/ExtraContentTypes.php:371
+msgid "Area served"
+msgstr "対応エリア"
+
+#: src/Schema/ExtraContentTypes.php:371
+msgid "e.g. Berlin"
+msgstr "例: 東京"
+
+#: src/Schema/ExtraContentTypes.php:374
+msgid "Order or contact link"
+msgstr "注文または問い合わせのリンク"
+
+#: src/Schema/ExtraContentTypes.php:406
+msgid "Place (structured data)"
+msgstr "場所 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:407
+msgid "A place or sight with address and opening hours, marked up as Place."
+msgstr "住所と営業時間を持つ場所や名所。Place としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:414
+msgid "Kind of place"
+msgstr "場所の種類"
+
+#: src/Schema/ExtraContentTypes.php:418
+msgid "Place (generic)"
+msgstr "場所 (一般)"
+
+#: src/Schema/ExtraContentTypes.php:419
+msgid "Tourist attraction"
+msgstr "観光名所"
+
+#: src/Schema/ExtraContentTypes.php:420
+msgid "Park"
+msgstr "公園"
+
+#: src/Schema/ExtraContentTypes.php:421
+msgid "Museum"
+msgstr "博物館"
+
+#: src/Schema/ExtraContentTypes.php:422
+msgid "Landmark"
+msgstr "ランドマーク"
+
+#: src/Schema/ExtraContentTypes.php:423
+msgid "Beach"
+msgstr "ビーチ"
+
+#: src/Schema/ExtraContentTypes.php:424
+msgid "Playground"
+msgstr "遊び場"
+
+#: src/Schema/ExtraContentTypes.php:432
+msgid "Free to visit"
+msgstr "入場無料"
+
+#: src/Schema/ExtraContentTypes.php:454
+msgid "Podcast episode (structured data)"
+msgstr "ポッドキャストのエピソード (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:455
+msgid "One episode of a podcast with its audio, marked up as PodcastEpisode."
+msgstr ""
+"音声付きのポッドキャストの1エピソード。PodcastEpisode としてマークアップされ"
+"ます。"
+
+#: src/Schema/ExtraContentTypes.php:458
+msgid "Episode title"
+msgstr "エピソードのタイトル"
+
+#: src/Schema/ExtraContentTypes.php:461
+msgid "Audio file URL"
+msgstr "音声ファイルの URL"
+
+#: src/Schema/ExtraContentTypes.php:464
+msgid "Episode number"
+msgstr "エピソード番号"
+
+#: src/Schema/ExtraContentTypes.php:465
+msgid "Podcast name"
+msgstr "ポッドキャスト名"
+
+#: src/Schema/ExtraContentTypes.php:466
+msgid "Podcast website"
+msgstr "ポッドキャストのウェブサイト"
+
+#: src/Schema/ExtraContentTypes.php:490
+msgid "Dataset (structured data)"
+msgstr "データセット (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:491
+msgid "A downloadable data set with licence and creator, marked up as Dataset."
+msgstr ""
+"ライセンスと作成者を持つ、ダウンロード可能なデータセット。Dataset としてマー"
+"クアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:496 src/Schema/ExtraContentTypes.php:860
+msgid "Creator"
+msgstr "作成者"
+
+#: src/Schema/ExtraContentTypes.php:497
+msgid "Creator website"
+msgstr "作成者のウェブサイト"
+
+#: src/Schema/ExtraContentTypes.php:498 src/Schema/ExtraContentTypes.php:863
+#: src/Schema/ExtraContentTypes.php:1460
+msgid "Licence link"
+msgstr "ライセンスのリンク"
+
+#: src/Schema/ExtraContentTypes.php:500 src/Schema/ExtraContentTypes.php:1459
+msgid "Keywords"
+msgstr "キーワード"
+
+#: src/Schema/ExtraContentTypes.php:502
+msgid "File format"
+msgstr "ファイル形式"
+
+#: src/Schema/ExtraContentTypes.php:503
+msgid "Period covered"
+msgstr "対象期間"
+
+#: src/Schema/ExtraContentTypes.php:504
+msgid "Region covered"
+msgstr "対象地域"
+
+#: src/Schema/ExtraContentTypes.php:538
+msgid "Question and answer page (structured data)"
+msgstr "質問と回答のページ (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:539
+msgid "One question with its accepted answer, marked up as QAPage."
+msgstr "1つの質問とその承認済みの回答。QAPage としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:543
+msgid "Question details"
+msgstr "質問の詳細"
+
+#: src/Schema/ExtraContentTypes.php:544
+msgid "Asked by"
+msgstr "質問者"
+
+#: src/Schema/ExtraContentTypes.php:545
+msgid "Asked on"
+msgstr "質問日"
+
+#: src/Schema/ExtraContentTypes.php:547
+msgid "Answered by"
+msgstr "回答者"
+
+#: src/Schema/ExtraContentTypes.php:548
+msgid "Answered on"
+msgstr "回答日"
+
+#: src/Schema/ExtraContentTypes.php:549
+msgid "Upvotes of the answer"
+msgstr "回答への賛成票"
+
+#: src/Schema/ExtraContentTypes.php:580
+msgid "Fact check (structured data)"
+msgstr "ファクトチェック (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:581
+msgid "A fact check of a claim with a verdict, marked up as ClaimReview."
+msgstr ""
+"主張に対する判定付きのファクトチェック。ClaimReview としてマークアップされま"
+"す。"
+
+#: src/Schema/ExtraContentTypes.php:584
+msgid "Claim that was checked"
+msgstr "チェックされた主張"
+
+#: src/Schema/ExtraContentTypes.php:585
+msgid "Who made the claim"
+msgstr "主張を行った人物"
+
+#: src/Schema/ExtraContentTypes.php:586
+msgid "Claim made on"
+msgstr "主張が行われた日"
+
+#: src/Schema/ExtraContentTypes.php:587
+msgid "Verdict"
+msgstr "判定"
+
+#: src/Schema/ExtraContentTypes.php:587
+msgid "e.g. False"
+msgstr "例: 誤り"
+
+#: src/Schema/ExtraContentTypes.php:590
+msgid "Verdict on a scale"
+msgstr "段階評価の判定"
+
+#: src/Schema/ExtraContentTypes.php:594
+msgid "1 – false"
+msgstr "1 – 誤り"
+
+#: src/Schema/ExtraContentTypes.php:595
+msgid "2 – mostly false"
+msgstr "2 – ほぼ誤り"
+
+#: src/Schema/ExtraContentTypes.php:596
+msgid "3 – mixed"
+msgstr "3 – 一部正しい"
+
+#: src/Schema/ExtraContentTypes.php:597
+msgid "4 – mostly true"
+msgstr "4 – ほぼ正しい"
+
+#: src/Schema/ExtraContentTypes.php:598
+msgid "5 – true"
+msgstr "5 – 正しい"
+
+#: src/Schema/ExtraContentTypes.php:602
+msgid "Fact-checking organization"
+msgstr "ファクトチェック機関"
+
+#: src/Schema/ExtraContentTypes.php:636
+msgid "Property listing (structured data)"
+msgstr "不動産情報 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:637
+msgid "A flat or house for sale or rent, marked up as RealEstateListing."
+msgstr ""
+"売却または賃貸のマンションや一戸建て。RealEstateListing としてマークアップさ"
+"れます。"
+
+#: src/Schema/ExtraContentTypes.php:646
+msgid "Kind of property"
+msgstr "物件の種類"
+
+#: src/Schema/ExtraContentTypes.php:650
+msgid "Apartment"
+msgstr "マンション"
+
+#: src/Schema/ExtraContentTypes.php:651
+msgid "House"
+msgstr "住宅"
+
+#: src/Schema/ExtraContentTypes.php:652
+msgid "Single-family home"
+msgstr "一戸建て"
+
+#: src/Schema/ExtraContentTypes.php:653
+msgid "Room"
+msgstr "部屋"
+
+#: src/Schema/ExtraContentTypes.php:659 src/Schema/ExtraContentTypes.php:963
+msgid "Living area (m²)"
+msgstr "居住面積 (m²)"
+
+#: src/Schema/ExtraContentTypes.php:660
+msgid "Rooms"
+msgstr "部屋数"
+
+#: src/Schema/ExtraContentTypes.php:661
+msgid "Listed on"
+msgstr "掲載日"
+
+#: src/Schema/ExtraContentTypes.php:701
+msgid "Vehicle (structured data)"
+msgstr "車両 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:702
+msgid "A car or motorbike for sale, marked up as Vehicle."
+msgstr "販売中の自動車やバイク。Vehicle としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:708
+msgid "Kind of vehicle"
+msgstr "車両の種類"
+
+#: src/Schema/ExtraContentTypes.php:712
+msgid "Car"
+msgstr "自動車"
+
+#: src/Schema/ExtraContentTypes.php:713
+msgid "Motorcycle"
+msgstr "バイク"
+
+#: src/Schema/ExtraContentTypes.php:714
+msgid "Bus or coach"
+msgstr "バス"
+
+#: src/Schema/ExtraContentTypes.php:715
+msgid "Moped"
+msgstr "原付"
+
+#: src/Schema/ExtraContentTypes.php:721
+msgid "Make"
+msgstr "メーカー"
+
+#: src/Schema/ExtraContentTypes.php:722
+msgid "Model"
+msgstr "モデル"
+
+#: src/Schema/ExtraContentTypes.php:723
+msgid "Model year"
+msgstr "年式"
+
+#: src/Schema/ExtraContentTypes.php:724
+msgid "Mileage (km)"
+msgstr "走行距離 (km)"
+
+#: src/Schema/ExtraContentTypes.php:725
+msgid "Fuel"
+msgstr "燃料"
+
+#: src/Schema/ExtraContentTypes.php:726
+msgid "Transmission"
+msgstr "トランスミッション"
+
+#: src/Schema/ExtraContentTypes.php:727
+msgid "Colour"
+msgstr "色"
+
+#: src/Schema/ExtraContentTypes.php:728
+msgid "Vehicle identification number"
+msgstr "車台番号"
+
+#: src/Schema/ExtraContentTypes.php:732
+msgid "Link to the offer"
+msgstr "オファーへのリンク"
+
+#: src/Schema/ExtraContentTypes.php:770
+msgid "Learning resource (structured data)"
+msgstr "学習リソース (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:771
+msgid "A tutorial, worksheet or lesson, marked up as LearningResource."
+msgstr ""
+"チュートリアル、ワークシート、レッスン。LearningResource としてマークアップさ"
+"れます。"
+
+#: src/Schema/ExtraContentTypes.php:777
+msgid "Kind of resource"
+msgstr "リソースの種類"
+
+#: src/Schema/ExtraContentTypes.php:777
+msgid "e.g. Tutorial, Worksheet"
+msgstr "例: チュートリアル、ワークシート"
+
+#: src/Schema/ExtraContentTypes.php:778 src/Schema/ExtraContentTypes.php:1020
+msgid "Level"
+msgstr "レベル"
+
+#: src/Schema/ExtraContentTypes.php:778 src/Schema/ExtraContentTypes.php:1020
+msgid "e.g. Beginner"
+msgstr "例: 初級"
+
+#: src/Schema/ExtraContentTypes.php:779
+msgid "What it teaches"
+msgstr "学べる内容"
+
+#: src/Schema/ExtraContentTypes.php:780
+msgid "Time needed (minutes)"
+msgstr "所要時間 (分)"
+
+#: src/Schema/ExtraContentTypes.php:801
+msgid "Music album (structured data)"
+msgstr "音楽アルバム (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:802
+msgid "An album with artist and release date, marked up as MusicAlbum."
+msgstr ""
+"アーティストとリリース日を持つアルバム。MusicAlbum としてマークアップされま"
+"す。"
+
+#: src/Schema/ExtraContentTypes.php:805
+msgid "Album title"
+msgstr "アルバムタイトル"
+
+#: src/Schema/ExtraContentTypes.php:806
+msgid "Artist"
+msgstr "アーティスト"
+
+#: src/Schema/ExtraContentTypes.php:810
+msgid "Tracks"
+msgstr "トラック"
+
+#: src/Schema/ExtraContentTypes.php:810
+msgid "One track per entry, in order."
+msgstr "1エントリーにつき1トラックを、順番に入力します。"
+
+#: src/Schema/ExtraContentTypes.php:811
+msgid "Listen or buy link"
+msgstr "試聴または購入のリンク"
+
+#: src/Schema/ExtraContentTypes.php:826
+msgid "List of items (structured data)"
+msgstr "アイテムのリスト (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:827
+msgid "A ranking or collection such as \"Top 10\", marked up as ItemList."
+msgstr ""
+"「トップ 10」のようなランキングやコレクション。ItemList としてマークアップさ"
+"れます。"
+
+#: src/Schema/ExtraContentTypes.php:830
+msgid "List title"
+msgstr "リストのタイトル"
+
+#: src/Schema/ExtraContentTypes.php:834
+msgid "Entries"
+msgstr "エントリー"
+
+#: src/Schema/ExtraContentTypes.php:838
+msgid ""
+"One entry per line in the form: Name | address of its page. The address is "
+"optional."
+msgstr ""
+"1行に1エントリーを「名前 | ページのアドレス」の形式で入力します。アドレスは任"
+"意です。"
+
+#: src/Schema/ExtraContentTypes.php:841
+msgid "Numbered ranking"
+msgstr "番号付きランキング"
+
+#: src/Schema/ExtraContentTypes.php:854
+msgid "Licensable image (structured data)"
+msgstr "ライセンス可能な画像 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:855
+msgid ""
+"An image with creator, credit and licence, so search engines can show a "
+"\"Licensable\" badge."
+msgstr ""
+"作成者、クレジット、ライセンスを持つ画像。検索エンジンに「ライセンス可能」"
+"バッジを表示してもらうためのものです。"
+
+#: src/Schema/ExtraContentTypes.php:861
+msgid "Credit line"
+msgstr "クレジット表記"
+
+#: src/Schema/ExtraContentTypes.php:862
+msgid "Copyright notice"
+msgstr "著作権表示"
+
+#: src/Schema/ExtraContentTypes.php:864
+msgid "Page where the image can be licensed"
+msgstr "画像のライセンスを取得できるページ"
+
+#: src/Schema/ExtraContentTypes.php:879
+msgid "Forum post (structured data)"
+msgstr "フォーラム投稿 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:880
+msgid ""
+"A post from a forum or community thread, marked up as DiscussionForumPosting."
+msgstr ""
+"フォーラムやコミュニティのスレッドの投稿。DiscussionForumPosting としてマーク"
+"アップされます。"
+
+#: src/Schema/ExtraContentTypes.php:884
+msgid "Post text"
+msgstr "投稿のテキスト"
+
+#: src/Schema/ExtraContentTypes.php:886
+msgid "Author profile"
+msgstr "投稿者のプロフィール"
+
+#: src/Schema/ExtraContentTypes.php:888
+msgid "Number of replies"
+msgstr "返信数"
+
+#: src/Schema/ExtraContentTypes.php:937
+msgid "Holiday rental (structured data)"
+msgstr "休暇用レンタル (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:938
+msgid ""
+"A holiday home or apartment with rooms and amenities, marked up as "
+"VacationRental."
+msgstr ""
+"部屋と設備を持つ休暇用の家やアパートメント。VacationRental としてマークアップ"
+"されます。"
+
+#: src/Schema/ExtraContentTypes.php:944
+msgid "Main image"
+msgstr "メイン画像"
+
+#: src/Schema/ExtraContentTypes.php:945
+msgid "More images"
+msgstr "その他の画像"
+
+#: src/Schema/ExtraContentTypes.php:945
+msgid ""
+"One image address per entry. Google asks for several photos of the property."
+msgstr ""
+"1エントリーにつき1つの画像アドレスを入力します。Google は物件の写真を複数枚求"
+"めています。"
+
+#: src/Schema/ExtraContentTypes.php:946
+msgid "Your own listing ID"
+msgstr "独自の物件 ID"
+
+#: src/Schema/ExtraContentTypes.php:947
+msgid "Brand or platform"
+msgstr "ブランドまたはプラットフォーム"
+
+#: src/Schema/ExtraContentTypes.php:950
+msgid "Rented as"
+msgstr "貸出形態"
+
+#: src/Schema/ExtraContentTypes.php:954
+msgid "Entire place"
+msgstr "物件全体"
+
+#: src/Schema/ExtraContentTypes.php:955
+msgid "Private room"
+msgstr "個室"
+
+#: src/Schema/ExtraContentTypes.php:956
+msgid "Shared room"
+msgstr "相部屋"
+
+#: src/Schema/ExtraContentTypes.php:960
+msgid "Maximum guests"
+msgstr "最大宿泊人数"
+
+#: src/Schema/ExtraContentTypes.php:961
+msgid "Bedrooms"
+msgstr "寝室"
+
+#: src/Schema/ExtraContentTypes.php:962
+msgid "Bathrooms"
+msgstr "バスルーム"
+
+#: src/Schema/ExtraContentTypes.php:964
+msgid "Amenities"
+msgstr "設備"
+
+#: src/Schema/ExtraContentTypes.php:964
+msgid "For example: Wi-Fi, Pool, Parking."
+msgstr "例: Wi-Fi、プール、駐車場。"
+
+#: src/Schema/ExtraContentTypes.php:1014
+msgid "Quiz with flashcards (structured data)"
+msgstr "フラッシュカード付きクイズ (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1015
+msgid "Flashcards for learning, marked up as Quiz."
+msgstr "学習用のフラッシュカード。Quiz としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1019
+msgid "Subject"
+msgstr "科目"
+
+#: src/Schema/ExtraContentTypes.php:1019
+msgid "e.g. Photosynthesis"
+msgstr "例: 光合成"
+
+#: src/Schema/ExtraContentTypes.php:1021
+msgid "What it tests"
+msgstr "確認する内容"
+
+#: src/Schema/ExtraContentTypes.php:1024
+msgid "Flashcards"
+msgstr "フラッシュカード"
+
+#: src/Schema/ExtraContentTypes.php:1028
+msgid "One card per entry in the form: front | back."
+msgstr "1エントリーにつき1枚のカードを「表 | 裏」の形式で入力します。"
+
+#: src/Schema/ExtraContentTypes.php:1043
+msgid "Math solver (structured data)"
+msgstr "数学ソルバー (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1044
+msgid "A tool that solves maths problems, marked up as MathSolver."
+msgstr "数学の問題を解くツール。MathSolver としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1048
+msgid "Address of the solver"
+msgstr "ソルバーのアドレス"
+
+#: src/Schema/ExtraContentTypes.php:1049
+msgid "Page with usage information"
+msgstr "使い方の情報があるページ"
+
+#: src/Schema/ExtraContentTypes.php:1051
+msgid "Address pattern for a problem"
+msgstr "問題用のアドレスパターン"
+
+#: src/Schema/ExtraContentTypes.php:1051
+msgid ""
+"The address that solves one problem, with {math_expression_string} where the "
+"problem goes, for example https://example.com/solve?"
+"q={math_expression_string}"
+msgstr ""
+"1つの問題を解くアドレス。問題が入る位置に {math_expression_string} を入れま"
+"す。例: https://example.com/solve?q={math_expression_string}"
+
+#: src/Schema/ExtraContentTypes.php:1052
+msgid "Kinds of problems"
+msgstr "問題の種類"
+
+#: src/Schema/ExtraContentTypes.php:1052
+msgid "For example: Quadratic equation, Derivative."
+msgstr "例: 二次方程式、導関数。"
+
+#: src/Schema/ExtraContentTypes.php:1076
+msgid "Profile page (structured data)"
+msgstr "プロフィールページ (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1077
+msgid "The page of one person or creator, marked up as ProfilePage."
+msgstr ""
+"1人の人物またはクリエイターのページ。ProfilePage としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1081
+msgid "Nickname or handle"
+msgstr "ニックネームまたはハンドル"
+
+#: src/Schema/ExtraContentTypes.php:1086
+msgid "Number of followers"
+msgstr "フォロワー数"
+
+#: src/Schema/ExtraContentTypes.php:1087
+msgid "Profile created"
+msgstr "プロフィール作成日"
+
+#: src/Schema/ExtraContentTypes.php:1088
+msgid "Profile last changed"
+msgstr "プロフィール最終更新日"
+
+#: src/Schema/ExtraContentTypes.php:1120
+msgid "Estimated salary (structured data)"
+msgstr "推定給与 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1121
+msgid "The usual pay for an occupation in a place, marked up as Occupation."
+msgstr ""
+"ある場所での職業の一般的な報酬。Occupation としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1124
+msgid "Occupation"
+msgstr "職業"
+
+#: src/Schema/ExtraContentTypes.php:1126
+msgid "City or region"
+msgstr "市区町村または地域"
+
+#: src/Schema/ExtraContentTypes.php:1142
+msgid "Lowest 10 %"
+msgstr "下位 10 %"
+
+#: src/Schema/ExtraContentTypes.php:1143
+msgid "Lowest 25 %"
+msgstr "下位 25 %"
+
+#: src/Schema/ExtraContentTypes.php:1144
+msgid "Median"
+msgstr "中央値"
+
+#: src/Schema/ExtraContentTypes.php:1144
+msgid ""
+"Required. Use real figures from a source you can name — never invented ones."
+msgstr ""
+"必須です。出典を示せる実際の数値を使用してください。捏造した数値は使用しない"
+"でください。"
+
+#: src/Schema/ExtraContentTypes.php:1145
+msgid "Highest 25 %"
+msgstr "上位 25 %"
+
+#: src/Schema/ExtraContentTypes.php:1146
+msgid "Highest 10 %"
+msgstr "上位 10 %"
+
+#: src/Schema/ExtraContentTypes.php:1172
+msgid "Product with variants (structured data)"
+msgstr "バリエーション付き商品 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1173
+msgid "A product in several sizes or colours, marked up as ProductGroup."
+msgstr "複数のサイズや色がある商品。ProductGroup としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1181
+msgid "Group ID"
+msgstr "グループ ID"
+
+#: src/Schema/ExtraContentTypes.php:1182
+msgid "Varies by"
+msgstr "バリエーションの軸"
+
+#: src/Schema/ExtraContentTypes.php:1182
+msgid ""
+"Properties that differ, for example: color, size. The first one is used for "
+"the fifth column of the variants."
+msgstr ""
+"異なるプロパティ。例: color、size。最初のものがバリエーションの5列目に使用さ"
+"れます。"
+
+#: src/Schema/ExtraContentTypes.php:1185
+msgid "Variants"
+msgstr "バリエーション"
+
+#: src/Schema/ExtraContentTypes.php:1189
+msgid ""
+"One variant per entry in the form: Name | SKU | Price | Link | Value (for "
+"example Red). Link and value are optional."
+msgstr ""
+"1エントリーにつき1つのバリエーションを「名前 | SKU | 価格 | リンク | 値 (例: "
+"赤)」の形式で入力します。リンクと値は任意です。"
+
+#: src/Schema/ExtraContentTypes.php:1195
+msgid "Availability of all variants"
+msgstr "すべてのバリエーションの在庫状況"
+
+#: src/Schema/ExtraContentTypes.php:1212
+msgid "Subscription content (structured data)"
+msgstr "購読者向けコンテンツ (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1213
+msgid ""
+"Marks this page as partly behind a paywall, so search engines do not treat "
+"it as cloaking."
+msgstr ""
+"このページの一部がペイウォールの後ろにあることを示し、検索エンジンにクローキ"
+"ングとみなされないようにします。"
+
+#: src/Schema/ExtraContentTypes.php:1218
+msgid "CSS selector of the locked content"
+msgstr "制限されたコンテンツの CSS セレクター"
+
+#: src/Schema/ExtraContentTypes.php:1223
+msgid ""
+"The class or ID your theme or membership plugin puts around the part that "
+"only subscribers see."
+msgstr ""
+"購読者だけに表示される部分を、テーマまたは会員プラグインが囲むクラスまたは "
+"ID。"
+
+#: src/Schema/ExtraContentTypes.php:1226
+msgid "Note shown to visitors"
+msgstr "訪問者に表示する注記"
+
+#: src/Schema/ExtraContentTypes.php:1243
+msgid "Menu (structured data)"
+msgstr "メニュー (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1244
+msgid ""
+"The menu of a restaurant with sections, dishes and prices, marked up as Menu."
+msgstr ""
+"セクション、料理、価格を持つレストランのメニュー。Menu としてマークアップされ"
+"ます。"
+
+#: src/Schema/ExtraContentTypes.php:1252
+msgid "Dishes"
+msgstr "料理"
+
+#: src/Schema/ExtraContentTypes.php:1256
+msgid ""
+"One dish per entry in the form: Section | Dish | Price | Description. Price "
+"and description are optional."
+msgstr ""
+"1エントリーにつき1つの料理を「セクション | 料理 | 価格 | 説明」の形式で入力し"
+"ます。価格と説明は任意です。"
+
+#: src/Schema/ExtraContentTypes.php:1269
+msgid "TV series (structured data)"
+msgstr "テレビシリーズ (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1270
+msgid "A series with cast and seasons, marked up as TVSeries."
+msgstr ""
+"キャストとシーズンを持つシリーズ。TVSeries としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1277
+msgid "Created by"
+msgstr "制作"
+
+#: src/Schema/ExtraContentTypes.php:1279
+msgid "First aired"
+msgstr "初回放送"
+
+#: src/Schema/ExtraContentTypes.php:1280
+msgid "Number of seasons"
+msgstr "シーズン数"
+
+#: src/Schema/ExtraContentTypes.php:1281
+msgid "Number of episodes"
+msgstr "エピソード数"
+
+#: src/Schema/ExtraContentTypes.php:1302
+msgid "Trip or tour (structured data)"
+msgstr "旅行またはツアー (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1303
+msgid "A tour or trip with stops and price, marked up as TouristTrip."
+msgstr ""
+"立ち寄り先と価格を持つツアーや旅行。TouristTrip としてマークアップされます。"
+
+#: src/Schema/ExtraContentTypes.php:1310
+msgid "Suited for"
+msgstr "おすすめの対象"
+
+#: src/Schema/ExtraContentTypes.php:1310
+msgid "e.g. Families, Cyclists"
+msgstr "例: ファミリー、サイクリスト"
+
+#: src/Schema/ExtraContentTypes.php:1315
+msgid "Stops"
+msgstr "立ち寄り先"
+
+#: src/Schema/ExtraContentTypes.php:1319
+msgid ""
+"One stop per line in the form: Name | address of its page. The address is "
+"optional."
+msgstr ""
+"1行に1つの立ち寄り先を「名前 | ページのアドレス」の形式で入力します。アドレス"
+"は任意です。"
+
+#: src/Schema/ExtraContentTypes.php:1324
+msgid "Booking link"
+msgstr "予約リンク"
+
+#: src/Schema/ExtraContentTypes.php:1347
+msgid "Sports event (structured data)"
+msgstr "スポーツイベント (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1348
+msgid ""
+"A match or race with teams, venue and tickets, marked up as SportsEvent."
+msgstr ""
+"チーム、会場、チケットを持つ試合やレース。SportsEvent としてマークアップされ"
+"ます。"
+
+#: src/Schema/ExtraContentTypes.php:1353
+msgid "Sport"
+msgstr "スポーツ"
+
+#: src/Schema/ExtraContentTypes.php:1354
+msgid "Home team"
+msgstr "ホームチーム"
+
+#: src/Schema/ExtraContentTypes.php:1355
+msgid "Away team"
+msgstr "アウェイチーム"
+
+#: src/Schema/ExtraContentTypes.php:1411
+msgid "Certificate or award (structured data)"
+msgstr "証明書または賞 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1412
+msgid ""
+"A certificate, seal or award with issuer and validity, marked up as "
+"Certification."
+msgstr ""
+"発行者と有効期間を持つ証明書、認証マーク、賞。Certification としてマークアッ"
+"プされます。"
+
+#: src/Schema/ExtraContentTypes.php:1417
+msgid "Logo or seal"
+msgstr "ロゴまたは認証マーク"
+
+#: src/Schema/ExtraContentTypes.php:1418
+msgid "Issued by"
+msgstr "発行者"
+
+#: src/Schema/ExtraContentTypes.php:1419
+msgid "Issuer website"
+msgstr "発行者のウェブサイト"
+
+#: src/Schema/ExtraContentTypes.php:1420
+msgid "Certificate number"
+msgstr "証明書番号"
+
+#: src/Schema/ExtraContentTypes.php:1421
+msgid "Valid from"
+msgstr "有効開始日"
+
+#: src/Schema/ExtraContentTypes.php:1422
+msgid "Valid until"
+msgstr "有効期限"
+
+#: src/Schema/ExtraContentTypes.php:1423
+msgid "Page about the certificate"
+msgstr "証明書についてのページ"
+
+#: src/Schema/ExtraContentTypes.php:1447
+msgid "Scientific article (structured data)"
+msgstr "学術論文 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1448
+msgid "A paper with authors, journal and DOI, marked up as ScholarlyArticle."
+msgstr ""
+"著者、ジャーナル、DOI を持つ論文。ScholarlyArticle としてマークアップされま"
+"す。"
+
+#: src/Schema/ExtraContentTypes.php:1452
+msgid "Abstract"
+msgstr "要旨"
+
+#: src/Schema/ExtraContentTypes.php:1453
+msgid "Authors"
+msgstr "著者"
+
+#: src/Schema/ExtraContentTypes.php:1455
+msgid "Journal"
+msgstr "ジャーナル"
+
+#: src/Schema/ExtraContentTypes.php:1456
+msgid "First page"
+msgstr "開始ページ"
+
+#: src/Schema/ExtraContentTypes.php:1457
+msgid "Last page"
+msgstr "終了ページ"
+
+#: src/Schema/ExtraContentTypes.php:1458
+msgid "DOI"
+msgstr "DOI"
+
+#: src/Schema/ExtraContentTypes.php:1486
+msgid "Law or regulation (structured data)"
+msgstr "法令 (構造化データ)"
+
+#: src/Schema/ExtraContentTypes.php:1487
+msgid ""
+"A statute or regulation with identifier, date and status, marked up as "
+"Legislation."
+msgstr ""
+"識別子、日付、ステータスを持つ法律や規則。Legislation としてマークアップされ"
+"ます。"
+
+#: src/Schema/ExtraContentTypes.php:1491
+msgid "Summary"
+msgstr "概要"
+
+#: src/Schema/ExtraContentTypes.php:1492
+msgid "Official identifier"
+msgstr "公式の識別子"
+
+#: src/Schema/ExtraContentTypes.php:1493
+msgid "Kind of act"
+msgstr "法令の種類"
+
+#: src/Schema/ExtraContentTypes.php:1493
+msgid "e.g. Act, Regulation"
+msgstr "例: 法律、規則"
+
+#: src/Schema/ExtraContentTypes.php:1494
+msgid "Jurisdiction"
+msgstr "管轄"
+
+#: src/Schema/ExtraContentTypes.php:1495
+msgid "Enacted"
+msgstr "制定日"
+
+#: src/Schema/ExtraContentTypes.php:1496
+msgid "Version of"
+msgstr "対象のバージョン"
+
+#: src/Schema/ExtraContentTypes.php:1499
+msgid "Legal force"
+msgstr "法的効力"
+
+#: src/Schema/ExtraContentTypes.php:1503
+msgid "In force"
+msgstr "施行中"
+
+#: src/Schema/ExtraContentTypes.php:1504
+msgid "Partly in force"
+msgstr "一部施行中"
+
+#: src/Schema/ExtraContentTypes.php:1505
+msgid "Not in force"
+msgstr "施行されていない"
+
+#: src/Schema/ExtraContentTypes.php:1646
+msgid "In stock"
+msgstr "在庫あり"
+
+#: src/Schema/ExtraContentTypes.php:1647
+msgid "Out of stock"
+msgstr "在庫切れ"
+
+#: src/Schema/ExtraContentTypes.php:1648
+msgid "Pre-order"
+msgstr "予約注文"
+
+#: src/Schema/ExtraContentTypes.php:1649
+msgid "Back order"
+msgstr "取り寄せ"
+
+#: src/Schema/ExtraContentTypes.php:1650
+msgid "Limited availability"
+msgstr "在庫わずか"
+
+#: src/Schema/ExtraContentTypes.php:1651
+msgid "Sold out"
+msgstr "売り切れ"
+
+#: src/Schema/ExtraContentTypes.php:1652
+msgid "Discontinued"
+msgstr "販売終了"
+
+#: src/Schema/ExtraContentTypes.php:1663
+msgid "New"
+msgstr "新品"
+
+#: src/Schema/ExtraContentTypes.php:1664
+msgid "Used"
+msgstr "中古"
+
+#: src/Schema/ExtraContentTypes.php:1665
+msgid "Refurbished"
+msgstr "整備済み"
+
+#: src/Schema/ExtraContentTypes.php:1666
+msgid "Damaged"
+msgstr "破損あり"
+
+#: src/Schema/ExtraContentTypes.php:1674
+msgid "Only if you really collect ratings — never invent them."
+msgstr ""
+"実際に評価を収集している場合のみ入力してください。評価を捏造してはいけませ"
+"ん。"
+
+#: src/Schema/LocalBusinessTypes.php:28
+msgid "Local business (generic)"
+msgstr "ローカルビジネス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:29
+msgid "Professional service"
+msgstr "専門サービス"
+
+#: src/Schema/LocalBusinessTypes.php:30
+msgid "Employment agency"
+msgstr "職業紹介所"
+
+#: src/Schema/LocalBusinessTypes.php:31
+msgid "Government office"
+msgstr "官公庁"
+
+#: src/Schema/LocalBusinessTypes.php:32
+msgid "Internet café"
+msgstr "インターネットカフェ"
+
+#: src/Schema/LocalBusinessTypes.php:33
+msgid "Library"
+msgstr "図書館"
+
+#: src/Schema/LocalBusinessTypes.php:34
+msgid "Recycling center"
+msgstr "リサイクルセンター"
+
+#: src/Schema/LocalBusinessTypes.php:35
+msgid "Self storage"
+msgstr "トランクルーム"
+
+#: src/Schema/LocalBusinessTypes.php:36
+msgid "Child care"
+msgstr "託児所"
+
+#: src/Schema/LocalBusinessTypes.php:37
+msgid "Animal shelter"
+msgstr "動物保護施設"
+
+#: src/Schema/LocalBusinessTypes.php:38
+msgid "Dry cleaning or laundry"
+msgstr "クリーニング店またはランドリー"
+
+#: src/Schema/LocalBusinessTypes.php:39
+msgid "Tourist information center"
+msgstr "観光案内所"
+
+#: src/Schema/LocalBusinessTypes.php:41
+msgid "Food and drink"
+msgstr "飲食"
+
+#: src/Schema/LocalBusinessTypes.php:42
+msgid "Food establishment (generic)"
+msgstr "飲食店 (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:44
+msgid "Café or coffee shop"
+msgstr "カフェまたはコーヒーショップ"
+
+#: src/Schema/LocalBusinessTypes.php:45
+msgid "Bakery"
+msgstr "ベーカリー"
+
+#: src/Schema/LocalBusinessTypes.php:46
+msgid "Bar or pub"
+msgstr "バーまたはパブ"
+
+#: src/Schema/LocalBusinessTypes.php:47
+msgid "Brewery"
+msgstr "醸造所"
+
+#: src/Schema/LocalBusinessTypes.php:48
+msgid "Distillery"
+msgstr "蒸溜所"
+
+#: src/Schema/LocalBusinessTypes.php:49
+msgid "Winery"
+msgstr "ワイナリー"
+
+#: src/Schema/LocalBusinessTypes.php:50
+msgid "Fast food restaurant"
+msgstr "ファストフード店"
+
+#: src/Schema/LocalBusinessTypes.php:51
+msgid "Ice cream shop"
+msgstr "アイスクリーム店"
+
+#: src/Schema/LocalBusinessTypes.php:53
+msgid "Legal and financial"
+msgstr "法務・金融"
+
+#: src/Schema/LocalBusinessTypes.php:54
+msgid "Legal service"
+msgstr "法律サービス"
+
+#: src/Schema/LocalBusinessTypes.php:55
+msgid "Attorney"
+msgstr "弁護士"
+
+#: src/Schema/LocalBusinessTypes.php:56
+msgid "Notary"
+msgstr "公証人"
+
+#: src/Schema/LocalBusinessTypes.php:57
+msgid "Financial service"
+msgstr "金融サービス"
+
+#: src/Schema/LocalBusinessTypes.php:58
+msgid "Accounting service"
+msgstr "会計サービス"
+
+#: src/Schema/LocalBusinessTypes.php:59
+msgid "Bank or credit union"
+msgstr "銀行または信用組合"
+
+#: src/Schema/LocalBusinessTypes.php:60
+msgid "Insurance agency"
+msgstr "保険代理店"
+
+#: src/Schema/LocalBusinessTypes.php:61
+msgid "Automated teller (ATM)"
+msgstr "現金自動預け払い機 (ATM)"
+
+#: src/Schema/LocalBusinessTypes.php:63
+msgid "Health and medical"
+msgstr "医療・健康"
+
+#: src/Schema/LocalBusinessTypes.php:64
+msgid "Medical business (generic)"
+msgstr "医療機関 (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:65
+msgid "Physician"
+msgstr "医師"
+
+#: src/Schema/LocalBusinessTypes.php:66
+msgid "Dentist"
+msgstr "歯科医"
+
+#: src/Schema/LocalBusinessTypes.php:67
+msgid "Medical clinic"
+msgstr "クリニック"
+
+#: src/Schema/LocalBusinessTypes.php:68
+msgid "Pharmacy"
+msgstr "薬局"
+
+#: src/Schema/LocalBusinessTypes.php:69
+msgid "Optician"
+msgstr "眼鏡店"
+
+#: src/Schema/LocalBusinessTypes.php:70
+msgid "Physiotherapy"
+msgstr "理学療法"
+
+#: src/Schema/LocalBusinessTypes.php:71
+msgid "Diet and nutrition"
+msgstr "食事・栄養"
+
+#: src/Schema/LocalBusinessTypes.php:72
+msgid "Hospital"
+msgstr "病院"
+
+#: src/Schema/LocalBusinessTypes.php:73
+msgid "Community health"
+msgstr "地域医療"
+
+#: src/Schema/LocalBusinessTypes.php:74
+msgid "Plastic surgery"
+msgstr "形成外科"
+
+#: src/Schema/LocalBusinessTypes.php:75
+msgid "Psychiatric"
+msgstr "精神科"
+
+#: src/Schema/LocalBusinessTypes.php:76
+msgid "Dermatology"
+msgstr "皮膚科"
+
+#: src/Schema/LocalBusinessTypes.php:77
+msgid "Pediatric"
+msgstr "小児科"
+
+#: src/Schema/LocalBusinessTypes.php:78
+msgid "Podiatric"
+msgstr "足病科"
+
+#: src/Schema/LocalBusinessTypes.php:80
+msgid "Beauty, wellness and sport"
+msgstr "美容・ウェルネス・スポーツ"
+
+#: src/Schema/LocalBusinessTypes.php:81
+msgid "Health and beauty business (generic)"
+msgstr "健康・美容ビジネス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:82
+msgid "Hair salon"
+msgstr "ヘアサロン"
+
+#: src/Schema/LocalBusinessTypes.php:83
+msgid "Beauty salon"
+msgstr "美容サロン"
+
+#: src/Schema/LocalBusinessTypes.php:84
+msgid "Nail salon"
+msgstr "ネイルサロン"
+
+#: src/Schema/LocalBusinessTypes.php:85
+msgid "Day spa"
+msgstr "デイスパ"
+
+#: src/Schema/LocalBusinessTypes.php:86
+msgid "Tattoo parlor"
+msgstr "タトゥースタジオ"
+
+#: src/Schema/LocalBusinessTypes.php:87
+msgid "Health club"
+msgstr "ヘルスクラブ"
+
+#: src/Schema/LocalBusinessTypes.php:88
+msgid "Gym"
+msgstr "ジム"
+
+#: src/Schema/LocalBusinessTypes.php:90
+msgid "Sports activity location"
+msgstr "スポーツ施設"
+
+#: src/Schema/LocalBusinessTypes.php:91
+msgid "Golf course"
+msgstr "ゴルフ場"
+
+#: src/Schema/LocalBusinessTypes.php:92
+msgid "Tennis complex"
+msgstr "テニスコート"
+
+#: src/Schema/LocalBusinessTypes.php:93
+msgid "Bowling alley"
+msgstr "ボウリング場"
+
+#: src/Schema/LocalBusinessTypes.php:94
+msgid "Public swimming pool"
+msgstr "公共プール"
+
+#: src/Schema/LocalBusinessTypes.php:95
+msgid "Ski resort"
+msgstr "スキーリゾート"
+
+#: src/Schema/LocalBusinessTypes.php:96
+msgid "Stadium or arena"
+msgstr "スタジアムまたはアリーナ"
+
+#: src/Schema/LocalBusinessTypes.php:98
+msgid "Home, construction and trades"
+msgstr "住宅・建設・職人"
+
+#: src/Schema/LocalBusinessTypes.php:99
+msgid "Home and construction business (generic)"
+msgstr "住宅・建設ビジネス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:100
+msgid "General contractor"
+msgstr "総合建設業者"
+
+#: src/Schema/LocalBusinessTypes.php:101
+msgid "Electrician"
+msgstr "電気工事士"
+
+#: src/Schema/LocalBusinessTypes.php:102
+msgid "Plumber"
+msgstr "配管工"
+
+#: src/Schema/LocalBusinessTypes.php:103
+msgid "Heating and air conditioning (HVAC)"
+msgstr "暖房・空調 (HVAC)"
+
+#: src/Schema/LocalBusinessTypes.php:104
+msgid "Roofing contractor"
+msgstr "屋根工事業者"
+
+#: src/Schema/LocalBusinessTypes.php:105
+msgid "House painter"
+msgstr "住宅塗装業者"
+
+#: src/Schema/LocalBusinessTypes.php:106
+msgid "Locksmith"
+msgstr "鍵業者"
+
+#: src/Schema/LocalBusinessTypes.php:107
+msgid "Moving company"
+msgstr "引越し業者"
+
+#: src/Schema/LocalBusinessTypes.php:109
+msgid "Real estate and travel"
+msgstr "不動産・旅行"
+
+#: src/Schema/LocalBusinessTypes.php:110
+msgid "Real estate agent"
+msgstr "不動産業者"
+
+#: src/Schema/LocalBusinessTypes.php:111
+msgid "Travel agency"
+msgstr "旅行代理店"
+
+#: src/Schema/LocalBusinessTypes.php:112
+msgid "Lodging business (generic)"
+msgstr "宿泊施設 (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:113
+msgid "Hotel"
+msgstr "ホテル"
+
+#: src/Schema/LocalBusinessTypes.php:114
+msgid "Motel"
+msgstr "モーテル"
+
+#: src/Schema/LocalBusinessTypes.php:115
+msgid "Hostel"
+msgstr "ホステル"
+
+#: src/Schema/LocalBusinessTypes.php:116
+msgid "Bed and breakfast"
+msgstr "ベッド&ブレックファスト"
+
+#: src/Schema/LocalBusinessTypes.php:117
+msgid "Resort"
+msgstr "リゾート"
+
+#: src/Schema/LocalBusinessTypes.php:118
+msgid "Campground"
+msgstr "キャンプ場"
+
+#: src/Schema/LocalBusinessTypes.php:119
+msgid "Vacation rental"
+msgstr "休暇用レンタル"
+
+#: src/Schema/LocalBusinessTypes.php:121
+msgid "Shops"
+msgstr "店舗"
+
+#: src/Schema/LocalBusinessTypes.php:122
+msgid "Store (generic)"
+msgstr "店舗 (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:123
+msgid "Grocery store"
+msgstr "食料品店"
+
+#: src/Schema/LocalBusinessTypes.php:124
+msgid "Convenience store"
+msgstr "コンビニエンスストア"
+
+#: src/Schema/LocalBusinessTypes.php:125
+msgid "Clothing store"
+msgstr "衣料品店"
+
+#: src/Schema/LocalBusinessTypes.php:126
+msgid "Shoe store"
+msgstr "靴店"
+
+#: src/Schema/LocalBusinessTypes.php:127
+msgid "Jewelry store"
+msgstr "宝飾店"
+
+#: src/Schema/LocalBusinessTypes.php:128
+msgid "Electronics store"
+msgstr "家電量販店"
+
+#: src/Schema/LocalBusinessTypes.php:129
+msgid "Computer store"
+msgstr "パソコンショップ"
+
+#: src/Schema/LocalBusinessTypes.php:130
+msgid "Mobile phone store"
+msgstr "携帯電話ショップ"
+
+#: src/Schema/LocalBusinessTypes.php:131
+msgid "Furniture store"
+msgstr "家具店"
+
+#: src/Schema/LocalBusinessTypes.php:132
+msgid "Home goods store"
+msgstr "生活雑貨店"
+
+#: src/Schema/LocalBusinessTypes.php:133
+msgid "Hardware store"
+msgstr "ホームセンター"
+
+#: src/Schema/LocalBusinessTypes.php:134
+msgid "Garden store"
+msgstr "園芸店"
+
+#: src/Schema/LocalBusinessTypes.php:135
+msgid "Florist"
+msgstr "花屋"
+
+#: src/Schema/LocalBusinessTypes.php:136
+msgid "Book store"
+msgstr "書店"
+
+#: src/Schema/LocalBusinessTypes.php:137
+msgid "Toy store"
+msgstr "おもちゃ屋"
+
+#: src/Schema/LocalBusinessTypes.php:138
+msgid "Pet store"
+msgstr "ペットショップ"
+
+#: src/Schema/LocalBusinessTypes.php:139
+msgid "Bike store"
+msgstr "自転車店"
+
+#: src/Schema/LocalBusinessTypes.php:140
+msgid "Sporting goods store"
+msgstr "スポーツ用品店"
+
+#: src/Schema/LocalBusinessTypes.php:141
+msgid "Liquor store"
+msgstr "酒店"
+
+#: src/Schema/LocalBusinessTypes.php:142
+msgid "Department store"
+msgstr "百貨店"
+
+#: src/Schema/LocalBusinessTypes.php:143
+msgid "Shopping center"
+msgstr "ショッピングセンター"
+
+#: src/Schema/LocalBusinessTypes.php:144
+msgid "Office equipment store"
+msgstr "オフィス用品店"
+
+#: src/Schema/LocalBusinessTypes.php:145
+msgid "Wholesale store"
+msgstr "卸売店"
+
+#: src/Schema/LocalBusinessTypes.php:147
+msgid "Automotive"
+msgstr "自動車"
+
+#: src/Schema/LocalBusinessTypes.php:148
+msgid "Automotive business (generic)"
+msgstr "自動車関連ビジネス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:149
+msgid "Auto repair"
+msgstr "自動車修理"
+
+#: src/Schema/LocalBusinessTypes.php:150
+msgid "Auto body shop"
+msgstr "自動車板金工場"
+
+#: src/Schema/LocalBusinessTypes.php:151
+msgid "Auto dealer"
+msgstr "自動車販売店"
+
+#: src/Schema/LocalBusinessTypes.php:152
+msgid "Auto rental"
+msgstr "レンタカー"
+
+#: src/Schema/LocalBusinessTypes.php:153
+msgid "Car wash"
+msgstr "洗車場"
+
+#: src/Schema/LocalBusinessTypes.php:154
+msgid "Auto parts store"
+msgstr "自動車部品店"
+
+#: src/Schema/LocalBusinessTypes.php:155
+msgid "Gas station"
+msgstr "ガソリンスタンド"
+
+#: src/Schema/LocalBusinessTypes.php:156
+msgid "Motorcycle dealer"
+msgstr "バイク販売店"
+
+#: src/Schema/LocalBusinessTypes.php:157
+msgid "Motorcycle repair"
+msgstr "バイク修理"
+
+#: src/Schema/LocalBusinessTypes.php:158
+msgid "Tire shop"
+msgstr "タイヤ専門店"
+
+#: src/Schema/LocalBusinessTypes.php:160
+msgid "Entertainment and media"
+msgstr "エンターテインメント・メディア"
+
+#: src/Schema/LocalBusinessTypes.php:161
+msgid "Entertainment business (generic)"
+msgstr "エンターテインメントビジネス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:162
+msgid "Movie theater"
+msgstr "映画館"
+
+#: src/Schema/LocalBusinessTypes.php:163
+msgid "Night club"
+msgstr "ナイトクラブ"
+
+#: src/Schema/LocalBusinessTypes.php:164
+msgid "Art gallery"
+msgstr "アートギャラリー"
+
+#: src/Schema/LocalBusinessTypes.php:165
+msgid "Amusement park"
+msgstr "遊園地"
+
+#: src/Schema/LocalBusinessTypes.php:166
+msgid "Comedy club"
+msgstr "お笑いライブハウス"
+
+#: src/Schema/LocalBusinessTypes.php:167
+msgid "Casino"
+msgstr "カジノ"
+
+#: src/Schema/LocalBusinessTypes.php:168
+msgid "Radio station"
+msgstr "ラジオ局"
+
+#: src/Schema/LocalBusinessTypes.php:169
+msgid "Television station"
+msgstr "テレビ局"
+
+#: src/Schema/LocalBusinessTypes.php:171
+msgid "Emergency services"
+msgstr "緊急サービス"
+
+#: src/Schema/LocalBusinessTypes.php:172
+msgid "Emergency service (generic)"
+msgstr "緊急サービス (一般)"
+
+#: src/Schema/LocalBusinessTypes.php:173
+msgid "Fire station"
+msgstr "消防署"
+
+#: src/Schema/LocalBusinessTypes.php:174
+msgid "Police station"
+msgstr "警察署"
+
+#: src/Sitemaps/SitemapNames.php:169
+msgid "Videos"
+msgstr "動画"
+
+#: src/Sitemaps/SitemapNames.php:170
+msgid "Google News"
+msgstr "Google ニュース"
+
+#: src/Support/Ai.php:35
+msgid "WordPress AI"
+msgstr "WordPress AI"
+
+#: src/Support/Ai.php:89
+msgid ""
+"No AI provider available — connect one in WordPress under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+"利用できる AI プロバイダーがありません。WordPress の設定 → コネクターで接続し"
+"てください (WordPress 7.0 以降)。"
+
+#: src/Support/Ai.php:149
+msgid "WordPress has no AI provider connected."
+msgstr "WordPress に AI プロバイダーが接続されていません。"
+
+#: src/Support/Ai.php:170
+msgid "WordPress AI returned no text."
+msgstr "WordPress AI がテキストを返しませんでした。"
+
+#: src/Support/Ajax.php:118
+msgid ""
+"PHP printed unexpected output during an AJAX request (typically a warning, "
+"notice or deprecation) — it was stripped from the JSON response so the "
+"request could still complete, but is recorded here for diagnosis."
+msgstr ""
+"AJAX リクエスト中に PHP が予期しない出力 (通常は警告、通知、非推奨の通知) を"
+"出力しました。リクエストを完了できるよう JSON レスポンスから除去しましたが、"
+"診断用にここに記録されています。"
+
+#: src/Support/Breadcrumbs.php:103
+msgid "Breadcrumb"
+msgstr "パンくずリスト"
+
+#: src/Support/HomeMeta.php:73
+msgid "Your home page is not set up yet."
+msgstr "ホームページがまだ設定されていません。"
+
+#: src/Support/HomeMeta.php:76
+msgid "Its title is only the site name."
+msgstr "タイトルがサイト名だけです。"
+
+#: src/Support/HomeMeta.php:79
+msgid "It has no meta description."
+msgstr "メタディスクリプションがありません。"
+
+#: src/Support/HomeMeta.php:85
+msgid "Edit the home page"
+msgstr "ホームページを編集"
+
+#: src/Support/HomeMeta.php:87
+msgid "Fill in the two home templates below."
+msgstr "下の2つのホームテンプレートを入力してください。"
+
+#. translators: %s: names of active performance plugins.
+#: src/Support/PerformancePlugins.php:79
+#, php-format
+msgid ""
+"A performance plugin is also active: %s. Let only one plugin combine, minify "
+"and defer files, handle critical CSS and set browser caching; two doing the "
+"same can break the layout."
+msgstr ""
+"パフォーマンス系プラグインも有効です: %s。ファイルの結合・最小化・遅延読み込"
+"み、クリティカル CSS の処理、ブラウザーキャッシュの設定は、1つのプラグインだ"
+"けに任せてください。2つが同じことを行うとレイアウトが崩れる可能性があります。"
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Search engines"
+msgstr "検索エンジン"
+
+#: src/Support/RecommendedSetup.php:91
+msgid "WordPress cleanup"
+msgstr "WordPress のクリーンアップ"
+
+#: src/Support/RecommendedSetup.php:92
+msgid "Security headers"
+msgstr "セキュリティヘッダー"
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
+msgstr ""
+"WordPress 標準の /wp-sitemap.xml の代わりに、このプラグインのサイトマップを使"
+"用する"
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Avoids two sitemaps listing the same pages."
+msgstr "同じページを一覧にする2つのサイトマップが存在する状態を避けられます。"
+
+#: src/Support/RecommendedSetup.php:96
+msgid "Publish /llms.txt"
+msgstr "/llms.txt を公開する"
+
+#: src/Support/RecommendedSetup.php:96
+msgid ""
+"A short overview of your pages for AI assistants; costs nothing when nobody "
+"requests it."
+msgstr ""
+"AI アシスタント向けのページの簡単な概要です。誰もリクエストしなければコストは"
+"かかりません。"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Redirect the old address when a published page's address changes (301)"
+msgstr ""
+"公開済みページのアドレスが変更されたら、旧アドレスをリダイレクトする (301)"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Keeps links and rankings when you rename a page."
+msgstr "ページ名を変更しても、リンクと順位が維持されます。"
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Change internal links to the new address as well"
+msgstr "内部リンクも新しいアドレスに変更する"
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Saves a redirect for every internal link."
+msgstr "内部リンクごとにリダイレクトを保存する手間が省けます。"
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Redirect attachment pages to the post they belong to"
+msgstr "添付ファイルページを、それが属する投稿にリダイレクトする"
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Attachment pages hold only an image and count as thin content."
+msgstr ""
+"添付ファイルページには画像しかなく、内容の薄いコンテンツとみなされます。"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Switch off author archives"
+msgstr "投稿者アーカイブをオフにする"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Only one person publishes here, so the author archive repeats the blog."
+msgstr ""
+"ここで公開するのは1人だけなので、投稿者アーカイブはブログの内容の繰り返しにな"
+"ります。"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Several people publish here; keep author archives if readers use them."
+msgstr ""
+"ここでは複数の人が公開しています。読者が利用する場合は、投稿者アーカイブを残"
+"してください。"
+
+#: src/Support/RecommendedSetup.php:101
+msgid "Switch off date archives"
+msgstr "日付アーカイブをオフにする"
+
+#: src/Support/RecommendedSetup.php:101
+msgid ""
+"They repeat the blog by month and year; keep them if your theme links to "
+"them."
+msgstr ""
+"月別・年別にブログの内容を繰り返すだけです。テーマがリンクしている場合は残し"
+"てください。"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Leave post formats out of the sitemap"
+msgstr "投稿フォーマットをサイトマップから除外する"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Format archives only repeat posts that are listed already."
+msgstr "フォーマットアーカイブは、すでに掲載されている投稿を繰り返すだけです。"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Leave tag archives out of the sitemap"
+msgstr "タグアーカイブをサイトマップから除外する"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Keep them if you curate your tags and visitors use them."
+msgstr "タグを整理して管理しており、訪問者が利用している場合は残してください。"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Switch off the Google News sitemap"
+msgstr "Google ニュースサイトマップをオフにする"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Only news publishers need it; leave this off if you are one."
+msgstr ""
+"必要なのはニュース配信者のみです。該当する場合はオフにしないでください。"
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Remove the WordPress version from the page source"
+msgstr "ページソースから WordPress のバージョンを削除する"
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Nothing on the site needs it."
+msgstr "サイト上で必要とするものはありません。"
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Remove the RSD link"
+msgstr "RSD リンクを削除する"
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Only old desktop publishing tools used it."
+msgstr "古いデスクトップの投稿ツールだけが使用していました。"
+
+#: src/Support/RecommendedSetup.php:108
+msgid "Remove the Windows Live Writer link"
+msgstr "Windows Live Writer のリンクを削除する"
+
+#: src/Support/RecommendedSetup.php:108
+msgid "The program no longer exists."
+msgstr "このプログラムはすでに存在しません。"
+
+#: src/Support/RecommendedSetup.php:109
+msgid "Remove the shortlink"
+msgstr "ショートリンクを削除する"
+
+#: src/Support/RecommendedSetup.php:109
+msgid "The ?p= address duplicates the real one."
+msgstr "?p= 形式のアドレスは、本来のアドレスと重複します。"
+
+#: src/Support/RecommendedSetup.php:110
+msgid "Remove rel=\"prev\"/\"next\" links between posts"
+msgstr "投稿間の rel=\"prev\" / \"next\" リンクを削除する"
+
+#: src/Support/RecommendedSetup.php:110
+msgid "Search engines no longer use them."
+msgstr "検索エンジンはもう使用していません。"
+
+#: src/Support/RecommendedSetup.php:111
+msgid "Mostly used by spam pingbacks."
+msgstr "主にスパムのピンバックに利用されています。"
+
+#: src/Support/RecommendedSetup.php:112
+msgid "Themes style the widget themselves."
+msgstr "テーマがウィジェットのスタイルを自前で設定します。"
+
+#: src/Support/RecommendedSetup.php:113
+msgid "Switch off the emoji script"
+msgstr "絵文字スクリプトをオフにする"
+
+#: src/Support/RecommendedSetup.php:113
+msgid "Browsers show emoji themselves; saves a script on every page."
+msgstr ""
+"ブラウザーが絵文字を自前で表示します。すべてのページでスクリプトを1つ減らせま"
+"す。"
+
+#: src/Support/RecommendedSetup.php:114
+msgid "Switch off self-pingbacks"
+msgstr "セルフピンバックをオフにする"
+
+#: src/Support/RecommendedSetup.php:114
+msgid "Linking to your own post no longer creates a comment on it."
+msgstr "自分の投稿へリンクしても、その投稿にコメントが作成されなくなります。"
+
+#: src/Support/RecommendedSetup.php:115
+msgid "Fits the attachment redirect above."
+msgstr "上の添付ファイルのリダイレクトと組み合わせるのに適しています。"
+
+#: src/Support/RecommendedSetup.php:116
+msgid "Block username lookups (?author=1 and the public user list)"
+msgstr "ユーザー名の検索をブロックする (?author=1 と公開ユーザー一覧)"
+
+#: src/Support/RecommendedSetup.php:116
+msgid "Hides login names from bots."
+msgstr "ログイン名をボットから隠します。"
+
+#: src/Support/RecommendedSetup.php:117
+msgid "The login no longer reveals whether a username exists."
+msgstr "ログインで、ユーザー名が存在するかどうかが分からなくなります。"
+
+#: src/Support/RecommendedSetup.php:118
+msgid "Switch off XML-RPC"
+msgstr "XML-RPC をオフにする"
+
+#: src/Support/RecommendedSetup.php:118
+msgid "Jetpack is active and needs XML-RPC — leave this off."
+msgstr "Jetpack が有効で XML-RPC を必要としています。オフにしないでください。"
+
+#: src/Support/RecommendedSetup.php:118
+msgid ""
+"Only Jetpack and some old apps use it; a frequent target of login attacks."
+msgstr ""
+"Jetpack と一部の古いアプリだけが使用しており、ログイン攻撃の標的になりやすい"
+"機能です。"
+
+#: src/Support/RecommendedSetup.php:120
+msgid "Safe on practically every site."
+msgstr "ほぼすべてのサイトで安全です。"
+
+#: src/Support/RecommendedSetup.php:121
+msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
+msgstr "Referrer-Policy (strict-origin-when-cross-origin) を送信する"
+
+#: src/Support/RecommendedSetup.php:121
+msgid "The browsers' own default, now stated explicitly."
+msgstr "ブラウザー標準のデフォルトを、明示的に指定します。"
+
+#: src/Support/RecommendedSetup.php:122
+msgid "Send X-Frame-Options: SAMEORIGIN"
+msgstr "X-Frame-Options: SAMEORIGIN を送信する"
+
+#: src/Support/RecommendedSetup.php:122
+msgid ""
+"Other sites can no longer frame your pages; your own previews keep working."
+msgstr ""
+"他のサイトがあなたのページをフレーム表示できなくなります。自サイトのプレ"
+"ビューは引き続き動作します。"
+
+#: src/Support/RecommendedSetup.php:123
+msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
+msgstr "Permissions-Policy を送信する (位置情報、カメラ、マイクをオフにします)"
+
+#: src/Support/RecommendedSetup.php:123
+msgid "Leave this off if the site uses one of them, e.g. a store locator."
+msgstr ""
+"サイトがこれらのいずれか (例: 店舗検索) を使用している場合は、オフのままにし"
+"てください。"
+
+#: src/Support/RecommendedSetup.php:131
+msgid ""
+"Already sent by the web server, a CDN or another plugin; switching it on "
+"would send it twice."
+msgstr ""
+"ウェブサーバー、CDN、または他のプラグインがすでに送信しています。オンにすると"
+"二重に送信されます。"
+
+#: assets/admin/editor-sidebar.js:140
+msgid "The Cyrus SEO Toolkit fields aren’t available on this screen."
+msgstr "Cyrus SEO Toolkit のフィールドはこの画面では利用できません。"
+
+#: assets/admin/editor-sidebar.js:153
+msgid "Search & Social"
+msgstr "検索とソーシャル"
+
+#: assets/admin/editor-sidebar.js:166
+msgid "SEO title"
+msgstr "SEO タイトル"
+
+#: assets/admin/editor-sidebar.js:167
+msgid "Falls back to the post title when left empty."
+msgstr "空欄の場合は投稿タイトルが使われます。"
+
+#: assets/admin/editor-sidebar.js:192
+msgid ""
+"Open Graph, Schema, canonical and robots settings are still in the Cyrus SEO "
+"Toolkit box below the editor."
+msgstr ""
+"Open Graph、スキーマ、canonical、robots の設定は、引き続きエディターの下の "
+"Cyrus SEO Toolkit ボックスにあります。"
+
+#: assets/admin/link-suggestions.js:132
+msgid "The phrase was not found in a text block — copy the link instead."
+msgstr ""
+"テキストブロック内にそのフレーズが見つかりませんでした。代わりにリンクをコ"
+"ピーしてください。"
+
+#: assets/admin/link-suggestions.js:139
+msgid ""
+"Pages on this site that fit the text. Where a phrase in your text matches, "
+"one click turns it into a link."
+msgstr ""
+"テキストに合うこのサイトのページです。テキスト内のフレーズが一致する場合は、"
+"ワンクリックでリンクにできます。"
+
+#: assets/admin/link-suggestions.js:140
+msgid "Searching…"
+msgstr "検索中…"
+
+#: assets/admin/link-suggestions.js:140
+msgid "Find link suggestions"
+msgstr "リンク候補を探す"
+
+#: assets/admin/link-suggestions.js:143
+msgid "No further suggestions."
+msgstr "これ以上の候補はありません。"
+
+#: assets/admin/link-suggestions.js:149
+msgid "Shared:"
+msgstr "共有:"
+
+#: assets/admin/link-suggestions.js:150
+msgid "Link the phrase:"
+msgstr "リンクにするフレーズ:"
+
+#: assets/admin/link-suggestions.js:154
+msgid "Link it"
+msgstr "リンクにする"
+
+#: assets/admin/link-suggestions.js:155
+msgid "Copy link"
+msgstr "リンクをコピー"
+
+#: assets/admin/link-suggestions.js:164
+msgid "Link suggestions"
+msgstr "リンク候補"
+
+#: assets/blocks/blocks.js:39
+msgid "Link the current page"
+msgstr "現在のページにリンクする"
+
+#: assets/blocks/blocks.js:51
+msgid ""
+"Breadcrumbs appear here on pages that have a trail (not on the home page)."
+msgstr ""
+"パンくずリストは、経路があるページにここに表示されます (ホームページには表示"
+"されません)。"

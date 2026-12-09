@@ -12,6 +12,7 @@ namespace Seooptimierung\Toolkit\Admin;
 use Seooptimierung\Toolkit\Frontend\CriticalCss;
 use Seooptimierung\Toolkit\Support\Ajax;
 use Seooptimierung\Toolkit\Support\CriticalCssStore;
+use Seooptimierung\Toolkit\Support\PerformancePlugins;
 
 /**
  * Generating critical CSS needs a rendered page — real layout, real box
@@ -218,6 +219,7 @@ final class CriticalCssPage {
 
 		echo '<div class="wrap seo-wp-critical-css">';
 		echo '<h1>' . esc_html__( 'Critical CSS', 'cyrus-seo-toolkit' ) . '</h1>';
+		PerformancePlugins::render_notice();
 
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only banner after a redirect.
 		if ( isset( $_GET['updated'] ) ) {

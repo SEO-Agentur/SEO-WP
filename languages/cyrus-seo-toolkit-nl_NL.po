@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-08T16:01:05+00:00\n"
+"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
 "Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -14,7 +14,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:249 src/Admin/Settings.php:250
+#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -73,7 +73,7 @@ msgstr "Bezig met vertalen…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:317
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Er is iets misgegaan."
@@ -200,8 +200,8 @@ msgid "Output:"
 msgstr "Uitvoer:"
 
 #: src/Admin/BulkEditor.php:365 src/Admin/BulkEditor.php:422
-#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:365
-#: src/Admin/CriticalCssPage.php:395 src/Admin/Diagnostics.php:136
+#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:367
+#: src/Admin/CriticalCssPage.php:397 src/Admin/Diagnostics.php:136
 #: src/Admin/Diagnostics.php:240 src/Admin/DuplicateChecker.php:209
 #: src/Admin/GoogleIndexingPage.php:226 src/Admin/GoogleIndexingPage.php:277
 #: src/Admin/ImageSeo.php:295 src/Admin/ImageSeo.php:499
@@ -214,13 +214,13 @@ msgstr "Uitvoer:"
 #: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
-#: src/Admin/RecommendedSetupSection.php:295
-#: src/Admin/RecommendedSetupSection.php:330 src/Admin/RedirectsPage.php:402
-#: src/Admin/RedirectsPage.php:437 src/Admin/RedirectsPage.php:454
-#: src/Admin/RedirectsPage.php:482 src/Admin/RoleManager.php:348
-#: src/Admin/Settings.php:369 src/Admin/Settings.php:1384
-#: src/Admin/Settings.php:1892 src/Crawl/StagingProtection.php:143
-#: src/Crawl/StagingProtection.php:162
+#: src/Admin/RecommendedSetupSection.php:355
+#: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
+#: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
+#: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Je hebt geen toestemming om dit te doen."
 
@@ -306,8 +306,8 @@ msgid "Post"
 msgstr "Bericht"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
-#: src/Admin/RedirectsPage.php:255 src/Admin/RedirectsPage.php:319
-#: src/Admin/Settings.php:836 src/Schema/ContentTypes.php:1245
+#: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
+#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Type"
 
@@ -315,31 +315,31 @@ msgstr "Type"
 msgid "Last updated"
 msgstr "Laatst bijgewerkt"
 
-#: src/Admin/CriticalCssPage.php:61 src/Admin/CriticalCssPage.php:62
-#: src/Admin/CriticalCssPage.php:220 src/Admin/Settings.php:1305
+#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
 msgid "Critical CSS"
 msgstr "Kritieke CSS"
 
 #. translators: 1: number of sample pages, 2: pages done so far.
-#: src/Admin/CriticalCssPage.php:96
+#: src/Admin/CriticalCssPage.php:97
 #, php-format
 msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
 msgstr "Templates van %1$d voorbeeldpagina’s zoeken… (%2$d/%1$d)"
 
 #. translators: 1: template key, 2: number done, 3: number in total.
-#: src/Admin/CriticalCssPage.php:98
+#: src/Admin/CriticalCssPage.php:99
 #, php-format
 msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
 msgstr "Kritieke CSS genereren voor %1$s… (%2$d/%3$d)"
 
 #. translators: %d: number of templates.
-#: src/Admin/CriticalCssPage.php:100
+#: src/Admin/CriticalCssPage.php:101
 #, php-format
 msgid "Done: critical CSS saved for %d template(s). Reloading…"
 msgstr ""
 "Klaar: kritieke CSS opgeslagen voor %d template(s). Pagina wordt herladen…"
 
-#: src/Admin/CriticalCssPage.php:101
+#: src/Admin/CriticalCssPage.php:102
 msgid ""
 "The page did not report its template. Is the plugin active on the front end, "
 "and are you still logged in?"
@@ -348,13 +348,13 @@ msgstr ""
 "voorkant van de site en ben je nog ingelogd?"
 
 #. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:103
+#: src/Admin/CriticalCssPage.php:104
 #, php-format
 msgid "The result is larger than the limit and was not saved: %s"
 msgstr "Het resultaat is groter dan de limiet en is niet opgeslagen: %s"
 
 #. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:105
+#: src/Admin/CriticalCssPage.php:106
 #, php-format
 msgid "No CSS found for %s (its stylesheets may come from another domain)."
 msgstr ""
@@ -362,22 +362,22 @@ msgstr ""
 "domein)."
 
 #. translators: %s: error message or address.
-#: src/Admin/CriticalCssPage.php:107
+#: src/Admin/CriticalCssPage.php:108
 #, php-format
 msgid "Something went wrong: %s"
 msgstr "Er is iets misgegaan: %s"
 
 #. translators: %s: page address.
-#: src/Admin/CriticalCssPage.php:109
+#: src/Admin/CriticalCssPage.php:110
 #, php-format
 msgid "The page took too long to load: %s"
 msgstr "Het laden van de pagina duurde te lang: %s"
 
-#: src/Admin/CriticalCssPage.php:224
+#: src/Admin/CriticalCssPage.php:226
 msgid "Saved."
 msgstr "Opgeslagen."
 
-#: src/Admin/CriticalCssPage.php:227
+#: src/Admin/CriticalCssPage.php:229
 msgid ""
 "Critical CSS is the part of your stylesheets that the first screen of a page "
 "needs. It is placed directly in the page, so the visible part can be drawn "
@@ -390,7 +390,7 @@ msgstr ""
 "geladen. Het hangt af van de template die je thema voor een pagina gebruikt "
 "en wordt daarom per template gegenereerd."
 
-#: src/Admin/CriticalCssPage.php:228
+#: src/Admin/CriticalCssPage.php:230
 msgid ""
 "The generator loads sample pages of your site in this browser window "
 "(hidden), at a desktop and a phone width, and keeps the rules that apply to "
@@ -405,74 +405,74 @@ msgstr ""
 "weblettertypen van een lettertypedienst) kunnen niet worden gelezen en "
 "worden geladen zoals voorheen."
 
-#: src/Admin/CriticalCssPage.php:230
+#: src/Admin/CriticalCssPage.php:232
 msgid "Generate critical CSS for all templates"
 msgstr "Kritieke CSS genereren voor alle templates"
 
-#: src/Admin/CriticalCssPage.php:248
+#: src/Admin/CriticalCssPage.php:250
 msgid "Templates"
 msgstr "Templates"
 
-#: src/Admin/CriticalCssPage.php:251
+#: src/Admin/CriticalCssPage.php:253
 msgid "No critical CSS generated yet."
 msgstr "Er is nog geen kritieke CSS gegenereerd."
 
-#: src/Admin/CriticalCssPage.php:256
+#: src/Admin/CriticalCssPage.php:258
 msgid "Template"
 msgstr "Template"
 
-#: src/Admin/CriticalCssPage.php:257
+#: src/Admin/CriticalCssPage.php:259
 msgid "Generated from"
 msgstr "Gegenereerd van"
 
-#: src/Admin/CriticalCssPage.php:258
+#: src/Admin/CriticalCssPage.php:260
 msgid "Size"
 msgstr "Grootte"
 
-#: src/Admin/CriticalCssPage.php:259
+#: src/Admin/CriticalCssPage.php:261
 msgid "State"
 msgstr "Toestand"
 
-#: src/Admin/CriticalCssPage.php:270
+#: src/Admin/CriticalCssPage.php:272
 msgid "Outdated (theme changed) — not used; generate again"
 msgstr "Verouderd (thema gewijzigd) — niet in gebruik; genereer opnieuw"
 
-#: src/Admin/CriticalCssPage.php:272
+#: src/Admin/CriticalCssPage.php:274
 msgid "Switched off"
 msgstr "Uitgeschakeld"
 
-#: src/Admin/CriticalCssPage.php:274
+#: src/Admin/CriticalCssPage.php:276
 msgid "In use"
 msgstr "In gebruik"
 
-#: src/Admin/CriticalCssPage.php:290
+#: src/Admin/CriticalCssPage.php:292
 msgid "Generate again"
 msgstr "Opnieuw genereren"
 
-#: src/Admin/CriticalCssPage.php:292
+#: src/Admin/CriticalCssPage.php:294
 msgid "Switch off"
 msgstr "Uitschakelen"
 
-#: src/Admin/CriticalCssPage.php:292
+#: src/Admin/CriticalCssPage.php:294
 msgid "Switch on"
 msgstr "Inschakelen"
 
-#: src/Admin/CriticalCssPage.php:293 src/Admin/RedirectsPage.php:374
+#: src/Admin/CriticalCssPage.php:295 src/Admin/RedirectsPage.php:397
 #: src/Crawl/IndexNow.php:151
 msgid "Delete"
 msgstr "Verwijderen"
 
-#: src/Admin/CriticalCssPage.php:328 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:260
-#: src/Admin/Settings.php:261
+#: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
+#: src/Admin/Settings.php:268
 msgid "Settings"
 msgstr "Instellingen"
 
-#: src/Admin/CriticalCssPage.php:337
+#: src/Admin/CriticalCssPage.php:339
 msgid "Load all other stylesheets non-blocking"
 msgstr "Alle andere stylesheets niet-blokkerend laden"
 
-#: src/Admin/CriticalCssPage.php:339
+#: src/Admin/CriticalCssPage.php:341
 msgid ""
 "Applies only to pages that have critical CSS; every other page loads its "
 "stylesheets as before. Check a few pages after switching this on — menus, "
@@ -482,11 +482,11 @@ msgstr ""
 "stylesheets zoals voorheen. Controleer na het inschakelen een paar pagina’s "
 "— menu’s, sliders en paginabouwers zien er het vaakst even verkeerd uit."
 
-#: src/Admin/CriticalCssPage.php:341
+#: src/Admin/CriticalCssPage.php:343
 msgid "Always include"
 msgstr "Altijd opnemen"
 
-#: src/Admin/CriticalCssPage.php:342
+#: src/Admin/CriticalCssPage.php:344
 msgid ""
 "One CSS selector per line, for example .site-header or .main-navigation. "
 "Rules for these elements are always taken into the critical CSS, even when "
@@ -500,11 +500,11 @@ msgstr ""
 "menu’s, sliders of banners die een script pas na het laden toont. Genereer "
 "opnieuw nadat je deze lijst hebt gewijzigd."
 
-#: src/Admin/CriticalCssPage.php:345
+#: src/Admin/CriticalCssPage.php:347
 msgid "Hand-written fallback"
 msgstr "Handgeschreven terugvaloptie"
 
-#: src/Admin/CriticalCssPage.php:346
+#: src/Admin/CriticalCssPage.php:348
 msgid ""
 "Used only for templates that have no generated critical CSS. Leave it empty "
 "if you don't write critical CSS by hand."
@@ -512,16 +512,16 @@ msgstr ""
 "Wordt alleen gebruikt voor templates zonder gegenereerde kritieke CSS. Laat "
 "leeg als je kritieke CSS niet met de hand schrijft."
 
-#: src/Admin/CriticalCssPage.php:350 src/Admin/GoogleIndexingPage.php:179
+#: src/Admin/CriticalCssPage.php:352 src/Admin/GoogleIndexingPage.php:179
 #: src/Admin/IndexNowPage.php:259
 msgid "Save settings"
 msgstr "Instellingen opslaan"
 
-#: src/Admin/CriticalCssPage.php:376
+#: src/Admin/CriticalCssPage.php:378
 msgid "Nothing to save."
 msgstr "Niets om op te slaan."
 
-#: src/Admin/CriticalCssPage.php:380
+#: src/Admin/CriticalCssPage.php:382
 msgid "The page is not part of this site."
 msgstr "De pagina hoort niet bij deze site."
 
@@ -622,7 +622,7 @@ msgstr "Dubbele beschrijvingen"
 msgid "No duplicates found."
 msgstr "Geen duplicaten gevonden."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1548
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
 msgid "Value"
 msgstr "Waarde"
 
@@ -1090,7 +1090,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "Opgeslagen: de andere plugin is uitgeschakeld."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1204
+#: src/Admin/Settings.php:1295
 msgid "Instant Indexing"
 msgstr "Directe indexering"
 
@@ -1179,7 +1179,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "Huidig sleutelbestand"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:951
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
 msgid "open"
 msgstr "openen"
 
@@ -1233,7 +1233,7 @@ msgstr "Taxonomieën"
 msgid "Start bulk indexing"
 msgstr "Bulkindexering starten"
 
-#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:317
+#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:340
 msgid "Source"
 msgstr "Bron"
 
@@ -1241,7 +1241,7 @@ msgstr "Bron"
 msgid "URLs"
 msgstr "URL’s"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1711
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Status"
@@ -1479,7 +1479,7 @@ msgstr "Verwijderen"
 msgid "No image set"
 msgstr "Geen afbeelding ingesteld"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:613
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Algemeen"
@@ -1595,7 +1595,7 @@ msgstr "Cyrus SEO Toolkit 404-monitor"
 msgid "No 404s recorded."
 msgstr "Geen 404-fouten geregistreerd."
 
-#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:321
+#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:344
 msgid "Hits"
 msgstr "Hits"
 
@@ -1607,7 +1607,8 @@ msgstr "Verwijzende pagina"
 msgid "Last seen"
 msgstr "Laatst gezien"
 
-#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:322
+#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:345
+#: src/Admin/RedirectsPage.php:449
 msgid "Actions"
 msgstr "Acties"
 
@@ -1615,28 +1616,28 @@ msgstr "Acties"
 msgid "Create redirect"
 msgstr "Doorverwijzing maken"
 
-#: src/Admin/RecommendedSetupSection.php:144
+#: src/Admin/RecommendedSetupSection.php:203
 msgid "Recommended setup"
 msgstr "Aanbevolen configuratie"
 
 #. translators: %d: number of settings changed.
-#: src/Admin/RecommendedSetupSection.php:148
+#: src/Admin/RecommendedSetupSection.php:207
 #, php-format
 msgid "%d setting changed."
 msgid_plural "%d settings changed."
 msgstr[0] "%d instelling gewijzigd."
 msgstr[1] "%d instellingen gewijzigd."
 
-#: src/Admin/RecommendedSetupSection.php:151
+#: src/Admin/RecommendedSetupSection.php:210
 msgid "The previous values are back."
 msgstr "De vorige waarden zijn hersteld."
 
-#: src/Admin/RecommendedSetupSection.php:157
+#: src/Admin/RecommendedSetupSection.php:217
 msgid "Everything on the list is already set as recommended."
 msgstr "Alles op de lijst is al ingesteld zoals aanbevolen."
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:163
+#: src/Admin/RecommendedSetupSection.php:223
 #, php-format
 msgid ""
 "%d recommended setting is not switched on yet. It is safe on practically "
@@ -1652,18 +1653,18 @@ msgstr[1] ""
 "elke site veilig; je kunt ze met één klik ongedaan maken."
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:177
+#: src/Admin/RecommendedSetupSection.php:237
 #, php-format
 msgid "Apply %d recommended setting"
 msgid_plural "Apply all %d recommended settings"
 msgstr[0] "%d aanbevolen instelling toepassen"
 msgstr[1] "Alle %d aanbevolen instellingen toepassen"
 
-#: src/Admin/RecommendedSetupSection.php:185
+#: src/Admin/RecommendedSetupSection.php:245
 msgid "Choose one by one"
 msgstr "Een voor een kiezen"
 
-#: src/Admin/RecommendedSetupSection.php:186
+#: src/Admin/RecommendedSetupSection.php:246
 msgid ""
 "Not on this list on purpose, because they can break a layout, a function or "
 "the reachability of a site: combining, minifying or deferring files, "
@@ -1678,28 +1679,28 @@ msgstr ""
 "reacties uitschakelen. Stel die zelf in zodra je ze op je site hebt "
 "gecontroleerd."
 
-#: src/Admin/RecommendedSetupSection.php:191
+#: src/Admin/RecommendedSetupSection.php:251
 msgid "Apply ticked settings"
 msgstr "Aangevinkte instellingen toepassen"
 
-#: src/Admin/RecommendedSetupSection.php:195
+#: src/Admin/RecommendedSetupSection.php:255
 msgid "Already set as recommended"
 msgstr "Al ingesteld zoals aanbevolen"
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:210
+#: src/Admin/RecommendedSetupSection.php:270
 #, php-format
 msgid "The last run changed %d setting."
 msgid_plural "The last run changed %d settings."
 msgstr[0] "Bij de laatste uitvoering is %d instelling gewijzigd."
 msgstr[1] "Bij de laatste uitvoering zijn %d instellingen gewijzigd."
 
-#: src/Admin/RecommendedSetupSection.php:214
+#: src/Admin/RecommendedSetupSection.php:274
 msgid "Undo the last run"
 msgstr "Laatste uitvoering ongedaan maken"
 
 #. translators: %s: names of active SEO plugins.
-#: src/Admin/RecommendedSetupSection.php:243
+#: src/Admin/RecommendedSetupSection.php:303
 #, php-format
 msgid ""
 "Also active: %s. Both plugins would print titles, meta tags and schema. "
@@ -1711,24 +1712,32 @@ msgstr ""
 "schakel de Co-existentiemodus in (Instellingen > Algemeen) voordat je op de "
 "uitvoer van deze plugin vertrouwt."
 
-#: src/Admin/RedirectsPage.php:81 src/Admin/RedirectsPage.php:82
+#: src/Admin/RedirectsPage.php:89 src/Admin/RedirectsPage.php:90
 #: src/Admin/RoleManager.php:280
 msgid "Redirects"
 msgstr "Doorverwijzingen"
 
-#: src/Admin/RedirectsPage.php:118
+#: src/Admin/RedirectsPage.php:126
 msgid "Cyrus SEO Toolkit Redirects"
 msgstr "Cyrus SEO Toolkit Doorverwijzingen"
 
-#: src/Admin/RedirectsPage.php:121
+#: src/Admin/RedirectsPage.php:129
 msgid "Redirect saved."
 msgstr "Doorverwijzing opgeslagen."
 
-#: src/Admin/RedirectsPage.php:141
+#. translators: %d: number of posts and menu items whose links were updated.
+#: src/Admin/RedirectsPage.php:139
+#, php-format
+msgid "Links updated in %d post or menu item."
+msgid_plural "Links updated in %d posts and menu items."
+msgstr[0] "Links bijgewerkt in %d bericht of menu-item."
+msgstr[1] "Links bijgewerkt in %d berichten en menu-items."
+
+#: src/Admin/RedirectsPage.php:164
 msgid "Automatic changes after an address change"
 msgstr "Automatische wijzigingen na een adreswijziging"
 
-#: src/Admin/RedirectsPage.php:142
+#: src/Admin/RedirectsPage.php:165
 msgid ""
 "When you change the address of a published page, the plugin redirects the "
 "old address and updates internal links to it (switch either off under "
@@ -1738,32 +1747,32 @@ msgstr ""
 "het oude adres door en werkt hij interne links ernaartoe bij (beide kun je "
 "uitschakelen onder Instellingen > Crawlen)."
 
-#: src/Admin/RedirectsPage.php:145
+#: src/Admin/RedirectsPage.php:168
 msgid "Nothing yet."
 msgstr "Nog niets."
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "When"
 msgstr "Wanneer"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Old address"
 msgstr "Oud adres"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "New address"
 msgstr "Nieuw adres"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Addresses"
 msgstr "Adressen"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Posts/menu items with links updated"
 msgstr "Berichten/menu-items met bijgewerkte links"
 
 #. translators: %s: maximum accepted upload size, e.g. "2 MB".
-#: src/Admin/RedirectsPage.php:174
+#: src/Admin/RedirectsPage.php:197
 #, php-format
 msgid ""
 "Import stopped: the uploaded file is larger than the %s limit. Split it into "
@@ -1773,7 +1782,7 @@ msgstr ""
 "het in kleinere bestanden en importeer die een voor een."
 
 #. translators: 1: number of rows imported, 2: number of rows skipped, 3: maximum field length, 4: maximum rows read per file.
-#: src/Admin/RedirectsPage.php:197
+#: src/Admin/RedirectsPage.php:220
 #, php-format
 msgid ""
 "Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing "
@@ -1785,40 +1794,40 @@ msgstr ""
 "Per bestand worden maximaal %4$d rijen gelezen — splits een grotere export "
 "zo nodig in meerdere bestanden."
 
-#: src/Admin/RedirectsPage.php:221
+#: src/Admin/RedirectsPage.php:244
 msgid "Edit redirect"
 msgstr "Doorverwijzing bewerken"
 
-#: src/Admin/RedirectsPage.php:221 src/Admin/RedirectsPage.php:268
+#: src/Admin/RedirectsPage.php:244 src/Admin/RedirectsPage.php:291
 msgid "Add redirect"
 msgstr "Doorverwijzing toevoegen"
 
-#: src/Admin/RedirectsPage.php:232
+#: src/Admin/RedirectsPage.php:255
 msgid "Source path"
 msgstr "Bronpad"
 
-#: src/Admin/RedirectsPage.php:234
+#: src/Admin/RedirectsPage.php:257
 msgid "The exact site-relative path to match, e.g. /old-page/."
 msgstr "Het exacte pad binnen de site dat moet overeenkomen, bijv. /old-page/."
 
-#: src/Admin/RedirectsPage.php:238
+#: src/Admin/RedirectsPage.php:261
 msgid "Target URL"
 msgstr "Doel-URL"
 
-#: src/Admin/RedirectsPage.php:240
+#: src/Admin/RedirectsPage.php:263
 msgid "Can reference capture groups from the pattern above as $1, $2, …"
 msgstr ""
 "Kan met $1, $2, … verwijzen naar capture-groepen uit het bovenstaande patroon"
 
-#: src/Admin/RedirectsPage.php:245
+#: src/Admin/RedirectsPage.php:268
 msgid "Pattern"
 msgstr "Patroon"
 
-#: src/Admin/RedirectsPage.php:247
+#: src/Admin/RedirectsPage.php:270
 msgid "This is a regular expression, not a fixed path"
 msgstr "Dit is een reguliere expressie, geen vast pad"
 
-#: src/Admin/RedirectsPage.php:248
+#: src/Admin/RedirectsPage.php:271
 msgid ""
 "E.g. ^/blog/(.+)$ — no delimiters needed, they're added automatically. An "
 "invalid pattern is saved but will never match anything, and is flagged below."
@@ -1827,25 +1836,25 @@ msgstr ""
 "automatisch toegevoegd. Een ongeldig patroon wordt opgeslagen maar komt "
 "nooit overeen, en wordt hieronder gemarkeerd."
 
-#: src/Admin/RedirectsPage.php:252
+#: src/Admin/RedirectsPage.php:275
 msgid "This pattern is not valid regex and will never match — double-check it."
 msgstr ""
 "Dit patroon is geen geldige regex en komt nooit overeen — controleer het."
 
-#: src/Admin/RedirectsPage.php:264 src/Admin/RedirectsPage.php:320
+#: src/Admin/RedirectsPage.php:287 src/Admin/RedirectsPage.php:343
 msgid "Active"
 msgstr "Actief"
 
-#: src/Admin/RedirectsPage.php:268
+#: src/Admin/RedirectsPage.php:291
 msgid "Update redirect"
 msgstr "Doorverwijzing bijwerken"
 
-#: src/Admin/RedirectsPage.php:281
+#: src/Admin/RedirectsPage.php:304
 msgid "Import / export"
 msgstr "Importeren / exporteren"
 
 #. translators: %s: CSV column list.
-#: src/Admin/RedirectsPage.php:285
+#: src/Admin/RedirectsPage.php:308
 #, php-format
 msgid ""
 "CSV columns: %s. Importing always adds new rows — it never overwrites or "
@@ -1854,43 +1863,43 @@ msgstr ""
 "CSV-kolommen: %s. Importeren voegt altijd nieuwe rijen toe — bestaande rijen "
 "worden nooit overschreven of ontdubbeld, dus controleer de lijst na afloop."
 
-#: src/Admin/RedirectsPage.php:290
+#: src/Admin/RedirectsPage.php:313
 msgid "Export CSV"
 msgstr "CSV exporteren"
 
-#: src/Admin/RedirectsPage.php:296
+#: src/Admin/RedirectsPage.php:319
 msgid "Import CSV"
 msgstr "CSV importeren"
 
-#: src/Admin/RedirectsPage.php:306
+#: src/Admin/RedirectsPage.php:329
 msgid "Existing redirects"
 msgstr "Bestaande doorverwijzingen"
 
-#: src/Admin/RedirectsPage.php:309
+#: src/Admin/RedirectsPage.php:332
 msgid "No redirects yet."
 msgstr "Nog geen doorverwijzingen."
 
-#: src/Admin/RedirectsPage.php:318
+#: src/Admin/RedirectsPage.php:341
 msgid "Target"
 msgstr "Doel"
 
-#: src/Admin/RedirectsPage.php:352
+#: src/Admin/RedirectsPage.php:375
 msgid "Regular expression"
 msgstr "Reguliere expressie"
 
-#: src/Admin/RedirectsPage.php:352
+#: src/Admin/RedirectsPage.php:375
 msgid "Invalid pattern — never matches"
 msgstr "Ongeldig patroon — komt nooit overeen"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:376
 msgid "regex"
 msgstr "regex"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:376
 msgid "invalid regex"
 msgstr "ongeldige regex"
 
-#: src/Admin/RedirectsPage.php:359
+#: src/Admin/RedirectsPage.php:382
 msgid ""
 "Deactivated automatically: this pattern repeatedly hit PHP's PCRE backtrack/"
 "recursion limit against real requests, a sign it may be exploitable for "
@@ -1903,44 +1912,125 @@ msgstr ""
 "Herschrijf het (vermijd geneste kwantoren zoals (a+)+) voordat je het weer "
 "activeert."
 
-#: src/Admin/RedirectsPage.php:360
+#: src/Admin/RedirectsPage.php:383
 msgid "auto-deactivated: unsafe pattern"
 msgstr "automatisch gedeactiveerd: onveilig patroon"
 
-#: src/Admin/RedirectsPage.php:366 src/Admin/Settings.php:1037
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Ja"
 
-#: src/Admin/RedirectsPage.php:366
+#: src/Admin/RedirectsPage.php:389
 msgid "No"
 msgstr "Nee"
 
-#: src/Admin/RedirectsPage.php:371
+#: src/Admin/RedirectsPage.php:394
 msgid "Edit"
 msgstr "Bewerken"
 
-#: src/Admin/RedirectsPage.php:373
+#: src/Admin/RedirectsPage.php:396
 msgid "Delete this redirect?"
 msgstr "Deze doorverwijzing verwijderen?"
 
-#: src/Admin/RedirectsPage.php:389
+#: src/Admin/RedirectsPage.php:416
+msgid "Links that still go through a redirect"
+msgstr "Links die nog via een doorverwijzing lopen"
+
+#: src/Admin/RedirectsPage.php:417
+msgid ""
+"Pages and menus that link to an address you have redirected make visitors "
+"and search engines take an extra step. Check which ones do, then point them "
+"straight at the final address. Only permanent (301) redirects to a page on "
+"this site are offered; temporary redirects, patterns and redirects to other "
+"sites are left out."
+msgstr ""
+"Pagina’s en menu’s die linken naar een doorverwezen adres laten bezoekers en "
+"zoekmachines een extra stap zetten. Controleer welke dat zijn en laat ze "
+"rechtstreeks naar het definitieve adres verwijzen. Alleen permanente (301) "
+"doorverwijzingen naar een pagina op deze site worden aangeboden; tijdelijke "
+"doorverwijzingen, patronen en doorverwijzingen naar andere sites blijven "
+"buiten beschouwing."
+
+#: src/Admin/RedirectsPage.php:438
+msgid "Check links now"
+msgstr "Links nu controleren"
+
+#: src/Admin/RedirectsPage.php:445
+msgid "No page or menu links to a redirected address. Nothing to do."
+msgstr ""
+"Geen enkele pagina of menu linkt naar een doorverwezen adres. Er is niets te "
+"doen."
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Redirected address"
+msgstr "Doorverwezen adres"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Final address"
+msgstr "Definitief adres"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Posts and menu items"
+msgstr "Berichten en menu-items"
+
+#: src/Admin/RedirectsPage.php:453 src/Admin/RedirectsPage.php:468
+msgid "Update links"
+msgstr "Links bijwerken"
+
+#: src/Admin/RedirectsPage.php:462
+msgid ""
+"Links without the trailing slash that WordPress redirects to the address "
+"with it"
+msgstr ""
+"Links zonder de slash aan het einde die WordPress doorverwijst naar het "
+"adres met slash"
+
+#: src/Admin/RedirectsPage.php:463
+msgid ""
+"Links with a trailing slash that WordPress redirects to the address without "
+"it"
+msgstr ""
+"Links met een slash aan het einde die WordPress doorverwijst naar het adres "
+"zonder slash"
+
+#: src/Admin/RedirectsPage.php:474
+msgid ""
+"The check stopped early on a large site. Update once, then check again to "
+"find the rest."
+msgstr ""
+"De controle is vroegtijdig gestopt op een grote site. Werk één keer bij en "
+"controleer daarna opnieuw om de rest te vinden."
+
+#: src/Admin/RedirectsPage.php:478
+msgid "Update all links"
+msgstr "Alle links bijwerken"
+
+#: src/Admin/RedirectsPage.php:480
+msgid ""
+"This rewrites the stored text of the posts and menu links concerned. Make a "
+"backup first if the site is important to you."
+msgstr ""
+"Hiermee wordt de opgeslagen tekst van de betrokken berichten en menulinks "
+"herschreven. Maak eerst een back-up als de site belangrijk voor je is."
+
+#: src/Admin/RedirectsPage.php:544
 msgid "301 Permanent Redirect"
 msgstr "301 Permanente doorverwijzing"
 
-#: src/Admin/RedirectsPage.php:390
+#: src/Admin/RedirectsPage.php:545
 msgid "302 Temporary Redirect"
 msgstr "302 Tijdelijke doorverwijzing"
 
-#: src/Admin/RedirectsPage.php:391
+#: src/Admin/RedirectsPage.php:546
 msgid "307 Temporary Redirect (method preserved)"
 msgstr "307 Tijdelijke doorverwijzing (methode blijft behouden)"
 
-#: src/Admin/RedirectsPage.php:392
+#: src/Admin/RedirectsPage.php:547
 msgid "410 Gone"
 msgstr "410 Gone (verwijderd)"
 
-#: src/Admin/RedirectsPage.php:393
+#: src/Admin/RedirectsPage.php:548
 msgid "451 Unavailable For Legal Reasons"
 msgstr "451 Niet beschikbaar om juridische redenen"
 
@@ -1981,64 +2071,64 @@ msgstr "Rollen opgeslagen."
 msgid "Save roles"
 msgstr "Rollen opslaan"
 
-#: src/Admin/Settings.php:48 src/Admin/Settings.php:615
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
 msgid "Sitemaps"
 msgstr "Sitemaps"
 
-#: src/Admin/Settings.php:49 src/Admin/Settings.php:617
-#: src/Admin/Settings.php:1183
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
+#: src/Admin/Settings.php:1274
 msgid "Webmaster Verification"
 msgstr "Webmasterverificatie"
 
-#: src/Admin/Settings.php:50 src/Admin/Settings.php:619
-#: src/Admin/Settings.php:1327
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1418
 msgid "WordPress Cleanup"
 msgstr "WordPress opschonen"
 
-#: src/Admin/Settings.php:51 src/Admin/Settings.php:620
-#: src/Admin/Settings.php:1825
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
+#: src/Admin/Settings.php:1920
 msgid "Security Headers"
 msgstr "Beveiligingsheaders"
 
-#: src/Admin/Settings.php:314
+#: src/Admin/Settings.php:321
 msgid "Scanning your home page and a few sample pages…"
 msgstr "Je homepage en enkele voorbeeldpagina’s worden gescand…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:316
+#: src/Admin/Settings.php:323
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "%d pagina(’s) gescand."
 
-#: src/Admin/Settings.php:318
+#: src/Admin/Settings.php:325
 msgid "No external resources found — nothing to suggest."
 msgstr "Geen externe bronnen gevonden — niets om voor te stellen."
 
-#: src/Admin/Settings.php:319
+#: src/Admin/Settings.php:326
 msgid "Origin"
 msgstr "Origin"
 
-#: src/Admin/Settings.php:320
+#: src/Admin/Settings.php:327
 msgid "What loads from it"
 msgstr "Wat ervan wordt geladen"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:328
 msgid "Pages"
 msgstr "Pagina’s"
 
-#: src/Admin/Settings.php:322
+#: src/Admin/Settings.php:329
 msgid "Suggested hint"
 msgstr "Voorgestelde hint"
 
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:330
 msgid "already in your hints"
 msgstr "staat al in je hints"
 
-#: src/Admin/Settings.php:324
+#: src/Admin/Settings.php:331
 msgid "Add checked to Resource Hints"
 msgstr "Aangevinkte toevoegen aan resource hints"
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:332
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2053,7 +2143,7 @@ msgstr ""
 "zou vinden. Houd de lijst kort — een handvol goed gekozen hints is beter dan "
 "veel."
 
-#: src/Admin/Settings.php:573
+#: src/Admin/Settings.php:594
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2061,31 +2151,31 @@ msgstr ""
 "HSTS-preload is uitgeschakeld: hiervoor zijn \"includeSubDomains\" en een "
 "max-age van ten minste 31536000 seconden (één jaar) vereist."
 
-#: src/Admin/Settings.php:614
+#: src/Admin/Settings.php:655
 msgid "Content Types"
 msgstr "Inhoudstypes"
 
-#: src/Admin/Settings.php:616
+#: src/Admin/Settings.php:657
 msgid "Crawl"
 msgstr "Crawlen"
 
-#: src/Admin/Settings.php:618
+#: src/Admin/Settings.php:659
 msgid "Performance"
 msgstr "Prestaties"
 
-#: src/Admin/Settings.php:621
+#: src/Admin/Settings.php:662
 msgid "Server"
 msgstr "Server"
 
-#: src/Admin/Settings.php:627
+#: src/Admin/Settings.php:668
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit Instellingen"
 
-#: src/Admin/Settings.php:738
+#: src/Admin/Settings.php:783
 msgid "Coexistence with another SEO plugin"
 msgstr "Co-existentie met een andere SEO-plugin"
 
-#: src/Admin/Settings.php:738
+#: src/Admin/Settings.php:783
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2101,68 +2191,96 @@ msgstr ""
 "bewerkt de velden ervan. Al het andere (sitemaps, doorverwijzingen, 404-"
 "monitor, IndexNow, Linkaudit, prestaties) blijft werken."
 
-#: src/Admin/Settings.php:741
+#: src/Admin/Settings.php:786
 msgid "Leave title/meta output to"
 msgstr "Uitvoer van titel/meta overlaten aan"
 
-#: src/Admin/Settings.php:743
+#: src/Admin/Settings.php:788
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit zelf (standaard)"
 
-#: src/Admin/Settings.php:744
+#: src/Admin/Settings.php:789
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:745
+#: src/Admin/Settings.php:790
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:750 src/Admin/Settings.php:772
+#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
 msgid "Separator"
 msgstr "Scheidingsteken"
 
-#: src/Admin/Settings.php:751
+#: src/Admin/Settings.php:796
 msgid "Home title template"
 msgstr "Titeltemplate voor de homepage"
 
-#: src/Admin/Settings.php:752
+#: src/Admin/Settings.php:797
 msgid "Home description template"
 msgstr "Beschrijvingstemplate voor de homepage"
 
-#: src/Admin/Settings.php:755
+#: src/Admin/Settings.php:800
 msgid "Site represents"
 msgstr "De site vertegenwoordigt"
 
-#: src/Admin/Settings.php:757
+#: src/Admin/Settings.php:802
 msgid "An organization"
 msgstr "Een organisatie"
 
-#: src/Admin/Settings.php:758
+#: src/Admin/Settings.php:803
 msgid "A person"
 msgstr "Een persoon"
 
-#: src/Admin/Settings.php:759
+#: src/Admin/Settings.php:804
 msgid "A local business"
 msgstr "Een lokaal bedrijf"
 
-#: src/Admin/Settings.php:763
+#: src/Admin/Settings.php:808
 msgid "Organization/person/business name"
 msgstr "Naam van organisatie/persoon/bedrijf"
 
-#: src/Admin/Settings.php:764
+#: src/Admin/Settings.php:809
+msgid "Profile addresses (one per line)"
+msgstr "Profieladressen (één per regel)"
+
+#: src/Admin/Settings.php:810
+msgid ""
+"Pages elsewhere that are about you, for example LinkedIn, your Google "
+"Business Profile or Wikipedia. They are written into the structured data as "
+"sameAs, together with the contact details below, so search engines and AI "
+"assistants can tell who is behind the site."
+msgstr ""
+"Pagina’s elders die over jou gaan, bijvoorbeeld LinkedIn, je Google Business "
+"Profile of Wikipedia. Ze worden samen met de contactgegevens hieronder als "
+"sameAs in de gestructureerde gegevens geschreven, zodat zoekmachines en AI-"
+"assistenten kunnen zien wie er achter de site zit."
+
+#: src/Admin/Settings.php:811
+msgid "Founder (organizations and businesses)"
+msgstr "Oprichter (organisaties en bedrijven)"
+
+#: src/Admin/Settings.php:812
+msgid "Public contact email"
+msgstr "Openbaar contact-e-mailadres"
+
+#: src/Admin/Settings.php:813
+msgid "Public contact telephone"
+msgstr "Openbaar contacttelefoonnummer"
+
+#: src/Admin/Settings.php:814
 msgid "Twitter/X @handle for the site"
 msgstr "Twitter/X-@handle van de site"
 
-#: src/Admin/Settings.php:765
+#: src/Admin/Settings.php:815
 msgid "Default Twitter/X @handle for authors"
 msgstr "Standaard Twitter/X-@handle voor auteurs"
 
-#: src/Admin/Settings.php:768 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "Kruimelpad"
 
-#: src/Admin/Settings.php:769
+#: src/Admin/Settings.php:819
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2174,74 +2292,74 @@ msgstr ""
 "seooptimierung_breadcrumbs() in je thema. Hetzelfde pad wordt in de "
 "gestructureerde gegevens geschreven (BreadcrumbList)."
 
-#: src/Admin/Settings.php:771
+#: src/Admin/Settings.php:821
 msgid "Label of the first crumb"
 msgstr "Label van de eerste kruimel"
 
-#: src/Admin/Settings.php:773
+#: src/Admin/Settings.php:823
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 "Bij berichten en producten de categorie opnemen (de diepste en de "
 "bovenliggende categorieën)"
 
-#: src/Admin/Settings.php:774
+#: src/Admin/Settings.php:824
 msgid "Link the current page in the trail"
 msgstr "De huidige pagina in het kruimelpad linken"
 
-#: src/Admin/Settings.php:776
+#: src/Admin/Settings.php:826
 msgid "Local business details"
 msgstr "Gegevens van het lokale bedrijf"
 
-#: src/Admin/Settings.php:776
+#: src/Admin/Settings.php:826
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "alleen gebruikt als \"De site vertegenwoordigt\" hierboven op \"Een lokaal "
 "bedrijf\" staat."
 
-#: src/Admin/Settings.php:779 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "Straat en huisnummer"
 
-#: src/Admin/Settings.php:780 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "Plaats"
 
-#: src/Admin/Settings.php:781
+#: src/Admin/Settings.php:831
 msgid "State/region"
 msgstr "Provincie/regio"
 
-#: src/Admin/Settings.php:782 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "Postcode"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:833
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "Land (ISO 3166-1 alpha-2, bijv. DE, CH, US)"
 
-#: src/Admin/Settings.php:784
+#: src/Admin/Settings.php:834
 msgid "Telephone"
 msgstr "Telefoon"
 
-#: src/Admin/Settings.php:785
+#: src/Admin/Settings.php:835
 msgid "Price range (e.g. $$ or €€)"
 msgstr "Prijsklasse (bijv. $$ of €€)"
 
-#: src/Admin/Settings.php:786 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "Breedtegraad"
 
-#: src/Admin/Settings.php:787 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "Lengtegraad"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:839
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2251,34 +2369,40 @@ msgstr ""
 "door komma’s, een spatie en dan HH:MM-HH:MM. Voorbeeld: \"Mo,Tu,We,Th,Fr "
 "09:00-18:00\" en \"Sa 10:00-14:00\" op twee regels."
 
-#: src/Admin/Settings.php:790 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "Openingstijden"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:806 src/Admin/Settings.php:821
+#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
 #, php-format
 msgid "%s title template"
 msgstr "Titeltemplate voor %s"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:862
 #, php-format
 msgid "%s description template"
 msgstr "Beschrijvingstemplate voor %s"
 
-#: src/Admin/Settings.php:837
+#. translators: %s: content type or taxonomy label, e.g. "Tags".
+#: src/Admin/Settings.php:887
+#, php-format
+msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
+msgstr "\"%s\" uit de zoekresultaten (noindex) en uit de sitemap houden"
+
+#: src/Admin/Settings.php:900
 msgid "Title template"
 msgstr "Titeltemplate"
 
-#: src/Admin/Settings.php:838
+#: src/Admin/Settings.php:901
 msgid "Description template"
 msgstr "Beschrijvingstemplate"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:899
+#: src/Admin/Settings.php:962
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2289,7 +2413,7 @@ msgstr ""
 "Search Console en Bing Webmaster Tools — die vermeldt elke sitemap die "
 "hieronder is ingeschakeld."
 
-#: src/Admin/Settings.php:907
+#: src/Admin/Settings.php:970
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2297,11 +2421,11 @@ msgstr ""
 "De eigen /wp-sitemap.xml van WordPress uitschakelen (de sitemaps van deze "
 "plugin vervangen deze)"
 
-#: src/Admin/Settings.php:913
+#: src/Admin/Settings.php:976
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "Hreflang-alternatieven (xhtml:link) in sitemaps opnemen"
 
-#: src/Admin/Settings.php:917
+#: src/Admin/Settings.php:980
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2317,23 +2441,27 @@ msgstr ""
 "hebben — in sommige opstellingen is één bron van waarheid beter dan twee "
 "plekken die zoekmachines in theorie tegenstrijdig kunnen vinden."
 
-#: src/Admin/Settings.php:922
+#: src/Admin/Settings.php:985
 msgid "On"
 msgstr "Aan"
 
-#: src/Admin/Settings.php:923
+#: src/Admin/Settings.php:986
 msgid "Sitemap"
 msgstr "Sitemap"
 
-#: src/Admin/Settings.php:924
+#: src/Admin/Settings.php:987
 msgid "File name"
 msgstr "Bestandsnaam"
 
-#: src/Admin/Settings.php:930
+#: src/Admin/Settings.php:993
 msgid "Sitemap index"
 msgstr "Sitemapindex"
 
-#: src/Admin/Settings.php:957
+#: src/Admin/Settings.php:1012
+msgid "Set to noindex under Content Types, so it is not listed."
+msgstr "Onder Inhoudstypen op noindex gezet, dus niet opgenomen."
+
+#: src/Admin/Settings.php:1034
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2346,7 +2474,7 @@ msgstr ""
 "standaardnaam. Pagina’s na de eerste krijgen automatisch een nummer "
 "(sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:960
+#: src/Admin/Settings.php:1037
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2363,7 +2491,7 @@ msgstr ""
 "(Vimeo komt momenteel niet in aanmerking); is hij uitgeschakeld, dan worden "
 "nergens videovermeldingen geschreven."
 
-#: src/Admin/Settings.php:963
+#: src/Admin/Settings.php:1040
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2378,40 +2506,40 @@ msgstr ""
 "is een aparte aanvraag."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:996
+#: src/Admin/Settings.php:1087
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (inhoudstype)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:999
+#: src/Admin/Settings.php:1090
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (taxonomie)"
 
-#: src/Admin/Settings.php:1026
+#: src/Admin/Settings.php:1117
 msgid "Detected environment"
 msgstr "Gedetecteerde omgeving"
 
-#: src/Admin/Settings.php:1028
+#: src/Admin/Settings.php:1119
 msgid "Looks like staging/development"
 msgstr "Lijkt op een staging-/ontwikkelomgeving"
 
-#: src/Admin/Settings.php:1029
+#: src/Admin/Settings.php:1120
 msgid "Looks like production"
 msgstr "Lijkt op een productieomgeving"
 
-#: src/Admin/Settings.php:1035
+#: src/Admin/Settings.php:1126
 msgid "Currently indexable by search engines"
 msgstr "Momenteel indexeerbaar door zoekmachines"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1041
+#: src/Admin/Settings.php:1132
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "Nee — op noindex gezet (%s)"
 
-#: src/Admin/Settings.php:1061
+#: src/Admin/Settings.php:1152
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2419,17 +2547,17 @@ msgstr ""
 "de staging-override van deze plugin en de eigen WordPress-instelling "
 "\"Zoekmachines ontmoedigen\""
 
-#: src/Admin/Settings.php:1065
+#: src/Admin/Settings.php:1156
 msgid "this plugin's staging override, above"
 msgstr "de staging-override van deze plugin, hierboven"
 
-#: src/Admin/Settings.php:1068
+#: src/Admin/Settings.php:1159
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "de eigen WordPress-instelling Instellingen > Lezen > \"Zoekmachines "
 "ontmoedigen\""
 
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1181
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2439,89 +2567,89 @@ msgstr ""
 "de head van elke pagina geplaatst. Gebruik deze velden als de dienst "
 "verificatie met een HTML-tag toestaat."
 
-#: src/Admin/Settings.php:1093
+#: src/Admin/Settings.php:1184
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1093
+#: src/Admin/Settings.php:1184
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr ""
 "Instellingen > Eigendomsverificatie > HTML-tag (property met URL-"
 "voorvoegsel)."
 
-#: src/Admin/Settings.php:1094
+#: src/Admin/Settings.php:1185
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1094
+#: src/Admin/Settings.php:1185
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1095
+#: src/Admin/Settings.php:1186
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1095
+#: src/Admin/Settings.php:1186
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr ""
 "Instellingen > Geclaimde accounts > Je website claimen > HTML-tag toevoegen."
 
-#: src/Admin/Settings.php:1096
+#: src/Admin/Settings.php:1187
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1096 src/Admin/Settings.php:1101
+#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1097
+#: src/Admin/Settings.php:1188
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1097
+#: src/Admin/Settings.php:1188
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1098
+#: src/Admin/Settings.php:1189
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1098
+#: src/Admin/Settings.php:1189
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Bedrijfsinstellingen > Merkveiligheid > Domeinen > Toevoegen > Verificatie "
 "met metatag."
 
-#: src/Admin/Settings.php:1099
+#: src/Admin/Settings.php:1190
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1099
+#: src/Admin/Settings.php:1190
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1100
+#: src/Admin/Settings.php:1191
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1100
+#: src/Admin/Settings.php:1191
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1101
+#: src/Admin/Settings.php:1192
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1106
+#: src/Admin/Settings.php:1197
 msgid "Code or the whole meta tag"
 msgstr "Code of de hele metatag"
 
-#: src/Admin/Settings.php:1110
+#: src/Admin/Settings.php:1201
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "Andere verificatietags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1111
+#: src/Admin/Settings.php:1202
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2536,7 +2664,7 @@ msgstr ""
 "hierboven wordt geplaatst, wordt niet dubbel geplaatst. Als een dienst een "
 "script of een bestand wil, gebruik dan de methode van die dienst zelf."
 
-#: src/Admin/Settings.php:1122
+#: src/Admin/Settings.php:1213
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2546,15 +2674,15 @@ msgstr ""
 "zoals \"Name: Jane Doe\" en \"Role: Editor\". Schrijf alleen wat je wilt "
 "publiceren; er wordt niets voor je ingevuld."
 
-#: src/Admin/Settings.php:1148
+#: src/Admin/Settings.php:1239
 msgid "Open the files"
 msgstr "De bestanden openen"
 
-#: src/Admin/Settings.php:1157
+#: src/Admin/Settings.php:1248
 msgid "(save first to see changes)"
 msgstr "(sla eerst op om de wijzigingen te zien)"
 
-#: src/Admin/Settings.php:1166
+#: src/Admin/Settings.php:1257
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2564,7 +2692,7 @@ msgstr ""
 "beheermelding die deze instelling voorstelt — dit selectievakje is dezelfde "
 "override, maar dan bereikbaar zonder op die melding te wachten."
 
-#: src/Admin/Settings.php:1167
+#: src/Admin/Settings.php:1258
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2572,28 +2700,28 @@ msgstr ""
 "Deze hele site op noindex zetten (staging-/ontwikkel-override) — gaat op "
 "elke pagina vóór alle andere robots-instellingen"
 
-#: src/Admin/Settings.php:1169
+#: src/Admin/Settings.php:1260
 msgid "Custom robots.txt rules"
 msgstr "Eigen robots.txt-regels"
 
-#: src/Admin/Settings.php:1170
+#: src/Admin/Settings.php:1261
 msgid "Block known AI training crawlers"
 msgstr "Bekende AI-trainingscrawlers blokkeren"
 
-#: src/Admin/Settings.php:1171
+#: src/Admin/Settings.php:1262
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "/llms.txt inschakelen (links plus de metabeschrijving van elke pagina)"
 
-#: src/Admin/Settings.php:1172
+#: src/Admin/Settings.php:1263
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr ""
 "/llms-full.txt inschakelen (bevat daarnaast de bodytekst van elke pagina)"
 
-#: src/Admin/Settings.php:1173
+#: src/Admin/Settings.php:1264
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "Eigen inhoud voor llms.txt (toegevoegd na de gegenereerde lijst)"
 
-#: src/Admin/Settings.php:1174
+#: src/Admin/Settings.php:1265
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2601,7 +2729,7 @@ msgstr ""
 "Eigen inhoud voor llms-full.txt (toegevoegd na de gegenereerde lijst; zolang "
 "dit leeg is, wordt de tekst voor llms.txt hierboven gebruikt)"
 
-#: src/Admin/Settings.php:1176
+#: src/Admin/Settings.php:1267
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
@@ -2609,19 +2737,19 @@ msgstr ""
 "/humans.txt inschakelen (een notitie in platte tekst over de mensen en de "
 "site erachter)"
 
-#: src/Admin/Settings.php:1177
+#: src/Admin/Settings.php:1268
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr ""
 "Tekst van humans.txt (zolang dit leeg is, worden alleen een paar gegevens "
 "over de site vermeld)"
 
-#: src/Admin/Settings.php:1179
+#: src/Admin/Settings.php:1270
 msgid "Webmaster verification"
 msgstr "Webmasterverificatie"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1182
+#: src/Admin/Settings.php:1273
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2630,7 +2758,7 @@ msgstr ""
 "De verificatiecodes voor Google, Bing, Pinterest, Yandex, Ahrefs en andere "
 "zijn verplaatst naar %s."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1277
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
@@ -2638,43 +2766,43 @@ msgstr ""
 "Als het adres van een gepubliceerde pagina verandert, het oude adres "
 "doorverwijzen naar het nieuwe (301)"
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1278
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
 msgstr ""
 "...en links naar het oude adres in je inhoud en menu’s wijzigen in het nieuwe"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1279
 msgid "Disable author archives"
 msgstr "Auteursarchieven uitschakelen"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1280
 msgid "Disable date archives"
 msgstr "Datumarchieven uitschakelen"
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1283
 msgid "Attachment pages"
 msgstr "Bijlagepagina’s"
 
-#: src/Admin/Settings.php:1194
+#: src/Admin/Settings.php:1285
 msgid "Redirect to the parent post (recommended)"
 msgstr "Doorverwijzen naar het bovenliggende bericht (aanbevolen)"
 
-#: src/Admin/Settings.php:1195
+#: src/Admin/Settings.php:1286
 msgid "Keep accessible, but noindex them"
 msgstr "Toegankelijk houden, maar op noindex zetten"
 
-#: src/Admin/Settings.php:1196
+#: src/Admin/Settings.php:1287
 msgid "Leave to WordPress core"
 msgstr "Overlaten aan WordPress zelf"
 
-#: src/Admin/Settings.php:1200
+#: src/Admin/Settings.php:1291
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1203
+#: src/Admin/Settings.php:1294
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2683,11 +2811,11 @@ msgstr ""
 "Verplaatst naar de pagina %s — schakel het daar in, stel eventueel een eigen "
 "API-sleutel in en dien URL’s handmatig of met één klik in."
 
-#: src/Admin/Settings.php:1209
+#: src/Admin/Settings.php:1300
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1304
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2697,11 +2825,11 @@ msgstr ""
 "hreflang) daadwerkelijk URL’s in andere talen aanlevert — is er geen actief, "
 "dan worden er helemaal geen hreflang- of x-default-tags geplaatst."
 
-#: src/Admin/Settings.php:1226 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "Soort bedrijf"
 
-#: src/Admin/Settings.php:1245
+#: src/Admin/Settings.php:1336
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2711,26 +2839,26 @@ msgstr ""
 "naam tussen haakjes is de exacte waarde). Kies het meest specifieke type dat "
 "past; \"Lokaal bedrijf (algemeen)\" als geen enkel type past."
 
-#: src/Admin/Settings.php:1256
+#: src/Admin/Settings.php:1347
 msgid "WPML/Polylang's default language"
 msgstr "Standaardtaal van WPML/Polylang"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1348
 msgid "Off"
 msgstr "Uit"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1371
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "Altijd %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1391
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Kritieke CSS en niet-blokkerende stylesheets"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1395
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2739,11 +2867,11 @@ msgstr ""
 "Alles over kritieke CSS, inclusief het niet-blokkerend laden van de andere "
 "stylesheets, staat op een eigen scherm: %s."
 
-#: src/Admin/Settings.php:1309
+#: src/Admin/Settings.php:1400
 msgid "Resource hints"
 msgstr "Resource hints"
 
-#: src/Admin/Settings.php:1309
+#: src/Admin/Settings.php:1400
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2753,15 +2881,15 @@ msgstr ""
 "en eventueel as=…, type=… en crossorigin — bijv. de twee regels hieronder "
 "dekken een gangbare Google Fonts-opstelling."
 
-#: src/Admin/Settings.php:1314
+#: src/Admin/Settings.php:1405
 msgid "Resource hints (output early in <head>)"
 msgstr "Resource hints (vroeg in <head> geplaatst)"
 
-#: src/Admin/Settings.php:1317
+#: src/Admin/Settings.php:1408
 msgid "Scan site for suggestions"
 msgstr "Site scannen voor voorstellen"
 
-#: src/Admin/Settings.php:1319
+#: src/Admin/Settings.php:1410
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2777,7 +2905,7 @@ msgstr ""
 "of opgeslagen."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1326
+#: src/Admin/Settings.php:1417
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2787,15 +2915,15 @@ msgstr ""
 "schakelaars voor \"ongebruikte WordPress-functies\" hebben nu een eigen "
 "pagina: %s."
 
-#: src/Admin/Settings.php:1338
+#: src/Admin/Settings.php:1429
 msgid "The cache was cleared."
 msgstr "De cache is geleegd."
 
-#: src/Admin/Settings.php:1342
+#: src/Admin/Settings.php:1433
 msgid "Combine and minify stylesheets and scripts"
 msgstr "Stylesheets en scripts samenvoegen en minificeren"
 
-#: src/Admin/Settings.php:1343
+#: src/Admin/Settings.php:1434
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2816,15 +2944,15 @@ msgstr ""
 "privévenster en bekijk de belangrijke pagina’s. Voeg ?seo_wp_no_optimize=1 "
 "aan een adres toe om die pagina zonder dit alles te zien."
 
-#: src/Admin/Settings.php:1346
+#: src/Admin/Settings.php:1437
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "Stylesheets (CSS) samenvoegen tot één bestand"
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1438
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "Stylesheets minificeren (verwijdert commentaar en overbodige spaties)"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1439
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2832,11 +2960,11 @@ msgstr ""
 "Niet-blokkerend laden van stylesheets (\"defer\") schakel je in op het "
 "scherm Kritieke CSS; het geldt ook voor de samengevoegde bestanden."
 
-#: src/Admin/Settings.php:1349
+#: src/Admin/Settings.php:1440
 msgid "Never touch these stylesheets"
 msgstr "Deze stylesheets nooit aanpassen"
 
-#: src/Admin/Settings.php:1350
+#: src/Admin/Settings.php:1441
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2845,11 +2973,11 @@ msgstr ""
 "van het bestandsadres (bijv. /plugins/slider/). Regels die met # beginnen "
 "zijn commentaar."
 
-#: src/Admin/Settings.php:1352
+#: src/Admin/Settings.php:1443
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "Scripts (JavaScript) samenvoegen tot één bestand"
 
-#: src/Admin/Settings.php:1353
+#: src/Admin/Settings.php:1444
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2857,19 +2985,19 @@ msgstr ""
 "Scripts minificeren (let op: verwijdert commentaar en overbodige spaties; "
 "bestanden die op .min.js eindigen blijven zoals ze zijn)"
 
-#: src/Admin/Settings.php:1354
+#: src/Admin/Settings.php:1445
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr ""
 "Scripts met defer laden (ze worden uitgevoerd nadat de pagina is geparseerd)"
 
-#: src/Admin/Settings.php:1355
+#: src/Admin/Settings.php:1446
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 "Onafhankelijke scripts met async laden (ze worden uitgevoerd zodra ze zijn "
 "geladen)"
 
-#: src/Admin/Settings.php:1356
+#: src/Admin/Settings.php:1447
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2885,12 +3013,12 @@ msgstr ""
 "totdat je de lijst wijzigt. Als iets niet meer werkt, voeg dan de handle van "
 "het script toe aan de lijst of schakel de optie uit."
 
-#: src/Admin/Settings.php:1362
+#: src/Admin/Settings.php:1453
 msgid "Never touch these scripts"
 msgstr "Deze scripts nooit aanpassen"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1462
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2900,11 +3028,11 @@ msgstr ""
 "als een bestand verandert en verwijderd als het thema of een plugin "
 "verandert."
 
-#: src/Admin/Settings.php:1375
+#: src/Admin/Settings.php:1466
 msgid "Clear the cache now"
 msgstr "Cache nu legen"
 
-#: src/Admin/Settings.php:1450
+#: src/Admin/Settings.php:1541
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -2916,19 +3044,19 @@ msgstr ""
 "hieronder staat standaard uit — schakel alleen in wat je site echt kan "
 "missen en lees eerst de toelichting \"alleen nodig als\"."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1544
 msgid "Page source (<head> and headers)"
 msgstr "Paginabron (<head> en headers)"
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1544
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "Onzichtbare ballast die crawlers en bezoekers nooit nodig hebben."
 
-#: src/Admin/Settings.php:1454
+#: src/Admin/Settings.php:1545
 msgid "Remove the WordPress version (generator tag)"
 msgstr "De WordPress-versie (generatortag) verwijderen"
 
-#: src/Admin/Settings.php:1454
+#: src/Admin/Settings.php:1545
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -2936,11 +3064,25 @@ msgstr ""
 "Veilig te verwijderen. De versie kan nog uitlekken via \"?ver=\" in URL’s "
 "van bestanden, tenzij je die hieronder ook verwijdert."
 
-#: src/Admin/Settings.php:1455
+#: src/Admin/Settings.php:1548
+msgid "Remove the generator tags of plugins and themes as well"
+msgstr "Verwijder ook de generatortags van plugins en thema’s"
+
+#: src/Admin/Settings.php:1548
+msgid ""
+"Takes every <meta name=\"generator\"> out of the page head, for example "
+"those of Site Kit, page builders or shop plugins, so the page no longer "
+"lists which tools and versions it uses."
+msgstr ""
+"Haalt elke <meta name=\"generator\"> uit de head van de pagina, bijvoorbeeld "
+"die van Site Kit, paginabuilders of webshopplugins, zodat de pagina niet "
+"meer toont welke tools en versies hij gebruikt."
+
+#: src/Admin/Settings.php:1550
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "De RSD-link (Really Simple Discovery) verwijderen"
 
-#: src/Admin/Settings.php:1455
+#: src/Admin/Settings.php:1550
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -2948,11 +3090,11 @@ msgstr ""
 "Alleen nodig als je publiceert met een oude desktop-blogclient of een tool "
 "op basis van XML-RPC."
 
-#: src/Admin/Settings.php:1456
+#: src/Admin/Settings.php:1551
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "De wlwmanifest-link (Windows Live Writer) verwijderen"
 
-#: src/Admin/Settings.php:1456
+#: src/Admin/Settings.php:1551
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -2960,31 +3102,31 @@ msgstr ""
 "Windows Live Writer wordt niet meer ontwikkeld; er is vrijwel geen geval "
 "waarin dit nog nodig is."
 
-#: src/Admin/Settings.php:1457
+#: src/Admin/Settings.php:1552
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "De shortlink verwijderen (tag in <head> en Link-header)"
 
-#: src/Admin/Settings.php:1457
+#: src/Admin/Settings.php:1552
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "Alleen nodig als jij of een tool de korte URL \"?p=123\" van berichten "
 "gebruikt."
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1553
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "De rel=\"prev\"/\"next\"-links naar aangrenzende berichten verwijderen"
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1553
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "Zoekmachines en browsers gebruiken deze niet meer voor gewone berichten."
 
-#: src/Admin/Settings.php:1459
+#: src/Admin/Settings.php:1554
 msgid "Remove RSS feed auto-discovery links"
 msgstr "Auto-discovery-links voor RSS-feeds verwijderen"
 
-#: src/Admin/Settings.php:1459
+#: src/Admin/Settings.php:1554
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -2992,11 +3134,11 @@ msgstr ""
 "Alleen nodig als bezoekers zich abonneren door je siteadres in een feedlezer "
 "te plakken; de feeds zelf blijven werken."
 
-#: src/Admin/Settings.php:1460
+#: src/Admin/Settings.php:1555
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "Discovery-links van de REST API verwijderen (<head> en HTTP-headers)"
 
-#: src/Admin/Settings.php:1460
+#: src/Admin/Settings.php:1555
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3004,22 +3146,22 @@ msgstr ""
 "Alleen nodig als een app of tool je REST API via discovery vindt; de API "
 "zelf blijft bereikbaar."
 
-#: src/Admin/Settings.php:1461 src/Support/RecommendedSetup.php:95
+#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "De X-Pingback-header verwijderen"
 
-#: src/Admin/Settings.php:1461
+#: src/Admin/Settings.php:1556
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "Alleen nodig als andere blogs je pingbacks moeten kunnen sturen."
 
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1557
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 "Embeds uitschakelen (oEmbed-discovery, het oEmbed-JSON-endpoint en wp-"
 "embed.js)"
 
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1557
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3028,25 +3170,25 @@ msgstr ""
 "als je links naar je eigen berichten in de editor plakt en een kaart "
 "verwacht."
 
-#: src/Admin/Settings.php:1463 src/Support/RecommendedSetup.php:96
+#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "De inline stijl van de widget \"Nieuwste reacties\" verwijderen"
 
-#: src/Admin/Settings.php:1463
+#: src/Admin/Settings.php:1558
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "Alleen van belang als je die widget gebruikt en op de standaardafstanden "
 "vertrouwt."
 
-#: src/Admin/Settings.php:1465
+#: src/Admin/Settings.php:1560
 msgid "Scripts and styles loaded on every page"
 msgstr "Scripts en stijlen die op elke pagina worden geladen"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1561
 msgid "Disable emoji scripts and styles"
 msgstr "Emojiscripts en -stijlen uitschakelen"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1561
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3054,11 +3196,11 @@ msgstr ""
 "Moderne browsers tonen emoji zelf; alleen heel oude browsers verliezen de "
 "emoji-afbeeldingen."
 
-#: src/Admin/Settings.php:1467
+#: src/Admin/Settings.php:1562
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "Dashicons uitschakelen voor niet-ingelogde bezoekers"
 
-#: src/Admin/Settings.php:1467
+#: src/Admin/Settings.php:1562
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3066,12 +3208,12 @@ msgstr ""
 "Alleen nodig als je thema of een plugin Dashicons-pictogrammen op de "
 "openbare site toont."
 
-#: src/Admin/Settings.php:1468
+#: src/Admin/Settings.php:1563
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr ""
 "De front-end-stylesheets van de blokeditor (wp-block-library) verwijderen"
 
-#: src/Admin/Settings.php:1468
+#: src/Admin/Settings.php:1563
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3080,11 +3222,11 @@ msgstr ""
 "Blokthema’s en met blokken gebouwde pagina’s hebben deze stijlen nodig — "
 "test voordat je dit inschakelt."
 
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1564
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "Inline \"global styles\" en SVG-duotonefilters verwijderen"
 
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1564
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3092,11 +3234,11 @@ msgstr ""
 "Alleen voor klassieke thema’s zonder theme.json. Blokthema’s bouwen hun hele "
 "uiterlijk op uit deze stijlen — laat het daar uit."
 
-#: src/Admin/Settings.php:1470
+#: src/Admin/Settings.php:1565
 msgid "Remove jQuery Migrate"
 msgstr "jQuery Migrate verwijderen"
 
-#: src/Admin/Settings.php:1470
+#: src/Admin/Settings.php:1565
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3106,11 +3248,11 @@ msgstr ""
 "gebruikt die uit de huidige jQuery zijn verwijderd. Gaat er iets op de "
 "pagina stuk, schakel het dan weer uit."
 
-#: src/Admin/Settings.php:1471
+#: src/Admin/Settings.php:1566
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "\"?ver=\" uit URL’s van scripts en stijlen verwijderen"
 
-#: src/Admin/Settings.php:1471
+#: src/Admin/Settings.php:1566
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3120,11 +3262,11 @@ msgstr ""
 "downloaden een bestand ook niet meer automatisch opnieuw na een update van "
 "een plugin of thema — leeg je cache na updates."
 
-#: src/Admin/Settings.php:1472
+#: src/Admin/Settings.php:1567
 msgid "Block Google Maps scripts from loading"
 msgstr "Het laden van Google Maps-scripts blokkeren"
 
-#: src/Admin/Settings.php:1472
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3132,15 +3274,15 @@ msgstr ""
 "Alleen nodig als een thema of plugin een Google-kaart toont. Gebruik dit als "
 "een plugin de Maps API laadt op pagina’s zonder kaart."
 
-#: src/Admin/Settings.php:1474 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "Afbeeldingen"
 
-#: src/Admin/Settings.php:1475 src/Support/RecommendedSetup.php:99
+#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "Ingevoegde afbeeldingen niet naar hun bijlagepagina linken"
 
-#: src/Admin/Settings.php:1475
+#: src/Admin/Settings.php:1570
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3148,22 +3290,22 @@ msgstr ""
 "Voorkomt dat afbeeldingen in de inhoud linken naar een magere bijlagepagina. "
 "Alleen nodig als je echt wilt dat bezoekers op bijlagepagina’s terechtkomen."
 
-#: src/Admin/Settings.php:1477
+#: src/Admin/Settings.php:1572
 msgid "Features and endpoints"
 msgstr "Functies en endpoints"
 
-#: src/Admin/Settings.php:1477
+#: src/Admin/Settings.php:1572
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "Interfaces die WordPress standaard openstelt; meerdere zijn een "
 "veelvoorkomend doelwit van aanvallen."
 
-#: src/Admin/Settings.php:1478
+#: src/Admin/Settings.php:1573
 msgid "Disable XML-RPC"
 msgstr "XML-RPC uitschakelen"
 
-#: src/Admin/Settings.php:1478
+#: src/Admin/Settings.php:1573
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3171,11 +3313,11 @@ msgstr ""
 "Alleen nodig voor Jetpack, enkele oude mobiele/desktop-publicatie-apps en "
 "pingbacks."
 
-#: src/Admin/Settings.php:1479
+#: src/Admin/Settings.php:1574
 msgid "Disable self-pingbacks"
 msgstr "Self-pingbacks uitschakelen"
 
-#: src/Admin/Settings.php:1479
+#: src/Admin/Settings.php:1574
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3183,24 +3325,24 @@ msgstr ""
 "Links naar je eigen berichten sturen daar geen ping meer heen. Er is zelden "
 "een reden om die pings te willen."
 
-#: src/Admin/Settings.php:1480
+#: src/Admin/Settings.php:1575
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr ""
 "RSS-feeds volledig uitschakelen (bezoekers krijgen in plaats daarvan een "
 "melding)"
 
-#: src/Admin/Settings.php:1480
+#: src/Admin/Settings.php:1575
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "Alleen nodig als je wilt dat mensen of aggregators zich op je inhoud "
 "abonneren."
 
-#: src/Admin/Settings.php:1481
+#: src/Admin/Settings.php:1576
 msgid "Restrict the REST API to logged-in users"
 msgstr "De REST API beperken tot ingelogde gebruikers"
 
-#: src/Admin/Settings.php:1481
+#: src/Admin/Settings.php:1576
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3214,11 +3356,11 @@ msgstr ""
 "zich aanmelden met een eigen geheim in plaats van een WordPress-sessie; "
 "vermeld die hieronder."
 
-#: src/Admin/Settings.php:1482
+#: src/Admin/Settings.php:1577
 msgid "Routes that stay open"
 msgstr "Routes die open blijven"
 
-#: src/Admin/Settings.php:1482
+#: src/Admin/Settings.php:1577
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3232,11 +3374,11 @@ msgstr ""
 "open; al het andere blijft afgesloten. Laat leeg als niets op deze site van "
 "buitenaf wordt aangeroepen."
 
-#: src/Admin/Settings.php:1483
+#: src/Admin/Settings.php:1578
 msgid "Disable application passwords"
 msgstr "Applicatiewachtwoorden uitschakelen"
 
-#: src/Admin/Settings.php:1483
+#: src/Admin/Settings.php:1578
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3245,13 +3387,13 @@ msgstr ""
 "inlogt op de REST API (bijv. een headless front-end of een "
 "automatiseringstool)."
 
-#: src/Admin/Settings.php:1484
+#: src/Admin/Settings.php:1579
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 "Opsommen van gebruikersnamen blokkeren (?author=1 en de openbare REST-"
 "gebruikerslijst)"
 
-#: src/Admin/Settings.php:1484
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3259,11 +3401,11 @@ msgstr ""
 "Alleen nodig als een front-end of app auteursgegevens uit de openbare REST "
 "API leest. Auteursarchiefpagina’s blijven op hun normale URL’s werken."
 
-#: src/Admin/Settings.php:1485 src/Support/RecommendedSetup.php:101
+#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "Eén neutrale foutmelding bij het inloggen tonen"
 
-#: src/Admin/Settings.php:1485
+#: src/Admin/Settings.php:1580
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3272,11 +3414,11 @@ msgstr ""
 "melding, zodat het inlogformulier niet verraadt welke gebruikersnamen "
 "bestaan."
 
-#: src/Admin/Settings.php:1487
+#: src/Admin/Settings.php:1582
 msgid "Comments"
 msgstr "Reacties"
 
-#: src/Admin/Settings.php:1488
+#: src/Admin/Settings.php:1583
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3284,7 +3426,7 @@ msgstr ""
 "Reacties op de hele site uitschakelen (sluit reacties en pings en verbergt "
 "het beheermenu Reacties)"
 
-#: src/Admin/Settings.php:1488
+#: src/Admin/Settings.php:1583
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3292,11 +3434,11 @@ msgstr ""
 "Alleen nodig als op je site wordt gediscussieerd. Bestaande reacties blijven "
 "in de database bewaard."
 
-#: src/Admin/Settings.php:1489
+#: src/Admin/Settings.php:1584
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr "Namen van reageerders als platte tekst tonen, zonder link naar hun URL"
 
-#: src/Admin/Settings.php:1489
+#: src/Admin/Settings.php:1584
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3304,15 +3446,15 @@ msgstr ""
 "Neemt de belangrijkste prikkel voor linkspam in reacties weg; links van "
 "reageerders zijn alleen nuttig op een heel open communityblog."
 
-#: src/Admin/Settings.php:1491
+#: src/Admin/Settings.php:1586
 msgid "Database and admin load"
 msgstr "Belasting van database en beheer"
 
-#: src/Admin/Settings.php:1492
+#: src/Admin/Settings.php:1587
 msgid "Post revisions to keep"
 msgstr "Aantal te bewaren berichtrevisies"
 
-#: src/Admin/Settings.php:1492
+#: src/Admin/Settings.php:1587
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3321,36 +3463,36 @@ msgstr ""
 "volledig uit — doe dat alleen als niemand ooit een bewerking hoeft terug te "
 "draaien."
 
-#: src/Admin/Settings.php:1493
+#: src/Admin/Settings.php:1588
 msgid "Autosave interval (seconds)"
 msgstr "Interval voor automatisch opslaan (seconden)"
 
-#: src/Admin/Settings.php:1493
+#: src/Admin/Settings.php:1588
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "Laat leeg voor de standaard van WordPress (60 seconden)."
 
-#: src/Admin/Settings.php:1496
+#: src/Admin/Settings.php:1591
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1498 src/Admin/Settings.php:1801
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1906
 msgid "Leave as-is"
 msgstr "Ongewijzigd laten"
 
-#: src/Admin/Settings.php:1499
+#: src/Admin/Settings.php:1594
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "Overal in wp-admin uitschakelen, behalve in de berichteditor"
 
-#: src/Admin/Settings.php:1500
+#: src/Admin/Settings.php:1595
 msgid "Disable on the public site"
 msgstr "Op de openbare site uitschakelen"
 
-#: src/Admin/Settings.php:1501
+#: src/Admin/Settings.php:1596
 msgid "Disable everywhere"
 msgstr "Overal uitschakelen"
 
-#: src/Admin/Settings.php:1505
+#: src/Admin/Settings.php:1600
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3363,11 +3505,11 @@ msgstr ""
 "uitschakelen betekent geen waarschuwing meer als twee mensen hetzelfde "
 "bericht bewerken."
 
-#: src/Admin/Settings.php:1506
+#: src/Admin/Settings.php:1601
 msgid "Heartbeat frequency (seconds)"
 msgstr "Frequentie van Heartbeat (seconden)"
 
-#: src/Admin/Settings.php:1506
+#: src/Admin/Settings.php:1601
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3375,14 +3517,14 @@ msgstr ""
 "Laat leeg voor de standaard van WordPress. Wordt genegeerd als Heartbeat "
 "hierboven volledig is uitgeschakeld."
 
-#: src/Admin/Settings.php:1507
+#: src/Admin/Settings.php:1602
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 "De vakken met WordPress-nieuws, evenementen en Snel concept van het "
 "dashboard verwijderen"
 
-#: src/Admin/Settings.php:1507
+#: src/Admin/Settings.php:1602
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3390,17 +3532,17 @@ msgstr ""
 "Heeft alleen invloed op het beheerdashboard; de vakken laden bij elk bezoek "
 "aan het dashboard externe inhoud."
 
-#: src/Admin/Settings.php:1510
+#: src/Admin/Settings.php:1605
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1511
+#: src/Admin/Settings.php:1606
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr ""
 "Winkelwagenfragmenten uitschakelen (de aanvraag wc-"
 "ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1511
+#: src/Admin/Settings.php:1606
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3408,7 +3550,7 @@ msgstr ""
 "Alleen nodig als een mini-winkelwagen of teller op elke pagina live moet "
 "bijwerken zonder herladen."
 
-#: src/Admin/Settings.php:1512
+#: src/Admin/Settings.php:1607
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3416,7 +3558,7 @@ msgstr ""
 "Scripts/stijlen van WooCommerce alleen laden op winkel-, winkelwagen-, "
 "afreken- en accountpagina’s"
 
-#: src/Admin/Settings.php:1512
+#: src/Admin/Settings.php:1607
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3424,7 +3566,7 @@ msgstr ""
 "Alleen nodig als je WooCommerce-blokken of -shortcodes (bijv. knoppen om aan "
 "de winkelwagen toe te voegen) op andere pagina’s gebruikt."
 
-#: src/Admin/Settings.php:1527
+#: src/Admin/Settings.php:1622
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3437,11 +3579,11 @@ msgstr ""
 "verstuurt — inclusief headers die dubbel worden verstuurd omdat een "
 "beveiligingsplugin of de webserver dezelfde verstuurt."
 
-#: src/Admin/Settings.php:1531 src/Support/RecommendedSetup.php:104
+#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "X-Content-Type-Options: nosniff versturen"
 
-#: src/Admin/Settings.php:1532
+#: src/Admin/Settings.php:1627
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3449,16 +3591,16 @@ msgstr ""
 "Voorkomt dat browsers het type van een bestand raden in strijd met het "
 "opgegeven Content-Type. Op vrijwel elke site veilig in te schakelen."
 
-#: src/Admin/Settings.php:1535
+#: src/Admin/Settings.php:1630
 msgid "Send the Referrer-Policy header"
 msgstr "De header Referrer-Policy versturen"
 
-#: src/Admin/Settings.php:1538 src/Admin/Settings.php:1561
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
+#: src/Admin/Settings.php:1682
 msgid "Policy"
 msgstr "Beleid"
 
-#: src/Admin/Settings.php:1542
+#: src/Admin/Settings.php:1637
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3470,19 +3612,19 @@ msgstr ""
 "een verstandige keuze; analytics- of affiliatepartners die bij links tussen "
 "sites het volledige adres nodig hebben, kunnen een ruimere waarde vereisen."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1640
 msgid "Send the X-Frame-Options header"
 msgstr "De header X-Frame-Options versturen"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1645
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (aanbevolen)"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1646
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1650
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3493,11 +3635,11 @@ msgstr ""
 "je eigen paginabouwer of de customizer op de voorkant van de site niet meer "
 "werkt."
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1653
 msgid "Send the Permissions-Policy header"
 msgstr "De header Permissions-Policy versturen"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1660
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3507,16 +3649,16 @@ msgstr ""
 "camera en microfoon uitgeschakeld — verwijder een vermelding als je site die "
 "gebruikt (een winkelzoeker heeft bijv. geolocatie nodig)."
 
-#: src/Admin/Settings.php:1568
+#: src/Admin/Settings.php:1663
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr ""
 "De header Strict-Transport-Security versturen (alleen via HTTPS verstuurd)"
 
-#: src/Admin/Settings.php:1571
+#: src/Admin/Settings.php:1666
 msgid "max-age (seconds)"
 msgstr "max-age (seconden)"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1669
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3524,11 +3666,11 @@ msgstr ""
 "Hoelang browsers onthouden dat ze alleen HTTPS moeten gebruiken. 31536000 = "
 "één jaar (aanbevolen zodra HTTPS overal werkt)."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1671
 msgid "Include subdomains (includeSubDomains)"
 msgstr "Subdomeinen opnemen (includeSubDomains)"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1672
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3536,11 +3678,11 @@ msgstr ""
 "Past HSTS toe op elk subdomein. Schakel dit alleen in als elk subdomein "
 "HTTPS aanbiedt."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1673
 msgid "Allow preloading (preload)"
 msgstr "Preloading toestaan (preload)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1674
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3553,7 +3695,7 @@ msgstr ""
 "door browsers gedurende de hele max-age gecachet, dus zorg eerst dat HTTPS "
 "op de hele site werkt."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1677
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3561,11 +3703,11 @@ msgstr ""
 "De header Content-Security-Policy versturen (alleen openbare pagina’s, nooit "
 "wp-admin of het inlogscherm)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1678
 msgid "Report-only mode (recommended while tuning)"
 msgstr "Alleen-rapporterenmodus (aanbevolen tijdens het afstellen)"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1679
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3575,7 +3717,7 @@ msgstr ""
 "de ontwikkelaarsconsole en blokkeert hij niets. Schakel dit uit zodra je "
 "hebt vastgesteld dat niets op je site wordt gemeld."
 
-#: src/Admin/Settings.php:1590
+#: src/Admin/Settings.php:1685
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3588,11 +3730,11 @@ msgstr ""
 "fonts.gstatic.com in font-src voor Google Fonts, of je aanbieders van "
 "analytics en video."
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1689
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "Statische bestanden (CSS, JavaScript, afbeeldingen, lettertypen)"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1690
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3606,11 +3748,11 @@ msgstr ""
 "Schakel dit in om de headers hierboven (behalve de Content-Security-Policy, "
 "die alleen voor pagina’s geldt) ook met die bestanden te versturen."
 
-#: src/Admin/Settings.php:1597
+#: src/Admin/Settings.php:1692
 msgid "Also send the headers above with static files"
 msgstr "De headers hierboven ook met statische bestanden versturen"
 
-#: src/Admin/Settings.php:1598
+#: src/Admin/Settings.php:1693
 msgid ""
 "This needs web-server configuration. On Apache and LiteSpeed the rules are "
 "written to .htaccess with the button below the Save button; on nginx you "
@@ -3621,15 +3763,15 @@ msgstr ""
 "geschreven; bij nginx kopieer je het getoonde blok naar de "
 "serverconfiguratie. Sla eerst het selectievakje op."
 
-#: src/Admin/Settings.php:1609
+#: src/Admin/Settings.php:1704
 msgid "Check headers now"
 msgstr "Headers nu controleren"
 
-#: src/Admin/Settings.php:1641
+#: src/Admin/Settings.php:1736
 msgid "Home page"
 msgstr "Homepage"
 
-#: src/Admin/Settings.php:1665
+#: src/Admin/Settings.php:1760
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3643,36 +3785,36 @@ msgstr ""
 "pagina’s wordt verwacht dat slechts een van de twee CSP-rijen wordt "
 "verstuurd; statische bestanden krijgen nooit een CSP van deze plugin."
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1774
 msgid "Stylesheet (CSS)"
 msgstr "Stylesheet (CSS)"
 
-#: src/Admin/Settings.php:1680
+#: src/Admin/Settings.php:1775
 msgid "Script (JavaScript)"
 msgstr "Script (JavaScript)"
 
-#: src/Admin/Settings.php:1681
+#: src/Admin/Settings.php:1776
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "Afbeelding (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1806
 msgid "Header"
 msgstr "Header"
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1806
 msgid "Value sent"
 msgstr "Verstuurde waarde"
 
-#: src/Admin/Settings.php:1716
+#: src/Admin/Settings.php:1811
 msgid "sent, as configured"
 msgstr "verstuurd, zoals ingesteld"
 
-#: src/Admin/Settings.php:1719
+#: src/Admin/Settings.php:1814
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr ""
 "meer dan eens verstuurd — een andere plugin of de server verstuurt hem ook"
 
-#: src/Admin/Settings.php:1722
+#: src/Admin/Settings.php:1817
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3680,25 +3822,25 @@ msgstr ""
 "komt aan met een andere waarde dan ingesteld — een CDN, proxy of de "
 "webserver vervangt hem"
 
-#: src/Admin/Settings.php:1725
+#: src/Admin/Settings.php:1820
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr "ingesteld, maar komt niet aan — een cache of de server verwijdert hem"
 
-#: src/Admin/Settings.php:1728
+#: src/Admin/Settings.php:1823
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "verstuurd, maar niet door deze plugin (een andere plugin, de server of een "
 "CDN)"
 
-#: src/Admin/Settings.php:1731
+#: src/Admin/Settings.php:1826
 msgid "not configured, not sent"
 msgstr "niet ingesteld, niet verstuurd"
 
-#: src/Admin/Settings.php:1747
+#: src/Admin/Settings.php:1842
 msgid "Headers for static files"
 msgstr "Headers voor statische bestanden"
 
-#: src/Admin/Settings.php:1750
+#: src/Admin/Settings.php:1845
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3707,11 +3849,11 @@ msgstr ""
 "versturen\" aan en sla op, dan verschijnen hier de regels voor CSS, "
 "JavaScript, WebP en andere bestanden."
 
-#: src/Admin/Settings.php:1756 src/Admin/Settings.php:1861
+#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
 msgid ".htaccess updated."
 msgstr ".htaccess bijgewerkt."
 
-#: src/Admin/Settings.php:1768
+#: src/Admin/Settings.php:1863
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3719,7 +3861,7 @@ msgstr ""
 "Geen van de headers hierboven is ingeschakeld, dus er valt niets met "
 "statische bestanden te versturen."
 
-#: src/Admin/Settings.php:1773
+#: src/Admin/Settings.php:1868
 msgid ""
 "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
 "in .htaccess (together with the Server tab's compression and caching rules). "
@@ -3729,12 +3871,12 @@ msgstr ""
 "in .htaccess bijhoudt (samen met de compressie- en cacheregels van het "
 "tabblad Server). Vereist mod_headers, dat de meeste hosts hebben."
 
-#: src/Admin/Settings.php:1779 src/Admin/Settings.php:1851
-#: src/Admin/Settings.php:1882
+#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1977
 msgid "Apply to .htaccess"
 msgstr "Toepassen op .htaccess"
 
-#: src/Admin/Settings.php:1784
+#: src/Admin/Settings.php:1879
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3748,48 +3890,48 @@ msgstr ""
 "een location met een eigen add_header, dus herhaal hier eventuele andere "
 "(bijvoorbeeld Cache-Control)."
 
-#: src/Admin/Settings.php:1794
+#: src/Admin/Settings.php:1889
 msgid "Redirects & URL normalization"
 msgstr "Doorverwijzingen en URL-normalisatie"
 
-#: src/Admin/Settings.php:1796
+#: src/Admin/Settings.php:1891
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP doorverwijzen naar HTTPS"
 
-#: src/Admin/Settings.php:1799
+#: src/Admin/Settings.php:1894
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ niet-WWW"
 
-#: src/Admin/Settings.php:1802
+#: src/Admin/Settings.php:1897
 msgid "Redirect to www."
 msgstr "Doorverwijzen naar www."
 
-#: src/Admin/Settings.php:1803
+#: src/Admin/Settings.php:1898
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Doorverwijzen naar het kale domein (zonder www)"
 
-#: src/Admin/Settings.php:1809
+#: src/Admin/Settings.php:1904
 msgid "Trailing slash"
 msgstr "Slash aan het einde"
 
-#: src/Admin/Settings.php:1812
+#: src/Admin/Settings.php:1907
 msgid "Force a trailing slash"
 msgstr "Slash aan het einde afdwingen"
 
-#: src/Admin/Settings.php:1813
+#: src/Admin/Settings.php:1908
 msgid "Remove the trailing slash"
 msgstr "Slash aan het einde verwijderen"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1912
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Dubbele slashes in het URL-pad samenvoegen"
 
-#: src/Admin/Settings.php:1819
+#: src/Admin/Settings.php:1914
 msgid "Response headers"
 msgstr "Responseheaders"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1824
+#: src/Admin/Settings.php:1919
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3800,29 +3942,29 @@ msgstr ""
 "Policy, HSTS en de Content-Security-Policy stel je in op een eigen pagina: "
 "%s."
 
-#: src/Admin/Settings.php:1828
+#: src/Admin/Settings.php:1923
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin (CORS) versturen"
 
-#: src/Admin/Settings.php:1829
+#: src/Admin/Settings.php:1924
 msgid "Allowed origin"
 msgstr "Toegestane origin"
 
-#: src/Admin/Settings.php:1829
+#: src/Admin/Settings.php:1924
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "bijv. https://example.com — leeg gelaten wordt er helemaal geen CORS-header "
 "verstuurd"
 
-#: src/Admin/Settings.php:1830
+#: src/Admin/Settings.php:1925
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Uploaden van WebP-, AVIF-, WOFF/WOFF2- en JSON-bestanden toestaan"
 
-#: src/Admin/Settings.php:1832
+#: src/Admin/Settings.php:1927
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, browsercaching, hotlinkbeveiliging en mappenweergave"
 
-#: src/Admin/Settings.php:1832
+#: src/Admin/Settings.php:1927
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3830,27 +3972,27 @@ msgstr ""
 "hiervoor is echte webserverconfiguratie nodig, niet alleen een PHP-hook — "
 "zie onder de knop Opslaan hoe ze worden toegepast."
 
-#: src/Admin/Settings.php:1834
+#: src/Admin/Settings.php:1929
 msgid "Gzip compression"
 msgstr "Gzip-compressie"
 
-#: src/Admin/Settings.php:1835
+#: src/Admin/Settings.php:1930
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli-compressie (werkt alleen als de server dit ondersteunt)"
 
-#: src/Admin/Settings.php:1836
+#: src/Admin/Settings.php:1931
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Browsercaching (Expires / Cache-Control) voor statische bestanden"
 
-#: src/Admin/Settings.php:1837
+#: src/Admin/Settings.php:1932
 msgid "Hotlink protection for images"
 msgstr "Hotlinkbeveiliging voor afbeeldingen"
 
-#: src/Admin/Settings.php:1838
+#: src/Admin/Settings.php:1933
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Mappenweergave uitschakelen (Options -Indexes)"
 
-#: src/Admin/Settings.php:1854
+#: src/Admin/Settings.php:1949
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3862,7 +4004,7 @@ msgstr ""
 "configuratie van je server zelf en herlaad die — dat deel kan deze plugin "
 "niet voor je doen."
 
-#: src/Admin/Settings.php:1856
+#: src/Admin/Settings.php:1951
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3872,7 +4014,7 @@ msgstr ""
 "deze site (alleen dat blok wordt ooit aangepast), op basis van de "
 "selectievakjes hierboven — sla die eerst op en pas ze dan toe."
 
-#: src/Admin/Settings.php:1875
+#: src/Admin/Settings.php:1970
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -3974,15 +4116,15 @@ msgstr ""
 msgid "Writing to .htaccess failed for an unknown reason."
 msgstr "Schrijven naar .htaccess is om een onbekende reden mislukt."
 
-#: src/Performance/Optimizations.php:517
+#: src/Performance/Optimizations.php:557
 msgid "No feed available, please visit our homepage."
 msgstr "Geen feed beschikbaar, bezoek onze homepage."
 
-#: src/Performance/Optimizations.php:575
+#: src/Performance/Optimizations.php:615
 msgid "The REST API is restricted to logged-in users on this site."
 msgstr "De REST API is op deze site beperkt tot ingelogde gebruikers."
 
-#: src/Performance/Optimizations.php:758
+#: src/Performance/Optimizations.php:798
 msgid "The username or password is incorrect."
 msgstr "De gebruikersnaam of het wachtwoord is onjuist."
 
@@ -6509,33 +6651,66 @@ msgstr ""
 msgid "Breadcrumb"
 msgstr "Kruimelpad"
 
-#: src/Support/RecommendedSetup.php:77
+#: src/Support/HomeMeta.php:73
+msgid "Your home page is not set up yet."
+msgstr "Je homepage is nog niet ingesteld."
+
+#: src/Support/HomeMeta.php:76
+msgid "Its title is only the site name."
+msgstr "De titel is alleen de sitenaam."
+
+#: src/Support/HomeMeta.php:79
+msgid "It has no meta description."
+msgstr "Er is geen metabeschrijving."
+
+#: src/Support/HomeMeta.php:85
+msgid "Edit the home page"
+msgstr "Homepage bewerken"
+
+#: src/Support/HomeMeta.php:87
+msgid "Fill in the two home templates below."
+msgstr "Vul de twee homepagesjablonen hieronder in."
+
+#. translators: %s: names of active performance plugins.
+#: src/Support/PerformancePlugins.php:79
+#, php-format
+msgid ""
+"A performance plugin is also active: %s. Let only one plugin combine, minify "
+"and defer files, handle critical CSS and set browser caching; two doing the "
+"same can break the layout."
+msgstr ""
+"Er is ook een prestatieplugin actief: %s. Laat slechts één plugin bestanden "
+"combineren, minificeren en uitstellen, kritieke CSS afhandelen en "
+"browsercaching instellen; als twee plugins hetzelfde doen, kan de lay-out "
+"kapotgaan."
+
+#: src/Support/RecommendedSetup.php:90
 msgid "Search engines"
 msgstr "Zoekmachines"
 
-#: src/Support/RecommendedSetup.php:78
+#: src/Support/RecommendedSetup.php:91
 msgid "WordPress cleanup"
 msgstr "WordPress opschonen"
 
-#: src/Support/RecommendedSetup.php:79
+#: src/Support/RecommendedSetup.php:92
 msgid "Security headers"
 msgstr "Beveiligingsheaders"
 
-#: src/Support/RecommendedSetup.php:82
+#: src/Support/RecommendedSetup.php:95
 msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
 msgstr ""
 "De sitemaps van deze plugin gebruiken in plaats van de eigen /wp-sitemap.xml "
 "van WordPress"
 
-#: src/Support/RecommendedSetup.php:82
+#: src/Support/RecommendedSetup.php:95
 msgid "Avoids two sitemaps listing the same pages."
 msgstr "Voorkomt twee sitemaps met dezelfde pagina’s."
 
-#: src/Support/RecommendedSetup.php:83
+#: src/Support/RecommendedSetup.php:96
 msgid "Publish /llms.txt"
 msgstr "/llms.txt publiceren"
 
-#: src/Support/RecommendedSetup.php:83
+#: src/Support/RecommendedSetup.php:96
 msgid ""
 "A short overview of your pages for AI assistants; costs nothing when nobody "
 "requests it."
@@ -6543,188 +6718,221 @@ msgstr ""
 "Een kort overzicht van je pagina’s voor AI-assistenten; kost niets als "
 "niemand het opvraagt."
 
-#: src/Support/RecommendedSetup.php:84
+#: src/Support/RecommendedSetup.php:97
 msgid "Redirect the old address when a published page's address changes (301)"
 msgstr ""
 "Het oude adres doorverwijzen als het adres van een gepubliceerde pagina "
 "verandert (301)"
 
-#: src/Support/RecommendedSetup.php:84
+#: src/Support/RecommendedSetup.php:97
 msgid "Keeps links and rankings when you rename a page."
 msgstr "Behoudt links en posities als je een pagina hernoemt."
 
-#: src/Support/RecommendedSetup.php:85
+#: src/Support/RecommendedSetup.php:98
 msgid "Change internal links to the new address as well"
 msgstr "Ook interne links naar het nieuwe adres wijzigen"
 
-#: src/Support/RecommendedSetup.php:85
+#: src/Support/RecommendedSetup.php:98
 msgid "Saves a redirect for every internal link."
 msgstr "Bespaart bij elke interne link een doorverwijzing."
 
-#: src/Support/RecommendedSetup.php:86
+#: src/Support/RecommendedSetup.php:99
 msgid "Redirect attachment pages to the post they belong to"
 msgstr "Bijlagepagina’s doorverwijzen naar het bericht waar ze bij horen"
 
-#: src/Support/RecommendedSetup.php:86
+#: src/Support/RecommendedSetup.php:99
 msgid "Attachment pages hold only an image and count as thin content."
 msgstr ""
 "Bijlagepagina’s bevatten alleen een afbeelding en gelden als magere inhoud."
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Switch off author archives"
 msgstr "Auteursarchieven uitschakelen"
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Only one person publishes here, so the author archive repeats the blog."
 msgstr ""
 "Hier publiceert maar één persoon, dus het auteursarchief herhaalt het blog."
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Several people publish here; keep author archives if readers use them."
 msgstr ""
 "Hier publiceren meerdere mensen; houd auteursarchieven als lezers ze "
 "gebruiken."
 
-#: src/Support/RecommendedSetup.php:88
+#: src/Support/RecommendedSetup.php:101
 msgid "Switch off date archives"
 msgstr "Datumarchieven uitschakelen"
 
-#: src/Support/RecommendedSetup.php:88
+#: src/Support/RecommendedSetup.php:101
 msgid ""
 "They repeat the blog by month and year; keep them if your theme links to "
 "them."
 msgstr ""
 "Ze herhalen het blog per maand en jaar; houd ze als je thema ernaar linkt."
 
-#: src/Support/RecommendedSetup.php:90
+#: src/Support/RecommendedSetup.php:102
+msgid "Leave post formats out of the sitemap"
+msgstr "Berichtformaten uit de sitemap weglaten"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Format archives only repeat posts that are listed already."
+msgstr "Formaatarchieven herhalen alleen berichten die al worden vermeld."
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Leave tag archives out of the sitemap"
+msgstr "Tagarchieven uit de sitemap weglaten"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Keep them if you curate your tags and visitors use them."
+msgstr "Bewaar ze als je je tags zorgvuldig beheert en bezoekers ze gebruiken."
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Switch off the Google News sitemap"
+msgstr "De Google News-sitemap uitschakelen"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Only news publishers need it; leave this off if you are one."
+msgstr ""
+"Alleen nieuwsuitgevers hebben deze nodig; laat dit uit als je er een bent."
+
+#: src/Support/RecommendedSetup.php:106
 msgid "Remove the WordPress version from the page source"
 msgstr "De WordPress-versie uit de paginabron verwijderen"
 
-#: src/Support/RecommendedSetup.php:90
+#: src/Support/RecommendedSetup.php:106
 msgid "Nothing on the site needs it."
 msgstr "Niets op de site heeft die nodig."
 
-#: src/Support/RecommendedSetup.php:91
+#: src/Support/RecommendedSetup.php:107
 msgid "Remove the RSD link"
 msgstr "De RSD-link verwijderen"
 
-#: src/Support/RecommendedSetup.php:91
+#: src/Support/RecommendedSetup.php:107
 msgid "Only old desktop publishing tools used it."
 msgstr "Alleen oude desktop-publicatietools gebruikten die."
 
-#: src/Support/RecommendedSetup.php:92
+#: src/Support/RecommendedSetup.php:108
 msgid "Remove the Windows Live Writer link"
 msgstr "De Windows Live Writer-link verwijderen"
 
-#: src/Support/RecommendedSetup.php:92
+#: src/Support/RecommendedSetup.php:108
 msgid "The program no longer exists."
 msgstr "Het programma bestaat niet meer."
 
-#: src/Support/RecommendedSetup.php:93
+#: src/Support/RecommendedSetup.php:109
 msgid "Remove the shortlink"
 msgstr "De shortlink verwijderen"
 
-#: src/Support/RecommendedSetup.php:93
+#: src/Support/RecommendedSetup.php:109
 msgid "The ?p= address duplicates the real one."
 msgstr "Het ?p=-adres is een duplicaat van het echte adres."
 
-#: src/Support/RecommendedSetup.php:94
+#: src/Support/RecommendedSetup.php:110
 msgid "Remove rel=\"prev\"/\"next\" links between posts"
 msgstr "De rel=\"prev\"/\"next\"-links tussen berichten verwijderen"
 
-#: src/Support/RecommendedSetup.php:94
+#: src/Support/RecommendedSetup.php:110
 msgid "Search engines no longer use them."
 msgstr "Zoekmachines gebruiken ze niet meer."
 
-#: src/Support/RecommendedSetup.php:95
+#: src/Support/RecommendedSetup.php:111
 msgid "Mostly used by spam pingbacks."
 msgstr "Wordt vooral gebruikt door spam-pingbacks."
 
-#: src/Support/RecommendedSetup.php:96
+#: src/Support/RecommendedSetup.php:112
 msgid "Themes style the widget themselves."
 msgstr "Thema’s geven de widget zelf vorm."
 
-#: src/Support/RecommendedSetup.php:97
+#: src/Support/RecommendedSetup.php:113
 msgid "Switch off the emoji script"
 msgstr "Het emojiscript uitschakelen"
 
-#: src/Support/RecommendedSetup.php:97
+#: src/Support/RecommendedSetup.php:113
 msgid "Browsers show emoji themselves; saves a script on every page."
 msgstr "Browsers tonen emoji zelf; bespaart op elke pagina een script."
 
-#: src/Support/RecommendedSetup.php:98
+#: src/Support/RecommendedSetup.php:114
 msgid "Switch off self-pingbacks"
 msgstr "Self-pingbacks uitschakelen"
 
-#: src/Support/RecommendedSetup.php:98
+#: src/Support/RecommendedSetup.php:114
 msgid "Linking to your own post no longer creates a comment on it."
 msgstr "Een link naar je eigen bericht maakt daar geen reactie meer op aan."
 
-#: src/Support/RecommendedSetup.php:99
+#: src/Support/RecommendedSetup.php:115
 msgid "Fits the attachment redirect above."
 msgstr "Past bij de doorverwijzing van bijlagepagina’s hierboven."
 
-#: src/Support/RecommendedSetup.php:100
+#: src/Support/RecommendedSetup.php:116
 msgid "Block username lookups (?author=1 and the public user list)"
 msgstr ""
 "Opzoeken van gebruikersnamen blokkeren (?author=1 en de openbare "
 "gebruikerslijst)"
 
-#: src/Support/RecommendedSetup.php:100
+#: src/Support/RecommendedSetup.php:116
 msgid "Hides login names from bots."
 msgstr "Verbergt inlognamen voor bots."
 
-#: src/Support/RecommendedSetup.php:101
+#: src/Support/RecommendedSetup.php:117
 msgid "The login no longer reveals whether a username exists."
 msgstr "Het inlogscherm verraadt niet meer of een gebruikersnaam bestaat."
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid "Switch off XML-RPC"
 msgstr "XML-RPC uitschakelen"
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid "Jetpack is active and needs XML-RPC — leave this off."
 msgstr "Jetpack is actief en heeft XML-RPC nodig — laat dit uit."
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid ""
 "Only Jetpack and some old apps use it; a frequent target of login attacks."
 msgstr ""
 "Alleen Jetpack en enkele oude apps gebruiken het; een veelvoorkomend doelwit "
 "van inlogaanvallen."
 
-#: src/Support/RecommendedSetup.php:104
+#: src/Support/RecommendedSetup.php:120
 msgid "Safe on practically every site."
 msgstr "Op vrijwel elke site veilig."
 
-#: src/Support/RecommendedSetup.php:105
+#: src/Support/RecommendedSetup.php:121
 msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
 msgstr "Referrer-Policy versturen (strict-origin-when-cross-origin)"
 
-#: src/Support/RecommendedSetup.php:105
+#: src/Support/RecommendedSetup.php:121
 msgid "The browsers' own default, now stated explicitly."
 msgstr "De eigen standaard van browsers, nu uitdrukkelijk vermeld."
 
-#: src/Support/RecommendedSetup.php:106
+#: src/Support/RecommendedSetup.php:122
 msgid "Send X-Frame-Options: SAMEORIGIN"
 msgstr "X-Frame-Options: SAMEORIGIN versturen"
 
-#: src/Support/RecommendedSetup.php:106
+#: src/Support/RecommendedSetup.php:122
 msgid ""
 "Other sites can no longer frame your pages; your own previews keep working."
 msgstr ""
 "Andere sites kunnen je pagina’s niet meer in een frame tonen; je eigen "
 "voorbeelden blijven werken."
 
-#: src/Support/RecommendedSetup.php:107
+#: src/Support/RecommendedSetup.php:123
 msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
 msgstr ""
 "Permissions-Policy versturen (schakelt geolocatie, camera en microfoon uit)"
 
-#: src/Support/RecommendedSetup.php:107
+#: src/Support/RecommendedSetup.php:123
 msgid "Leave this off if the site uses one of them, e.g. a store locator."
 msgstr ""
 "Laat dit uit als de site een daarvan gebruikt, bijv. voor een winkelzoeker."
+
+#: src/Support/RecommendedSetup.php:131
+msgid ""
+"Already sent by the web server, a CDN or another plugin; switching it on "
+"would send it twice."
+msgstr ""
+"Wordt al verzonden door de webserver, een CDN of een andere plugin; "
+"inschakelen zou het dubbel verzenden."
 
 #: assets/admin/editor-sidebar.js:140
 msgid "The Cyrus SEO Toolkit fields aren’t available on this screen."

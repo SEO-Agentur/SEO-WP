@@ -1,0 +1,6659 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
+"toolkit\n"
+"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"PO-Revision-Date: 2026-12-09 00:00+0000\n"
+"Last-Translator: Cyrus Badde\n"
+"Language-Team: Chinese (Taiwan)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: cyrus-seo-toolkit\n"
+
+#. Plugin Name of the plugin
+#: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
+#: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
+#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
+#: assets/admin/editor-sidebar.js:204
+msgid "Cyrus SEO Toolkit"
+msgstr "Cyrus SEO Toolkit"
+
+#. Plugin URI of the plugin
+#: cyrus-seo-toolkit.php:4
+msgid "https://seooptimierung.de/seotoolkit/"
+msgstr "https://seooptimierung.de/seotoolkit/"
+
+#. Description of the plugin
+#: cyrus-seo-toolkit.php:5
+msgid ""
+"A slim, page-type-agnostic SEO plugin with full WPML and Polylang "
+"compatibility: meta tags, social meta, JSON-LD schema, XML sitemaps and "
+"crawl control."
+msgstr ""
+"輕巧、不限頁面類型的 SEO 外掛，完整相容 WPML 與 Polylang：包含 meta 標籤、社"
+"群 meta、JSON-LD schema、XML 網站地圖與爬取控制。"
+
+#. Author of the plugin
+#: cyrus-seo-toolkit.php:9
+msgid "Cyrus Badde"
+msgstr "Cyrus Badde"
+
+#: src/Admin/AuthorFields.php:51
+msgid "Author archive"
+msgstr "作者彙整"
+
+#: src/Admin/AuthorFields.php:56
+msgid "Noindex this author's archive page"
+msgstr "將此作者的彙整頁面設為 noindex"
+
+#: src/Admin/AuthorFields.php:58
+msgid ""
+"Keeps the page listing this author's posts out of search results. Useful for "
+"single-author sites or accounts that only exist for technical reasons."
+msgstr ""
+"讓列出此作者文章的頁面不出現在搜尋結果中。適用於單一作者網站，或僅因技術原因"
+"而存在的帳號。"
+
+#: src/Admin/BulkEditor.php:89 src/Admin/BulkEditor.php:90
+#: src/Admin/RoleManager.php:277
+msgid "Bulk Editor"
+msgstr "批次編輯器"
+
+#: src/Admin/BulkEditor.php:124 src/Admin/ImageSeo.php:121
+msgid "Asking AI…"
+msgstr "正在詢問 AI…"
+
+#: src/Admin/BulkEditor.php:125
+msgid "Translating…"
+msgstr "翻譯中…"
+
+#: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
+#: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
+msgid "Something went wrong."
+msgstr "發生錯誤。"
+
+#: src/Admin/BulkEditor.php:127 src/Admin/ImportWizard.php:117
+#: src/Admin/IndexNowPage.php:140 src/Admin/LinkAudit.php:324
+msgid "Done."
+msgstr "完成。"
+
+#: src/Admin/BulkEditor.php:128 src/Admin/BulkEditor.php:521
+msgid ""
+"WordPress has no AI provider connected — connect one under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+"WordPress 尚未連接任何 AI 提供者，請至「設定」→「連接器」連接 (需要 "
+"WordPress 7.0 或更新版本)。"
+
+#: src/Admin/BulkEditor.php:129 src/Admin/BulkEditor.php:526
+msgid "WPML is not active."
+msgstr "WPML 未啟用。"
+
+#: src/Admin/BulkEditor.php:159
+msgid "Cyrus SEO Toolkit Bulk Editor"
+msgstr "Cyrus SEO Toolkit 批次編輯器"
+
+#: src/Admin/BulkEditor.php:162
+msgid "Changes saved."
+msgstr "變更已儲存。"
+
+#: src/Admin/BulkEditor.php:166
+msgid "No content found."
+msgstr "找不到內容。"
+
+#: src/Admin/BulkEditor.php:176
+msgid "Suggest AI titles/descriptions for empty fields on this page"
+msgstr "為此頁面的空白欄位建議 AI 標題與說明"
+
+#: src/Admin/BulkEditor.php:180
+msgid ""
+"AI suggestions and translations appear here once an AI provider is connected "
+"under Settings → Connectors in WordPress."
+msgstr ""
+"在 WordPress 的「設定」→「連接器」連接 AI 提供者後，AI 建議與翻譯會顯示在此。"
+
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+msgid "Content"
+msgstr "內容"
+
+#: src/Admin/BulkEditor.php:194
+msgid "Slug"
+msgstr "代稱"
+
+#: src/Admin/BulkEditor.php:195 src/Admin/Metabox.php:431
+#: src/Schema/ContentTypes.php:64 src/Schema/ContentTypes.php:252
+#: src/Schema/ExtraContentTypes.php:158 src/Schema/ExtraContentTypes.php:205
+#: src/Schema/ExtraContentTypes.php:641 src/Schema/ExtraContentTypes.php:705
+#: src/Schema/ExtraContentTypes.php:774 src/Schema/ExtraContentTypes.php:859
+#: src/Schema/ExtraContentTypes.php:1018 src/Schema/ExtraContentTypes.php:1273
+#: src/Schema/ExtraContentTypes.php:1451 src/Schema/ExtraContentTypes.php:1490
+msgid "Title"
+msgstr "標題"
+
+#: src/Admin/BulkEditor.php:196 src/Schema/ContentTypes.php:202
+#: src/Schema/ContentTypes.php:214 src/Schema/ContentTypes.php:253
+#: src/Schema/ExtraContentTypes.php:73 src/Schema/ExtraContentTypes.php:159
+#: src/Schema/ExtraContentTypes.php:206 src/Schema/ExtraContentTypes.php:236
+#: src/Schema/ExtraContentTypes.php:294 src/Schema/ExtraContentTypes.php:329
+#: src/Schema/ExtraContentTypes.php:367 src/Schema/ExtraContentTypes.php:428
+#: src/Schema/ExtraContentTypes.php:459 src/Schema/ExtraContentTypes.php:495
+#: src/Schema/ExtraContentTypes.php:642 src/Schema/ExtraContentTypes.php:719
+#: src/Schema/ExtraContentTypes.php:775 src/Schema/ExtraContentTypes.php:831
+#: src/Schema/ExtraContentTypes.php:943 src/Schema/ExtraContentTypes.php:1082
+#: src/Schema/ExtraContentTypes.php:1125 src/Schema/ExtraContentTypes.php:1178
+#: src/Schema/ExtraContentTypes.php:1248 src/Schema/ExtraContentTypes.php:1274
+#: src/Schema/ExtraContentTypes.php:1308 src/Schema/ExtraContentTypes.php:1352
+#: src/Schema/ExtraContentTypes.php:1416
+msgid "Description"
+msgstr "說明"
+
+#: src/Admin/BulkEditor.php:197
+msgid "Canonical"
+msgstr "Canonical"
+
+#: src/Admin/BulkEditor.php:198
+msgid "Robots"
+msgstr "Robots"
+
+#: src/Admin/BulkEditor.php:200
+msgid "AI"
+msgstr "AI"
+
+#: src/Admin/BulkEditor.php:212
+msgid "Save changes"
+msgstr "儲存變更"
+
+#: src/Admin/BulkEditor.php:291 src/Admin/Metabox.php:570
+msgid "Default"
+msgstr "預設"
+
+#: src/Admin/BulkEditor.php:292 src/Admin/Metabox.php:571
+msgid "Index"
+msgstr "Index"
+
+#: src/Admin/BulkEditor.php:293 src/Admin/Metabox.php:572
+msgid "Noindex"
+msgstr "Noindex"
+
+#: src/Admin/BulkEditor.php:303 src/Admin/ImageSeo.php:447
+msgid "Suggest"
+msgstr "建議"
+
+#: src/Admin/BulkEditor.php:304
+msgid "Translate"
+msgstr "翻譯"
+
+#: src/Admin/BulkEditor.php:350
+msgid "Output (automatic):"
+msgstr "輸出 (自動)："
+
+#: src/Admin/BulkEditor.php:351
+msgid "Output:"
+msgstr "輸出："
+
+#: src/Admin/BulkEditor.php:365 src/Admin/BulkEditor.php:422
+#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:367
+#: src/Admin/CriticalCssPage.php:397 src/Admin/Diagnostics.php:136
+#: src/Admin/Diagnostics.php:240 src/Admin/DuplicateChecker.php:209
+#: src/Admin/GoogleIndexingPage.php:226 src/Admin/GoogleIndexingPage.php:277
+#: src/Admin/ImageSeo.php:295 src/Admin/ImageSeo.php:499
+#: src/Admin/ImageSeo.php:531 src/Admin/ImageSeo.php:573
+#: src/Admin/ImportWizard.php:196 src/Admin/ImportWizard.php:332
+#: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
+#: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
+#: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
+#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
+#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
+#: src/Admin/NotFoundMonitorPage.php:188
+#: src/Admin/RecommendedSetupSection.php:355
+#: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
+#: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
+#: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
+msgid "You are not allowed to do this."
+msgstr "你沒有權限執行此操作。"
+
+#: src/Admin/BulkEditor.php:430 src/Admin/BulkEditor.php:513
+msgid "Unknown post."
+msgstr "未知的文章。"
+
+#: src/Admin/BulkEditor.php:434 src/Admin/ImageSeo.php:536
+msgid "Unknown provider."
+msgstr "未知的提供者。"
+
+#: src/Admin/BulkEditor.php:445
+msgid "Could not parse the AI reply."
+msgstr "無法解析 AI 的回覆。"
+
+#: src/Admin/BulkEditor.php:517
+msgid "Nothing to translate — fill in a title or description first."
+msgstr "沒有可翻譯的內容，請先填寫標題或說明。"
+
+#. translators: 1: first item shown, 2: last item shown, 3: total matching items.
+#: src/Admin/BulkEditor.php:669
+#, php-format
+msgid "%1$d–%2$d of %3$d"
+msgstr "第 %1$d–%2$d 筆，共 %3$d 筆"
+
+#: src/Admin/BulkEditor.php:678
+msgid "Rows per page"
+msgstr "每頁列數"
+
+#. translators: %d: number of rows shown per page.
+#: src/Admin/BulkEditor.php:688
+#, php-format
+msgid "%d per page"
+msgstr "每頁 %d 筆"
+
+#. translators: 1: page-number input, 2: total number of pages.
+#: src/Admin/BulkEditor.php:701
+#, php-format
+msgid "Page %1$s of %2$d"
+msgstr "第 %1$s 頁，共 %2$d 頁"
+
+#: src/Admin/ContentFreshness.php:67 src/Admin/ContentFreshness.php:68
+#: src/Admin/RoleManager.php:284
+msgid "Content Freshness"
+msgstr "內容新鮮度"
+
+#: src/Admin/ContentFreshness.php:131
+msgid "Cyrus SEO Toolkit Content Freshness"
+msgstr "Cyrus SEO Toolkit 內容新鮮度"
+
+#: src/Admin/ContentFreshness.php:132
+msgid ""
+"Published posts that haven't been updated in a while — a common signal both "
+"search engines and readers use to judge relevance. Purely informational: "
+"nothing here is changed automatically."
+msgstr ""
+"已發佈但有一段時間未更新的文章，這是搜尋引擎與讀者判斷內容時效性時常用的訊"
+"號。僅供參考，此處不會自動變更任何內容。"
+
+#: src/Admin/ContentFreshness.php:170
+msgid "Not updated in the last:"
+msgstr "未更新時間超過："
+
+#. translators: %d: number of months.
+#: src/Admin/ContentFreshness.php:180
+#, php-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d 個月"
+
+#: src/Admin/ContentFreshness.php:187
+msgid "Filter"
+msgstr "篩選"
+
+#: src/Admin/ContentFreshness.php:198
+msgid "Nothing found — every post is within this threshold."
+msgstr "找不到任何項目，所有文章都在此門檻內。"
+
+#: src/Admin/ContentFreshness.php:204 src/Admin/ImageSeo.php:475
+msgid "Post"
+msgstr "文章"
+
+#: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
+#: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
+#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+msgid "Type"
+msgstr "類型"
+
+#: src/Admin/ContentFreshness.php:206
+msgid "Last updated"
+msgstr "最後更新"
+
+#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+msgid "Critical CSS"
+msgstr "關鍵 CSS"
+
+#. translators: 1: number of sample pages, 2: pages done so far.
+#: src/Admin/CriticalCssPage.php:97
+#, php-format
+msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
+msgstr "正在尋找 %1$d 個範例頁面的範本… (%2$d/%1$d)"
+
+#. translators: 1: template key, 2: number done, 3: number in total.
+#: src/Admin/CriticalCssPage.php:99
+#, php-format
+msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
+msgstr "正在為 %1$s 產生關鍵 CSS… (%2$d/%3$d)"
+
+#. translators: %d: number of templates.
+#: src/Admin/CriticalCssPage.php:101
+#, php-format
+msgid "Done: critical CSS saved for %d template(s). Reloading…"
+msgstr "完成：已為 %d 個範本儲存關鍵 CSS。正在重新載入…"
+
+#: src/Admin/CriticalCssPage.php:102
+msgid ""
+"The page did not report its template. Is the plugin active on the front end, "
+"and are you still logged in?"
+msgstr "頁面未回報其範本。外掛是否已在前台啟用，且你仍保持登入狀態？"
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:104
+#, php-format
+msgid "The result is larger than the limit and was not saved: %s"
+msgstr "結果超過上限，未儲存：%s"
+
+#. translators: %s: template key.
+#: src/Admin/CriticalCssPage.php:106
+#, php-format
+msgid "No CSS found for %s (its stylesheets may come from another domain)."
+msgstr "找不到 %s 的 CSS (其樣式表可能來自其他網域)。"
+
+#. translators: %s: error message or address.
+#: src/Admin/CriticalCssPage.php:108
+#, php-format
+msgid "Something went wrong: %s"
+msgstr "發生錯誤：%s"
+
+#. translators: %s: page address.
+#: src/Admin/CriticalCssPage.php:110
+#, php-format
+msgid "The page took too long to load: %s"
+msgstr "頁面載入時間過長：%s"
+
+#: src/Admin/CriticalCssPage.php:226
+msgid "Saved."
+msgstr "已儲存。"
+
+#: src/Admin/CriticalCssPage.php:229
+msgid ""
+"Critical CSS is the part of your stylesheets that the first screen of a page "
+"needs. It is placed directly in the page, so the visible part can be drawn "
+"before the stylesheet files have loaded. It depends on the template your "
+"theme uses for a page, so it is generated per template."
+msgstr ""
+"關鍵 CSS 是頁面首屏所需的那部分樣式表。它會直接放入頁面中，讓可見的部分能在樣"
+"式表檔案載入完成之前繪製出來。它取決於佈景主題為頁面所使用的範本，因此會依範"
+"本分別產生。"
+
+#: src/Admin/CriticalCssPage.php:230
+msgid ""
+"The generator loads sample pages of your site in this browser window "
+"(hidden), at a desktop and a phone width, and keeps the rules that apply to "
+"what is visible. Nothing is sent to another service. Stylesheets from other "
+"domains (for example web fonts from a font service) cannot be read and keep "
+"loading as before."
+msgstr ""
+"產生器會在此瀏覽器視窗 (隱藏) 中以桌面與手機寬度載入你網站的範例頁面，並保留"
+"套用於可見內容的規則。不會傳送任何資料給其他服務。來自其他網域的樣式表 (例如"
+"字型服務的網路字型) 無法讀取，仍會照常載入。"
+
+#: src/Admin/CriticalCssPage.php:232
+msgid "Generate critical CSS for all templates"
+msgstr "為所有範本產生關鍵 CSS"
+
+#: src/Admin/CriticalCssPage.php:250
+msgid "Templates"
+msgstr "範本"
+
+#: src/Admin/CriticalCssPage.php:253
+msgid "No critical CSS generated yet."
+msgstr "尚未產生任何關鍵 CSS。"
+
+#: src/Admin/CriticalCssPage.php:258
+msgid "Template"
+msgstr "範本"
+
+#: src/Admin/CriticalCssPage.php:259
+msgid "Generated from"
+msgstr "產生來源"
+
+#: src/Admin/CriticalCssPage.php:260
+msgid "Size"
+msgstr "大小"
+
+#: src/Admin/CriticalCssPage.php:261
+msgid "State"
+msgstr "狀態"
+
+#: src/Admin/CriticalCssPage.php:272
+msgid "Outdated (theme changed) — not used; generate again"
+msgstr "已過期 (佈景主題已變更)，不會使用；請重新產生"
+
+#: src/Admin/CriticalCssPage.php:274
+msgid "Switched off"
+msgstr "已關閉"
+
+#: src/Admin/CriticalCssPage.php:276
+msgid "In use"
+msgstr "使用中"
+
+#: src/Admin/CriticalCssPage.php:292
+msgid "Generate again"
+msgstr "重新產生"
+
+#: src/Admin/CriticalCssPage.php:294
+msgid "Switch off"
+msgstr "關閉"
+
+#: src/Admin/CriticalCssPage.php:294
+msgid "Switch on"
+msgstr "開啟"
+
+#: src/Admin/CriticalCssPage.php:295 src/Admin/RedirectsPage.php:397
+#: src/Crawl/IndexNow.php:151
+msgid "Delete"
+msgstr "刪除"
+
+#: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
+#: src/Admin/Settings.php:268
+msgid "Settings"
+msgstr "設定"
+
+#: src/Admin/CriticalCssPage.php:339
+msgid "Load all other stylesheets non-blocking"
+msgstr "以非阻塞方式載入所有其他樣式表"
+
+#: src/Admin/CriticalCssPage.php:341
+msgid ""
+"Applies only to pages that have critical CSS; every other page loads its "
+"stylesheets as before. Check a few pages after switching this on — menus, "
+"sliders and page builders are the most likely to look wrong for a moment."
+msgstr ""
+"僅適用於已有關鍵 CSS 的頁面；其他頁面仍照常載入其樣式表。開啟後請檢查幾個頁"
+"面，選單、滑動圖片和頁面編輯器最可能在短時間內顯示異常。"
+
+#: src/Admin/CriticalCssPage.php:343
+msgid "Always include"
+msgstr "一律包含"
+
+#: src/Admin/CriticalCssPage.php:344
+msgid ""
+"One CSS selector per line, for example .site-header or .main-navigation. "
+"Rules for these elements are always taken into the critical CSS, even when "
+"they were not visible while the page was measured — useful for menus, "
+"sliders or banners that a script shows after loading. Generate again after "
+"changing this list."
+msgstr ""
+"每行一個 CSS 選擇器，例如 .site-header 或 .main-navigation。即使這些元素在測"
+"量頁面時不可見，其規則也一律會納入關鍵 CSS，適用於由腳本在載入後才顯示的選"
+"單、滑動圖片或橫幅。變更此清單後請重新產生。"
+
+#: src/Admin/CriticalCssPage.php:347
+msgid "Hand-written fallback"
+msgstr "手寫備援"
+
+#: src/Admin/CriticalCssPage.php:348
+msgid ""
+"Used only for templates that have no generated critical CSS. Leave it empty "
+"if you don't write critical CSS by hand."
+msgstr "僅用於沒有產生關鍵 CSS 的範本。若你不手寫關鍵 CSS，請留空。"
+
+#: src/Admin/CriticalCssPage.php:352 src/Admin/GoogleIndexingPage.php:179
+#: src/Admin/IndexNowPage.php:259
+msgid "Save settings"
+msgstr "儲存設定"
+
+#: src/Admin/CriticalCssPage.php:378
+msgid "Nothing to save."
+msgstr "沒有需要儲存的內容。"
+
+#: src/Admin/CriticalCssPage.php:382
+msgid "The page is not part of this site."
+msgstr "此頁面不屬於本網站。"
+
+#: src/Admin/Diagnostics.php:60 src/Admin/Diagnostics.php:61
+#: src/Admin/RoleManager.php:279
+msgid "Diagnostics"
+msgstr "診斷"
+
+#: src/Admin/Diagnostics.php:122
+msgid ""
+"Cyrus SEO Toolkit recorded one or more issues recently (import mapping or a "
+"database check)."
+msgstr "Cyrus SEO Toolkit 最近記錄了一個或多個問題 (匯入對應或資料庫檢查)。"
+
+#: src/Admin/Diagnostics.php:124
+msgid "View details"
+msgstr "檢視詳細資料"
+
+#: src/Admin/Diagnostics.php:126 src/Admin/NotFoundMonitorPage.php:161
+msgid "Dismiss"
+msgstr "關閉"
+
+#: src/Admin/Diagnostics.php:159
+msgid "Cyrus SEO Toolkit Diagnostics"
+msgstr "Cyrus SEO Toolkit 診斷"
+
+#: src/Admin/Diagnostics.php:162
+msgid "No issues recorded."
+msgstr "沒有任何已記錄的問題。"
+
+#: src/Admin/Diagnostics.php:169 src/Admin/NotFoundMonitorPage.php:105
+msgid "Clear log"
+msgstr "清除記錄"
+
+#: src/Admin/Diagnostics.php:174
+msgid "Time"
+msgstr "時間"
+
+#: src/Admin/Diagnostics.php:175
+msgid "Where"
+msgstr "位置"
+
+#: src/Admin/Diagnostics.php:176
+msgid "Message"
+msgstr "訊息"
+
+#: src/Admin/Diagnostics.php:230
+msgid "Details"
+msgstr "詳細資料"
+
+#: src/Admin/DuplicateChecker.php:83 src/Admin/DuplicateChecker.php:84
+msgid "Duplicate Content"
+msgstr "重複內容"
+
+#: src/Admin/DuplicateChecker.php:113
+msgid "Scanning…"
+msgstr "掃描中…"
+
+#: src/Admin/DuplicateChecker.php:114
+msgid "Scan complete."
+msgstr "掃描完成。"
+
+#: src/Admin/DuplicateChecker.php:133
+msgid "Cyrus SEO Toolkit Duplicate Content"
+msgstr "Cyrus SEO Toolkit 重複內容"
+
+#: src/Admin/DuplicateChecker.php:134
+msgid ""
+"Finds posts sharing the exact same effective title or meta description — the "
+"value actually used on the front end, whether from a manual override or a "
+"rendered template."
+msgstr ""
+"找出有完全相同的有效標題或 meta 描述的文章，亦即前台實際使用的值，不論來自手"
+"動覆寫或轉譯後的範本。"
+
+#: src/Admin/DuplicateChecker.php:137
+msgid "Scan now"
+msgstr "立即掃描"
+
+#. translators: %s: date and time of the last completed scan.
+#: src/Admin/DuplicateChecker.php:147
+#, php-format
+msgid "Last scanned: %s"
+msgstr "上次掃描：%s"
+
+#: src/Admin/DuplicateChecker.php:153
+msgid "Duplicate titles"
+msgstr "重複的標題"
+
+#: src/Admin/DuplicateChecker.php:154
+msgid "Duplicate descriptions"
+msgstr "重複的說明"
+
+#: src/Admin/DuplicateChecker.php:172
+msgid "No duplicates found."
+msgstr "找不到重複項目。"
+
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+msgid "Value"
+msgstr "值"
+
+#: src/Admin/DuplicateChecker.php:177
+msgid "Posts"
+msgstr "文章"
+
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+msgid "A scan is already in progress."
+msgstr "掃描已在進行中。"
+
+#: src/Admin/GoogleIndexingPage.php:79 src/Admin/GoogleIndexingPage.php:80
+msgid "Google Indexing API"
+msgstr "Google Indexing API"
+
+#: src/Admin/GoogleIndexingPage.php:111
+msgid "Cyrus SEO Toolkit Google Indexing API"
+msgstr "Cyrus SEO Toolkit Google Indexing API"
+
+#: src/Admin/GoogleIndexingPage.php:112
+msgid ""
+"Pings Google's Indexing API on publish, update and delete using a Google "
+"Cloud service account. Google supports this API only for pages with job "
+"postings (JobPosting) and live streams (a video with a BroadcastEvent) — use "
+"it for those, and see Sitemaps and Search Console for everything else. For "
+"Bing, Yandex, Seznam and Naver, see the separate Instant Indexing (IndexNow) "
+"page instead — Google does not participate in IndexNow."
+msgstr ""
+"在發佈、更新與刪除時，使用 Google Cloud 服務帳戶通知 Google 的 Indexing API。"
+"Google 僅支援將此 API 用於含有職缺 (JobPosting) 與直播 (含 BroadcastEvent 的"
+"影片) 的頁面，請僅用於這些頁面，其他內容請參閱「網站地圖」與 Search Console。"
+"若要使用 Bing、Yandex、Seznam 與 Naver，請改看獨立的「即時索引 (IndexNow)」頁"
+"面，Google 並未參與 IndexNow。"
+
+#: src/Admin/GoogleIndexingPage.php:115 src/Admin/ImageSeo.php:154
+#: src/Admin/IndexNowPage.php:183
+msgid "Settings saved."
+msgstr "設定已儲存。"
+
+#: src/Admin/GoogleIndexingPage.php:133
+msgid ""
+"•••••••• (a key is saved — paste a new one to replace it, or leave blank to "
+"keep it)"
+msgstr "•••••••• (已儲存金鑰，貼上新金鑰即可取代，留空則保留現有金鑰)"
+
+#: src/Admin/GoogleIndexingPage.php:134
+msgid ""
+"Paste the full contents of the service account key file downloaded from "
+"Google Cloud Console."
+msgstr "請貼上從 Google Cloud Console 下載的服務帳戶金鑰檔案的完整內容。"
+
+#: src/Admin/GoogleIndexingPage.php:147 src/Admin/IndexNowPage.php:236
+msgid "Enable"
+msgstr "啟用"
+
+#: src/Admin/GoogleIndexingPage.php:149
+msgid "Enable Google Instant Indexing"
+msgstr "啟用 Google 即時索引"
+
+#: src/Admin/GoogleIndexingPage.php:154
+msgid "Service account JSON key"
+msgstr "服務帳戶 JSON 金鑰"
+
+#: src/Admin/GoogleIndexingPage.php:156
+msgid ""
+"Create a service account with the \"Owner\" role on a project with the "
+"Indexing API enabled, add its email as a delegated owner in Search Console, "
+"then paste its JSON key here. Never echoed back once saved — leave the field "
+"blank to keep the existing key."
+msgstr ""
+"在已啟用 Indexing API 的專案中建立具有「擁有者」角色的服務帳戶，在 Search "
+"Console 中將其電子郵件新增為委派擁有者，然後在此貼上其 JSON 金鑰。儲存後不會"
+"再顯示，留空即可保留現有金鑰。"
+
+#: src/Admin/GoogleIndexingPage.php:159 src/Admin/IndexNowPage.php:295
+msgid "Post types"
+msgstr "內容類型"
+
+#: src/Admin/GoogleIndexingPage.php:172
+msgid "Supported pages only"
+msgstr "僅限支援的頁面"
+
+#: src/Admin/GoogleIndexingPage.php:174
+msgid ""
+"Only submit pages that contain a job posting or a live stream (recommended)"
+msgstr "僅提交含有職缺或直播的頁面 (建議)"
+
+#: src/Admin/GoogleIndexingPage.php:175
+msgid ""
+"Recognised: the Job posting and Video (live stream) blocks, a page whose "
+"schema type is set to JobPosting, and anything you add with the "
+"seooptimierung/indexing/google_eligible filter. With this off, every page of "
+"the selected post types is sent, which Google does not support."
+msgstr ""
+"可辨識：「職缺」與「影片 (直播)」區塊、Schema 類型設為 JobPosting 的頁面，以"
+"及透過 seooptimierung/indexing/google_eligible 篩選器新增的任何頁面。關閉後，"
+"所選內容類型的每個頁面都會被送出，而 Google 並不支援這樣做。"
+
+#: src/Admin/GoogleIndexingPage.php:189 src/Admin/IndexNowPage.php:332
+msgid "Submission history"
+msgstr "提交記錄"
+
+#: src/Admin/GoogleIndexingPage.php:192 src/Admin/IndexNowPage.php:335
+msgid "No submissions yet."
+msgstr "尚無提交記錄。"
+
+#: src/Admin/GoogleIndexingPage.php:199 src/Admin/IndexNowPage.php:342
+msgid "Clear history"
+msgstr "清除記錄"
+
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/NotFoundMonitorPage.php:110
+msgid "URL"
+msgstr "URL"
+
+#: src/Admin/GoogleIndexingPage.php:206 src/Admin/IndexNowPage.php:350
+msgid "Submitted"
+msgstr "提交時間"
+
+#: src/Admin/ImageSeo.php:90 src/Admin/ImageSeo.php:91
+msgid "Image SEO"
+msgstr "圖片 SEO"
+
+#: src/Admin/ImageSeo.php:119 src/Admin/ImportWizard.php:119
+msgid "Saving…"
+msgstr "儲存中…"
+
+#: src/Admin/ImageSeo.php:120
+msgid "Saved"
+msgstr "已儲存"
+
+#: src/Admin/ImageSeo.php:123
+msgid "Scanning content…"
+msgstr "正在掃描內容…"
+
+#. translators: 1: posts scanned so far, 2: total posts.
+#: src/Admin/ImageSeo.php:125
+#, php-format
+msgid "Scanned %1$s of %2$s…"
+msgstr "已掃描 %1$s / %2$s…"
+
+#: src/Admin/ImageSeo.php:126
+msgid "Scan finished — reload the page to see the result."
+msgstr "掃描完成，請重新載入頁面以查看結果。"
+
+#: src/Admin/ImageSeo.php:127
+msgid "Suggesting for all rows…"
+msgstr "正在為所有列建議…"
+
+#: src/Admin/ImageSeo.php:150
+msgid "Cyrus SEO Toolkit Image SEO"
+msgstr "Cyrus SEO Toolkit 圖片 SEO"
+
+#. translators: 1: images in the media library, 2: images without alt text, 3: images marked decorative.
+#: src/Admin/ImageSeo.php:162
+#, php-format
+msgid ""
+"%1$s images in the media library — %2$s without alt text, %3$s marked "
+"decorative."
+msgstr ""
+"媒體庫中有 %1$s 張圖片，其中 %2$s 張缺少替代文字，%3$s 張標示為裝飾性圖片。"
+
+#: src/Admin/ImageSeo.php:169
+msgid ""
+"Alt text describes an image for screen readers and search engines. Describe "
+"what is visible, briefly; mark purely decorative images as decorative so "
+"they are not counted as missing."
+msgstr ""
+"替代文字是為螢幕閱讀器與搜尋引擎描述圖片的文字。請簡要描述可見內容；純裝飾性"
+"的圖片請標示為裝飾性，以免被計為缺少。"
+
+#: src/Admin/ImageSeo.php:277
+msgid ""
+"Fill in alt text automatically when an image is uploaded (made from the file "
+"name; camera names like IMG_1234 are skipped)"
+msgstr "上傳圖片時自動填入替代文字 (取自檔案名稱，IMG_1234 這類相機檔名會略過)"
+
+#: src/Admin/ImageSeo.php:282
+msgid ""
+"Show the image title as alt text on the website for images that have no alt "
+"attribute at all"
+msgstr "對完全沒有 alt 屬性的圖片，在網站上以圖片標題作為替代文字顯示"
+
+#: src/Admin/ImageSeo.php:283
+msgid ""
+"Only fills a missing attribute — an alt you set (even an empty one) is never "
+"replaced, and decorative images stay as they are. Fixing the alt text itself "
+"below is always better."
+msgstr ""
+"僅填補缺少的屬性，你已設定的 alt (即使是空白) 不會被取代，裝飾性圖片也維持原"
+"樣。直接修正下方的替代文字永遠是更好的做法。"
+
+#: src/Admin/ImageSeo.php:286 src/Admin/ImageSeo.php:442
+#: src/Admin/LinkAudit.php:413
+msgid "Save"
+msgstr "儲存"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:330
+#, php-format
+msgid "Missing alt text (%s)"
+msgstr "缺少替代文字 (%s)"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:331
+#, php-format
+msgid "All images (%s)"
+msgstr "所有圖片 (%s)"
+
+#. translators: %s: number.
+#: src/Admin/ImageSeo.php:332
+#, php-format
+msgid "Decorative (%s)"
+msgstr "裝飾性 (%s)"
+
+#: src/Admin/ImageSeo.php:366
+msgid "Every image has alt text. Nothing to fix here."
+msgstr "每張圖片都有替代文字，這裡沒有需要修正的項目。"
+
+#: src/Admin/ImageSeo.php:366
+msgid "No images in this list."
+msgstr "此清單中沒有圖片。"
+
+#: src/Admin/ImageSeo.php:371
+msgid "Suggest alt text for every image on this page"
+msgstr "為此頁面的每張圖片建議替代文字"
+
+#: src/Admin/ImageSeo.php:375 src/Schema/ContentTypes.php:66
+#: src/Schema/ContentTypes.php:81 src/Schema/ContentTypes.php:133
+#: src/Schema/ContentTypes.php:215 src/Schema/ExtraContentTypes.php:74
+#: src/Schema/ExtraContentTypes.php:330 src/Schema/ExtraContentTypes.php:368
+#: src/Schema/ExtraContentTypes.php:429 src/Schema/ExtraContentTypes.php:643
+#: src/Schema/ExtraContentTypes.php:720 src/Schema/ExtraContentTypes.php:776
+#: src/Schema/ExtraContentTypes.php:858 src/Schema/ExtraContentTypes.php:1179
+#: src/Schema/ExtraContentTypes.php:1309 src/Schema/ExtraContentTypes.php:1373
+msgid "Image"
+msgstr "圖片"
+
+#: src/Admin/ImageSeo.php:376
+msgid "File"
+msgstr "檔案"
+
+#: src/Admin/ImageSeo.php:377
+msgid "Alt text"
+msgstr "替代文字"
+
+#: src/Admin/ImageSeo.php:378 src/Admin/ImageSeo.php:439
+msgid "Decorative"
+msgstr "裝飾性"
+
+#: src/Admin/ImageSeo.php:444
+msgid "Use title"
+msgstr "使用標題"
+
+#: src/Admin/ImageSeo.php:460
+msgid "Images in content without an alt attribute"
+msgstr "內容中沒有 alt 屬性的圖片"
+
+#: src/Admin/ImageSeo.php:461
+msgid ""
+"Looks through the content of all published posts and pages for <img> tags "
+"that have no alt attribute at all (an empty alt=\"\" counts as a decision "
+"and is fine). Open the post to fix them."
+msgstr ""
+"檢查所有已發佈文章與頁面的內容，找出完全沒有 alt 屬性的 <img> 標籤 (空白的 "
+"alt=\"\" 視為刻意設定，沒有問題)。請開啟文章進行修正。"
+
+#: src/Admin/ImageSeo.php:462
+msgid "Scan content now"
+msgstr "立即掃描內容"
+
+#: src/Admin/ImageSeo.php:471
+msgid "The last scan found no image without an alt attribute."
+msgstr "上次掃描沒有發現缺少 alt 屬性的圖片。"
+
+#: src/Admin/ImageSeo.php:475
+msgid "Images without alt"
+msgstr "缺少 alt 的圖片"
+
+#: src/Admin/ImageSeo.php:554
+msgid "The AI returned no usable text."
+msgstr "AI 沒有傳回可用的文字。"
+
+#: src/Admin/ImportWizard.php:85 src/Admin/ImportWizard.php:86
+#: src/Admin/RoleManager.php:278
+msgid "Import"
+msgstr "匯入"
+
+#: src/Admin/ImportWizard.php:116
+msgid "Processing…"
+msgstr "處理中…"
+
+#: src/Admin/ImportWizard.php:120
+msgid "Choose one of the two options first."
+msgstr "請先在兩個選項中選擇一個。"
+
+#: src/Admin/ImportWizard.php:121
+msgid "Switch the other plugin off now? Its data stays in the database."
+msgstr "現在要關閉另一個外掛嗎？其資料會保留在資料庫中。"
+
+#: src/Admin/ImportWizard.php:122
+msgid ""
+"Its redirects are NOT imported and stop working once it is switched off. "
+"Switch it off anyway?"
+msgstr "其轉址「不會」被匯入，且在關閉後將停止運作。仍要關閉嗎？"
+
+#. translators: {{processed}} and {{found}} are placeholders filled in by JavaScript, not sprintf() — keep them exactly as-is.
+#: src/Admin/ImportWizard.php:124
+msgid "{{processed}} checked, {{found}} with data"
+msgstr "已檢查 {{processed}} 筆，其中 {{found}} 筆有資料"
+
+#: src/Admin/ImportWizard.php:142
+msgid "Cyrus SEO Toolkit Import"
+msgstr "Cyrus SEO Toolkit 匯入"
+
+#: src/Admin/ImportWizard.php:145
+msgid "No supported SEO plugin data was detected on this site."
+msgstr "此網站上未偵測到任何支援的 SEO 外掛資料。"
+
+#: src/Admin/ImportWizard.php:149
+msgid ""
+"Data was found from the plugins below. Object meta, term meta and (Yoast/"
+"Rank Math) global settings are imported; redirects are never migrated. Safe "
+"to re-run: a field already set in Cyrus SEO Toolkit — whether from a "
+"previous import or edited by hand — is never overwritten, so running this "
+"again only picks up new or previously-empty content."
+msgstr ""
+"已找到以下外掛的資料。將匯入物件 meta、分類項目 meta 以及 (Yoast/Rank Math) "
+"全域設定，轉址一律不會遷移。可安全重複執行：Cyrus SEO Toolkit 中已設定的欄"
+"位，無論來自先前的匯入或手動編輯，都不會被覆寫，因此再次執行只會帶入新的或先"
+"前為空白的內容。"
+
+#: src/Admin/ImportWizard.php:169
+msgid "Redirects were also found for this plugin and will not be imported."
+msgstr "也找到了此外掛的轉址，但不會匯入。"
+
+#: src/Admin/ImportWizard.php:173
+msgid "Dry run (preview only)"
+msgstr "試執行 (僅預覽)"
+
+#: src/Admin/ImportWizard.php:174
+msgid "Import now"
+msgstr "立即匯入"
+
+#: src/Admin/ImportWizard.php:205 src/Admin/ImportWizard.php:338
+msgid "Unknown source."
+msgstr "未知的來源。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:276
+#, php-format
+msgid "What happens with %s now?"
+msgstr "現在要如何處理 %s？"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:280
+#, php-format
+msgid "%s is switched off. Cyrus SEO Toolkit prints the title and meta tags."
+msgstr "%s 已關閉。Cyrus SEO Toolkit 會輸出標題與 meta 標籤。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:291
+#, php-format
+msgid "Run alongside %s"
+msgstr "與 %s 並行運作"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:293
+#, php-format
+msgid ""
+"%s keeps printing titles, meta tags and schema; Cyrus SEO Toolkit adds "
+"everything else without duplicates."
+msgstr ""
+"%s 繼續輸出標題、meta 標籤與 schema；Cyrus SEO Toolkit 補上其餘所有內容，不會"
+"重複。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:299
+#, php-format
+msgid ""
+"%s is active for the whole network, so it is not switched off from here. "
+"Deactivate it in the Network Admin when you are ready; that affects every "
+"site of the network."
+msgstr ""
+"%s 已在整個網路啟用，因此無法從這裡關閉。準備好時請在網路管理後台停用它；這會"
+"影響網路中的每個網站。"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:305
+#, php-format
+msgid "Replace %s"
+msgstr "取代 %s"
+
+#. translators: %s: plugin name, e.g. "Yoast SEO".
+#: src/Admin/ImportWizard.php:307
+#, php-format
+msgid ""
+"%s is switched off and Cyrus SEO Toolkit prints titles, meta tags and schema."
+msgstr "%s 已關閉，由 Cyrus SEO Toolkit 輸出標題、meta 標籤與 schema。"
+
+#: src/Admin/ImportWizard.php:312
+msgid ""
+"Redirects are not imported. If you replace the plugin, export them there "
+"first and add them under Redirects (CSV import)."
+msgstr ""
+"轉址不會被匯入。若要取代該外掛，請先在那裡匯出轉址，再新增到「轉址」(CSV 匯"
+"入) 中。"
+
+#: src/Admin/ImportWizard.php:315
+msgid "Apply"
+msgstr "套用"
+
+#: src/Admin/ImportWizard.php:346
+msgid ""
+"This plugin is active for the whole network. Deactivate it in the Network "
+"Admin."
+msgstr "此外掛已在整個網路啟用。請在網路管理後台停用它。"
+
+#: src/Admin/ImportWizard.php:349
+msgid ""
+"Could not deactivate it automatically — deactivate it from the Plugins "
+"screen."
+msgstr "無法自動停用，請從「外掛」畫面停用它。"
+
+#: src/Admin/ImportWizard.php:361
+msgid "Saved: both run side by side."
+msgstr "已儲存：兩者並行運作。"
+
+#: src/Admin/ImportWizard.php:362
+msgid "Saved: the other plugin is switched off."
+msgstr "已儲存：另一個外掛已關閉。"
+
+#: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
+#: src/Admin/Settings.php:1295
+msgid "Instant Indexing"
+msgstr "即時索引"
+
+#: src/Admin/IndexNowPage.php:139
+msgid "Starting…"
+msgstr "啟動中…"
+
+#: src/Admin/IndexNowPage.php:141
+msgid "Something went wrong — stopped early."
+msgstr "發生錯誤，已提前停止。"
+
+#: src/Admin/IndexNowPage.php:142
+msgid "Pick at least one post type or taxonomy first."
+msgstr "請先選擇至少一種內容類型或分類法。"
+
+#. translators: 1: number of URLs submitted so far, 2: label of the content type currently being processed.
+#: src/Admin/IndexNowPage.php:144
+#, php-format
+msgid "%1$d URLs submitted so far — working through %2$s…"
+msgstr "目前已提交 %1$d 個 URL，正在處理 %2$s…"
+
+#: src/Admin/IndexNowPage.php:163
+msgid "Cyrus SEO Toolkit Instant Indexing (IndexNow)"
+msgstr "Cyrus SEO Toolkit 即時索引 (IndexNow)"
+
+#: src/Admin/IndexNowPage.php:164
+msgid ""
+"Pings the IndexNow protocol on publish, update and delete, and lets you "
+"trigger a submission on demand. Supported by Bing, Yandex, Seznam and Naver. "
+"Google does not participate in IndexNow — see the separate Google Indexing "
+"API page for that."
+msgstr ""
+"在發佈、更新與刪除時通知 IndexNow 協定，並可讓你隨時手動觸發提交。支援 Bing、"
+"Yandex、Seznam 與 Naver。Google 並未參與 IndexNow，請參閱獨立的 Google "
+"Indexing API 頁面。"
+
+#: src/Admin/IndexNowPage.php:188
+msgid ""
+"That API key was not saved — it must be 16-64 hexadecimal characters (0-9, a-"
+"f) so it matches the /{key}.txt verification URL. The previous key was kept."
+msgstr ""
+"該 API 金鑰未儲存，必須是 16-64 個十六進位字元 (0-9、a-f)，才能與 /{key}.txt "
+"驗證 URL 相符。已保留先前的金鑰。"
+
+#. translators: %d: number of URLs submitted.
+#: src/Admin/IndexNowPage.php:202
+#, php-format
+msgid "%d URL submitted to IndexNow."
+msgid_plural "%d URLs submitted to IndexNow."
+msgstr[0] "已向 IndexNow 提交 %d 個 URL。"
+
+#: src/Admin/IndexNowPage.php:205
+msgid ""
+"IndexNow submission failed — see the history table below for the error, or "
+"the Diagnostics page."
+msgstr ""
+"IndexNow 提交失敗，請查看下方的記錄表格以了解錯誤，或前往「診斷」頁面。"
+
+#: src/Admin/IndexNowPage.php:211
+msgid "No valid URLs found in the pasted list."
+msgstr "貼上的清單中找不到有效的 URL。"
+
+#: src/Admin/IndexNowPage.php:238
+msgid "Automatically ping IndexNow on publish, update and delete"
+msgstr "在發佈、更新與刪除時自動通知 IndexNow"
+
+#: src/Admin/IndexNowPage.php:243
+msgid "API key (optional)"
+msgstr "API 金鑰 (選填)"
+
+#: src/Admin/IndexNowPage.php:246
+msgid ""
+"Leave blank to use an automatically generated key, or paste your own 16-64 "
+"character hexadecimal key (e.g. one already registered with Bing Webmaster "
+"Tools)."
+msgstr ""
+"留空即使用自動產生的金鑰，或貼上你自己的 16-64 字元十六進位金鑰 (例如已在 "
+"Bing Webmaster Tools 註冊的金鑰)。"
+
+#: src/Admin/IndexNowPage.php:249
+msgid "Current key file"
+msgstr "目前的金鑰檔案"
+
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+msgid "open"
+msgstr "開啟"
+
+#: src/Admin/IndexNowPage.php:255
+msgid ""
+"This file must return your key as plain text for IndexNow to accept "
+"submissions — it is served automatically by this plugin."
+msgstr ""
+"此檔案必須以純文字傳回你的金鑰，IndexNow 才會接受提交，外掛會自動提供此檔案。"
+
+#: src/Admin/IndexNowPage.php:267
+msgid "Submit specific URLs"
+msgstr "提交特定 URL"
+
+#: src/Admin/IndexNowPage.php:268
+msgid "One URL per line. Works even if automatic pinging above is disabled."
+msgstr "每行一個 URL。即使上方的自動通知已停用也能使用。"
+
+#: src/Admin/IndexNowPage.php:276
+msgid ""
+"https://example.com/page-one/\n"
+"https://example.com/page-two/"
+msgstr ""
+"https://example.com/page-one/\n"
+"https://example.com/page-two/"
+
+#: src/Admin/IndexNowPage.php:279
+msgid "Submit URLs to IndexNow"
+msgstr "將 URL 提交至 IndexNow"
+
+#: src/Admin/IndexNowPage.php:290
+msgid "Index everything (one click)"
+msgstr "全部建立索引 (一鍵)"
+
+#: src/Admin/IndexNowPage.php:291
+msgid ""
+"Submits every published URL of the checked types, in small batches so the "
+"browser tab stays responsive. Untick anything you don't want included."
+msgstr ""
+"提交所選類型的每個已發佈 URL，會分成小批次進行，讓瀏覽器分頁保持順暢。請取消"
+"勾選不想納入的項目。"
+
+#: src/Admin/IndexNowPage.php:306
+msgid "Taxonomies"
+msgstr "分類法"
+
+#: src/Admin/IndexNowPage.php:318
+msgid "Start bulk indexing"
+msgstr "開始批次索引"
+
+#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:340
+msgid "Source"
+msgstr "來源"
+
+#: src/Admin/IndexNowPage.php:348
+msgid "URLs"
+msgstr "URL"
+
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
+msgid "Status"
+msgstr "狀態"
+
+#: src/Admin/IndexNowPage.php:356
+msgid "OK"
+msgstr "OK"
+
+#: src/Admin/IndexNowPage.php:356
+msgid "Error"
+msgstr "錯誤"
+
+#: src/Admin/IndexNowPage.php:450
+msgid "Manual paste"
+msgstr "手動貼上"
+
+#: src/Admin/IndexNowPage.php:508
+msgid "Unknown batch kind."
+msgstr "未知的批次類型。"
+
+#: src/Admin/IndexNowPage.php:523
+msgid "Unknown post type."
+msgstr "未知的內容類型。"
+
+#. translators: %s: post type label, e.g. "Products".
+#. translators: %s: taxonomy label, e.g. "Product categories".
+#: src/Admin/IndexNowPage.php:554 src/Admin/IndexNowPage.php:603
+#, php-format
+msgid "Bulk: %s"
+msgstr "批次：%s"
+
+#: src/Admin/IndexNowPage.php:566
+msgid "Unknown taxonomy."
+msgstr "未知的分類法。"
+
+#: src/Admin/LinkAudit.php:187
+msgid "Weekly (Cyrus SEO Toolkit link checks)"
+msgstr "每週 (Cyrus SEO Toolkit 連結檢查)"
+
+#: src/Admin/LinkAudit.php:191
+msgid "Monthly (Cyrus SEO Toolkit link checks)"
+msgstr "每月 (Cyrus SEO Toolkit 連結檢查)"
+
+#: src/Admin/LinkAudit.php:287 src/Admin/LinkAudit.php:288
+msgid "Link Audit"
+msgstr "連結稽核"
+
+#: src/Admin/LinkAudit.php:320
+msgid "Scanning"
+msgstr "掃描中"
+
+#: src/Admin/LinkAudit.php:321
+msgid "Checking link"
+msgstr "正在檢查連結"
+
+#: src/Admin/LinkAudit.php:322
+msgid "Preparing scan…"
+msgstr "正在準備掃描…"
+
+#: src/Admin/LinkAudit.php:323
+msgid "elapsed"
+msgstr "已經過"
+
+#: src/Admin/LinkAudit.php:325
+msgid "The audit continues in the background. You may leave this page."
+msgstr "稽核會在背景持續進行，你可以離開此頁面。"
+
+#: src/Admin/LinkAudit.php:347
+msgid "Cyrus SEO Toolkit Link Audit"
+msgstr "Cyrus SEO Toolkit 連結稽核"
+
+#: src/Admin/LinkAudit.php:348
+msgid ""
+"Scans every published page's content and every navigation menu to find pages "
+"nothing links to (orphans), and queues every other link for a broken-link "
+"check — checked on demand with the button below, or automatically on "
+"whatever schedule you choose."
+msgstr ""
+"掃描每個已發佈頁面的內容與每個導覽選單，找出沒有任何連結指向的頁面 (孤立頁"
+"面)，並將其他所有連結排入損壞連結檢查佇列，可用下方按鈕隨時檢查，或依你選擇的"
+"排程自動檢查。"
+
+#: src/Admin/LinkAudit.php:351
+msgid "Run full link audit"
+msgstr "執行完整連結稽核"
+
+#: src/Admin/LinkAudit.php:354
+msgid ""
+"The audit is stored as a persistent background job. It continues after this "
+"tab is closed and resumes automatically after short interruptions."
+msgstr ""
+"稽核會儲存為持續性的背景工作。即使關閉此分頁也會繼續進行，並在短暫中斷後自動"
+"恢復。"
+
+#. translators: %d: number of links still waiting to be checked.
+#: src/Admin/LinkAudit.php:364
+#, php-format
+msgid "%d link is still queued for a background check."
+msgid_plural "%d links are still queued for a background check."
+msgstr[0] "仍有 %d 個連結在佇列中等待背景檢查。"
+
+#. translators: %s: date and time of the last completed content scan.
+#: src/Admin/LinkAudit.php:377
+#, php-format
+msgid "Last content scan: %s"
+msgstr "上次內容掃描：%s"
+
+#: src/Admin/LinkAudit.php:397
+msgid "Only when a full audit is started manually"
+msgstr "僅在手動啟動完整稽核時"
+
+#: src/Admin/LinkAudit.php:398
+msgid "Daily"
+msgstr "每天"
+
+#: src/Admin/LinkAudit.php:399
+msgid "Weekly"
+msgstr "每週"
+
+#: src/Admin/LinkAudit.php:400
+msgid "Monthly"
+msgstr "每月"
+
+#: src/Admin/LinkAudit.php:407
+msgid "Automatic background check"
+msgstr "自動背景檢查"
+
+#: src/Admin/LinkAudit.php:426
+msgid "Orphan pages"
+msgstr "孤立頁面"
+
+#: src/Admin/LinkAudit.php:429
+msgid "No orphan pages found."
+msgstr "找不到孤立頁面。"
+
+#: src/Admin/LinkAudit.php:434
+msgid "Page"
+msgstr "頁面"
+
+#: src/Admin/LinkAudit.php:455
+msgid "Link findings"
+msgstr "連結檢查結果"
+
+#: src/Admin/LinkAudit.php:457
+msgid "No broken links or redirects found yet."
+msgstr "尚未發現損壞連結或轉址。"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Finding"
+msgstr "發現"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Destination / chain"
+msgstr "目的地 / 轉址鏈"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Linked from"
+msgstr "連結來源"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Source area"
+msgstr "來源區域"
+
+#: src/Admin/LinkAudit.php:461
+msgid "Checked"
+msgstr "檢查時間"
+
+#: src/Admin/LinkAudit.php:555
+msgid "Preparing content scan…"
+msgstr "正在準備內容掃描…"
+
+#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
+#: src/Admin/LinkAudit.php:1144
+msgid "(no title)"
+msgstr "(無標題)"
+
+#: src/Admin/LinkAudit.php:771
+msgid "Preparing link checks…"
+msgstr "正在準備連結檢查…"
+
+#: src/Admin/LinkAudit.php:1123
+msgid "Template / rendered element"
+msgstr "範本 / 轉譯後的元素"
+
+#: src/Admin/LinkAudit.php:1124
+msgid "Navigation menu"
+msgstr "導覽選單"
+
+#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+msgid "Widget"
+msgstr "小工具"
+
+#: src/Admin/LinkAudit.php:1146
+msgid "Menu"
+msgstr "選單"
+
+#: src/Admin/LinkAudit.php:1355
+msgid "More than 10 redirects"
+msgstr "超過 10 次轉址"
+
+#: src/Admin/Metabox.php:74
+msgid "No archive"
+msgstr "不封存"
+
+#: src/Admin/Metabox.php:75
+msgid "No snippet"
+msgstr "不顯示摘要"
+
+#: src/Admin/Metabox.php:76
+msgid "No image index"
+msgstr "不建立圖片索引"
+
+#: src/Admin/Metabox.php:140 src/Admin/Metabox.php:692
+#: src/Frontend/Blocks.php:77 src/Schema/ExtraContentTypes.php:542
+msgid "Question"
+msgstr "問題"
+
+#: src/Admin/Metabox.php:141 src/Admin/Metabox.php:693
+#: src/Frontend/Blocks.php:78 src/Schema/ExtraContentTypes.php:546
+msgid "Answer"
+msgstr "答案"
+
+#: src/Admin/Metabox.php:142 src/Admin/Metabox.php:695
+#: src/Frontend/Blocks.php:76
+msgid "Remove"
+msgstr "移除"
+
+#: src/Admin/Metabox.php:143
+msgid "No image set"
+msgstr "未設定圖片"
+
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Schema/LocalBusinessTypes.php:27
+msgid "General"
+msgstr "一般"
+
+#: src/Admin/Metabox.php:426
+msgid "Social"
+msgstr "社群"
+
+#: src/Admin/Metabox.php:427
+msgid "Schema"
+msgstr "Schema"
+
+#: src/Admin/Metabox.php:432 assets/admin/editor-sidebar.js:180
+msgid "Meta description"
+msgstr "Meta 描述"
+
+#: src/Admin/Metabox.php:433
+msgid "Focus keyword (optional)"
+msgstr "焦點關鍵字 (選填)"
+
+#: src/Admin/Metabox.php:434
+msgid "Canonical URL"
+msgstr "Canonical URL"
+
+#: src/Admin/Metabox.php:440
+msgid "Open Graph title"
+msgstr "Open Graph 標題"
+
+#: src/Admin/Metabox.php:441
+msgid "Open Graph description"
+msgstr "Open Graph 說明"
+
+#: src/Admin/Metabox.php:442
+msgid "Open Graph image URL"
+msgstr "Open Graph 圖片 URL"
+
+#: src/Admin/Metabox.php:443
+msgid "Twitter title"
+msgstr "Twitter 標題"
+
+#: src/Admin/Metabox.php:444
+msgid "Twitter description"
+msgstr "Twitter 說明"
+
+#: src/Admin/Metabox.php:445
+msgid "Twitter image URL"
+msgstr "Twitter 圖片 URL"
+
+#: src/Admin/Metabox.php:533
+msgid "Search result preview"
+msgstr "搜尋結果預覽"
+
+#: src/Admin/Metabox.php:549
+msgid "Social share preview"
+msgstr "社群分享預覽"
+
+#: src/Admin/Metabox.php:589
+msgid "Nofollow"
+msgstr "Nofollow"
+
+#: src/Admin/Metabox.php:626
+msgid "Schema type"
+msgstr "Schema 類型"
+
+#: src/Admin/Metabox.php:632
+msgid "Automatic"
+msgstr "自動"
+
+#: src/Admin/Metabox.php:641
+msgid ""
+"Leave empty to use the automatic type (Article or WebPage). Any Schema.org "
+"type name works, not just the suggestions."
+msgstr ""
+"留空即使用自動類型 (Article 或 WebPage)。任何 Schema.org 類型名稱都可使用，不"
+"限於建議的項目。"
+
+#: src/Admin/Metabox.php:655 src/Schema/ExtraContentTypes.php:75
+#: src/Schema/ExtraContentTypes.php:1180
+msgid "Brand"
+msgstr "品牌"
+
+#: src/Admin/Metabox.php:656
+msgid "GTIN"
+msgstr "GTIN"
+
+#: src/Admin/Metabox.php:657
+msgid "MPN (manufacturer part number)"
+msgstr "MPN (製造商零件編號)"
+
+#: src/Admin/Metabox.php:662
+msgid "Price valid until"
+msgstr "價格有效期限"
+
+#: src/Admin/Metabox.php:664
+msgid "Optional. Leave empty unless the current price is a limited-time offer."
+msgstr "選填。除非目前價格為限時優惠，否則請留空。"
+
+#: src/Admin/Metabox.php:679 src/Frontend/Blocks.php:75
+msgid "Add question"
+msgstr "新增問題"
+
+#: src/Admin/NotFoundMonitorPage.php:62 src/Admin/NotFoundMonitorPage.php:63
+#: src/Admin/RoleManager.php:281
+msgid "404 Monitor"
+msgstr "404 監控"
+
+#: src/Admin/NotFoundMonitorPage.php:95
+msgid "Cyrus SEO Toolkit 404 Monitor"
+msgstr "Cyrus SEO Toolkit 404 監控"
+
+#: src/Admin/NotFoundMonitorPage.php:98
+msgid "No 404s recorded."
+msgstr "沒有記錄到 404。"
+
+#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:344
+msgid "Hits"
+msgstr "點擊次數"
+
+#: src/Admin/NotFoundMonitorPage.php:112
+msgid "Referrer"
+msgstr "來源網址"
+
+#: src/Admin/NotFoundMonitorPage.php:113
+msgid "Last seen"
+msgstr "最後出現"
+
+#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:345
+#: src/Admin/RedirectsPage.php:449
+msgid "Actions"
+msgstr "操作"
+
+#: src/Admin/NotFoundMonitorPage.php:159
+msgid "Create redirect"
+msgstr "建立轉址"
+
+#: src/Admin/RecommendedSetupSection.php:203
+msgid "Recommended setup"
+msgstr "建議設定"
+
+#. translators: %d: number of settings changed.
+#: src/Admin/RecommendedSetupSection.php:207
+#, php-format
+msgid "%d setting changed."
+msgid_plural "%d settings changed."
+msgstr[0] "已變更 %d 項設定。"
+
+#: src/Admin/RecommendedSetupSection.php:210
+msgid "The previous values are back."
+msgstr "先前的值已還原。"
+
+#: src/Admin/RecommendedSetupSection.php:217
+msgid "Everything on the list is already set as recommended."
+msgstr "清單上的項目都已依建議設定。"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:223
+#, php-format
+msgid ""
+"%d recommended setting is not switched on yet. It is safe on practically "
+"every site; you can undo it with one click."
+msgid_plural ""
+"%d recommended settings are not switched on yet. They are safe on "
+"practically every site; you can undo them with one click."
+msgstr[0] ""
+"有 %d 項建議設定尚未開啟。這些設定在幾乎所有網站上都很安全，且可一鍵復原。"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:237
+#, php-format
+msgid "Apply %d recommended setting"
+msgid_plural "Apply all %d recommended settings"
+msgstr[0] "套用 %d 項建議設定"
+
+#: src/Admin/RecommendedSetupSection.php:245
+msgid "Choose one by one"
+msgstr "逐項選擇"
+
+#: src/Admin/RecommendedSetupSection.php:246
+msgid ""
+"Not on this list on purpose, because they can break a layout, a function or "
+"the reachability of a site: combining, minifying or deferring files, "
+"critical CSS, HSTS, Content-Security-Policy, rules written to .htaccess, "
+"indexing pings, blocking crawlers, restricting the REST API and switching "
+"comments off. Set those yourself once you have checked them on your site."
+msgstr ""
+"以下項目刻意不列入此清單，因為它們可能破壞版面、功能或網站的可存取性：合併、"
+"壓縮或延遲載入檔案、關鍵 CSS、HSTS、Content-Security-Policy、寫入 .htaccess "
+"的規則、索引通知、封鎖爬蟲、限制 REST API 以及關閉留言。請在你的網站上確認無"
+"誤後再自行設定。"
+
+#: src/Admin/RecommendedSetupSection.php:251
+msgid "Apply ticked settings"
+msgstr "套用已勾選的設定"
+
+#: src/Admin/RecommendedSetupSection.php:255
+msgid "Already set as recommended"
+msgstr "已依建議設定"
+
+#. translators: %d: number of settings.
+#: src/Admin/RecommendedSetupSection.php:270
+#, php-format
+msgid "The last run changed %d setting."
+msgid_plural "The last run changed %d settings."
+msgstr[0] "上次執行變更了 %d 項設定。"
+
+#: src/Admin/RecommendedSetupSection.php:274
+msgid "Undo the last run"
+msgstr "復原上次執行"
+
+#. translators: %s: names of active SEO plugins.
+#: src/Admin/RecommendedSetupSection.php:303
+#, php-format
+msgid ""
+"Also active: %s. Both plugins would print titles, meta tags and schema. "
+"Import its data with the Import Wizard and deactivate it, or switch on "
+"Coexistence Mode (Settings > General) before relying on this plugin's output."
+msgstr ""
+"另外啟用中：%s。兩個外掛都會輸出標題、meta 標籤與 schema。請先使用匯入精靈匯"
+"入其資料並停用它，或開啟共存模式 (設定 > 一般)，再採用本外掛的輸出。"
+
+#: src/Admin/RedirectsPage.php:89 src/Admin/RedirectsPage.php:90
+#: src/Admin/RoleManager.php:280
+msgid "Redirects"
+msgstr "轉址"
+
+#: src/Admin/RedirectsPage.php:126
+msgid "Cyrus SEO Toolkit Redirects"
+msgstr "Cyrus SEO Toolkit 轉址"
+
+#: src/Admin/RedirectsPage.php:129
+msgid "Redirect saved."
+msgstr "轉址已儲存。"
+
+#. translators: %d: number of posts and menu items whose links were updated.
+#: src/Admin/RedirectsPage.php:139
+#, php-format
+msgid "Links updated in %d post or menu item."
+msgid_plural "Links updated in %d posts and menu items."
+msgstr[0] "已更新 %d 篇文章與選單項目中的連結。"
+
+#: src/Admin/RedirectsPage.php:164
+msgid "Automatic changes after an address change"
+msgstr "網址變更後的自動調整"
+
+#: src/Admin/RedirectsPage.php:165
+msgid ""
+"When you change the address of a published page, the plugin redirects the "
+"old address and updates internal links to it (switch either off under "
+"Settings > Crawl)."
+msgstr ""
+"當你變更已發佈頁面的網址時，外掛會將舊網址轉址，並更新指向它的內部連結 (可在"
+"設定 > 爬取中關閉其中任一項)。"
+
+#: src/Admin/RedirectsPage.php:168
+msgid "Nothing yet."
+msgstr "目前沒有任何項目。"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "When"
+msgstr "時間"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Old address"
+msgstr "舊網址"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "New address"
+msgstr "新網址"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Addresses"
+msgstr "網址"
+
+#: src/Admin/RedirectsPage.php:172
+msgid "Posts/menu items with links updated"
+msgstr "已更新連結的文章/選單項目"
+
+#. translators: %s: maximum accepted upload size, e.g. "2 MB".
+#: src/Admin/RedirectsPage.php:197
+#, php-format
+msgid ""
+"Import stopped: the uploaded file is larger than the %s limit. Split it into "
+"smaller files and import them one at a time."
+msgstr ""
+"匯入已停止：上傳的檔案超過 %s 的上限。請將檔案拆成較小的檔案，再逐一匯入。"
+
+#. translators: 1: number of rows imported, 2: number of rows skipped, 3: maximum field length, 4: maximum rows read per file.
+#: src/Admin/RedirectsPage.php:220
+#, php-format
+msgid ""
+"Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing "
+"source, or a field over the %3$s length limit). At most %4$d rows are read "
+"from one file — split a larger export into multiple files if needed."
+msgstr ""
+"匯入完成：已匯入 %1$d 筆轉址，略過 %2$d 列 (缺少來源，或有欄位超過 %3$s 的長"
+"度上限)。每個檔案最多讀取 %4$d 列，較大的匯出檔請視需要拆成多個檔案。"
+
+#: src/Admin/RedirectsPage.php:244
+msgid "Edit redirect"
+msgstr "編輯轉址"
+
+#: src/Admin/RedirectsPage.php:244 src/Admin/RedirectsPage.php:291
+msgid "Add redirect"
+msgstr "新增轉址"
+
+#: src/Admin/RedirectsPage.php:255
+msgid "Source path"
+msgstr "來源路徑"
+
+#: src/Admin/RedirectsPage.php:257
+msgid "The exact site-relative path to match, e.g. /old-page/."
+msgstr "要比對的確切網站相對路徑，例如 /old-page/。"
+
+#: src/Admin/RedirectsPage.php:261
+msgid "Target URL"
+msgstr "目標 URL"
+
+#: src/Admin/RedirectsPage.php:263
+msgid "Can reference capture groups from the pattern above as $1, $2, …"
+msgstr "可將上方模式中的擷取群組以 $1、$2… 的形式引用"
+
+#: src/Admin/RedirectsPage.php:268
+msgid "Pattern"
+msgstr "模式"
+
+#: src/Admin/RedirectsPage.php:270
+msgid "This is a regular expression, not a fixed path"
+msgstr "這是規則運算式，而非固定路徑"
+
+#: src/Admin/RedirectsPage.php:271
+msgid ""
+"E.g. ^/blog/(.+)$ — no delimiters needed, they're added automatically. An "
+"invalid pattern is saved but will never match anything, and is flagged below."
+msgstr ""
+"例如 ^/blog/(.+)$，不需要分隔符號，系統會自動加上。無效的模式仍會儲存，但永遠"
+"不會符合任何內容，並會在下方標示。"
+
+#: src/Admin/RedirectsPage.php:275
+msgid "This pattern is not valid regex and will never match — double-check it."
+msgstr "此模式不是有效的 regex，永遠不會符合任何內容，請再次確認。"
+
+#: src/Admin/RedirectsPage.php:287 src/Admin/RedirectsPage.php:343
+msgid "Active"
+msgstr "啟用"
+
+#: src/Admin/RedirectsPage.php:291
+msgid "Update redirect"
+msgstr "更新轉址"
+
+#: src/Admin/RedirectsPage.php:304
+msgid "Import / export"
+msgstr "匯入 / 匯出"
+
+#. translators: %s: CSV column list.
+#: src/Admin/RedirectsPage.php:308
+#, php-format
+msgid ""
+"CSV columns: %s. Importing always adds new rows — it never overwrites or "
+"deduplicates existing ones, so review the list afterwards."
+msgstr ""
+"CSV 欄位：%s。匯入一律會新增列，不會覆寫或去除現有項目的重複，因此匯入後請檢"
+"視清單。"
+
+#: src/Admin/RedirectsPage.php:313
+msgid "Export CSV"
+msgstr "匯出 CSV"
+
+#: src/Admin/RedirectsPage.php:319
+msgid "Import CSV"
+msgstr "匯入 CSV"
+
+#: src/Admin/RedirectsPage.php:329
+msgid "Existing redirects"
+msgstr "現有轉址"
+
+#: src/Admin/RedirectsPage.php:332
+msgid "No redirects yet."
+msgstr "目前沒有轉址。"
+
+#: src/Admin/RedirectsPage.php:341
+msgid "Target"
+msgstr "目標"
+
+#: src/Admin/RedirectsPage.php:375
+msgid "Regular expression"
+msgstr "規則運算式"
+
+#: src/Admin/RedirectsPage.php:375
+msgid "Invalid pattern — never matches"
+msgstr "無效的模式，永遠不會符合"
+
+#: src/Admin/RedirectsPage.php:376
+msgid "regex"
+msgstr "regex"
+
+#: src/Admin/RedirectsPage.php:376
+msgid "invalid regex"
+msgstr "無效的 regex"
+
+#: src/Admin/RedirectsPage.php:382
+msgid ""
+"Deactivated automatically: this pattern repeatedly hit PHP's PCRE backtrack/"
+"recursion limit against real requests, a sign it may be exploitable for "
+"denial-of-service. Rewrite it (avoid nested quantifiers like (a+)+) before "
+"reactivating."
+msgstr ""
+"已自動停用：此模式在實際請求中多次觸及 PHP 的 PCRE 回溯/遞迴上限，可能遭利用"
+"於阻斷服務攻擊。請在重新啟用前改寫它 (避免像 (a+)+ 這樣的巢狀量詞)。"
+
+#: src/Admin/RedirectsPage.php:383
+msgid "auto-deactivated: unsafe pattern"
+msgstr "已自動停用：不安全的模式"
+
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Schema/ExtraContentTypes.php:2164
+msgid "Yes"
+msgstr "是"
+
+#: src/Admin/RedirectsPage.php:389
+msgid "No"
+msgstr "否"
+
+#: src/Admin/RedirectsPage.php:394
+msgid "Edit"
+msgstr "編輯"
+
+#: src/Admin/RedirectsPage.php:396
+msgid "Delete this redirect?"
+msgstr "要刪除這個轉址嗎？"
+
+#: src/Admin/RedirectsPage.php:416
+msgid "Links that still go through a redirect"
+msgstr "仍經過轉址的連結"
+
+#: src/Admin/RedirectsPage.php:417
+msgid ""
+"Pages and menus that link to an address you have redirected make visitors "
+"and search engines take an extra step. Check which ones do, then point them "
+"straight at the final address. Only permanent (301) redirects to a page on "
+"this site are offered; temporary redirects, patterns and redirects to other "
+"sites are left out."
+msgstr ""
+"連結到已轉址網址的頁面與選單，會讓訪客與搜尋引擎多繞一步。請檢查是哪些項目，"
+"然後讓它們直接指向最終網址。僅提供指向本站頁面的永久 (301) 轉址；暫時轉址、模"
+"式與指向其他網站的轉址不會列入。"
+
+#: src/Admin/RedirectsPage.php:438
+msgid "Check links now"
+msgstr "立即檢查連結"
+
+#: src/Admin/RedirectsPage.php:445
+msgid "No page or menu links to a redirected address. Nothing to do."
+msgstr "沒有任何頁面或選單連結到已轉址的網址，無需處理。"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Redirected address"
+msgstr "已轉址的網址"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Final address"
+msgstr "最終網址"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Posts and menu items"
+msgstr "文章與選單項目"
+
+#: src/Admin/RedirectsPage.php:453 src/Admin/RedirectsPage.php:468
+msgid "Update links"
+msgstr "更新連結"
+
+#: src/Admin/RedirectsPage.php:462
+msgid ""
+"Links without the trailing slash that WordPress redirects to the address "
+"with it"
+msgstr "沒有結尾斜線、但 WordPress 會轉址到有結尾斜線網址的連結"
+
+#: src/Admin/RedirectsPage.php:463
+msgid ""
+"Links with a trailing slash that WordPress redirects to the address without "
+"it"
+msgstr "有結尾斜線、但 WordPress 會轉址到沒有結尾斜線網址的連結"
+
+#: src/Admin/RedirectsPage.php:474
+msgid ""
+"The check stopped early on a large site. Update once, then check again to "
+"find the rest."
+msgstr "在大型網站上，檢查提前停止。請先更新一次，再重新檢查以找出其餘項目。"
+
+#: src/Admin/RedirectsPage.php:478
+msgid "Update all links"
+msgstr "更新所有連結"
+
+#: src/Admin/RedirectsPage.php:480
+msgid ""
+"This rewrites the stored text of the posts and menu links concerned. Make a "
+"backup first if the site is important to you."
+msgstr "這會改寫相關文章與選單連結所儲存的文字。若網站對你很重要，請先備份。"
+
+#: src/Admin/RedirectsPage.php:544
+msgid "301 Permanent Redirect"
+msgstr "301 永久轉址"
+
+#: src/Admin/RedirectsPage.php:545
+msgid "302 Temporary Redirect"
+msgstr "302 暫時轉址"
+
+#: src/Admin/RedirectsPage.php:546
+msgid "307 Temporary Redirect (method preserved)"
+msgstr "307 暫時轉址 (保留請求方法)"
+
+#: src/Admin/RedirectsPage.php:547
+msgid "410 Gone"
+msgstr "410 已移除"
+
+#: src/Admin/RedirectsPage.php:548
+msgid "451 Unavailable For Legal Reasons"
+msgstr "451 因法律原因無法提供"
+
+#: src/Admin/RoleManager.php:247 src/Admin/RoleManager.php:248
+#: src/Admin/RoleManager.php:285
+msgid "Role Manager"
+msgstr "角色管理員"
+
+#: src/Admin/RoleManager.php:276
+msgid "Edit SEO metabox fields"
+msgstr "編輯 SEO meta 方塊欄位"
+
+#: src/Admin/RoleManager.php:282
+msgid "Duplicate Content Checker"
+msgstr "重複內容檢查器"
+
+#: src/Admin/RoleManager.php:283
+msgid "Link Audit (Broken Links / Orphan Pages)"
+msgstr "連結稽核 (損壞連結 / 孤立頁面)"
+
+#: src/Admin/RoleManager.php:306
+msgid "Cyrus SEO Toolkit Role Manager"
+msgstr "Cyrus SEO Toolkit 角色管理員"
+
+#: src/Admin/RoleManager.php:307
+msgid ""
+"Control which roles can access which parts of Cyrus SEO Toolkit. The "
+"Administrator role always keeps access to this page."
+msgstr ""
+"控制哪些角色可以存取 Cyrus SEO Toolkit 的哪些部分。管理員角色一律保有此頁面的"
+"存取權。"
+
+#: src/Admin/RoleManager.php:310
+msgid "Roles saved."
+msgstr "角色已儲存。"
+
+#: src/Admin/RoleManager.php:338
+msgid "Save roles"
+msgstr "儲存角色"
+
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+msgid "Sitemaps"
+msgstr "網站地圖"
+
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
+#: src/Admin/Settings.php:1274
+msgid "Webmaster Verification"
+msgstr "網站管理員驗證"
+
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1418
+msgid "WordPress Cleanup"
+msgstr "WordPress 清理"
+
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
+#: src/Admin/Settings.php:1920
+msgid "Security Headers"
+msgstr "安全性標頭"
+
+#: src/Admin/Settings.php:321
+msgid "Scanning your home page and a few sample pages…"
+msgstr "正在掃描你的首頁與幾個範例頁面…"
+
+#. translators: %d: number of pages scanned.
+#: src/Admin/Settings.php:323
+#, php-format
+msgid "Scanned %d page(s)."
+msgstr "已掃描 %d 個頁面。"
+
+#: src/Admin/Settings.php:325
+msgid "No external resources found — nothing to suggest."
+msgstr "找不到外部資源，沒有可建議的項目。"
+
+#: src/Admin/Settings.php:326
+msgid "Origin"
+msgstr "來源"
+
+#: src/Admin/Settings.php:327
+msgid "What loads from it"
+msgstr "從該來源載入的內容"
+
+#: src/Admin/Settings.php:328
+msgid "Pages"
+msgstr "頁面"
+
+#: src/Admin/Settings.php:329
+msgid "Suggested hint"
+msgstr "建議的提示"
+
+#: src/Admin/Settings.php:330
+msgid "already in your hints"
+msgstr "已在你的提示中"
+
+#: src/Admin/Settings.php:331
+msgid "Add checked to Resource Hints"
+msgstr "將已勾選的項目加入資源提示"
+
+#: src/Admin/Settings.php:332
+msgid ""
+"preconnect opens the connection early (use it for the few origins that block "
+"rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
+"and suits images and embeds; preload fetches a specific file (a font) before "
+"the browser would find it. Keep the list short — a handful of well-chosen "
+"hints beats many."
+msgstr ""
+"preconnect 會提早建立連線 (用於少數會阻擋轉譯的來源：樣式表、腳本、字型)；"
+"dns-prefetch 只會解析名稱，適合圖片與嵌入內容；preload 會在瀏覽器自行發現之前"
+"先擷取特定檔案 (例如字型)。請讓清單保持精簡，少數精挑細選的提示勝過大量提示。"
+
+#: src/Admin/Settings.php:594
+msgid ""
+"HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
+"age of at least 31536000 seconds (one year)."
+msgstr ""
+"HSTS preload 已關閉：它需要 \"includeSubDomains\"，且 max-age 至少為 "
+"31536000 秒 (一年)。"
+
+#: src/Admin/Settings.php:655
+msgid "Content Types"
+msgstr "內容類型"
+
+#: src/Admin/Settings.php:657
+msgid "Crawl"
+msgstr "爬取"
+
+#: src/Admin/Settings.php:659
+msgid "Performance"
+msgstr "效能"
+
+#: src/Admin/Settings.php:662
+msgid "Server"
+msgstr "伺服器"
+
+#: src/Admin/Settings.php:668
+msgid "Cyrus SEO Toolkit Settings"
+msgstr "Cyrus SEO Toolkit 設定"
+
+#: src/Admin/Settings.php:783
+msgid "Coexistence with another SEO plugin"
+msgstr "與其他 SEO 外掛共存"
+
+#: src/Admin/Settings.php:783
+msgid ""
+"Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
+"of them. To run alongside, choose that plugin here: it keeps printing the "
+"title, meta description, canonical, Open Graph, Twitter Card and schema "
+"tags, so nothing appears twice, and the Bulk Editor edits its fields. "
+"Everything else (sitemaps, redirects, 404 monitor, IndexNow, Link Audit, "
+"performance) keeps working."
+msgstr ""
+"Cyrus SEO Toolkit 可以取代 Yoast SEO 或 Rank Math，也可以與其中之一並行運作。"
+"若要並行運作，請在此選擇該外掛：它會繼續輸出標題、meta 描述、canonical、Open "
+"Graph、Twitter Card 與 schema 標籤，因此不會出現重複，批次編輯器也會編輯它的"
+"欄位。其他所有功能 (網站地圖、轉址、404 監控、IndexNow、連結稽核、效能) 仍照"
+"常運作。"
+
+#: src/Admin/Settings.php:786
+msgid "Leave title/meta output to"
+msgstr "標題/meta 輸出交由"
+
+#: src/Admin/Settings.php:788
+msgid "Cyrus SEO Toolkit itself (default)"
+msgstr "Cyrus SEO Toolkit 本身 (預設)"
+
+#: src/Admin/Settings.php:789
+msgid "Yoast SEO"
+msgstr "Yoast SEO"
+
+#: src/Admin/Settings.php:790
+msgid "Rank Math"
+msgstr "Rank Math"
+
+#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+msgid "Separator"
+msgstr "分隔符號"
+
+#: src/Admin/Settings.php:796
+msgid "Home title template"
+msgstr "首頁標題範本"
+
+#: src/Admin/Settings.php:797
+msgid "Home description template"
+msgstr "首頁說明範本"
+
+#: src/Admin/Settings.php:800
+msgid "Site represents"
+msgstr "網站代表"
+
+#: src/Admin/Settings.php:802
+msgid "An organization"
+msgstr "組織"
+
+#: src/Admin/Settings.php:803
+msgid "A person"
+msgstr "個人"
+
+#: src/Admin/Settings.php:804
+msgid "A local business"
+msgstr "在地商家"
+
+#: src/Admin/Settings.php:808
+msgid "Organization/person/business name"
+msgstr "組織/個人/商家名稱"
+
+#: src/Admin/Settings.php:809
+msgid "Profile addresses (one per line)"
+msgstr "個人檔案網址 (每行一個)"
+
+#: src/Admin/Settings.php:810
+msgid ""
+"Pages elsewhere that are about you, for example LinkedIn, your Google "
+"Business Profile or Wikipedia. They are written into the structured data as "
+"sameAs, together with the contact details below, so search engines and AI "
+"assistants can tell who is behind the site."
+msgstr ""
+"其他網站上與你相關的頁面，例如 LinkedIn、你的 Google 商家檔案或維基百科。它們"
+"會連同下方的聯絡資訊，以 sameAs 寫入結構化資料，讓搜尋引擎與 AI 助理能辨識網"
+"站背後是誰。"
+
+#: src/Admin/Settings.php:811
+msgid "Founder (organizations and businesses)"
+msgstr "創辦人 (組織與商家)"
+
+#: src/Admin/Settings.php:812
+msgid "Public contact email"
+msgstr "公開聯絡電子郵件"
+
+#: src/Admin/Settings.php:813
+msgid "Public contact telephone"
+msgstr "公開聯絡電話"
+
+#: src/Admin/Settings.php:814
+msgid "Twitter/X @handle for the site"
+msgstr "網站的 Twitter/X @handle"
+
+#: src/Admin/Settings.php:815
+msgid "Default Twitter/X @handle for authors"
+msgstr "作者預設的 Twitter/X @handle"
+
+#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: assets/blocks/blocks.js:37
+msgid "Breadcrumbs"
+msgstr "導覽路徑"
+
+#: src/Admin/Settings.php:819
+msgid ""
+"Show the trail from the home page to the current page with the "
+"\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
+"seooptimierung_breadcrumbs() in your theme. The same trail is written into "
+"the structured data (BreadcrumbList)."
+msgstr ""
+"使用「導覽路徑」區塊、[seooptimierung_breadcrumbs] 短代碼，或在佈景主題中使"
+"用 seooptimierung_breadcrumbs()，顯示從首頁到目前頁面的路徑。相同的路徑也會寫"
+"入結構化資料 (BreadcrumbList)。"
+
+#: src/Admin/Settings.php:821
+msgid "Label of the first crumb"
+msgstr "第一個項目的標籤"
+
+#: src/Admin/Settings.php:823
+msgid ""
+"For posts and products, include the category (deepest one and its parents)"
+msgstr "針對文章與商品，包含分類 (最深層的分類及其上層分類)"
+
+#: src/Admin/Settings.php:824
+msgid "Link the current page in the trail"
+msgstr "在路徑中為目前頁面加上連結"
+
+#: src/Admin/Settings.php:826
+msgid "Local business details"
+msgstr "在地商家詳細資料"
+
+#: src/Admin/Settings.php:826
+msgid ""
+"only used when \"Site represents\" above is set to \"A local business\"."
+msgstr "僅在上方「網站代表」設為「在地商家」時使用。"
+
+#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Schema/ExtraContentTypes.php:1556
+msgid "Street address"
+msgstr "街道地址"
+
+#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
+msgid "City"
+msgstr "城市"
+
+#: src/Admin/Settings.php:831
+msgid "State/region"
+msgstr "州/省/地區"
+
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Schema/ExtraContentTypes.php:1557
+msgid "Postal code"
+msgstr "郵遞區號"
+
+#: src/Admin/Settings.php:833
+msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
+msgstr "國家/地區 (ISO 3166-1 alpha-2，例如 DE、CH、US)"
+
+#: src/Admin/Settings.php:834
+msgid "Telephone"
+msgstr "電話"
+
+#: src/Admin/Settings.php:835
+msgid "Price range (e.g. $$ or €€)"
+msgstr "價格範圍 (例如 $$ 或 €€)"
+
+#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
+msgid "Latitude"
+msgstr "緯度"
+
+#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
+msgid "Longitude"
+msgstr "經度"
+
+#: src/Admin/Settings.php:839
+msgid ""
+"Opening hours — one line per rule: comma-separated two-letter days, a space, "
+"then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
+"10:00-14:00\" on two lines."
+msgstr ""
+"營業時間，每條規則一行：以逗號分隔的兩個字母星期縮寫、一個空格，然後是 HH:MM-"
+"HH:MM。範例：兩行分別為 \"Mo,Tu,We,Th,Fr 09:00-18:00\" 與 \"Sa "
+"10:00-14:00\"。"
+
+#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Schema/ExtraContentTypes.php:431
+msgid "Opening hours"
+msgstr "營業時間"
+
+#. translators: %s: post type label.
+#. translators: %s: taxonomy label.
+#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#, php-format
+msgid "%s title template"
+msgstr "%s 標題範本"
+
+#. translators: %s: post type label.
+#: src/Admin/Settings.php:862
+#, php-format
+msgid "%s description template"
+msgstr "%s 說明範本"
+
+#. translators: %s: content type or taxonomy label, e.g. "Tags".
+#: src/Admin/Settings.php:887
+#, php-format
+msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
+msgstr "讓「%s」不出現在搜尋結果中 (noindex) 且不納入網站地圖"
+
+#: src/Admin/Settings.php:900
+msgid "Title template"
+msgstr "標題範本"
+
+#: src/Admin/Settings.php:901
+msgid "Description template"
+msgstr "說明範本"
+
+#. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
+#: src/Admin/Settings.php:962
+#, php-format
+msgid ""
+"Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
+"Search Console and Bing Webmaster Tools — it lists every sitemap switched on "
+"below."
+msgstr ""
+"網站地圖索引：%1$s (也可透過 %2$s 存取)。請將此索引提交至 Google Search "
+"Console 與 Bing Webmaster Tools，它會列出下方所有已開啟的網站地圖。"
+
+#: src/Admin/Settings.php:970
+msgid ""
+"Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
+"it)"
+msgstr "停用 WordPress 核心內建的 /wp-sitemap.xml (由本外掛的網站地圖取代)"
+
+#: src/Admin/Settings.php:976
+msgid "Include hreflang alternates (xhtml:link) in sitemaps"
+msgstr "在網站地圖中包含 hreflang 替代版本 (xhtml:link)"
+
+#: src/Admin/Settings.php:980
+msgid ""
+"When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
+"plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
+"page <link rel=\"alternate\"> tags in the document head. Turn this off to "
+"have hreflang live only on the pages themselves — some setups prefer one "
+"single source of truth rather than two places search engines could "
+"theoretically disagree on."
+msgstr ""
+"當 WPML、Polylang 或 slim-hreflang 提供其他語言版本的 URL 時，本外掛的網站地"
+"圖通常會將它們列為 xhtml:link 項目，與文件 head 中各頁面的 <link "
+"rel=\"alternate\"> 標籤並存。關閉後 hreflang 只會出現在頁面本身，有些設定偏好"
+"只有單一資訊來源，而不是兩處理論上可能讓搜尋引擎判斷不一致的地方。"
+
+#: src/Admin/Settings.php:985
+msgid "On"
+msgstr "開"
+
+#: src/Admin/Settings.php:986
+msgid "Sitemap"
+msgstr "網站地圖"
+
+#: src/Admin/Settings.php:987
+msgid "File name"
+msgstr "檔案名稱"
+
+#: src/Admin/Settings.php:993
+msgid "Sitemap index"
+msgstr "網站地圖索引"
+
+#: src/Admin/Settings.php:1012
+msgid "Set to noindex under Content Types, so it is not listed."
+msgstr "已在「內容類型」中設為 noindex，因此不會列出。"
+
+#: src/Admin/Settings.php:1034
+msgid ""
+"Leave a file name empty to use its default (shown greyed out). Names may "
+"contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
+"another sitemap is replaced by the default. Pages beyond the first one get a "
+"number appended automatically (sitemap_posts_2.xml)."
+msgstr ""
+"檔案名稱留空即使用預設值 (顯示為灰色)。名稱可包含小寫字母、數字、\"-\" 與 "
+"\"_\"；與其他網站地圖衝突的名稱會被預設值取代。第一頁之後的頁面會自動加上編"
+"號 (sitemap_posts_2.xml)。"
+
+#: src/Admin/Settings.php:1037
+msgid ""
+"Images: switching the image sitemap on moves the image entries out of the "
+"page/post sitemaps into sitemap_images.xml; switching it off keeps them "
+"inside the page/post sitemaps. Videos: the video sitemap lists self-hosted "
+"<video poster> elements and YouTube embeds, but only with a real thumbnail "
+"(Vimeo currently doesn't qualify); switched off, no video entries are "
+"written anywhere."
+msgstr ""
+"圖片：開啟圖片網站地圖後，圖片項目會從頁面/文章網站地圖移至 "
+"sitemap_images.xml；關閉後則保留在頁面/文章網站地圖內。影片：影片網站地圖會列"
+"出自行代管的 <video poster> 元素與 YouTube 嵌入內容，但必須有真實的縮圖 (目"
+"前 Vimeo 不符合資格)；關閉後，任何地方都不會寫入影片項目。"
+
+#: src/Admin/Settings.php:1040
+msgid ""
+"Google News: a separate sitemap listing only article-like content (non-"
+"hierarchical public post types) published in the last 48 hours, capped at "
+"1000 URLs. It disappears from the index automatically whenever nothing "
+"currently qualifies — Google News enrollment itself is a separate "
+"application."
+msgstr ""
+"Google News：獨立的網站地圖，僅列出最近 48 小時內發佈的文章類內容 (非階層式的"
+"公開內容類型)，上限為 1000 個 URL。當目前沒有符合條件的內容時，它會自動從索引"
+"中消失；加入 Google News 本身是另外的申請程序。"
+
+#. translators: %s: post type label, e.g. "Products".
+#: src/Admin/Settings.php:1087
+#, php-format
+msgid "%s (content type)"
+msgstr "%s (內容類型)"
+
+#. translators: %s: taxonomy label, e.g. "Product categories".
+#: src/Admin/Settings.php:1090
+#, php-format
+msgid "%s (taxonomy)"
+msgstr "%s (分類法)"
+
+#: src/Admin/Settings.php:1117
+msgid "Detected environment"
+msgstr "偵測到的環境"
+
+#: src/Admin/Settings.php:1119
+msgid "Looks like staging/development"
+msgstr "看起來是測試/開發環境"
+
+#: src/Admin/Settings.php:1120
+msgid "Looks like production"
+msgstr "看起來是正式環境"
+
+#: src/Admin/Settings.php:1126
+msgid "Currently indexable by search engines"
+msgstr "目前可被搜尋引擎索引"
+
+#. translators: %s: reason the site is noindexed.
+#: src/Admin/Settings.php:1132
+#, php-format
+msgid "No — noindexed (%s)"
+msgstr "否，已設為 noindex (%s)"
+
+#: src/Admin/Settings.php:1152
+msgid ""
+"this plugin's staging override, and WordPress' own \"Discourage search "
+"engines\" setting"
+msgstr ""
+"本外掛的測試環境覆寫，以及 WordPress 內建的「建議搜尋引擎不要索引這個網站」設"
+"定"
+
+#: src/Admin/Settings.php:1156
+msgid "this plugin's staging override, above"
+msgstr "本外掛上方的測試環境覆寫"
+
+#: src/Admin/Settings.php:1159
+msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
+msgstr "WordPress 內建的「設定 > 閱讀」中的「建議搜尋引擎不要索引這個網站」"
+
+#: src/Admin/Settings.php:1181
+msgid ""
+"Paste either the code or the whole meta tag the service gives you; the tag "
+"is printed in the head of every page. Use these fields when the service lets "
+"you verify with an HTML tag."
+msgstr ""
+"貼上服務提供的代碼或完整的 meta 標籤皆可；標籤會輸出在每個頁面的 head 中。當"
+"服務允許以 HTML 標籤驗證時，請使用這些欄位。"
+
+#: src/Admin/Settings.php:1184
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: src/Admin/Settings.php:1184
+msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
+msgstr "設定 > 擁有權驗證 > HTML 標記 (網址前置字元資源)。"
+
+#: src/Admin/Settings.php:1185
+msgid "Bing Webmaster Tools"
+msgstr "Bing Webmaster Tools"
+
+#: src/Admin/Settings.php:1185
+msgid "Add a site > HTML Meta Tag."
+msgstr "新增網站 > HTML Meta 標籤。"
+
+#: src/Admin/Settings.php:1186
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: src/Admin/Settings.php:1186
+msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
+msgstr "設定 > 已認領的帳號 > 認領你的網站 > 新增 HTML 標籤。"
+
+#: src/Admin/Settings.php:1187
+msgid "Yandex Webmaster"
+msgstr "Yandex Webmaster"
+
+#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+msgid "Add site > Meta tag."
+msgstr "新增網站 > Meta 標籤。"
+
+#: src/Admin/Settings.php:1188
+msgid "Baidu Webmaster"
+msgstr "Baidu Webmaster"
+
+#: src/Admin/Settings.php:1188
+msgid "Site verification > HTML tag."
+msgstr "網站驗證 > HTML 標籤。"
+
+#: src/Admin/Settings.php:1189
+msgid "Facebook / Meta"
+msgstr "Facebook / Meta"
+
+#: src/Admin/Settings.php:1189
+msgid ""
+"Business Settings > Brand safety > Domains > Add > Meta-tag verification."
+msgstr "商業設定 > 品牌安全 > 網域 > 新增 > Meta 標籤驗證。"
+
+#: src/Admin/Settings.php:1190
+msgid "Ahrefs Webmaster Tools"
+msgstr "Ahrefs Webmaster Tools"
+
+#: src/Admin/Settings.php:1190
+msgid "Project > Ownership verification > HTML tag."
+msgstr "專案 > 擁有權驗證 > HTML 標籤。"
+
+#: src/Admin/Settings.php:1191
+msgid "Naver Search Advisor"
+msgstr "Naver Search Advisor"
+
+#: src/Admin/Settings.php:1191
+msgid "Site registration > HTML tag."
+msgstr "網站註冊 > HTML 標籤。"
+
+#: src/Admin/Settings.php:1192
+msgid "Seznam Webmaster"
+msgstr "Seznam Webmaster"
+
+#: src/Admin/Settings.php:1197
+msgid "Code or the whole meta tag"
+msgstr "代碼或完整的 meta 標籤"
+
+#: src/Admin/Settings.php:1201
+msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
+msgstr "其他驗證標籤 (CJ Affiliate、impact.com、Awin、TikTok…)"
+
+#: src/Admin/Settings.php:1202
+msgid ""
+"Paste the meta tags exactly as the service shows them, one per line. Only "
+"<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
+"are used; scripts, files and other markup are dropped when you save, and a "
+"tag one of the fields above already prints is not printed twice. If a "
+"service wants a script or a file instead, use its own method."
+msgstr ""
+"請依服務顯示的原樣貼上 meta 標籤，每行一個。僅會使用 <meta name=\"…\" "
+"content=\"…\"> 與 <meta property=\"…\" content=\"…\"> 標籤；腳本、檔案與其他"
+"標記會在儲存時移除，且上方欄位已輸出的標籤不會重複輸出。若服務需要的是腳本或"
+"檔案，請改用其自有的方式。"
+
+#: src/Admin/Settings.php:1213
+msgid ""
+"Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
+"as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
+"publish; nothing is filled in for you."
+msgstr ""
+"格式 (humanstxt.org)：像 \"/* TEAM */\" 這樣的標題，後面接 \"Name: Jane "
+"Doe\" 與 \"Role: Editor\" 等行。只寫你想公開的內容，系統不會替你填入任何資"
+"料。"
+
+#: src/Admin/Settings.php:1239
+msgid "Open the files"
+msgstr "開啟檔案"
+
+#: src/Admin/Settings.php:1248
+msgid "(save first to see changes)"
+msgstr "(請先儲存以查看變更)"
+
+#: src/Admin/Settings.php:1257
+msgid ""
+"A staging/development site is also automatically flagged with a dismissible "
+"admin notice suggesting this same setting — this checkbox is the same "
+"override, just reachable without waiting for that notice."
+msgstr ""
+"測試/開發網站也會自動顯示可關閉的管理通知，建議使用同一個設定，此核取方塊就是"
+"相同的覆寫功能，只是不必等待該通知。"
+
+#: src/Admin/Settings.php:1258
+msgid ""
+"Noindex this entire site (staging/development override) — overrides every "
+"other robots setting on every page"
+msgstr ""
+"將整個網站設為 noindex (測試/開發環境覆寫)，會覆蓋每個頁面上所有其他 robots "
+"設定"
+
+#: src/Admin/Settings.php:1260
+msgid "Custom robots.txt rules"
+msgstr "自訂 robots.txt 規則"
+
+#: src/Admin/Settings.php:1261
+msgid "Block known AI training crawlers"
+msgstr "封鎖已知的 AI 訓練爬蟲"
+
+#: src/Admin/Settings.php:1262
+msgid "Enable /llms.txt (links plus each page's meta description)"
+msgstr "啟用 /llms.txt (連結加上各頁面的 meta 描述)"
+
+#: src/Admin/Settings.php:1263
+msgid "Enable /llms-full.txt (additionally includes each page's body text)"
+msgstr "啟用 /llms-full.txt (另外包含各頁面的內文)"
+
+#: src/Admin/Settings.php:1264
+msgid "Custom llms.txt content (appended after the generated list)"
+msgstr "自訂 llms.txt 內容 (附加在產生的清單之後)"
+
+#: src/Admin/Settings.php:1265
+msgid ""
+"Custom llms-full.txt content (appended after the generated list; while "
+"empty, the llms.txt text above is used)"
+msgstr ""
+"自訂 llms-full.txt 內容 (附加在產生的清單之後；留空時會使用上方的 llms.txt 文"
+"字)"
+
+#: src/Admin/Settings.php:1267
+msgid ""
+"Enable /humans.txt (a plain-text note about the people and the site behind "
+"it)"
+msgstr "啟用 /humans.txt (關於網站背後人員與網站的純文字說明)"
+
+#: src/Admin/Settings.php:1268
+msgid ""
+"Text of humans.txt (while empty, only a few facts about the site are listed)"
+msgstr "humans.txt 的文字 (留空時只會列出幾項網站資訊)"
+
+#: src/Admin/Settings.php:1270
+msgid "Webmaster verification"
+msgstr "網站管理員驗證"
+
+#. translators: %s: link to the Webmaster Verification settings tab.
+#: src/Admin/Settings.php:1273
+#, php-format
+msgid ""
+"The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
+"others moved to %s."
+msgstr "Google、Bing、Pinterest、Yandex、Ahrefs 等的驗證碼已移至 %s。"
+
+#: src/Admin/Settings.php:1277
+msgid ""
+"When a published page's address changes, redirect the old address to the new "
+"one (301)"
+msgstr "當已發佈頁面的網址變更時，將舊網址轉址到新網址 (301)"
+
+#: src/Admin/Settings.php:1278
+msgid ""
+"...and change links to the old address in your content and menus to the new "
+"one"
+msgstr "…並將內容與選單中指向舊網址的連結改為新網址"
+
+#: src/Admin/Settings.php:1279
+msgid "Disable author archives"
+msgstr "停用作者彙整"
+
+#: src/Admin/Settings.php:1280
+msgid "Disable date archives"
+msgstr "停用日期彙整"
+
+#: src/Admin/Settings.php:1283
+msgid "Attachment pages"
+msgstr "附件頁面"
+
+#: src/Admin/Settings.php:1285
+msgid "Redirect to the parent post (recommended)"
+msgstr "轉址到上層文章 (建議)"
+
+#: src/Admin/Settings.php:1286
+msgid "Keep accessible, but noindex them"
+msgstr "保持可存取，但設為 noindex"
+
+#: src/Admin/Settings.php:1287
+msgid "Leave to WordPress core"
+msgstr "交由 WordPress 核心處理"
+
+#: src/Admin/Settings.php:1291
+msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
+msgstr "IndexNow (Bing、Yandex、Seznam、Naver)"
+
+#. translators: %s: link to the Instant Indexing admin page.
+#: src/Admin/Settings.php:1294
+#, php-format
+msgid ""
+"Moved to the %s page — enable it, optionally set a custom API key, and "
+"submit URLs manually or in one click there."
+msgstr ""
+"已移至 %s 頁面，請在那裡啟用、視需要設定自訂 API 金鑰，並手動或一鍵提交 URL。"
+
+#: src/Admin/Settings.php:1300
+msgid "x-default hreflang"
+msgstr "x-default hreflang"
+
+#: src/Admin/Settings.php:1304
+msgid ""
+"Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
+"hreflang) actually provides alternate-language URLs — with none active, no "
+"hreflang or x-default tags are output at all."
+msgstr ""
+"僅在 WPML、Polylang 或相容的外掛 (例如 slim-hreflang) 實際提供其他語言版本的 "
+"URL 時才會生效，沒有啟用任何此類外掛時，完全不會輸出 hreflang 或 x-default 標"
+"籤。"
+
+#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+msgid "Business type"
+msgstr "商家類型"
+
+#: src/Admin/Settings.php:1336
+msgid ""
+"The Schema.org type written into your structured data (the name in brackets "
+"is the exact value). Pick the most specific one that fits; \"Local business "
+"(generic)\" if none does."
+msgstr ""
+"寫入結構化資料的 Schema.org 類型 (括號中的名稱是確切的值)。請選擇最符合的最具"
+"體類型；若都不符合，請選「在地商家 (通用)」。"
+
+#: src/Admin/Settings.php:1347
+msgid "WPML/Polylang's default language"
+msgstr "WPML/Polylang 的預設語言"
+
+#: src/Admin/Settings.php:1348
+msgid "Off"
+msgstr "關"
+
+#. translators: 1: language name, 2: language code.
+#: src/Admin/Settings.php:1371
+#, php-format
+msgid "Always %1$s (%2$s)"
+msgstr "一律 %1$s (%2$s)"
+
+#: src/Admin/Settings.php:1391
+msgid "Critical CSS and non-blocking stylesheets"
+msgstr "關鍵 CSS 與非阻塞樣式表"
+
+#. translators: %s: link to the Critical CSS screen.
+#: src/Admin/Settings.php:1395
+#, php-format
+msgid ""
+"Everything about critical CSS, including loading the other stylesheets non-"
+"blocking, is on its own screen: %s."
+msgstr ""
+"關於關鍵 CSS 的一切 (包括以非阻塞方式載入其他樣式表) 都在獨立的畫面中：%s。"
+
+#: src/Admin/Settings.php:1400
+msgid "Resource hints"
+msgstr "資源提示"
+
+#: src/Admin/Settings.php:1400
+msgid ""
+"one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
+"optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
+"typical Google Fonts setup."
+msgstr ""
+"每行一個：preconnect/dns-prefetch/preload/prefetch/prerender、一個 URL，以及"
+"選填的 as=…、type=… 與 crossorigin，例如下方兩行即涵蓋典型的 Google Fonts 設"
+"定。"
+
+#: src/Admin/Settings.php:1405
+msgid "Resource hints (output early in <head>)"
+msgstr "資源提示 (在 <head> 中提早輸出)"
+
+#: src/Admin/Settings.php:1408
+msgid "Scan site for suggestions"
+msgstr "掃描網站以取得建議"
+
+#: src/Admin/Settings.php:1410
+msgid ""
+"Loads your home page and the newest post of a few content types, plus the "
+"stylesheets they use, and lists every external origin they pull scripts, "
+"styles, fonts, images, embeds and media from — with how often, on how many "
+"pages, and whether a hint already exists. Pick which suggested hints to add; "
+"nothing is inserted or saved automatically."
+msgstr ""
+"載入你的首頁與幾種內容類型的最新文章，以及它們使用的樣式表，並列出它們從哪些"
+"外部來源載入腳本、樣式、字型、圖片、嵌入內容與媒體，包括次數、涉及的頁面數，"
+"以及是否已有提示。請選擇要新增的建議提示；系統不會自動插入或儲存任何內容。"
+
+#. translators: %s: link to the WordPress Cleanup page.
+#: src/Admin/Settings.php:1417
+#, php-format
+msgid ""
+"Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
+"\"unused WordPress features\" switches now have their own page: %s."
+msgstr ""
+"表情符號、嵌入內容、Dashicons、修訂版本、Heartbeat、留言以及其他「未使用的 "
+"WordPress 功能」開關，現在有獨立的頁面：%s。"
+
+#: src/Admin/Settings.php:1429
+msgid "The cache was cleared."
+msgstr "快取已清除。"
+
+#: src/Admin/Settings.php:1433
+msgid "Combine and minify stylesheets and scripts"
+msgstr "合併並壓縮樣式表與腳本"
+
+#: src/Admin/Settings.php:1434
+msgid ""
+"Files of this site that load next to each other are written into one cached "
+"file, optionally minified, so the browser needs fewer requests. The order "
+"WordPress decided on is kept; files that cannot be combined safely (other "
+"sites' files, conditional stylesheets, scripts with inline code or "
+"translations, scripts starting with \"use strict\") stay as they are. "
+"Everything is off by default — switch one thing on, open your site in a "
+"private window and look through the important pages. Add ?"
+"seo_wp_no_optimize=1 to any address to see that page without any of this."
+msgstr ""
+"本網站中彼此相鄰載入的檔案會被寫入單一快取檔案 (可選擇壓縮)，讓瀏覽器需要的請"
+"求更少。WordPress 決定的順序會保留；無法安全合併的檔案 (其他網站的檔案、條件"
+"式樣式表、含內嵌程式碼或翻譯的腳本、以 \"use strict\" 開頭的腳本) 維持原樣。"
+"所有選項預設皆為關閉，請一次只開啟一項，在無痕視窗中開啟你的網站，並逐一檢查"
+"重要頁面。在任何網址後加上 ?seo_wp_no_optimize=1，即可查看不套用上述任何功能"
+"的頁面。"
+
+#: src/Admin/Settings.php:1437
+msgid "Combine stylesheets (CSS) into one file"
+msgstr "將樣式表 (CSS) 合併為單一檔案"
+
+#: src/Admin/Settings.php:1438
+msgid "Minify stylesheets (removes comments and extra spaces)"
+msgstr "壓縮樣式表 (移除註解與多餘空白)"
+
+#: src/Admin/Settings.php:1439
+msgid ""
+"Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
+"screen and applies to the combined files too."
+msgstr ""
+"以非阻塞方式 (\"defer\") 載入樣式表是在「關鍵 CSS」畫面中開啟的，也適用於合併"
+"後的檔案。"
+
+#: src/Admin/Settings.php:1440
+msgid "Never touch these stylesheets"
+msgstr "絕不處理這些樣式表"
+
+#: src/Admin/Settings.php:1441
+msgid ""
+"One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
+"address (e.g. /plugins/slider/). Lines starting with # are comments."
+msgstr ""
+"每行一個項目：handle (例如 elementor-frontend) 或檔案網址的一部分 (例如 /"
+"plugins/slider/)。以 # 開頭的行為註解。"
+
+#: src/Admin/Settings.php:1443
+msgid "Combine scripts (JavaScript) into one file"
+msgstr "將腳本 (JavaScript) 合併為單一檔案"
+
+#: src/Admin/Settings.php:1444
+msgid ""
+"Minify scripts (careful: removes comments and extra spaces; files ending "
+"in .min.js are left as they are)"
+msgstr "壓縮腳本 (注意：會移除註解與多餘空白；以 .min.js 結尾的檔案維持原樣)"
+
+#: src/Admin/Settings.php:1445
+msgid "Load scripts with defer (they run after the page is parsed)"
+msgstr "以 defer 載入腳本 (在頁面解析完成後執行)"
+
+#: src/Admin/Settings.php:1446
+msgid ""
+"Load independent scripts with async (they run as soon as they have loaded)"
+msgstr "以 async 載入獨立腳本 (載入完成後立即執行)"
+
+#: src/Admin/Settings.php:1447
+msgid ""
+"Defer and async use WordPress's own script loading, which keeps dependencies "
+"and inline code intact. What it cannot see is code printed by hand into a "
+"page that expects a script to be there already — typically inline jQuery(…) "
+"code. That is why jQuery is excluded below until you change the list. If "
+"something stops working, add the script's handle to the list or switch the "
+"option off."
+msgstr ""
+"Defer 與 async 使用 WordPress 自己的腳本載入機制，可保持相依性與內嵌程式碼完"
+"整。它看不到的是手動輸出到頁面中、並預期腳本已存在的程式碼，通常是內嵌的 "
+"jQuery(…) 程式碼。因此在你變更清單之前，下方已排除 jQuery。若有功能失效，請將"
+"該腳本的 handle 加入清單，或關閉此選項。"
+
+#: src/Admin/Settings.php:1453
+msgid "Never touch these scripts"
+msgstr "絕不處理這些腳本"
+
+#. translators: 1: number of cached files, 2: their size.
+#: src/Admin/Settings.php:1462
+#, php-format
+msgid ""
+"Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
+"changes and removed when the theme or a plugin changes."
+msgstr ""
+"已產生的檔案：%1$s (%2$s)。檔案變更時會自動重建，佈景主題或外掛變更時會移除。"
+
+#: src/Admin/Settings.php:1466
+msgid "Clear the cache now"
+msgstr "立即清除快取"
+
+#: src/Admin/Settings.php:1541
+msgid ""
+"WordPress ships with features that many sites never use but that still add "
+"markup, requests or attack surface. Every switch below is off by default — "
+"turn on only what your site genuinely does without, and read the \"only "
+"needed if\" note first."
+msgstr ""
+"WordPress 內建了許多網站從未用到的功能，但它們仍會增加標記、請求或攻擊面。以"
+"下每個開關預設皆為關閉，請只開啟你的網站確實用不到的項目，並先閱讀「僅在以下"
+"情況才需要」的說明。"
+
+#: src/Admin/Settings.php:1544
+msgid "Page source (<head> and headers)"
+msgstr "頁面原始碼 (<head> 與標頭)"
+
+#: src/Admin/Settings.php:1544
+msgid "Invisible clutter that crawlers and visitors never need."
+msgstr "爬蟲與訪客都不需要的隱形雜訊。"
+
+#: src/Admin/Settings.php:1545
+msgid "Remove the WordPress version (generator tag)"
+msgstr "移除 WordPress 版本 (generator 標籤)"
+
+#: src/Admin/Settings.php:1545
+msgid ""
+"Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
+"unless you also strip those below."
+msgstr ""
+"移除沒有影響。除非你也在下方移除 \"?ver=\" 資源網址，否則版本仍可能透過這些網"
+"址洩漏。"
+
+#: src/Admin/Settings.php:1548
+msgid "Remove the generator tags of plugins and themes as well"
+msgstr "同時移除外掛與佈景主題的 generator 標籤"
+
+#: src/Admin/Settings.php:1548
+msgid ""
+"Takes every <meta name=\"generator\"> out of the page head, for example "
+"those of Site Kit, page builders or shop plugins, so the page no longer "
+"lists which tools and versions it uses."
+msgstr ""
+"從頁面 head 中移除所有 <meta name=\"generator\">，例如 Site Kit、頁面編輯器或"
+"商店外掛的標籤，讓頁面不再列出所使用的工具與版本。"
+
+#: src/Admin/Settings.php:1550
+msgid "Remove the RSD (Really Simple Discovery) link"
+msgstr "移除 RSD (Really Simple Discovery) 連結"
+
+#: src/Admin/Settings.php:1550
+msgid ""
+"Only needed if you publish with an old desktop blogging client or XML-RPC "
+"based tool."
+msgstr ""
+"僅在你使用舊式桌面部落格用戶端或以 XML-RPC 為基礎的工具發佈內容時才需要。"
+
+#: src/Admin/Settings.php:1551
+msgid "Remove the wlwmanifest (Windows Live Writer) link"
+msgstr "移除 wlwmanifest (Windows Live Writer) 連結"
+
+#: src/Admin/Settings.php:1551
+msgid ""
+"Windows Live Writer is discontinued; there is practically no case where this "
+"is still needed."
+msgstr "Windows Live Writer 已停止支援，幾乎沒有仍需要它的情況。"
+
+#: src/Admin/Settings.php:1552
+msgid "Remove the shortlink (<head> tag and Link header)"
+msgstr "移除短網址 (<head> 標籤與 Link 標頭)"
+
+#: src/Admin/Settings.php:1552
+msgid ""
+"Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
+msgstr "僅在你或某個工具依賴文章的 \"?p=123\" 短網址時才需要。"
+
+#: src/Admin/Settings.php:1553
+msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
+msgstr "移除指向相鄰文章的 rel=\"prev\"/\"next\" 連結"
+
+#: src/Admin/Settings.php:1553
+msgid "Search engines and browsers no longer use these for ordinary posts."
+msgstr "搜尋引擎與瀏覽器已不再將這些連結用於一般文章。"
+
+#: src/Admin/Settings.php:1554
+msgid "Remove RSS feed auto-discovery links"
+msgstr "移除 RSS 摘要自動探索連結"
+
+#: src/Admin/Settings.php:1554
+msgid ""
+"Only needed if visitors subscribe by pasting your site address into a feed "
+"reader; the feeds themselves keep working."
+msgstr ""
+"僅在訪客透過將網站網址貼到摘要閱讀器來訂閱時才需要；摘要本身仍可正常運作。"
+
+#: src/Admin/Settings.php:1555
+msgid "Remove REST API discovery links (<head> and HTTP headers)"
+msgstr "移除 REST API 探索連結 (<head> 與 HTTP 標頭)"
+
+#: src/Admin/Settings.php:1555
+msgid ""
+"Only needed if an app or tool finds your REST API by discovery; the API "
+"itself stays reachable."
+msgstr ""
+"僅在應用程式或工具透過探索機制找到你的 REST API 時才需要；API 本身仍可存取。"
+
+#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+msgid "Remove the X-Pingback header"
+msgstr "移除 X-Pingback 標頭"
+
+#: src/Admin/Settings.php:1556
+msgid "Only needed if other blogs should be able to send you pingbacks."
+msgstr "僅在希望其他部落格能向你發送 Pingback 時才需要。"
+
+#: src/Admin/Settings.php:1557
+msgid ""
+"Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
+msgstr "停用嵌入功能 (oEmbed 探索、oEmbed JSON 端點與 wp-embed.js)"
+
+#: src/Admin/Settings.php:1557
+msgid ""
+"Only needed if other sites embed your posts as preview cards, or you paste "
+"links to your own posts into the editor and expect a card."
+msgstr ""
+"僅在其他網站會將你的文章以預覽卡片嵌入，或你將自己文章的連結貼到編輯器中並預"
+"期出現卡片時才需要。"
+
+#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+msgid "Remove the inline style of the \"Recent Comments\" widget"
+msgstr "移除「近期留言」小工具的內嵌樣式"
+
+#: src/Admin/Settings.php:1558
+msgid "Only matters if you use that widget and rely on its default spacing."
+msgstr "僅在你使用該小工具並依賴其預設間距時才有影響。"
+
+#: src/Admin/Settings.php:1560
+msgid "Scripts and styles loaded on every page"
+msgstr "每個頁面都載入的腳本與樣式"
+
+#: src/Admin/Settings.php:1561
+msgid "Disable emoji scripts and styles"
+msgstr "停用表情符號腳本與樣式"
+
+#: src/Admin/Settings.php:1561
+msgid ""
+"Modern browsers draw emoji natively; only very old browsers lose the emoji "
+"images."
+msgstr "現代瀏覽器能原生繪製表情符號；只有非常老舊的瀏覽器會失去表情符號圖片。"
+
+#: src/Admin/Settings.php:1562
+msgid "Disable Dashicons for visitors who aren't logged in"
+msgstr "對未登入的訪客停用 Dashicons"
+
+#: src/Admin/Settings.php:1562
+msgid ""
+"Only needed if your theme or a plugin shows Dashicons icons on the public "
+"site."
+msgstr "僅在你的佈景主題或外掛在公開網站上顯示 Dashicons 圖示時才需要。"
+
+#: src/Admin/Settings.php:1563
+msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
+msgstr "移除區塊編輯器的前台樣式表 (wp-block-library)"
+
+#: src/Admin/Settings.php:1563
+msgid ""
+"Only for classic themes whose content does not use block styling. Block "
+"themes and block-built pages need these styles — test before enabling."
+msgstr ""
+"僅適用於內容不使用區塊樣式的傳統佈景主題。區塊佈景主題與以區塊建立的頁面需要"
+"這些樣式，啟用前請先測試。"
+
+#: src/Admin/Settings.php:1564
+msgid "Remove inline \"global styles\" and SVG duotone filters"
+msgstr "移除內嵌的「全域樣式」與 SVG duotone 濾鏡"
+
+#: src/Admin/Settings.php:1564
+msgid ""
+"Only for classic themes without theme.json. Block themes build their whole "
+"look from these styles — leave off there."
+msgstr ""
+"僅適用於沒有 theme.json 的傳統佈景主題。區塊佈景主題的整體外觀都由這些樣式建"
+"構，請勿在那裡開啟。"
+
+#: src/Admin/Settings.php:1565
+msgid "Remove jQuery Migrate"
+msgstr "移除 jQuery Migrate"
+
+#: src/Admin/Settings.php:1565
+msgid ""
+"Only needed if an old theme or plugin still uses jQuery functions that were "
+"removed from current jQuery. If something on the page breaks, switch it back "
+"off."
+msgstr ""
+"僅在舊的佈景主題或外掛仍使用目前 jQuery 已移除的函式時才需要。若頁面上有功能"
+"壞掉，請改回關閉。"
+
+#: src/Admin/Settings.php:1566
+msgid "Remove \"?ver=\" from script and style URLs"
+msgstr "從腳本與樣式 URL 中移除 \"?ver=\""
+
+#: src/Admin/Settings.php:1566
+msgid ""
+"Some caches and CDNs then store assets more aggressively, but browsers also "
+"no longer re-download a file automatically after a plugin or theme update — "
+"purge your cache after updates."
+msgstr ""
+"某些快取與 CDN 會因此更積極地儲存資源，但瀏覽器在外掛或佈景主題更新後也不再自"
+"動重新下載檔案，更新後請清除快取。"
+
+#: src/Admin/Settings.php:1567
+msgid "Block Google Maps scripts from loading"
+msgstr "阻止載入 Google Maps 腳本"
+
+#: src/Admin/Settings.php:1567
+msgid ""
+"Only needed if a theme or plugin shows a Google map. Use it when a plugin "
+"loads the Maps API on pages that have no map."
+msgstr ""
+"僅在佈景主題或外掛顯示 Google 地圖時才需要。當外掛在沒有地圖的頁面上載入 "
+"Maps API 時，請使用此選項。"
+
+#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+msgid "Images"
+msgstr "圖片"
+
+#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+msgid "Don't link inserted images to their attachment page"
+msgstr "不要將插入的圖片連結到其附件頁面"
+
+#: src/Admin/Settings.php:1570
+msgid ""
+"Stops images in content from linking to a thin attachment page. Only needed "
+"if you actually want visitors to land on attachment pages."
+msgstr ""
+"避免內容中的圖片連結到內容單薄的附件頁面。僅在你確實希望訪客進入附件頁面時才"
+"需要。"
+
+#: src/Admin/Settings.php:1572
+msgid "Features and endpoints"
+msgstr "功能與端點"
+
+#: src/Admin/Settings.php:1572
+msgid ""
+"Interfaces WordPress exposes by default; several are common attack targets."
+msgstr "WordPress 預設公開的介面；其中有幾個是常見的攻擊目標。"
+
+#: src/Admin/Settings.php:1573
+msgid "Disable XML-RPC"
+msgstr "停用 XML-RPC"
+
+#: src/Admin/Settings.php:1573
+msgid ""
+"Only needed for Jetpack, some old mobile/desktop publishing apps and "
+"pingbacks."
+msgstr "僅 Jetpack、部分舊式行動/桌面發佈應用程式與 Pingback 需要。"
+
+#: src/Admin/Settings.php:1574
+msgid "Disable self-pingbacks"
+msgstr "停用自我 Pingback"
+
+#: src/Admin/Settings.php:1574
+msgid ""
+"Linking to your own posts no longer pings them. There is rarely a reason to "
+"want those pings."
+msgstr "連結到自己的文章時不再向它們發送 ping。很少有理由需要這些 ping。"
+
+#: src/Admin/Settings.php:1575
+msgid "Disable RSS feeds entirely (visitors get a message instead)"
+msgstr "完全停用 RSS 摘要 (訪客會看到一則訊息)"
+
+#: src/Admin/Settings.php:1575
+msgid ""
+"Only needed if you want people or aggregators to subscribe to your content."
+msgstr "僅在你希望使用者或聚合器訂閱你的內容時才需要。"
+
+#: src/Admin/Settings.php:1576
+msgid "Restrict the REST API to logged-in users"
+msgstr "將 REST API 限制為已登入的使用者"
+
+#: src/Admin/Settings.php:1576
+msgid ""
+"Careful: many themes, page builders and the block editor itself rely on the "
+"REST API, including for visitors who aren't logged in — test thoroughly "
+"before relying on this in production. It also stops server-to-server "
+"callbacks that sign in with a secret of their own instead of a WordPress "
+"session; list those below."
+msgstr ""
+"注意：許多佈景主題、頁面編輯器以及區塊編輯器本身都依賴 REST API，包括對未登入"
+"的訪客也是如此，在正式環境依賴此設定前請徹底測試。它也會阻止使用自己的密鑰 "
+"(而非 WordPress 工作階段) 登入的伺服器對伺服器回呼，請在下方列出這些路由。"
+
+#: src/Admin/Settings.php:1577
+msgid "Routes that stay open"
+msgstr "保持開放的路由"
+
+#: src/Admin/Settings.php:1577
+msgid ""
+"One route per line, and everything below it stays reachable — wopcart/v1/"
+"connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
+"hreflang sync between your sites. Only routes listed here are open; "
+"everything else stays locked. Leave empty if nothing on this site is called "
+"from outside."
+msgstr ""
+"每行一個路由，其下的所有路由皆保持可存取，例如透過 WopCart 連接 Stripe 的 "
+"wopcart/v1/connect，或在你的網站之間同步 hreflang 的 slim-hreflang/v1/"
+"manifest。只有此處列出的路由會開放，其他一律鎖定。若此網站上沒有任何內容會從"
+"外部呼叫，請留空。"
+
+#: src/Admin/Settings.php:1578
+msgid "Disable application passwords"
+msgstr "停用應用程式密碼"
+
+#: src/Admin/Settings.php:1578
+msgid ""
+"Only needed if an app, script or integration logs in to the REST API with an "
+"application password (e.g. a headless front end or an automation tool)."
+msgstr ""
+"僅在應用程式、腳本或整合以應用程式密碼登入 REST API 時才需要 (例如無頭前端或"
+"自動化工具)。"
+
+#: src/Admin/Settings.php:1579
+msgid "Block username enumeration (?author=1 and the public REST user list)"
+msgstr "阻擋使用者名稱列舉 (?author=1 與公開的 REST 使用者清單)"
+
+#: src/Admin/Settings.php:1579
+msgid ""
+"Only needed if a front end or app reads author data from the public REST "
+"API. Author archive pages keep working at their normal URLs."
+msgstr ""
+"僅在前端或應用程式從公開 REST API 讀取作者資料時才需要。作者彙整頁面仍可在其"
+"一般網址正常運作。"
+
+#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+msgid "Show one neutral login error message"
+msgstr "顯示單一中性的登入錯誤訊息"
+
+#: src/Admin/Settings.php:1580
+msgid ""
+"Replaces \"unknown username\" / \"wrong password\" with a single message so "
+"the login form doesn't reveal which usernames exist."
+msgstr ""
+"以單一訊息取代「未知的使用者名稱」/「密碼錯誤」，讓登入表單不會洩漏哪些使用者"
+"名稱存在。"
+
+#: src/Admin/Settings.php:1582
+msgid "Comments"
+msgstr "留言"
+
+#: src/Admin/Settings.php:1583
+msgid ""
+"Disable comments sitewide (closes comments and pings, hides the Comments "
+"admin menu)"
+msgstr "全站停用留言 (關閉留言與 ping，並隱藏管理選單中的留言)"
+
+#: src/Admin/Settings.php:1583
+msgid ""
+"Only needed if your site has a discussion. Existing comments are kept in the "
+"database."
+msgstr "僅在你的網站有討論功能時才需要。現有留言會保留在資料庫中。"
+
+#: src/Admin/Settings.php:1584
+msgid "Show comment author names as plain text, without a link to their URL"
+msgstr "以純文字顯示留言者名稱，不連結到其網址"
+
+#: src/Admin/Settings.php:1584
+msgid ""
+"Takes away the main incentive for link-spam comments; commenters' links are "
+"only ever useful on a very open community blog."
+msgstr ""
+"移除了垃圾連結留言的主要誘因；留言者的連結只有在非常開放的社群部落格上才有"
+"用。"
+
+#: src/Admin/Settings.php:1586
+msgid "Database and admin load"
+msgstr "資料庫與後台負載"
+
+#: src/Admin/Settings.php:1587
+msgid "Post revisions to keep"
+msgstr "要保留的文章修訂版本數"
+
+#: src/Admin/Settings.php:1587
+msgid ""
+"Leave empty for WordPress' own default (unlimited). 0 disables revisions "
+"entirely — only do that if nobody ever needs to roll back an edit."
+msgstr ""
+"留空即使用 WordPress 自己的預設值 (無限制)。0 會完全停用修訂版本，只有在沒有"
+"人需要復原編輯時才這樣做。"
+
+#: src/Admin/Settings.php:1588
+msgid "Autosave interval (seconds)"
+msgstr "自動儲存間隔 (秒)"
+
+#: src/Admin/Settings.php:1588
+msgid "Leave empty for WordPress' own default (60 seconds)."
+msgstr "留空即使用 WordPress 自己的預設值 (60 秒)。"
+
+#: src/Admin/Settings.php:1591
+msgid "Heartbeat API"
+msgstr "Heartbeat API"
+
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1906
+msgid "Leave as-is"
+msgstr "維持現狀"
+
+#: src/Admin/Settings.php:1594
+msgid "Disable everywhere in wp-admin except the post editor"
+msgstr "在 wp-admin 中除文章編輯器外一律停用"
+
+#: src/Admin/Settings.php:1595
+msgid "Disable on the public site"
+msgstr "在公開網站上停用"
+
+#: src/Admin/Settings.php:1596
+msgid "Disable everywhere"
+msgstr "一律停用"
+
+#: src/Admin/Settings.php:1600
+msgid ""
+"The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
+"the dashboard widgets. Only needed in the editor: switching it off elsewhere "
+"saves server load, switching it off there too means no post-lock warning "
+"when two people edit the same post."
+msgstr ""
+"Heartbeat 會定時輪詢 admin-ajax.php，用於文章鎖定、自動儲存與儀表板小工具。只"
+"有編輯器需要它：在其他地方關閉可減輕伺服器負載，連編輯器也關閉的話，兩個人編"
+"輯同一篇文章時就不會出現文章鎖定警告。"
+
+#: src/Admin/Settings.php:1601
+msgid "Heartbeat frequency (seconds)"
+msgstr "Heartbeat 頻率 (秒)"
+
+#: src/Admin/Settings.php:1601
+msgid ""
+"Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
+"disabled above."
+msgstr "留空即使用 WordPress 自己的預設值。上方完全停用 Heartbeat 時會被忽略。"
+
+#: src/Admin/Settings.php:1602
+msgid ""
+"Remove the WordPress news, events and Quick Draft boxes from the dashboard"
+msgstr "從儀表板移除 WordPress 新聞、活動與快速草稿方塊"
+
+#: src/Admin/Settings.php:1602
+msgid ""
+"Only affects the admin dashboard; the boxes load external content on every "
+"dashboard visit."
+msgstr "僅影響管理儀表板；這些方塊在每次造訪儀表板時都會載入外部內容。"
+
+#: src/Admin/Settings.php:1605
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: src/Admin/Settings.php:1606
+msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
+msgstr "停用購物車片段 (wc-ajax=get_refreshed_fragments 請求)"
+
+#: src/Admin/Settings.php:1606
+msgid ""
+"Only needed if a mini-cart or cart counter must update live on every page "
+"without a reload."
+msgstr ""
+"僅在迷你購物車或購物車計數器必須在每個頁面不重新載入就即時更新時才需要。"
+
+#: src/Admin/Settings.php:1607
+msgid ""
+"Only load WooCommerce scripts/styles on shop, cart, checkout and account "
+"pages"
+msgstr "僅在商店、購物車、結帳與帳號頁面載入 WooCommerce 腳本/樣式"
+
+#: src/Admin/Settings.php:1607
+msgid ""
+"Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
+"buttons) on other pages."
+msgstr ""
+"僅在其他頁面使用 WooCommerce 區塊或短代碼 (例如加入購物車按鈕) 時才需要。"
+
+#: src/Admin/Settings.php:1622
+msgid ""
+"Response headers that tell browsers how to treat your pages. Each one can be "
+"switched on individually. Use \"Check headers now\" below the Save button to "
+"see what your site actually sends — including headers sent twice because a "
+"security plugin or the web server sends the same ones."
+msgstr ""
+"告訴瀏覽器如何處理你頁面的回應標頭。每一項都可以個別開啟。請使用「儲存」按鈕"
+"下方的「立即檢查標頭」，查看你的網站實際傳送了什麼，包括因為安全性外掛或網頁"
+"伺服器傳送相同標頭而被重複傳送的標頭。"
+
+#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+msgid "Send X-Content-Type-Options: nosniff"
+msgstr "傳送 X-Content-Type-Options: nosniff"
+
+#: src/Admin/Settings.php:1627
+msgid ""
+"Stops browsers from guessing a file's type against the declared Content-"
+"Type. Safe to enable on practically every site."
+msgstr ""
+"阻止瀏覽器依據宣告的 Content-Type 以外自行猜測檔案類型。幾乎所有網站都可安全"
+"開啟。"
+
+#: src/Admin/Settings.php:1630
+msgid "Send the Referrer-Policy header"
+msgstr "傳送 Referrer-Policy 標頭"
+
+#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
+#: src/Admin/Settings.php:1682
+msgid "Policy"
+msgstr "政策"
+
+#: src/Admin/Settings.php:1637
+msgid ""
+"How much of the page address is passed on when a visitor follows a link. "
+"\"strict-origin-when-cross-origin\" is the current browser default and a "
+"sensible choice; analytics or affiliate partners that need the full address "
+"on cross-site links may need a looser value."
+msgstr ""
+"訪客點擊連結時，要傳遞多少頁面網址。\"strict-origin-when-cross-origin\" 是目"
+"前瀏覽器的預設值，也是合理的選擇；需要在跨站連結上取得完整網址的分析或聯盟夥"
+"伴，可能需要較寬鬆的值。"
+
+#: src/Admin/Settings.php:1640
+msgid "Send the X-Frame-Options header"
+msgstr "傳送 X-Frame-Options 標頭"
+
+#: src/Admin/Settings.php:1645
+msgid "SAMEORIGIN (recommended)"
+msgstr "SAMEORIGIN (建議)"
+
+#: src/Admin/Settings.php:1646
+msgid "DENY"
+msgstr "DENY"
+
+#: src/Admin/Settings.php:1650
+msgid ""
+"Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
+"DENY blocks all framing, which also stops your own page builder's or "
+"customizer's preview from working on the front end."
+msgstr ""
+"防範點擊劫持 (clickjacking)。SAMEORIGIN 讓你自己的網站可以嵌入自身；DENY 會阻"
+"擋所有嵌入，這也會使你的頁面編輯器或訂製器的預覽在前台無法運作。"
+
+#: src/Admin/Settings.php:1653
+msgid "Send the Permissions-Policy header"
+msgstr "傳送 Permissions-Policy 標頭"
+
+#: src/Admin/Settings.php:1660
+msgid ""
+"Switches off browser features for your pages. The default turns off "
+"geolocation, camera and microphone — remove an entry if your site uses it "
+"(e.g. a store locator needs geolocation)."
+msgstr ""
+"為你的頁面關閉瀏覽器功能。預設會關閉地理位置、相機與麥克風，若你的網站有使用"
+"請移除該項目 (例如店家定位器需要地理位置)。"
+
+#: src/Admin/Settings.php:1663
+msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
+msgstr "傳送 Strict-Transport-Security 標頭 (僅透過 HTTPS 傳送)"
+
+#: src/Admin/Settings.php:1666
+msgid "max-age (seconds)"
+msgstr "max-age (秒)"
+
+#: src/Admin/Settings.php:1669
+msgid ""
+"How long browsers remember to use HTTPS only. 31536000 = one year "
+"(recommended once HTTPS works everywhere)."
+msgstr ""
+"瀏覽器記住僅使用 HTTPS 的時間長度。31536000 = 一年 (在 HTTPS 於各處都正常運作"
+"後建議使用)。"
+
+#: src/Admin/Settings.php:1671
+msgid "Include subdomains (includeSubDomains)"
+msgstr "包含子網域 (includeSubDomains)"
+
+#: src/Admin/Settings.php:1672
+msgid ""
+"Applies HSTS to every subdomain. Only enable it if every subdomain serves "
+"HTTPS."
+msgstr "將 HSTS 套用到每個子網域。僅在每個子網域都提供 HTTPS 時才開啟。"
+
+#: src/Admin/Settings.php:1673
+msgid "Allow preloading (preload)"
+msgstr "允許預先載入 (preload)"
+
+#: src/Admin/Settings.php:1674
+msgid ""
+"Marks the domain for the browsers' built-in HSTS list; needs "
+"includeSubDomains and a max-age of at least one year, and is hard to undo — "
+"submit the domain at hstspreload.org afterwards. HSTS itself is cached by "
+"browsers for the whole max-age, so make sure HTTPS works sitewide first."
+msgstr ""
+"將網域標記到瀏覽器內建的 HSTS 清單；需要 includeSubDomains 與至少一年的 max-"
+"age，且很難復原，之後請在 hstspreload.org 提交該網域。HSTS 本身會被瀏覽器快取"
+"整個 max-age 期間，因此請先確定全站的 HTTPS 都正常運作。"
+
+#: src/Admin/Settings.php:1677
+msgid ""
+"Send the Content-Security-Policy header (public pages only, never wp-admin "
+"or the login screen)"
+msgstr ""
+"傳送 Content-Security-Policy 標頭 (僅限公開頁面，絕不包含 wp-admin 或登入畫"
+"面)"
+
+#: src/Admin/Settings.php:1678
+msgid "Report-only mode (recommended while tuning)"
+msgstr "僅回報模式 (調校期間建議使用)"
+
+#: src/Admin/Settings.php:1679
+msgid ""
+"In report-only mode the browser only logs violations in its developer "
+"console and blocks nothing. Switch it off once you have confirmed that "
+"nothing on your site is reported."
+msgstr ""
+"在僅回報模式下，瀏覽器只會在開發人員主控台記錄違規，不會阻擋任何內容。確認網"
+"站上沒有任何項目被回報後，請將其關閉。"
+
+#: src/Admin/Settings.php:1685
+msgid ""
+"The default suits a typical WordPress site (inline scripts/styles allowed, "
+"https images and embeds). Add the hosts you really load from, e.g. "
+"fonts.googleapis.com in style-src and fonts.gstatic.com in font-src for "
+"Google Fonts, or your analytics and video providers."
+msgstr ""
+"預設值適合一般的 WordPress 網站 (允許內嵌腳本/樣式、https 圖片與嵌入內容)。請"
+"加入你實際載入內容的主機，例如使用 Google Fonts 時在 style-src 中加入 "
+"fonts.googleapis.com、在 font-src 中加入 fonts.gstatic.com，或加入你的分析與"
+"影片供應商。"
+
+#: src/Admin/Settings.php:1689
+msgid "Static files (CSS, JavaScript, images, fonts)"
+msgstr "靜態檔案 (CSS、JavaScript、圖片、字型)"
+
+#: src/Admin/Settings.php:1690
+msgid ""
+"The headers above are sent by PHP, but the web server answers CSS, "
+"JavaScript, WebP and other images, fonts and media files on its own, without "
+"running PHP — so they never get these headers. Switch this on to send the "
+"headers above (except the Content-Security-Policy, which only governs pages) "
+"with those files too."
+msgstr ""
+"上述標頭是由 PHP 傳送的，但網頁伺服器會自行回應 CSS、JavaScript、WebP 與其他"
+"圖片、字型和媒體檔案，不會執行 PHP，因此這些檔案永遠不會有這些標頭。開啟此項"
+"後，也會隨這些檔案傳送上述標頭 (Content-Security-Policy 除外，它只管理頁面)。"
+
+#: src/Admin/Settings.php:1692
+msgid "Also send the headers above with static files"
+msgstr "同時隨靜態檔案傳送上述標頭"
+
+#: src/Admin/Settings.php:1693
+msgid ""
+"This needs web-server configuration. On Apache and LiteSpeed the rules are "
+"written to .htaccess with the button below the Save button; on nginx you "
+"copy the shown block into the server configuration. Save the checkbox first."
+msgstr ""
+"這需要網頁伺服器設定。在 Apache 與 LiteSpeed 上，規則會透過「儲存」按鈕下方的"
+"按鈕寫入 .htaccess；在 nginx 上，請將顯示的區塊複製到伺服器設定中。請先儲存此"
+"核取方塊。"
+
+#: src/Admin/Settings.php:1704
+msgid "Check headers now"
+msgstr "立即檢查標頭"
+
+#: src/Admin/Settings.php:1736
+msgid "Home page"
+msgstr "首頁"
+
+#: src/Admin/Settings.php:1760
+msgid ""
+"The check requests your home page and one stylesheet, one script and one "
+"image from the server itself; a CDN or caching layer in front of the site "
+"may add or remove headers that this request does or doesn't see. For pages "
+"only one of the two CSP rows is expected to be sent; static files never get "
+"a CSP from this plugin."
+msgstr ""
+"檢查會向伺服器本身請求你的首頁，以及一個樣式表、一個腳本和一張圖片；網站前方"
+"的 CDN 或快取層可能會新增或移除此請求看得到或看不到的標頭。對於頁面，預期只會"
+"傳送兩個 CSP 列中的其中一個；靜態檔案永遠不會從本外掛取得 CSP。"
+
+#: src/Admin/Settings.php:1774
+msgid "Stylesheet (CSS)"
+msgstr "樣式表 (CSS)"
+
+#: src/Admin/Settings.php:1775
+msgid "Script (JavaScript)"
+msgstr "腳本 (JavaScript)"
+
+#: src/Admin/Settings.php:1776
+msgid "Image (WebP, PNG, JPEG)"
+msgstr "圖片 (WebP、PNG、JPEG)"
+
+#: src/Admin/Settings.php:1806
+msgid "Header"
+msgstr "標頭"
+
+#: src/Admin/Settings.php:1806
+msgid "Value sent"
+msgstr "傳送的值"
+
+#: src/Admin/Settings.php:1811
+msgid "sent, as configured"
+msgstr "已依設定傳送"
+
+#: src/Admin/Settings.php:1814
+msgid "sent more than once — another plugin or the server sends it too"
+msgstr "傳送了不只一次，另一個外掛或伺服器也會傳送它"
+
+#: src/Admin/Settings.php:1817
+msgid ""
+"arrives with a different value than configured — a CDN, proxy or the web "
+"server replaces it"
+msgstr "送達時的值與設定不同，由 CDN、代理伺服器或網頁伺服器取代"
+
+#: src/Admin/Settings.php:1820
+msgid "configured, but not arriving — a cache or the server strips it"
+msgstr "已設定但未送達，由快取或伺服器移除"
+
+#: src/Admin/Settings.php:1823
+msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
+msgstr "已傳送，但不是由本外掛傳送 (另一個外掛、伺服器或 CDN)"
+
+#: src/Admin/Settings.php:1826
+msgid "not configured, not sent"
+msgstr "未設定，未傳送"
+
+#: src/Admin/Settings.php:1842
+msgid "Headers for static files"
+msgstr "靜態檔案的標頭"
+
+#: src/Admin/Settings.php:1845
+msgid ""
+"Switched off. Tick \"Also send the headers above with static files\", save, "
+"and the rules for CSS, JavaScript, WebP and other files appear here."
+msgstr ""
+"已關閉。請勾選「同時隨靜態檔案傳送上述標頭」並儲存，CSS、JavaScript、WebP 與"
+"其他檔案的規則就會顯示在這裡。"
+
+#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
+msgid ".htaccess updated."
+msgstr ".htaccess 已更新。"
+
+#: src/Admin/Settings.php:1863
+msgid ""
+"None of the headers above is switched on, so there is nothing to send with "
+"static files."
+msgstr "上方沒有任何標頭已開啟，因此沒有可隨靜態檔案傳送的內容。"
+
+#: src/Admin/Settings.php:1868
+msgid ""
+"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+"in .htaccess (together with the Server tab's compression and caching rules). "
+"Needs mod_headers, which most hosts have."
+msgstr ""
+"Apache/LiteSpeed：這些規則是本外掛在 .htaccess 中維護的區塊的一部分 (與「伺服"
+"器」分頁的壓縮與快取規則一起)。需要 mod_headers，大多數主機都有。"
+
+#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1977
+msgid "Apply to .htaccess"
+msgstr "套用到 .htaccess"
+
+#: src/Admin/Settings.php:1879
+msgid ""
+"This server does not look like Apache or LiteSpeed, so .htaccess has no "
+"effect. For nginx, add this block to the server configuration and reload "
+"nginx. Note that nginx drops the headers of the surrounding block inside a "
+"location with its own add_header, so repeat any others here (for example "
+"Cache-Control)."
+msgstr ""
+"此伺服器看起來不是 Apache 或 LiteSpeed，因此 .htaccess 沒有作用。對於 nginx，"
+"請將此區塊加入伺服器設定並重新載入 nginx。請注意，nginx 在帶有自己 "
+"add_header 的 location 內會捨棄外層區塊的標頭，因此請在此重複其他標頭 (例如 "
+"Cache-Control)。"
+
+#: src/Admin/Settings.php:1889
+msgid "Redirects & URL normalization"
+msgstr "轉址與 URL 正規化"
+
+#: src/Admin/Settings.php:1891
+msgid "Redirect HTTP to HTTPS"
+msgstr "將 HTTP 轉址到 HTTPS"
+
+#: src/Admin/Settings.php:1894
+msgid "WWW ↔ non-WWW"
+msgstr "WWW ↔ 非 WWW"
+
+#: src/Admin/Settings.php:1897
+msgid "Redirect to www."
+msgstr "轉址到 www."
+
+#: src/Admin/Settings.php:1898
+msgid "Redirect to the bare domain (non-www)"
+msgstr "轉址到不含 www 的網域 (非 www)"
+
+#: src/Admin/Settings.php:1904
+msgid "Trailing slash"
+msgstr "結尾斜線"
+
+#: src/Admin/Settings.php:1907
+msgid "Force a trailing slash"
+msgstr "強制加上結尾斜線"
+
+#: src/Admin/Settings.php:1908
+msgid "Remove the trailing slash"
+msgstr "移除結尾斜線"
+
+#: src/Admin/Settings.php:1912
+msgid "Collapse duplicate slashes in the URL path"
+msgstr "合併 URL 路徑中重複的斜線"
+
+#: src/Admin/Settings.php:1914
+msgid "Response headers"
+msgstr "回應標頭"
+
+#. translators: %s: link to the Security Headers page.
+#: src/Admin/Settings.php:1919
+#, php-format
+msgid ""
+"X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
+"Policy, HSTS and the Content-Security-Policy are configured on their own "
+"page: %s."
+msgstr ""
+"X-Content-Type-Options、X-Frame-Options、Referrer-Policy、Permissions-"
+"Policy、HSTS 與 Content-Security-Policy 在各自的頁面中設定：%s。"
+
+#: src/Admin/Settings.php:1923
+msgid "Send Access-Control-Allow-Origin (CORS)"
+msgstr "傳送 Access-Control-Allow-Origin (CORS)"
+
+#: src/Admin/Settings.php:1924
+msgid "Allowed origin"
+msgstr "允許的來源"
+
+#: src/Admin/Settings.php:1924
+msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
+msgstr "例如 https://example.com (留空則完全不傳送 CORS 標頭)"
+
+#: src/Admin/Settings.php:1925
+msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
+msgstr "允許上傳 WebP、AVIF、WOFF/WOFF2 與 JSON 檔案"
+
+#: src/Admin/Settings.php:1927
+msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
+msgstr "Gzip、Brotli、瀏覽器快取、防盜連與目錄瀏覽"
+
+#: src/Admin/Settings.php:1927
+msgid ""
+"these need actual web-server configuration, not just a PHP hook — see below "
+"the Save button for how they're applied."
+msgstr ""
+"這些需要實際的網頁伺服器設定，而不只是 PHP 掛鉤，套用方式請見「儲存」按鈕下"
+"方。"
+
+#: src/Admin/Settings.php:1929
+msgid "Gzip compression"
+msgstr "Gzip 壓縮"
+
+#: src/Admin/Settings.php:1930
+msgid "Brotli compression (only takes effect if the server supports it)"
+msgstr "Brotli 壓縮 (僅在伺服器支援時才會生效)"
+
+#: src/Admin/Settings.php:1931
+msgid "Browser caching (Expires / Cache-Control) for static assets"
+msgstr "靜態資源的瀏覽器快取 (Expires / Cache-Control)"
+
+#: src/Admin/Settings.php:1932
+msgid "Hotlink protection for images"
+msgstr "圖片防盜連"
+
+#: src/Admin/Settings.php:1933
+msgid "Disable directory browsing (Options -Indexes)"
+msgstr "停用目錄瀏覽 (Options -Indexes)"
+
+#: src/Admin/Settings.php:1949
+msgid ""
+"This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
+"effect here (this is normal on Nginx). Paste the rules below into your "
+"server's own configuration and reload it instead — this plugin can't do that "
+"part for you."
+msgstr ""
+"此伺服器看起來不是 Apache 或 LiteSpeed，因此 .htaccess 在這裡沒有作用 (這在 "
+"Nginx 上是正常的)。請改將下方的規則貼到伺服器自己的設定中並重新載入，這部分本"
+"外掛無法代勞。"
+
+#: src/Admin/Settings.php:1951
+msgid ""
+"Writes the rules below into a marked block in this site's .htaccess (only "
+"that block is ever touched), using the checkboxes above — save them first, "
+"then apply."
+msgstr ""
+"依據上方的核取方塊，將下方規則寫入此網站 .htaccess 中標記的區塊 (只會動到該區"
+"塊)，請先儲存核取方塊，再套用。"
+
+#: src/Admin/Settings.php:1970
+msgid ""
+"(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
+"first.)"
+msgstr "(目前沒有啟用任何以 .htaccess 為基礎的開關，請先儲存上方的核取方塊。)"
+
+#: src/Crawl/IndexNow.php:133
+msgid "Publish/update"
+msgstr "發佈/更新"
+
+#. translators: %d: HTTP status code returned by the IndexNow endpoint.
+#: src/Crawl/IndexNow.php:249
+#, php-format
+msgid "IndexNow responded with HTTP %d."
+msgstr "IndexNow 回應了 HTTP %d。"
+
+#: src/Crawl/Redirects.php:81
+msgid "This content is no longer available."
+msgstr "此內容已不再提供。"
+
+#. translators: %s: detected hostname.
+#: src/Crawl/StagingProtection.php:123
+#, php-format
+msgid ""
+"Cyrus SEO Toolkit: \"%s\" looks like a staging or development site. If it "
+"is, search engines could index it and compete with your real site."
+msgstr ""
+"Cyrus SEO Toolkit：「%s」看起來是測試或開發網站。若是如此，搜尋引擎可能會將它"
+"編入索引，並與你的正式網站競爭。"
+
+#: src/Crawl/StagingProtection.php:131
+msgid "Noindex this entire site now"
+msgstr "立即將整個網站設為 noindex"
+
+#: src/Crawl/StagingProtection.php:133
+msgid "Dismiss (this is fine)"
+msgstr "關閉 (沒有問題)"
+
+#: src/Frontend/Blocks.php:74
+msgid "Add item"
+msgstr "新增項目"
+
+#: src/Frontend/Blocks.php:79
+msgid "Choose image"
+msgstr "選擇圖片"
+
+#: src/Frontend/Blocks.php:80
+msgid "Shown on the page and added to the structured data (JSON-LD)."
+msgstr "顯示在頁面上，並加入結構化資料 (JSON-LD)。"
+
+#: src/Frontend/Blocks.php:90
+msgid "The trail from the home page to the current page."
+msgstr "從首頁到目前頁面的路徑。"
+
+#: src/Import/Batch.php:349
+msgid "Redirects were found but are not migrated by this plugin."
+msgstr "找到了轉址，但本外掛不會遷移它們。"
+
+#: src/Meta/TitleDescription.php:278
+msgid "Page not found"
+msgstr "找不到頁面"
+
+#. translators: %d: page number.
+#: src/Meta/TitleDescription.php:283
+#, php-format
+msgid "Page %d"
+msgstr "第 %d 頁"
+
+#: src/Performance/Htaccess.php:196
+msgid ""
+"This server doesn't appear to be Apache or LiteSpeed — .htaccess has no "
+"effect here. Use the shown snippet in your server's own configuration "
+"instead."
+msgstr ""
+"此伺服器看起來不是 Apache 或 LiteSpeed，.htaccess 在這裡沒有作用。請改在伺服"
+"器自己的設定中使用所顯示的程式碼片段。"
+
+#: src/Performance/Htaccess.php:207
+msgid ""
+".htaccess doesn't exist and its directory isn't writable by PHP — create the "
+"file manually and try again."
+msgstr ".htaccess 不存在，且其目錄無法由 PHP 寫入，請手動建立檔案後再試一次。"
+
+#: src/Performance/Htaccess.php:213
+msgid ""
+".htaccess isn't writable by PHP — fix its file permissions and try again."
+msgstr "PHP 無法寫入 .htaccess，請修正其檔案權限後再試一次。"
+
+#: src/Performance/Htaccess.php:225
+msgid "Writing to .htaccess failed for an unknown reason."
+msgstr "因未知原因，寫入 .htaccess 失敗。"
+
+#: src/Performance/Optimizations.php:557
+msgid "No feed available, please visit our homepage."
+msgstr "沒有可用的摘要，請前往我們的首頁。"
+
+#: src/Performance/Optimizations.php:615
+msgid "The REST API is restricted to logged-in users on this site."
+msgstr "此網站的 REST API 僅限已登入的使用者使用。"
+
+#: src/Performance/Optimizations.php:798
+msgid "The username or password is incorrect."
+msgstr "使用者名稱或密碼不正確。"
+
+#. translators: %d: HTTP status code.
+#: src/Performance/ResourceHintScanner.php:75
+#, php-format
+msgid "The homepage returned HTTP %d."
+msgstr "首頁傳回了 HTTP %d。"
+
+#: src/Schema/ContentTypes.php:51
+msgid "FAQ (structured data)"
+msgstr "FAQ (結構化資料)"
+
+#: src/Schema/ContentTypes.php:52
+msgid "Questions and answers, shown on the page and marked up as FAQ."
+msgstr "問題與答案，顯示在頁面上並標記為 FAQ。"
+
+#: src/Schema/ContentTypes.php:55
+msgid "Questions and answers"
+msgstr "問題與答案"
+
+#: src/Schema/ContentTypes.php:60
+msgid "How-to (structured data)"
+msgstr "How-to (結構化資料)"
+
+#: src/Schema/ContentTypes.php:61
+msgid "Step-by-step instructions, shown on the page and marked up as HowTo."
+msgstr "逐步說明，顯示在頁面上並標記為 HowTo。"
+
+#: src/Schema/ContentTypes.php:65 src/Schema/ContentTypes.php:80
+#: src/Schema/ContentTypes.php:99
+msgid "Short description"
+msgstr "簡短說明"
+
+#: src/Schema/ContentTypes.php:67
+msgid "Total time (minutes)"
+msgstr "總時間 (分鐘)"
+
+#: src/Schema/ContentTypes.php:68 src/Schema/ContentTypes.php:1154
+msgid "Materials"
+msgstr "材料"
+
+#: src/Schema/ContentTypes.php:69 src/Schema/ContentTypes.php:1157
+msgid "Tools"
+msgstr "工具"
+
+#: src/Schema/ContentTypes.php:70 src/Schema/ContentTypes.php:1160
+msgid "Steps"
+msgstr "步驟"
+
+#: src/Schema/ContentTypes.php:70 src/Schema/ContentTypes.php:89
+msgid "One step per entry, in order."
+msgstr "每個項目一個步驟，依序排列。"
+
+#: src/Schema/ContentTypes.php:75
+msgid "Recipe (structured data)"
+msgstr "食譜 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:76
+msgid "A recipe card, shown on the page and marked up as Recipe."
+msgstr "食譜卡片，顯示在頁面上並標記為 Recipe。"
+
+#: src/Schema/ContentTypes.php:79
+msgid "Recipe name"
+msgstr "食譜名稱"
+
+#: src/Schema/ContentTypes.php:82
+msgid "Preparation time (minutes)"
+msgstr "準備時間 (分鐘)"
+
+#: src/Schema/ContentTypes.php:83
+msgid "Cooking time (minutes)"
+msgstr "烹調時間 (分鐘)"
+
+#: src/Schema/ContentTypes.php:84
+msgid "Yield"
+msgstr "份量"
+
+#: src/Schema/ContentTypes.php:84
+msgid "e.g. 4 servings"
+msgstr "例如 4 人份"
+
+#: src/Schema/ContentTypes.php:85 src/Schema/ContentTypes.php:218
+msgid "Category"
+msgstr "分類"
+
+#: src/Schema/ContentTypes.php:85
+msgid "e.g. Main course"
+msgstr "例如 主菜"
+
+#: src/Schema/ContentTypes.php:86 src/Schema/ExtraContentTypes.php:335
+msgid "Cuisine"
+msgstr "菜系"
+
+#: src/Schema/ContentTypes.php:86 src/Schema/ExtraContentTypes.php:335
+msgid "e.g. Italian"
+msgstr "例如 義式"
+
+#: src/Schema/ContentTypes.php:87
+msgid "Calories per serving"
+msgstr "每份熱量"
+
+#: src/Schema/ContentTypes.php:87
+msgid "e.g. 320 calories"
+msgstr "例如 320 大卡"
+
+#: src/Schema/ContentTypes.php:88 src/Schema/ContentTypes.php:1189
+msgid "Ingredients"
+msgstr "食材"
+
+#: src/Schema/ContentTypes.php:89 src/Schema/ContentTypes.php:1192
+msgid "Instructions"
+msgstr "做法"
+
+#: src/Schema/ContentTypes.php:94
+msgid "Event (structured data)"
+msgstr "活動 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:95
+msgid ""
+"Date, place and tickets of an event, shown on the page and marked up as "
+"Event."
+msgstr "活動的日期、地點與票券，顯示在頁面上並標記為 Event。"
+
+#: src/Schema/ContentTypes.php:98 src/Schema/ExtraContentTypes.php:1351
+msgid "Event name"
+msgstr "活動名稱"
+
+#: src/Schema/ContentTypes.php:100 src/Schema/ContentTypes.php:1210
+#: src/Schema/ExtraContentTypes.php:1356
+msgid "Starts"
+msgstr "開始"
+
+#: src/Schema/ContentTypes.php:101 src/Schema/ContentTypes.php:1211
+#: src/Schema/ExtraContentTypes.php:1357
+msgid "Ends"
+msgstr "結束"
+
+#: src/Schema/ContentTypes.php:108 src/Schema/ExtraContentTypes.php:1364
+msgid "Scheduled"
+msgstr "已排定"
+
+#: src/Schema/ContentTypes.php:109 src/Schema/ExtraContentTypes.php:1365
+msgid "Cancelled"
+msgstr "已取消"
+
+#: src/Schema/ContentTypes.php:110 src/Schema/ExtraContentTypes.php:1366
+msgid "Postponed"
+msgstr "已延期"
+
+#: src/Schema/ContentTypes.php:111 src/Schema/ExtraContentTypes.php:1367
+msgid "Rescheduled"
+msgstr "已改期"
+
+#: src/Schema/ContentTypes.php:112
+msgid "Moved online"
+msgstr "改為線上"
+
+#: src/Schema/ContentTypes.php:118
+msgid "Attendance"
+msgstr "參與方式"
+
+#: src/Schema/ContentTypes.php:122
+msgid "In person"
+msgstr "實體"
+
+#: src/Schema/ContentTypes.php:123 src/Schema/ContentTypes.php:1213
+msgid "Online"
+msgstr "線上"
+
+#: src/Schema/ContentTypes.php:124
+msgid "In person and online"
+msgstr "實體與線上"
+
+#: src/Schema/ContentTypes.php:128 src/Schema/ExtraContentTypes.php:1371
+msgid "Venue name"
+msgstr "場地名稱"
+
+#: src/Schema/ContentTypes.php:129 src/Schema/ExtraContentTypes.php:1372
+msgid "Venue address"
+msgstr "場地地址"
+
+#: src/Schema/ContentTypes.php:130
+msgid "Online link"
+msgstr "線上連結"
+
+#: src/Schema/ContentTypes.php:131 src/Schema/ContentTypes.php:1214
+msgid "Organizer"
+msgstr "主辦單位"
+
+#: src/Schema/ContentTypes.php:132
+msgid "Organizer website"
+msgstr "主辦單位網站"
+
+#: src/Schema/ContentTypes.php:134 src/Schema/ExtraContentTypes.php:1374
+msgid "Ticket price"
+msgstr "票價"
+
+#: src/Schema/ContentTypes.php:134 src/Schema/ExtraContentTypes.php:1374
+msgid "e.g. 25 (0 for free)"
+msgstr "例如 25 (免費請填 0)"
+
+#: src/Schema/ContentTypes.php:135 src/Schema/ContentTypes.php:240
+#: src/Schema/ExtraContentTypes.php:80 src/Schema/ExtraContentTypes.php:181
+#: src/Schema/ExtraContentTypes.php:373 src/Schema/ExtraContentTypes.php:658
+#: src/Schema/ExtraContentTypes.php:731 src/Schema/ExtraContentTypes.php:931
+#: src/Schema/ExtraContentTypes.php:1127 src/Schema/ExtraContentTypes.php:1249
+#: src/Schema/ExtraContentTypes.php:1375
+msgid "Currency"
+msgstr "貨幣"
+
+#: src/Schema/ContentTypes.php:136 src/Schema/ExtraContentTypes.php:1376
+msgid "Ticket link"
+msgstr "購票連結"
+
+#: src/Schema/ContentTypes.php:141
+msgid "Job posting (structured data)"
+msgstr "職缺 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:142
+msgid "A job ad, shown on the page and marked up as JobPosting."
+msgstr "職缺廣告，顯示在頁面上並標記為 JobPosting。"
+
+#: src/Schema/ContentTypes.php:145 src/Schema/ExtraContentTypes.php:235
+#: src/Schema/ExtraContentTypes.php:1084
+msgid "Job title"
+msgstr "職稱"
+
+#: src/Schema/ContentTypes.php:146
+msgid "Job description"
+msgstr "職缺說明"
+
+#: src/Schema/ContentTypes.php:147
+msgid "Posted on"
+msgstr "刊登日期"
+
+#: src/Schema/ContentTypes.php:148 src/Schema/ContentTypes.php:1248
+msgid "Apply until"
+msgstr "應徵截止日"
+
+#: src/Schema/ContentTypes.php:151
+msgid "Employment type"
+msgstr "僱用類型"
+
+#: src/Schema/ContentTypes.php:155
+msgid "Full time"
+msgstr "全職"
+
+#: src/Schema/ContentTypes.php:156
+msgid "Part time"
+msgstr "兼職"
+
+#: src/Schema/ContentTypes.php:157
+msgid "Contractor"
+msgstr "約聘"
+
+#: src/Schema/ContentTypes.php:158
+msgid "Temporary"
+msgstr "臨時"
+
+#: src/Schema/ContentTypes.php:159
+msgid "Internship"
+msgstr "實習"
+
+#: src/Schema/ContentTypes.php:160
+msgid "Volunteer"
+msgstr "志工"
+
+#: src/Schema/ContentTypes.php:161
+msgid "Per diem"
+msgstr "按日計酬"
+
+#: src/Schema/ContentTypes.php:162 src/Schema/ExtraContentTypes.php:123
+msgid "Other"
+msgstr "其他"
+
+#: src/Schema/ContentTypes.php:166
+msgid "Hiring company"
+msgstr "徵才公司"
+
+#: src/Schema/ContentTypes.php:167
+msgid "Company website"
+msgstr "公司網站"
+
+#: src/Schema/ContentTypes.php:168
+msgid "Company logo"
+msgstr "公司標誌"
+
+#: src/Schema/ContentTypes.php:169
+msgid "Fully remote"
+msgstr "完全遠端"
+
+#: src/Schema/ContentTypes.php:173 src/Schema/ExtraContentTypes.php:1559
+msgid "State / region"
+msgstr "州/省/地區"
+
+#: src/Schema/ContentTypes.php:174 src/Schema/ExtraContentTypes.php:245
+#: src/Schema/ExtraContentTypes.php:1560
+msgid "Country (2-letter code)"
+msgstr "國家/地區 (2 個字母代碼)"
+
+#: src/Schema/ContentTypes.php:175
+msgid "Salary from"
+msgstr "薪資下限"
+
+#: src/Schema/ContentTypes.php:176
+msgid "Salary up to"
+msgstr "薪資上限"
+
+#: src/Schema/ContentTypes.php:177
+msgid "Salary currency"
+msgstr "薪資貨幣"
+
+#: src/Schema/ContentTypes.php:180 src/Schema/ExtraContentTypes.php:1130
+msgid "Salary per"
+msgstr "薪資週期"
+
+#: src/Schema/ContentTypes.php:184 src/Schema/ExtraContentTypes.php:1134
+msgid "Year"
+msgstr "年"
+
+#: src/Schema/ContentTypes.php:185 src/Schema/ExtraContentTypes.php:1135
+msgid "Month"
+msgstr "月"
+
+#: src/Schema/ContentTypes.php:186 src/Schema/ExtraContentTypes.php:1136
+msgid "Week"
+msgstr "週"
+
+#: src/Schema/ContentTypes.php:187 src/Schema/ExtraContentTypes.php:1137
+msgid "Day"
+msgstr "日"
+
+#: src/Schema/ContentTypes.php:188 src/Schema/ExtraContentTypes.php:1138
+msgid "Hour"
+msgstr "小時"
+
+#: src/Schema/ContentTypes.php:192
+msgid "Application link"
+msgstr "應徵連結"
+
+#: src/Schema/ContentTypes.php:197
+msgid "Course (structured data)"
+msgstr "課程 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:198
+msgid "A course or training, shown on the page and marked up as Course."
+msgstr "課程或培訓，顯示在頁面上並標記為 Course。"
+
+#: src/Schema/ContentTypes.php:201
+msgid "Course name"
+msgstr "課程名稱"
+
+#: src/Schema/ContentTypes.php:203 src/Schema/ContentTypes.php:1264
+#: src/Schema/ExtraContentTypes.php:369 src/Schema/ExtraContentTypes.php:1311
+msgid "Provider"
+msgstr "提供者"
+
+#: src/Schema/ContentTypes.php:204 src/Schema/ExtraContentTypes.php:370
+#: src/Schema/ExtraContentTypes.php:1312
+msgid "Provider website"
+msgstr "提供者網站"
+
+#: src/Schema/ContentTypes.php:209
+msgid "Software (structured data)"
+msgstr "軟體 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:210
+msgid ""
+"An app or program, shown on the page and marked up as SoftwareApplication."
+msgstr "應用程式或程式，顯示在頁面上並標記為 SoftwareApplication。"
+
+#: src/Schema/ContentTypes.php:213 src/Schema/ExtraContentTypes.php:72
+#: src/Schema/ExtraContentTypes.php:234 src/Schema/ExtraContentTypes.php:276
+#: src/Schema/ExtraContentTypes.php:327 src/Schema/ExtraContentTypes.php:365
+#: src/Schema/ExtraContentTypes.php:411 src/Schema/ExtraContentTypes.php:494
+#: src/Schema/ExtraContentTypes.php:942 src/Schema/ExtraContentTypes.php:1047
+#: src/Schema/ExtraContentTypes.php:1080 src/Schema/ExtraContentTypes.php:1177
+#: src/Schema/ExtraContentTypes.php:1247 src/Schema/ExtraContentTypes.php:1307
+#: src/Schema/ExtraContentTypes.php:1415
+msgid "Name"
+msgstr "名稱"
+
+#: src/Schema/ContentTypes.php:222
+msgid "Business"
+msgstr "商務"
+
+#: src/Schema/ContentTypes.php:223
+msgid "Developer tools"
+msgstr "開發人員工具"
+
+#: src/Schema/ContentTypes.php:224
+msgid "Design"
+msgstr "設計"
+
+#: src/Schema/ContentTypes.php:225
+msgid "Education"
+msgstr "教育"
+
+#: src/Schema/ContentTypes.php:226
+msgid "Entertainment"
+msgstr "娛樂"
+
+#: src/Schema/ContentTypes.php:227
+msgid "Finance"
+msgstr "財經"
+
+#: src/Schema/ContentTypes.php:228
+msgid "Game"
+msgstr "遊戲"
+
+#: src/Schema/ContentTypes.php:229
+msgid "Health"
+msgstr "健康"
+
+#: src/Schema/ContentTypes.php:230
+msgid "Lifestyle"
+msgstr "生活風格"
+
+#: src/Schema/ContentTypes.php:231
+msgid "Multimedia"
+msgstr "多媒體"
+
+#: src/Schema/ContentTypes.php:232
+msgid "Security"
+msgstr "安全性"
+
+#: src/Schema/ContentTypes.php:233
+msgid "Shopping"
+msgstr "購物"
+
+#: src/Schema/ContentTypes.php:234
+msgid "Utilities"
+msgstr "工具程式"
+
+#: src/Schema/ContentTypes.php:238 src/Schema/ContentTypes.php:1281
+msgid "Operating system"
+msgstr "作業系統"
+
+#: src/Schema/ContentTypes.php:239 src/Schema/ContentTypes.php:1215
+#: src/Schema/ContentTypes.php:1282 src/Schema/ExtraContentTypes.php:79
+#: src/Schema/ExtraContentTypes.php:180 src/Schema/ExtraContentTypes.php:372
+#: src/Schema/ExtraContentTypes.php:657 src/Schema/ExtraContentTypes.php:730
+#: src/Schema/ExtraContentTypes.php:930
+msgid "Price"
+msgstr "價格"
+
+#: src/Schema/ContentTypes.php:239 src/Schema/ExtraContentTypes.php:79
+msgid "0 for free"
+msgstr "免費請填 0"
+
+#: src/Schema/ContentTypes.php:241 src/Schema/ExtraContentTypes.php:501
+msgid "Download link"
+msgstr "下載連結"
+
+#: src/Schema/ContentTypes.php:242 src/Schema/ExtraContentTypes.php:84
+#: src/Schema/ExtraContentTypes.php:970
+msgid "Average rating"
+msgstr "平均評分"
+
+#: src/Schema/ContentTypes.php:242
+msgid ""
+"Only if you really collect ratings — never invent them. Google shows a rich "
+"result for software only with a rating or review."
+msgstr ""
+"僅在你確實蒐集評分時才填寫，切勿自行編造。Google 只有在有評分或評論時，才會為"
+"軟體顯示豐富結果。"
+
+#: src/Schema/ContentTypes.php:243 src/Schema/ExtraContentTypes.php:85
+#: src/Schema/ExtraContentTypes.php:971
+msgid "Number of ratings"
+msgstr "評分數量"
+
+#: src/Schema/ContentTypes.php:248
+msgid "Video (structured data)"
+msgstr "影片 (結構化資料)"
+
+#: src/Schema/ContentTypes.php:249
+msgid ""
+"A video with its details, shown on the page and marked up as VideoObject."
+msgstr "含詳細資料的影片，顯示在頁面上並標記為 VideoObject。"
+
+#: src/Schema/ContentTypes.php:254
+msgid "Thumbnail"
+msgstr "縮圖"
+
+#: src/Schema/ContentTypes.php:255 src/Schema/ExtraContentTypes.php:130
+#: src/Schema/ExtraContentTypes.php:164 src/Schema/ExtraContentTypes.php:463
+#: src/Schema/ExtraContentTypes.php:499 src/Schema/ExtraContentTypes.php:603
+#: src/Schema/ExtraContentTypes.php:783 src/Schema/ExtraContentTypes.php:1454
+msgid "Published"
+msgstr "發佈時間"
+
+#: src/Schema/ContentTypes.php:256
+msgid "Video file URL"
+msgstr "影片檔案 URL"
+
+#: src/Schema/ContentTypes.php:257
+msgid "Embed URL"
+msgstr "嵌入 URL"
+
+#: src/Schema/ContentTypes.php:257
+msgid "e.g. https://www.youtube.com/embed/… — shown as the player."
+msgstr "例如 https://www.youtube.com/embed/… ，會顯示為播放器。"
+
+#: src/Schema/ContentTypes.php:258
+msgid "Length (seconds)"
+msgstr "長度 (秒)"
+
+#: src/Schema/ContentTypes.php:259
+msgid "Live stream"
+msgstr "直播"
+
+#: src/Schema/ContentTypes.php:259
+msgid "Marks the page as a live broadcast (BroadcastEvent)."
+msgstr "將此頁面標記為直播 (BroadcastEvent)。"
+
+#: src/Schema/ContentTypes.php:260
+msgid "Live stream starts"
+msgstr "直播開始時間"
+
+#: src/Schema/ContentTypes.php:261
+msgid "Live stream ends"
+msgstr "直播結束時間"
+
+#: src/Schema/ContentTypes.php:1151
+msgid "Time:"
+msgstr "時間："
+
+#: src/Schema/ContentTypes.php:1174
+msgid "Prep:"
+msgstr "準備："
+
+#: src/Schema/ContentTypes.php:1175
+msgid "Cook:"
+msgstr "烹調："
+
+#: src/Schema/ContentTypes.php:1176
+msgid "Yield:"
+msgstr "份量："
+
+#: src/Schema/ContentTypes.php:1177
+msgid "Calories:"
+msgstr "熱量："
+
+#: src/Schema/ContentTypes.php:1204 src/Schema/ContentTypes.php:1216
+msgid "Tickets"
+msgstr "票券"
+
+#: src/Schema/ContentTypes.php:1212
+msgid "Venue"
+msgstr "場地"
+
+#: src/Schema/ContentTypes.php:1229
+msgid "Remote"
+msgstr "遠端"
+
+#: src/Schema/ContentTypes.php:1239
+msgid "Apply now"
+msgstr "立即應徵"
+
+#: src/Schema/ContentTypes.php:1243 src/Schema/ExtraContentTypes.php:284
+msgid "Company"
+msgstr "公司"
+
+#: src/Schema/ContentTypes.php:1244
+msgid "Location"
+msgstr "地點"
+
+#: src/Schema/ContentTypes.php:1246
+msgid "Salary"
+msgstr "薪資"
+
+#: src/Schema/ContentTypes.php:1247 src/Schema/ExtraContentTypes.php:887
+msgid "Posted"
+msgstr "刊登日期"
+
+#: src/Schema/ContentTypes.php:1275 src/Schema/ContentTypes.php:1284
+msgid "Download"
+msgstr "下載"
+
+#: src/Schema/ContentTypes.php:1283 src/Schema/ExtraContentTypes.php:131
+msgid "Rating"
+msgstr "評分"
+
+#: src/Schema/ExtraContentTypes.php:68
+msgid "Product (structured data)"
+msgstr "商品 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:69
+msgid ""
+"A product with price and availability, shown on the page and marked up as "
+"Product."
+msgstr "含價格與庫存狀態的商品，顯示在頁面上並標記為 Product。"
+
+#: src/Schema/ExtraContentTypes.php:76
+msgid "SKU"
+msgstr "SKU"
+
+#: src/Schema/ExtraContentTypes.php:77
+msgid "GTIN / EAN"
+msgstr "GTIN / EAN"
+
+#: src/Schema/ExtraContentTypes.php:78
+msgid "Manufacturer part number"
+msgstr "製造商零件編號"
+
+#: src/Schema/ExtraContentTypes.php:81
+msgid "Availability"
+msgstr "供貨狀態"
+
+#: src/Schema/ExtraContentTypes.php:82 src/Schema/ExtraContentTypes.php:729
+msgid "Condition"
+msgstr "狀況"
+
+#: src/Schema/ExtraContentTypes.php:83 src/Schema/ExtraContentTypes.php:182
+msgid "Buy link"
+msgstr "購買連結"
+
+#: src/Schema/ExtraContentTypes.php:102
+msgid "Review (structured data)"
+msgstr "評論 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:103
+msgid ""
+"Your own review of a product, book, film or business, marked up as Review."
+msgstr "你自己對商品、書籍、電影或商家的評論，標記為 Review。"
+
+#: src/Schema/ExtraContentTypes.php:106 src/Schema/ExtraContentTypes.php:883
+msgid "Headline"
+msgstr "標題"
+
+#: src/Schema/ExtraContentTypes.php:109
+msgid "What is reviewed"
+msgstr "評論對象"
+
+#: src/Schema/ExtraContentTypes.php:113
+msgid "Product"
+msgstr "商品"
+
+#: src/Schema/ExtraContentTypes.php:114
+msgid "Book"
+msgstr "書籍"
+
+#: src/Schema/ExtraContentTypes.php:115
+msgid "Movie"
+msgstr "電影"
+
+#: src/Schema/ExtraContentTypes.php:116 src/Schema/LocalBusinessTypes.php:43
+msgid "Restaurant"
+msgstr "餐廳"
+
+#: src/Schema/ExtraContentTypes.php:117
+msgid "Local business"
+msgstr "在地商家"
+
+#: src/Schema/ExtraContentTypes.php:118
+msgid "Organization"
+msgstr "組織"
+
+#: src/Schema/ExtraContentTypes.php:119
+msgid "Software"
+msgstr "軟體"
+
+#: src/Schema/ExtraContentTypes.php:120
+msgid "Course"
+msgstr "課程"
+
+#: src/Schema/ExtraContentTypes.php:121
+msgid "Event"
+msgstr "活動"
+
+#: src/Schema/ExtraContentTypes.php:122
+msgid "Recipe"
+msgstr "食譜"
+
+#: src/Schema/ExtraContentTypes.php:127
+msgid "Name of the reviewed item"
+msgstr "被評論項目的名稱"
+
+#: src/Schema/ExtraContentTypes.php:128
+msgid "Review text"
+msgstr "評論內容"
+
+#: src/Schema/ExtraContentTypes.php:129
+msgid "Reviewer"
+msgstr "評論者"
+
+#: src/Schema/ExtraContentTypes.php:131
+msgid "Your own verdict for this item, for example 4 out of 5."
+msgstr "你對此項目的個人評價，例如 5 分中的 4 分。"
+
+#: src/Schema/ExtraContentTypes.php:132
+msgid "Best possible rating"
+msgstr "最高評分"
+
+#: src/Schema/ExtraContentTypes.php:154
+msgid "Book (structured data)"
+msgstr "書籍 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:155
+msgid "A book with author and publisher, marked up as Book."
+msgstr "含作者與出版社的書籍，標記為 Book。"
+
+#: src/Schema/ExtraContentTypes.php:160 src/Schema/ExtraContentTypes.php:460
+#: src/Schema/ExtraContentTypes.php:807
+msgid "Cover"
+msgstr "封面"
+
+#: src/Schema/ExtraContentTypes.php:161 src/Schema/ExtraContentTypes.php:782
+#: src/Schema/ExtraContentTypes.php:885
+msgid "Author"
+msgstr "作者"
+
+#: src/Schema/ExtraContentTypes.php:162
+msgid "ISBN"
+msgstr "ISBN"
+
+#: src/Schema/ExtraContentTypes.php:163
+msgid "Publisher"
+msgstr "出版社"
+
+#: src/Schema/ExtraContentTypes.php:165
+msgid "Number of pages"
+msgstr "頁數"
+
+#: src/Schema/ExtraContentTypes.php:168
+msgid "Format"
+msgstr "格式"
+
+#: src/Schema/ExtraContentTypes.php:172
+msgid "Hardcover"
+msgstr "精裝本"
+
+#: src/Schema/ExtraContentTypes.php:173
+msgid "Paperback"
+msgstr "平裝本"
+
+#: src/Schema/ExtraContentTypes.php:174
+msgid "E-book"
+msgstr "電子書"
+
+#: src/Schema/ExtraContentTypes.php:175
+msgid "Audiobook"
+msgstr "有聲書"
+
+#: src/Schema/ExtraContentTypes.php:179 src/Schema/ExtraContentTypes.php:781
+#: src/Schema/ExtraContentTypes.php:1050 src/Schema/ExtraContentTypes.php:1283
+#: src/Schema/ExtraContentTypes.php:1509
+msgid "Language (code)"
+msgstr "語言 (代碼)"
+
+#: src/Schema/ExtraContentTypes.php:201
+msgid "Movie (structured data)"
+msgstr "電影 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:202
+msgid "A film with director and cast, marked up as Movie."
+msgstr "含導演與演員陣容的電影，標記為 Movie。"
+
+#: src/Schema/ExtraContentTypes.php:207 src/Schema/ExtraContentTypes.php:1275
+msgid "Poster"
+msgstr "海報"
+
+#: src/Schema/ExtraContentTypes.php:208
+msgid "Director"
+msgstr "導演"
+
+#: src/Schema/ExtraContentTypes.php:209 src/Schema/ExtraContentTypes.php:1278
+msgid "Cast"
+msgstr "演員陣容"
+
+#: src/Schema/ExtraContentTypes.php:210 src/Schema/ExtraContentTypes.php:808
+msgid "Release date"
+msgstr "上映日期"
+
+#: src/Schema/ExtraContentTypes.php:211 src/Schema/ExtraContentTypes.php:462
+msgid "Length (minutes)"
+msgstr "片長 (分鐘)"
+
+#: src/Schema/ExtraContentTypes.php:212 src/Schema/ExtraContentTypes.php:809
+#: src/Schema/ExtraContentTypes.php:1276
+msgid "Genre"
+msgstr "類型"
+
+#: src/Schema/ExtraContentTypes.php:213 src/Schema/ExtraContentTypes.php:1282
+msgid "Age rating"
+msgstr "分級"
+
+#: src/Schema/ExtraContentTypes.php:230
+msgid "Person (structured data)"
+msgstr "人物 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:231
+msgid "A person with job title and profiles, marked up as Person."
+msgstr "含職稱與個人檔案的人物，標記為 Person。"
+
+#: src/Schema/ExtraContentTypes.php:237 src/Schema/ExtraContentTypes.php:1083
+msgid "Photo"
+msgstr "照片"
+
+#: src/Schema/ExtraContentTypes.php:238
+msgid "Employer"
+msgstr "雇主"
+
+#: src/Schema/ExtraContentTypes.php:239 src/Schema/ExtraContentTypes.php:295
+#: src/Schema/ExtraContentTypes.php:331
+msgid "Website"
+msgstr "網站"
+
+#: src/Schema/ExtraContentTypes.php:240 src/Schema/ExtraContentTypes.php:301
+#: src/Schema/ExtraContentTypes.php:1085
+msgid "Profiles on other sites"
+msgstr "其他網站上的個人檔案"
+
+#: src/Schema/ExtraContentTypes.php:240 src/Schema/ExtraContentTypes.php:301
+#: src/Schema/ExtraContentTypes.php:1085
+msgid "One address per entry, for example a LinkedIn or Wikipedia page."
+msgstr "每個項目一個網址，例如 LinkedIn 或維基百科頁面。"
+
+#: src/Schema/ExtraContentTypes.php:241
+msgid "Topics"
+msgstr "主題"
+
+#: src/Schema/ExtraContentTypes.php:242 src/Schema/ExtraContentTypes.php:299
+#: src/Schema/ExtraContentTypes.php:333
+msgid "Email"
+msgstr "電子郵件"
+
+#: src/Schema/ExtraContentTypes.php:243 src/Schema/ExtraContentTypes.php:300
+#: src/Schema/ExtraContentTypes.php:332 src/Schema/ExtraContentTypes.php:430
+msgid "Phone"
+msgstr "電話"
+
+#: src/Schema/ExtraContentTypes.php:271
+msgid "Organization (structured data)"
+msgstr "組織 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:272
+msgid ""
+"A company, club or institution with contact details, marked up as "
+"Organization."
+msgstr "含聯絡資訊的公司、社團或機構，標記為 Organization。"
+
+#: src/Schema/ExtraContentTypes.php:279
+msgid "Kind of organization"
+msgstr "組織類型"
+
+#: src/Schema/ExtraContentTypes.php:283
+msgid "Organization (generic)"
+msgstr "組織 (通用)"
+
+#: src/Schema/ExtraContentTypes.php:285
+msgid "Non-profit"
+msgstr "非營利組織"
+
+#: src/Schema/ExtraContentTypes.php:286
+msgid "School or university"
+msgstr "學校或大學"
+
+#: src/Schema/ExtraContentTypes.php:287
+msgid "Government body"
+msgstr "政府機關"
+
+#: src/Schema/ExtraContentTypes.php:288 src/Schema/LocalBusinessTypes.php:89
+msgid "Sports club"
+msgstr "運動俱樂部"
+
+#: src/Schema/ExtraContentTypes.php:289
+msgid "Medical organization"
+msgstr "醫療機構"
+
+#: src/Schema/ExtraContentTypes.php:293
+msgid "Legal name"
+msgstr "法定名稱"
+
+#: src/Schema/ExtraContentTypes.php:296
+msgid "Logo"
+msgstr "標誌"
+
+#: src/Schema/ExtraContentTypes.php:297
+msgid "Founded"
+msgstr "成立時間"
+
+#: src/Schema/ExtraContentTypes.php:298
+msgid "VAT ID"
+msgstr "統一編號 / VAT ID"
+
+#: src/Schema/ExtraContentTypes.php:322
+msgid "Local business (structured data)"
+msgstr "在地商家 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:323
+msgid ""
+"A shop, restaurant or practice with address and opening hours, marked up as "
+"LocalBusiness."
+msgstr "含地址與營業時間的商店、餐廳或診所，標記為 LocalBusiness。"
+
+#: src/Schema/ExtraContentTypes.php:334
+msgid "Price range"
+msgstr "價格範圍"
+
+#: src/Schema/ExtraContentTypes.php:336 src/Schema/ExtraContentTypes.php:431
+msgid "One entry per line, for example Mo-Fr 09:00-18:00."
+msgstr "每行一個項目，例如 Mo-Fr 09:00-18:00。"
+
+#: src/Schema/ExtraContentTypes.php:361
+msgid "Service (structured data)"
+msgstr "服務 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:362
+msgid "A service you offer, with provider and area, marked up as Service."
+msgstr "你提供的服務，含提供者與服務範圍，標記為 Service。"
+
+#: src/Schema/ExtraContentTypes.php:366
+msgid "Kind of service"
+msgstr "服務類型"
+
+#: src/Schema/ExtraContentTypes.php:371
+msgid "Area served"
+msgstr "服務範圍"
+
+#: src/Schema/ExtraContentTypes.php:371
+msgid "e.g. Berlin"
+msgstr "例如 台北"
+
+#: src/Schema/ExtraContentTypes.php:374
+msgid "Order or contact link"
+msgstr "訂購或聯絡連結"
+
+#: src/Schema/ExtraContentTypes.php:406
+msgid "Place (structured data)"
+msgstr "地點 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:407
+msgid "A place or sight with address and opening hours, marked up as Place."
+msgstr "含地址與營業時間的地點或景點，標記為 Place。"
+
+#: src/Schema/ExtraContentTypes.php:414
+msgid "Kind of place"
+msgstr "地點類型"
+
+#: src/Schema/ExtraContentTypes.php:418
+msgid "Place (generic)"
+msgstr "地點 (通用)"
+
+#: src/Schema/ExtraContentTypes.php:419
+msgid "Tourist attraction"
+msgstr "觀光景點"
+
+#: src/Schema/ExtraContentTypes.php:420
+msgid "Park"
+msgstr "公園"
+
+#: src/Schema/ExtraContentTypes.php:421
+msgid "Museum"
+msgstr "博物館"
+
+#: src/Schema/ExtraContentTypes.php:422
+msgid "Landmark"
+msgstr "地標"
+
+#: src/Schema/ExtraContentTypes.php:423
+msgid "Beach"
+msgstr "海灘"
+
+#: src/Schema/ExtraContentTypes.php:424
+msgid "Playground"
+msgstr "遊樂場"
+
+#: src/Schema/ExtraContentTypes.php:432
+msgid "Free to visit"
+msgstr "免費參觀"
+
+#: src/Schema/ExtraContentTypes.php:454
+msgid "Podcast episode (structured data)"
+msgstr "Podcast 單集 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:455
+msgid "One episode of a podcast with its audio, marked up as PodcastEpisode."
+msgstr "含音訊的 Podcast 單集，標記為 PodcastEpisode。"
+
+#: src/Schema/ExtraContentTypes.php:458
+msgid "Episode title"
+msgstr "單集標題"
+
+#: src/Schema/ExtraContentTypes.php:461
+msgid "Audio file URL"
+msgstr "音訊檔案 URL"
+
+#: src/Schema/ExtraContentTypes.php:464
+msgid "Episode number"
+msgstr "單集編號"
+
+#: src/Schema/ExtraContentTypes.php:465
+msgid "Podcast name"
+msgstr "Podcast 名稱"
+
+#: src/Schema/ExtraContentTypes.php:466
+msgid "Podcast website"
+msgstr "Podcast 網站"
+
+#: src/Schema/ExtraContentTypes.php:490
+msgid "Dataset (structured data)"
+msgstr "資料集 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:491
+msgid "A downloadable data set with licence and creator, marked up as Dataset."
+msgstr "含授權與建立者的可下載資料集，標記為 Dataset。"
+
+#: src/Schema/ExtraContentTypes.php:496 src/Schema/ExtraContentTypes.php:860
+msgid "Creator"
+msgstr "建立者"
+
+#: src/Schema/ExtraContentTypes.php:497
+msgid "Creator website"
+msgstr "建立者網站"
+
+#: src/Schema/ExtraContentTypes.php:498 src/Schema/ExtraContentTypes.php:863
+#: src/Schema/ExtraContentTypes.php:1460
+msgid "Licence link"
+msgstr "授權連結"
+
+#: src/Schema/ExtraContentTypes.php:500 src/Schema/ExtraContentTypes.php:1459
+msgid "Keywords"
+msgstr "關鍵字"
+
+#: src/Schema/ExtraContentTypes.php:502
+msgid "File format"
+msgstr "檔案格式"
+
+#: src/Schema/ExtraContentTypes.php:503
+msgid "Period covered"
+msgstr "涵蓋期間"
+
+#: src/Schema/ExtraContentTypes.php:504
+msgid "Region covered"
+msgstr "涵蓋地區"
+
+#: src/Schema/ExtraContentTypes.php:538
+msgid "Question and answer page (structured data)"
+msgstr "問答頁面 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:539
+msgid "One question with its accepted answer, marked up as QAPage."
+msgstr "一個問題與其被接受的答案，標記為 QAPage。"
+
+#: src/Schema/ExtraContentTypes.php:543
+msgid "Question details"
+msgstr "問題詳細資料"
+
+#: src/Schema/ExtraContentTypes.php:544
+msgid "Asked by"
+msgstr "提問者"
+
+#: src/Schema/ExtraContentTypes.php:545
+msgid "Asked on"
+msgstr "提問時間"
+
+#: src/Schema/ExtraContentTypes.php:547
+msgid "Answered by"
+msgstr "回答者"
+
+#: src/Schema/ExtraContentTypes.php:548
+msgid "Answered on"
+msgstr "回答時間"
+
+#: src/Schema/ExtraContentTypes.php:549
+msgid "Upvotes of the answer"
+msgstr "答案的讚數"
+
+#: src/Schema/ExtraContentTypes.php:580
+msgid "Fact check (structured data)"
+msgstr "事實查核 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:581
+msgid "A fact check of a claim with a verdict, marked up as ClaimReview."
+msgstr "對某項主張的事實查核與結論，標記為 ClaimReview。"
+
+#: src/Schema/ExtraContentTypes.php:584
+msgid "Claim that was checked"
+msgstr "被查核的主張"
+
+#: src/Schema/ExtraContentTypes.php:585
+msgid "Who made the claim"
+msgstr "提出主張的人"
+
+#: src/Schema/ExtraContentTypes.php:586
+msgid "Claim made on"
+msgstr "主張提出日期"
+
+#: src/Schema/ExtraContentTypes.php:587
+msgid "Verdict"
+msgstr "結論"
+
+#: src/Schema/ExtraContentTypes.php:587
+msgid "e.g. False"
+msgstr "例如 錯誤"
+
+#: src/Schema/ExtraContentTypes.php:590
+msgid "Verdict on a scale"
+msgstr "分級結論"
+
+#: src/Schema/ExtraContentTypes.php:594
+msgid "1 – false"
+msgstr "1 – 錯誤"
+
+#: src/Schema/ExtraContentTypes.php:595
+msgid "2 – mostly false"
+msgstr "2 – 大致錯誤"
+
+#: src/Schema/ExtraContentTypes.php:596
+msgid "3 – mixed"
+msgstr "3 – 部分正確"
+
+#: src/Schema/ExtraContentTypes.php:597
+msgid "4 – mostly true"
+msgstr "4 – 大致正確"
+
+#: src/Schema/ExtraContentTypes.php:598
+msgid "5 – true"
+msgstr "5 – 正確"
+
+#: src/Schema/ExtraContentTypes.php:602
+msgid "Fact-checking organization"
+msgstr "事實查核機構"
+
+#: src/Schema/ExtraContentTypes.php:636
+msgid "Property listing (structured data)"
+msgstr "房產刊登 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:637
+msgid "A flat or house for sale or rent, marked up as RealEstateListing."
+msgstr "出售或出租的公寓或房屋，標記為 RealEstateListing。"
+
+#: src/Schema/ExtraContentTypes.php:646
+msgid "Kind of property"
+msgstr "房產類型"
+
+#: src/Schema/ExtraContentTypes.php:650
+msgid "Apartment"
+msgstr "公寓"
+
+#: src/Schema/ExtraContentTypes.php:651
+msgid "House"
+msgstr "房屋"
+
+#: src/Schema/ExtraContentTypes.php:652
+msgid "Single-family home"
+msgstr "獨棟住宅"
+
+#: src/Schema/ExtraContentTypes.php:653
+msgid "Room"
+msgstr "房間"
+
+#: src/Schema/ExtraContentTypes.php:659 src/Schema/ExtraContentTypes.php:963
+msgid "Living area (m²)"
+msgstr "居住面積 (m²)"
+
+#: src/Schema/ExtraContentTypes.php:660
+msgid "Rooms"
+msgstr "房間數"
+
+#: src/Schema/ExtraContentTypes.php:661
+msgid "Listed on"
+msgstr "刊登日期"
+
+#: src/Schema/ExtraContentTypes.php:701
+msgid "Vehicle (structured data)"
+msgstr "車輛 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:702
+msgid "A car or motorbike for sale, marked up as Vehicle."
+msgstr "待售的汽車或機車，標記為 Vehicle。"
+
+#: src/Schema/ExtraContentTypes.php:708
+msgid "Kind of vehicle"
+msgstr "車輛類型"
+
+#: src/Schema/ExtraContentTypes.php:712
+msgid "Car"
+msgstr "汽車"
+
+#: src/Schema/ExtraContentTypes.php:713
+msgid "Motorcycle"
+msgstr "機車"
+
+#: src/Schema/ExtraContentTypes.php:714
+msgid "Bus or coach"
+msgstr "巴士或客車"
+
+#: src/Schema/ExtraContentTypes.php:715
+msgid "Moped"
+msgstr "輕型機車"
+
+#: src/Schema/ExtraContentTypes.php:721
+msgid "Make"
+msgstr "廠牌"
+
+#: src/Schema/ExtraContentTypes.php:722
+msgid "Model"
+msgstr "車型"
+
+#: src/Schema/ExtraContentTypes.php:723
+msgid "Model year"
+msgstr "年式"
+
+#: src/Schema/ExtraContentTypes.php:724
+msgid "Mileage (km)"
+msgstr "里程 (公里)"
+
+#: src/Schema/ExtraContentTypes.php:725
+msgid "Fuel"
+msgstr "燃料"
+
+#: src/Schema/ExtraContentTypes.php:726
+msgid "Transmission"
+msgstr "變速箱"
+
+#: src/Schema/ExtraContentTypes.php:727
+msgid "Colour"
+msgstr "顏色"
+
+#: src/Schema/ExtraContentTypes.php:728
+msgid "Vehicle identification number"
+msgstr "車輛識別碼"
+
+#: src/Schema/ExtraContentTypes.php:732
+msgid "Link to the offer"
+msgstr "優惠連結"
+
+#: src/Schema/ExtraContentTypes.php:770
+msgid "Learning resource (structured data)"
+msgstr "學習資源 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:771
+msgid "A tutorial, worksheet or lesson, marked up as LearningResource."
+msgstr "教學課程、練習單或課堂，標記為 LearningResource。"
+
+#: src/Schema/ExtraContentTypes.php:777
+msgid "Kind of resource"
+msgstr "資源類型"
+
+#: src/Schema/ExtraContentTypes.php:777
+msgid "e.g. Tutorial, Worksheet"
+msgstr "例如 教學課程、練習單"
+
+#: src/Schema/ExtraContentTypes.php:778 src/Schema/ExtraContentTypes.php:1020
+msgid "Level"
+msgstr "程度"
+
+#: src/Schema/ExtraContentTypes.php:778 src/Schema/ExtraContentTypes.php:1020
+msgid "e.g. Beginner"
+msgstr "例如 初學者"
+
+#: src/Schema/ExtraContentTypes.php:779
+msgid "What it teaches"
+msgstr "教授內容"
+
+#: src/Schema/ExtraContentTypes.php:780
+msgid "Time needed (minutes)"
+msgstr "所需時間 (分鐘)"
+
+#: src/Schema/ExtraContentTypes.php:801
+msgid "Music album (structured data)"
+msgstr "音樂專輯 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:802
+msgid "An album with artist and release date, marked up as MusicAlbum."
+msgstr "含演出者與發行日期的專輯，標記為 MusicAlbum。"
+
+#: src/Schema/ExtraContentTypes.php:805
+msgid "Album title"
+msgstr "專輯標題"
+
+#: src/Schema/ExtraContentTypes.php:806
+msgid "Artist"
+msgstr "演出者"
+
+#: src/Schema/ExtraContentTypes.php:810
+msgid "Tracks"
+msgstr "曲目"
+
+#: src/Schema/ExtraContentTypes.php:810
+msgid "One track per entry, in order."
+msgstr "每個項目一首曲目，依序排列。"
+
+#: src/Schema/ExtraContentTypes.php:811
+msgid "Listen or buy link"
+msgstr "收聽或購買連結"
+
+#: src/Schema/ExtraContentTypes.php:826
+msgid "List of items (structured data)"
+msgstr "項目清單 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:827
+msgid "A ranking or collection such as \"Top 10\", marked up as ItemList."
+msgstr "排行榜或「十大」之類的合集，標記為 ItemList。"
+
+#: src/Schema/ExtraContentTypes.php:830
+msgid "List title"
+msgstr "清單標題"
+
+#: src/Schema/ExtraContentTypes.php:834
+msgid "Entries"
+msgstr "項目"
+
+#: src/Schema/ExtraContentTypes.php:838
+msgid ""
+"One entry per line in the form: Name | address of its page. The address is "
+"optional."
+msgstr "每行一個項目，格式為：名稱 | 其頁面網址。網址為選填。"
+
+#: src/Schema/ExtraContentTypes.php:841
+msgid "Numbered ranking"
+msgstr "編號排行榜"
+
+#: src/Schema/ExtraContentTypes.php:854
+msgid "Licensable image (structured data)"
+msgstr "可授權圖片 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:855
+msgid ""
+"An image with creator, credit and licence, so search engines can show a "
+"\"Licensable\" badge."
+msgstr "含建立者、出處與授權的圖片，讓搜尋引擎能顯示「可授權」標章。"
+
+#: src/Schema/ExtraContentTypes.php:861
+msgid "Credit line"
+msgstr "出處標示"
+
+#: src/Schema/ExtraContentTypes.php:862
+msgid "Copyright notice"
+msgstr "著作權聲明"
+
+#: src/Schema/ExtraContentTypes.php:864
+msgid "Page where the image can be licensed"
+msgstr "可取得圖片授權的頁面"
+
+#: src/Schema/ExtraContentTypes.php:879
+msgid "Forum post (structured data)"
+msgstr "論壇貼文 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:880
+msgid ""
+"A post from a forum or community thread, marked up as DiscussionForumPosting."
+msgstr "來自論壇或社群討論串的貼文，標記為 DiscussionForumPosting。"
+
+#: src/Schema/ExtraContentTypes.php:884
+msgid "Post text"
+msgstr "貼文內容"
+
+#: src/Schema/ExtraContentTypes.php:886
+msgid "Author profile"
+msgstr "作者個人檔案"
+
+#: src/Schema/ExtraContentTypes.php:888
+msgid "Number of replies"
+msgstr "回覆數"
+
+#: src/Schema/ExtraContentTypes.php:937
+msgid "Holiday rental (structured data)"
+msgstr "度假租屋 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:938
+msgid ""
+"A holiday home or apartment with rooms and amenities, marked up as "
+"VacationRental."
+msgstr "含房間與設施的度假屋或公寓，標記為 VacationRental。"
+
+#: src/Schema/ExtraContentTypes.php:944
+msgid "Main image"
+msgstr "主要圖片"
+
+#: src/Schema/ExtraContentTypes.php:945
+msgid "More images"
+msgstr "更多圖片"
+
+#: src/Schema/ExtraContentTypes.php:945
+msgid ""
+"One image address per entry. Google asks for several photos of the property."
+msgstr "每個項目一個圖片網址。Google 要求提供數張房產照片。"
+
+#: src/Schema/ExtraContentTypes.php:946
+msgid "Your own listing ID"
+msgstr "你自己的刊登編號"
+
+#: src/Schema/ExtraContentTypes.php:947
+msgid "Brand or platform"
+msgstr "品牌或平台"
+
+#: src/Schema/ExtraContentTypes.php:950
+msgid "Rented as"
+msgstr "出租方式"
+
+#: src/Schema/ExtraContentTypes.php:954
+msgid "Entire place"
+msgstr "整套房源"
+
+#: src/Schema/ExtraContentTypes.php:955
+msgid "Private room"
+msgstr "獨立房間"
+
+#: src/Schema/ExtraContentTypes.php:956
+msgid "Shared room"
+msgstr "共用房間"
+
+#: src/Schema/ExtraContentTypes.php:960
+msgid "Maximum guests"
+msgstr "最多住客數"
+
+#: src/Schema/ExtraContentTypes.php:961
+msgid "Bedrooms"
+msgstr "臥室"
+
+#: src/Schema/ExtraContentTypes.php:962
+msgid "Bathrooms"
+msgstr "浴室"
+
+#: src/Schema/ExtraContentTypes.php:964
+msgid "Amenities"
+msgstr "設施"
+
+#: src/Schema/ExtraContentTypes.php:964
+msgid "For example: Wi-Fi, Pool, Parking."
+msgstr "例如：Wi-Fi、游泳池、停車位。"
+
+#: src/Schema/ExtraContentTypes.php:1014
+msgid "Quiz with flashcards (structured data)"
+msgstr "含字卡的測驗 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1015
+msgid "Flashcards for learning, marked up as Quiz."
+msgstr "用於學習的字卡，標記為 Quiz。"
+
+#: src/Schema/ExtraContentTypes.php:1019
+msgid "Subject"
+msgstr "主題"
+
+#: src/Schema/ExtraContentTypes.php:1019
+msgid "e.g. Photosynthesis"
+msgstr "例如 光合作用"
+
+#: src/Schema/ExtraContentTypes.php:1021
+msgid "What it tests"
+msgstr "測驗內容"
+
+#: src/Schema/ExtraContentTypes.php:1024
+msgid "Flashcards"
+msgstr "字卡"
+
+#: src/Schema/ExtraContentTypes.php:1028
+msgid "One card per entry in the form: front | back."
+msgstr "每個項目一張卡片，格式為：正面 | 背面。"
+
+#: src/Schema/ExtraContentTypes.php:1043
+msgid "Math solver (structured data)"
+msgstr "數學解題器 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1044
+msgid "A tool that solves maths problems, marked up as MathSolver."
+msgstr "解數學問題的工具，標記為 MathSolver。"
+
+#: src/Schema/ExtraContentTypes.php:1048
+msgid "Address of the solver"
+msgstr "解題器的網址"
+
+#: src/Schema/ExtraContentTypes.php:1049
+msgid "Page with usage information"
+msgstr "含使用說明的頁面"
+
+#: src/Schema/ExtraContentTypes.php:1051
+msgid "Address pattern for a problem"
+msgstr "問題的網址模式"
+
+#: src/Schema/ExtraContentTypes.php:1051
+msgid ""
+"The address that solves one problem, with {math_expression_string} where the "
+"problem goes, for example https://example.com/solve?"
+"q={math_expression_string}"
+msgstr ""
+"解決單一問題的網址，問題所在位置使用 {math_expression_string}，例如 https://"
+"example.com/solve?q={math_expression_string}"
+
+#: src/Schema/ExtraContentTypes.php:1052
+msgid "Kinds of problems"
+msgstr "問題類型"
+
+#: src/Schema/ExtraContentTypes.php:1052
+msgid "For example: Quadratic equation, Derivative."
+msgstr "例如：一元二次方程式、導數。"
+
+#: src/Schema/ExtraContentTypes.php:1076
+msgid "Profile page (structured data)"
+msgstr "個人檔案頁面 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1077
+msgid "The page of one person or creator, marked up as ProfilePage."
+msgstr "單一人物或創作者的頁面，標記為 ProfilePage。"
+
+#: src/Schema/ExtraContentTypes.php:1081
+msgid "Nickname or handle"
+msgstr "暱稱或帳號名稱"
+
+#: src/Schema/ExtraContentTypes.php:1086
+msgid "Number of followers"
+msgstr "追蹤者人數"
+
+#: src/Schema/ExtraContentTypes.php:1087
+msgid "Profile created"
+msgstr "個人檔案建立時間"
+
+#: src/Schema/ExtraContentTypes.php:1088
+msgid "Profile last changed"
+msgstr "個人檔案最後變更時間"
+
+#: src/Schema/ExtraContentTypes.php:1120
+msgid "Estimated salary (structured data)"
+msgstr "預估薪資 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1121
+msgid "The usual pay for an occupation in a place, marked up as Occupation."
+msgstr "某地某職業的一般薪資，標記為 Occupation。"
+
+#: src/Schema/ExtraContentTypes.php:1124
+msgid "Occupation"
+msgstr "職業"
+
+#: src/Schema/ExtraContentTypes.php:1126
+msgid "City or region"
+msgstr "城市或地區"
+
+#: src/Schema/ExtraContentTypes.php:1142
+msgid "Lowest 10 %"
+msgstr "最低 10 %"
+
+#: src/Schema/ExtraContentTypes.php:1143
+msgid "Lowest 25 %"
+msgstr "最低 25 %"
+
+#: src/Schema/ExtraContentTypes.php:1144
+msgid "Median"
+msgstr "中位數"
+
+#: src/Schema/ExtraContentTypes.php:1144
+msgid ""
+"Required. Use real figures from a source you can name — never invented ones."
+msgstr "必填。請使用你能說出來源的真實數字，切勿編造。"
+
+#: src/Schema/ExtraContentTypes.php:1145
+msgid "Highest 25 %"
+msgstr "最高 25 %"
+
+#: src/Schema/ExtraContentTypes.php:1146
+msgid "Highest 10 %"
+msgstr "最高 10 %"
+
+#: src/Schema/ExtraContentTypes.php:1172
+msgid "Product with variants (structured data)"
+msgstr "含變體的商品 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1173
+msgid "A product in several sizes or colours, marked up as ProductGroup."
+msgstr "有多種尺寸或顏色的商品，標記為 ProductGroup。"
+
+#: src/Schema/ExtraContentTypes.php:1181
+msgid "Group ID"
+msgstr "群組編號"
+
+#: src/Schema/ExtraContentTypes.php:1182
+msgid "Varies by"
+msgstr "變化依據"
+
+#: src/Schema/ExtraContentTypes.php:1182
+msgid ""
+"Properties that differ, for example: color, size. The first one is used for "
+"the fifth column of the variants."
+msgstr "有差異的屬性，例如：color、size。第一個會用於變體的第五欄。"
+
+#: src/Schema/ExtraContentTypes.php:1185
+msgid "Variants"
+msgstr "變體"
+
+#: src/Schema/ExtraContentTypes.php:1189
+msgid ""
+"One variant per entry in the form: Name | SKU | Price | Link | Value (for "
+"example Red). Link and value are optional."
+msgstr ""
+"每個項目一個變體，格式為：名稱 | SKU | 價格 | 連結 | 值 (例如 紅色)。連結與值"
+"為選填。"
+
+#: src/Schema/ExtraContentTypes.php:1195
+msgid "Availability of all variants"
+msgstr "所有變體的供貨狀態"
+
+#: src/Schema/ExtraContentTypes.php:1212
+msgid "Subscription content (structured data)"
+msgstr "訂閱內容 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1213
+msgid ""
+"Marks this page as partly behind a paywall, so search engines do not treat "
+"it as cloaking."
+msgstr ""
+"將此頁面標記為部分內容位於付費牆後，讓搜尋引擎不會將其視為偽裝 (cloaking)。"
+
+#: src/Schema/ExtraContentTypes.php:1218
+msgid "CSS selector of the locked content"
+msgstr "鎖定內容的 CSS 選擇器"
+
+#: src/Schema/ExtraContentTypes.php:1223
+msgid ""
+"The class or ID your theme or membership plugin puts around the part that "
+"only subscribers see."
+msgstr "你的佈景主題或會員外掛包覆在僅限訂閱者可見的部分外圍的 class 或 ID。"
+
+#: src/Schema/ExtraContentTypes.php:1226
+msgid "Note shown to visitors"
+msgstr "顯示給訪客的提示"
+
+#: src/Schema/ExtraContentTypes.php:1243
+msgid "Menu (structured data)"
+msgstr "菜單 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1244
+msgid ""
+"The menu of a restaurant with sections, dishes and prices, marked up as Menu."
+msgstr "含分類、菜餚與價格的餐廳菜單，標記為 Menu。"
+
+#: src/Schema/ExtraContentTypes.php:1252
+msgid "Dishes"
+msgstr "菜餚"
+
+#: src/Schema/ExtraContentTypes.php:1256
+msgid ""
+"One dish per entry in the form: Section | Dish | Price | Description. Price "
+"and description are optional."
+msgstr "每個項目一道菜，格式為：分類 | 菜餚 | 價格 | 說明。價格與說明為選填。"
+
+#: src/Schema/ExtraContentTypes.php:1269
+msgid "TV series (structured data)"
+msgstr "電視影集 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1270
+msgid "A series with cast and seasons, marked up as TVSeries."
+msgstr "含演員陣容與季數的影集，標記為 TVSeries。"
+
+#: src/Schema/ExtraContentTypes.php:1277
+msgid "Created by"
+msgstr "創作者"
+
+#: src/Schema/ExtraContentTypes.php:1279
+msgid "First aired"
+msgstr "首播日期"
+
+#: src/Schema/ExtraContentTypes.php:1280
+msgid "Number of seasons"
+msgstr "季數"
+
+#: src/Schema/ExtraContentTypes.php:1281
+msgid "Number of episodes"
+msgstr "集數"
+
+#: src/Schema/ExtraContentTypes.php:1302
+msgid "Trip or tour (structured data)"
+msgstr "旅程或旅遊行程 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1303
+msgid "A tour or trip with stops and price, marked up as TouristTrip."
+msgstr "含停靠點與價格的旅遊或旅程，標記為 TouristTrip。"
+
+#: src/Schema/ExtraContentTypes.php:1310
+msgid "Suited for"
+msgstr "適合對象"
+
+#: src/Schema/ExtraContentTypes.php:1310
+msgid "e.g. Families, Cyclists"
+msgstr "例如 家庭、單車騎士"
+
+#: src/Schema/ExtraContentTypes.php:1315
+msgid "Stops"
+msgstr "停靠點"
+
+#: src/Schema/ExtraContentTypes.php:1319
+msgid ""
+"One stop per line in the form: Name | address of its page. The address is "
+"optional."
+msgstr "每行一個停靠點，格式為：名稱 | 其頁面網址。網址為選填。"
+
+#: src/Schema/ExtraContentTypes.php:1324
+msgid "Booking link"
+msgstr "預訂連結"
+
+#: src/Schema/ExtraContentTypes.php:1347
+msgid "Sports event (structured data)"
+msgstr "運動賽事 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1348
+msgid ""
+"A match or race with teams, venue and tickets, marked up as SportsEvent."
+msgstr "含球隊、場地與票券的比賽或賽事，標記為 SportsEvent。"
+
+#: src/Schema/ExtraContentTypes.php:1353
+msgid "Sport"
+msgstr "運動項目"
+
+#: src/Schema/ExtraContentTypes.php:1354
+msgid "Home team"
+msgstr "主隊"
+
+#: src/Schema/ExtraContentTypes.php:1355
+msgid "Away team"
+msgstr "客隊"
+
+#: src/Schema/ExtraContentTypes.php:1411
+msgid "Certificate or award (structured data)"
+msgstr "證書或獎項 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1412
+msgid ""
+"A certificate, seal or award with issuer and validity, marked up as "
+"Certification."
+msgstr "含頒發單位與有效期間的證書、認證標章或獎項，標記為 Certification。"
+
+#: src/Schema/ExtraContentTypes.php:1417
+msgid "Logo or seal"
+msgstr "標誌或標章"
+
+#: src/Schema/ExtraContentTypes.php:1418
+msgid "Issued by"
+msgstr "頒發單位"
+
+#: src/Schema/ExtraContentTypes.php:1419
+msgid "Issuer website"
+msgstr "頒發單位網站"
+
+#: src/Schema/ExtraContentTypes.php:1420
+msgid "Certificate number"
+msgstr "證書編號"
+
+#: src/Schema/ExtraContentTypes.php:1421
+msgid "Valid from"
+msgstr "生效日期"
+
+#: src/Schema/ExtraContentTypes.php:1422
+msgid "Valid until"
+msgstr "有效期限"
+
+#: src/Schema/ExtraContentTypes.php:1423
+msgid "Page about the certificate"
+msgstr "關於此證書的頁面"
+
+#: src/Schema/ExtraContentTypes.php:1447
+msgid "Scientific article (structured data)"
+msgstr "學術論文 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1448
+msgid "A paper with authors, journal and DOI, marked up as ScholarlyArticle."
+msgstr "含作者、期刊與 DOI 的論文，標記為 ScholarlyArticle。"
+
+#: src/Schema/ExtraContentTypes.php:1452
+msgid "Abstract"
+msgstr "摘要"
+
+#: src/Schema/ExtraContentTypes.php:1453
+msgid "Authors"
+msgstr "作者"
+
+#: src/Schema/ExtraContentTypes.php:1455
+msgid "Journal"
+msgstr "期刊"
+
+#: src/Schema/ExtraContentTypes.php:1456
+msgid "First page"
+msgstr "起始頁"
+
+#: src/Schema/ExtraContentTypes.php:1457
+msgid "Last page"
+msgstr "結束頁"
+
+#: src/Schema/ExtraContentTypes.php:1458
+msgid "DOI"
+msgstr "DOI"
+
+#: src/Schema/ExtraContentTypes.php:1486
+msgid "Law or regulation (structured data)"
+msgstr "法律或法規 (結構化資料)"
+
+#: src/Schema/ExtraContentTypes.php:1487
+msgid ""
+"A statute or regulation with identifier, date and status, marked up as "
+"Legislation."
+msgstr "含識別碼、日期與狀態的法規或規章，標記為 Legislation。"
+
+#: src/Schema/ExtraContentTypes.php:1491
+msgid "Summary"
+msgstr "摘要"
+
+#: src/Schema/ExtraContentTypes.php:1492
+msgid "Official identifier"
+msgstr "官方識別碼"
+
+#: src/Schema/ExtraContentTypes.php:1493
+msgid "Kind of act"
+msgstr "法規類型"
+
+#: src/Schema/ExtraContentTypes.php:1493
+msgid "e.g. Act, Regulation"
+msgstr "例如 法律、規章"
+
+#: src/Schema/ExtraContentTypes.php:1494
+msgid "Jurisdiction"
+msgstr "管轄區"
+
+#: src/Schema/ExtraContentTypes.php:1495
+msgid "Enacted"
+msgstr "制定日期"
+
+#: src/Schema/ExtraContentTypes.php:1496
+msgid "Version of"
+msgstr "所屬版本"
+
+#: src/Schema/ExtraContentTypes.php:1499
+msgid "Legal force"
+msgstr "法律效力"
+
+#: src/Schema/ExtraContentTypes.php:1503
+msgid "In force"
+msgstr "有效"
+
+#: src/Schema/ExtraContentTypes.php:1504
+msgid "Partly in force"
+msgstr "部分有效"
+
+#: src/Schema/ExtraContentTypes.php:1505
+msgid "Not in force"
+msgstr "無效"
+
+#: src/Schema/ExtraContentTypes.php:1646
+msgid "In stock"
+msgstr "有庫存"
+
+#: src/Schema/ExtraContentTypes.php:1647
+msgid "Out of stock"
+msgstr "缺貨"
+
+#: src/Schema/ExtraContentTypes.php:1648
+msgid "Pre-order"
+msgstr "預購"
+
+#: src/Schema/ExtraContentTypes.php:1649
+msgid "Back order"
+msgstr "補貨中"
+
+#: src/Schema/ExtraContentTypes.php:1650
+msgid "Limited availability"
+msgstr "限量供應"
+
+#: src/Schema/ExtraContentTypes.php:1651
+msgid "Sold out"
+msgstr "已售完"
+
+#: src/Schema/ExtraContentTypes.php:1652
+msgid "Discontinued"
+msgstr "已停產"
+
+#: src/Schema/ExtraContentTypes.php:1663
+msgid "New"
+msgstr "全新"
+
+#: src/Schema/ExtraContentTypes.php:1664
+msgid "Used"
+msgstr "二手"
+
+#: src/Schema/ExtraContentTypes.php:1665
+msgid "Refurbished"
+msgstr "整新品"
+
+#: src/Schema/ExtraContentTypes.php:1666
+msgid "Damaged"
+msgstr "損壞"
+
+#: src/Schema/ExtraContentTypes.php:1674
+msgid "Only if you really collect ratings — never invent them."
+msgstr "僅在你確實蒐集評分時才填寫，切勿自行編造。"
+
+#: src/Schema/LocalBusinessTypes.php:28
+msgid "Local business (generic)"
+msgstr "在地商家 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:29
+msgid "Professional service"
+msgstr "專業服務"
+
+#: src/Schema/LocalBusinessTypes.php:30
+msgid "Employment agency"
+msgstr "人力仲介"
+
+#: src/Schema/LocalBusinessTypes.php:31
+msgid "Government office"
+msgstr "政府機關"
+
+#: src/Schema/LocalBusinessTypes.php:32
+msgid "Internet café"
+msgstr "網咖"
+
+#: src/Schema/LocalBusinessTypes.php:33
+msgid "Library"
+msgstr "圖書館"
+
+#: src/Schema/LocalBusinessTypes.php:34
+msgid "Recycling center"
+msgstr "資源回收中心"
+
+#: src/Schema/LocalBusinessTypes.php:35
+msgid "Self storage"
+msgstr "自助倉儲"
+
+#: src/Schema/LocalBusinessTypes.php:36
+msgid "Child care"
+msgstr "托育服務"
+
+#: src/Schema/LocalBusinessTypes.php:37
+msgid "Animal shelter"
+msgstr "動物收容所"
+
+#: src/Schema/LocalBusinessTypes.php:38
+msgid "Dry cleaning or laundry"
+msgstr "乾洗或洗衣店"
+
+#: src/Schema/LocalBusinessTypes.php:39
+msgid "Tourist information center"
+msgstr "旅客服務中心"
+
+#: src/Schema/LocalBusinessTypes.php:41
+msgid "Food and drink"
+msgstr "餐飲"
+
+#: src/Schema/LocalBusinessTypes.php:42
+msgid "Food establishment (generic)"
+msgstr "餐飲場所 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:44
+msgid "Café or coffee shop"
+msgstr "咖啡館"
+
+#: src/Schema/LocalBusinessTypes.php:45
+msgid "Bakery"
+msgstr "麵包店"
+
+#: src/Schema/LocalBusinessTypes.php:46
+msgid "Bar or pub"
+msgstr "酒吧或酒館"
+
+#: src/Schema/LocalBusinessTypes.php:47
+msgid "Brewery"
+msgstr "啤酒廠"
+
+#: src/Schema/LocalBusinessTypes.php:48
+msgid "Distillery"
+msgstr "蒸餾酒廠"
+
+#: src/Schema/LocalBusinessTypes.php:49
+msgid "Winery"
+msgstr "酒莊"
+
+#: src/Schema/LocalBusinessTypes.php:50
+msgid "Fast food restaurant"
+msgstr "速食餐廳"
+
+#: src/Schema/LocalBusinessTypes.php:51
+msgid "Ice cream shop"
+msgstr "冰淇淋店"
+
+#: src/Schema/LocalBusinessTypes.php:53
+msgid "Legal and financial"
+msgstr "法律與金融"
+
+#: src/Schema/LocalBusinessTypes.php:54
+msgid "Legal service"
+msgstr "法律服務"
+
+#: src/Schema/LocalBusinessTypes.php:55
+msgid "Attorney"
+msgstr "律師"
+
+#: src/Schema/LocalBusinessTypes.php:56
+msgid "Notary"
+msgstr "公證人"
+
+#: src/Schema/LocalBusinessTypes.php:57
+msgid "Financial service"
+msgstr "金融服務"
+
+#: src/Schema/LocalBusinessTypes.php:58
+msgid "Accounting service"
+msgstr "會計服務"
+
+#: src/Schema/LocalBusinessTypes.php:59
+msgid "Bank or credit union"
+msgstr "銀行或信用合作社"
+
+#: src/Schema/LocalBusinessTypes.php:60
+msgid "Insurance agency"
+msgstr "保險代理"
+
+#: src/Schema/LocalBusinessTypes.php:61
+msgid "Automated teller (ATM)"
+msgstr "自動提款機 (ATM)"
+
+#: src/Schema/LocalBusinessTypes.php:63
+msgid "Health and medical"
+msgstr "健康與醫療"
+
+#: src/Schema/LocalBusinessTypes.php:64
+msgid "Medical business (generic)"
+msgstr "醫療機構 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:65
+msgid "Physician"
+msgstr "醫師"
+
+#: src/Schema/LocalBusinessTypes.php:66
+msgid "Dentist"
+msgstr "牙醫"
+
+#: src/Schema/LocalBusinessTypes.php:67
+msgid "Medical clinic"
+msgstr "診所"
+
+#: src/Schema/LocalBusinessTypes.php:68
+msgid "Pharmacy"
+msgstr "藥局"
+
+#: src/Schema/LocalBusinessTypes.php:69
+msgid "Optician"
+msgstr "眼鏡行"
+
+#: src/Schema/LocalBusinessTypes.php:70
+msgid "Physiotherapy"
+msgstr "物理治療"
+
+#: src/Schema/LocalBusinessTypes.php:71
+msgid "Diet and nutrition"
+msgstr "飲食與營養"
+
+#: src/Schema/LocalBusinessTypes.php:72
+msgid "Hospital"
+msgstr "醫院"
+
+#: src/Schema/LocalBusinessTypes.php:73
+msgid "Community health"
+msgstr "社區衛生"
+
+#: src/Schema/LocalBusinessTypes.php:74
+msgid "Plastic surgery"
+msgstr "整形外科"
+
+#: src/Schema/LocalBusinessTypes.php:75
+msgid "Psychiatric"
+msgstr "精神科"
+
+#: src/Schema/LocalBusinessTypes.php:76
+msgid "Dermatology"
+msgstr "皮膚科"
+
+#: src/Schema/LocalBusinessTypes.php:77
+msgid "Pediatric"
+msgstr "小兒科"
+
+#: src/Schema/LocalBusinessTypes.php:78
+msgid "Podiatric"
+msgstr "足部醫療"
+
+#: src/Schema/LocalBusinessTypes.php:80
+msgid "Beauty, wellness and sport"
+msgstr "美容、養生與運動"
+
+#: src/Schema/LocalBusinessTypes.php:81
+msgid "Health and beauty business (generic)"
+msgstr "健康與美容商家 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:82
+msgid "Hair salon"
+msgstr "美髮沙龍"
+
+#: src/Schema/LocalBusinessTypes.php:83
+msgid "Beauty salon"
+msgstr "美容沙龍"
+
+#: src/Schema/LocalBusinessTypes.php:84
+msgid "Nail salon"
+msgstr "美甲沙龍"
+
+#: src/Schema/LocalBusinessTypes.php:85
+msgid "Day spa"
+msgstr "日間水療中心"
+
+#: src/Schema/LocalBusinessTypes.php:86
+msgid "Tattoo parlor"
+msgstr "刺青店"
+
+#: src/Schema/LocalBusinessTypes.php:87
+msgid "Health club"
+msgstr "健身俱樂部"
+
+#: src/Schema/LocalBusinessTypes.php:88
+msgid "Gym"
+msgstr "健身房"
+
+#: src/Schema/LocalBusinessTypes.php:90
+msgid "Sports activity location"
+msgstr "運動活動場所"
+
+#: src/Schema/LocalBusinessTypes.php:91
+msgid "Golf course"
+msgstr "高爾夫球場"
+
+#: src/Schema/LocalBusinessTypes.php:92
+msgid "Tennis complex"
+msgstr "網球場館"
+
+#: src/Schema/LocalBusinessTypes.php:93
+msgid "Bowling alley"
+msgstr "保齡球館"
+
+#: src/Schema/LocalBusinessTypes.php:94
+msgid "Public swimming pool"
+msgstr "公共游泳池"
+
+#: src/Schema/LocalBusinessTypes.php:95
+msgid "Ski resort"
+msgstr "滑雪度假村"
+
+#: src/Schema/LocalBusinessTypes.php:96
+msgid "Stadium or arena"
+msgstr "體育場或競技場"
+
+#: src/Schema/LocalBusinessTypes.php:98
+msgid "Home, construction and trades"
+msgstr "居家、營建與工程"
+
+#: src/Schema/LocalBusinessTypes.php:99
+msgid "Home and construction business (generic)"
+msgstr "居家與營建商家 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:100
+msgid "General contractor"
+msgstr "綜合營造商"
+
+#: src/Schema/LocalBusinessTypes.php:101
+msgid "Electrician"
+msgstr "電工"
+
+#: src/Schema/LocalBusinessTypes.php:102
+msgid "Plumber"
+msgstr "水電工"
+
+#: src/Schema/LocalBusinessTypes.php:103
+msgid "Heating and air conditioning (HVAC)"
+msgstr "暖氣與空調 (HVAC)"
+
+#: src/Schema/LocalBusinessTypes.php:104
+msgid "Roofing contractor"
+msgstr "屋頂工程承包商"
+
+#: src/Schema/LocalBusinessTypes.php:105
+msgid "House painter"
+msgstr "房屋油漆工"
+
+#: src/Schema/LocalBusinessTypes.php:106
+msgid "Locksmith"
+msgstr "鎖匠"
+
+#: src/Schema/LocalBusinessTypes.php:107
+msgid "Moving company"
+msgstr "搬家公司"
+
+#: src/Schema/LocalBusinessTypes.php:109
+msgid "Real estate and travel"
+msgstr "房地產與旅遊"
+
+#: src/Schema/LocalBusinessTypes.php:110
+msgid "Real estate agent"
+msgstr "房地產經紀人"
+
+#: src/Schema/LocalBusinessTypes.php:111
+msgid "Travel agency"
+msgstr "旅行社"
+
+#: src/Schema/LocalBusinessTypes.php:112
+msgid "Lodging business (generic)"
+msgstr "住宿業者 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:113
+msgid "Hotel"
+msgstr "飯店"
+
+#: src/Schema/LocalBusinessTypes.php:114
+msgid "Motel"
+msgstr "汽車旅館"
+
+#: src/Schema/LocalBusinessTypes.php:115
+msgid "Hostel"
+msgstr "青年旅舍"
+
+#: src/Schema/LocalBusinessTypes.php:116
+msgid "Bed and breakfast"
+msgstr "民宿"
+
+#: src/Schema/LocalBusinessTypes.php:117
+msgid "Resort"
+msgstr "度假村"
+
+#: src/Schema/LocalBusinessTypes.php:118
+msgid "Campground"
+msgstr "露營區"
+
+#: src/Schema/LocalBusinessTypes.php:119
+msgid "Vacation rental"
+msgstr "度假租屋"
+
+#: src/Schema/LocalBusinessTypes.php:121
+msgid "Shops"
+msgstr "商店"
+
+#: src/Schema/LocalBusinessTypes.php:122
+msgid "Store (generic)"
+msgstr "商店 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:123
+msgid "Grocery store"
+msgstr "雜貨店"
+
+#: src/Schema/LocalBusinessTypes.php:124
+msgid "Convenience store"
+msgstr "便利商店"
+
+#: src/Schema/LocalBusinessTypes.php:125
+msgid "Clothing store"
+msgstr "服飾店"
+
+#: src/Schema/LocalBusinessTypes.php:126
+msgid "Shoe store"
+msgstr "鞋店"
+
+#: src/Schema/LocalBusinessTypes.php:127
+msgid "Jewelry store"
+msgstr "珠寶店"
+
+#: src/Schema/LocalBusinessTypes.php:128
+msgid "Electronics store"
+msgstr "電子產品店"
+
+#: src/Schema/LocalBusinessTypes.php:129
+msgid "Computer store"
+msgstr "電腦店"
+
+#: src/Schema/LocalBusinessTypes.php:130
+msgid "Mobile phone store"
+msgstr "手機店"
+
+#: src/Schema/LocalBusinessTypes.php:131
+msgid "Furniture store"
+msgstr "家具店"
+
+#: src/Schema/LocalBusinessTypes.php:132
+msgid "Home goods store"
+msgstr "家居用品店"
+
+#: src/Schema/LocalBusinessTypes.php:133
+msgid "Hardware store"
+msgstr "五金行"
+
+#: src/Schema/LocalBusinessTypes.php:134
+msgid "Garden store"
+msgstr "園藝店"
+
+#: src/Schema/LocalBusinessTypes.php:135
+msgid "Florist"
+msgstr "花店"
+
+#: src/Schema/LocalBusinessTypes.php:136
+msgid "Book store"
+msgstr "書店"
+
+#: src/Schema/LocalBusinessTypes.php:137
+msgid "Toy store"
+msgstr "玩具店"
+
+#: src/Schema/LocalBusinessTypes.php:138
+msgid "Pet store"
+msgstr "寵物店"
+
+#: src/Schema/LocalBusinessTypes.php:139
+msgid "Bike store"
+msgstr "自行車店"
+
+#: src/Schema/LocalBusinessTypes.php:140
+msgid "Sporting goods store"
+msgstr "運動用品店"
+
+#: src/Schema/LocalBusinessTypes.php:141
+msgid "Liquor store"
+msgstr "酒類專賣店"
+
+#: src/Schema/LocalBusinessTypes.php:142
+msgid "Department store"
+msgstr "百貨公司"
+
+#: src/Schema/LocalBusinessTypes.php:143
+msgid "Shopping center"
+msgstr "購物中心"
+
+#: src/Schema/LocalBusinessTypes.php:144
+msgid "Office equipment store"
+msgstr "辦公設備店"
+
+#: src/Schema/LocalBusinessTypes.php:145
+msgid "Wholesale store"
+msgstr "批發店"
+
+#: src/Schema/LocalBusinessTypes.php:147
+msgid "Automotive"
+msgstr "汽車"
+
+#: src/Schema/LocalBusinessTypes.php:148
+msgid "Automotive business (generic)"
+msgstr "汽車業者 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:149
+msgid "Auto repair"
+msgstr "汽車維修"
+
+#: src/Schema/LocalBusinessTypes.php:150
+msgid "Auto body shop"
+msgstr "汽車鈑金廠"
+
+#: src/Schema/LocalBusinessTypes.php:151
+msgid "Auto dealer"
+msgstr "汽車經銷商"
+
+#: src/Schema/LocalBusinessTypes.php:152
+msgid "Auto rental"
+msgstr "汽車租賃"
+
+#: src/Schema/LocalBusinessTypes.php:153
+msgid "Car wash"
+msgstr "洗車場"
+
+#: src/Schema/LocalBusinessTypes.php:154
+msgid "Auto parts store"
+msgstr "汽車零件店"
+
+#: src/Schema/LocalBusinessTypes.php:155
+msgid "Gas station"
+msgstr "加油站"
+
+#: src/Schema/LocalBusinessTypes.php:156
+msgid "Motorcycle dealer"
+msgstr "機車經銷商"
+
+#: src/Schema/LocalBusinessTypes.php:157
+msgid "Motorcycle repair"
+msgstr "機車維修"
+
+#: src/Schema/LocalBusinessTypes.php:158
+msgid "Tire shop"
+msgstr "輪胎行"
+
+#: src/Schema/LocalBusinessTypes.php:160
+msgid "Entertainment and media"
+msgstr "娛樂與媒體"
+
+#: src/Schema/LocalBusinessTypes.php:161
+msgid "Entertainment business (generic)"
+msgstr "娛樂業者 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:162
+msgid "Movie theater"
+msgstr "電影院"
+
+#: src/Schema/LocalBusinessTypes.php:163
+msgid "Night club"
+msgstr "夜店"
+
+#: src/Schema/LocalBusinessTypes.php:164
+msgid "Art gallery"
+msgstr "藝廊"
+
+#: src/Schema/LocalBusinessTypes.php:165
+msgid "Amusement park"
+msgstr "遊樂園"
+
+#: src/Schema/LocalBusinessTypes.php:166
+msgid "Comedy club"
+msgstr "喜劇俱樂部"
+
+#: src/Schema/LocalBusinessTypes.php:167
+msgid "Casino"
+msgstr "賭場"
+
+#: src/Schema/LocalBusinessTypes.php:168
+msgid "Radio station"
+msgstr "廣播電台"
+
+#: src/Schema/LocalBusinessTypes.php:169
+msgid "Television station"
+msgstr "電視台"
+
+#: src/Schema/LocalBusinessTypes.php:171
+msgid "Emergency services"
+msgstr "緊急服務"
+
+#: src/Schema/LocalBusinessTypes.php:172
+msgid "Emergency service (generic)"
+msgstr "緊急服務 (通用)"
+
+#: src/Schema/LocalBusinessTypes.php:173
+msgid "Fire station"
+msgstr "消防局"
+
+#: src/Schema/LocalBusinessTypes.php:174
+msgid "Police station"
+msgstr "警察局"
+
+#: src/Sitemaps/SitemapNames.php:169
+msgid "Videos"
+msgstr "影片"
+
+#: src/Sitemaps/SitemapNames.php:170
+msgid "Google News"
+msgstr "Google News"
+
+#: src/Support/Ai.php:35
+msgid "WordPress AI"
+msgstr "WordPress AI"
+
+#: src/Support/Ai.php:89
+msgid ""
+"No AI provider available — connect one in WordPress under Settings → "
+"Connectors (WordPress 7.0 or later)."
+msgstr ""
+"沒有可用的 AI 提供者，請在 WordPress 的「設定」→「連接器」中連接 (需要 "
+"WordPress 7.0 或更新版本)。"
+
+#: src/Support/Ai.php:149
+msgid "WordPress has no AI provider connected."
+msgstr "WordPress 尚未連接任何 AI 提供者。"
+
+#: src/Support/Ai.php:170
+msgid "WordPress AI returned no text."
+msgstr "WordPress AI 沒有傳回文字。"
+
+#: src/Support/Ajax.php:118
+msgid ""
+"PHP printed unexpected output during an AJAX request (typically a warning, "
+"notice or deprecation) — it was stripped from the JSON response so the "
+"request could still complete, but is recorded here for diagnosis."
+msgstr ""
+"PHP 在 AJAX 請求期間輸出了非預期的內容 (通常是警告、通知或已淘汰提示)，已從 "
+"JSON 回應中移除，因此請求仍可完成，但會記錄在這裡以供診斷。"
+
+#: src/Support/Breadcrumbs.php:103
+msgid "Breadcrumb"
+msgstr "導覽路徑"
+
+#: src/Support/HomeMeta.php:73
+msgid "Your home page is not set up yet."
+msgstr "你的首頁尚未設定。"
+
+#: src/Support/HomeMeta.php:76
+msgid "Its title is only the site name."
+msgstr "其標題只有網站名稱。"
+
+#: src/Support/HomeMeta.php:79
+msgid "It has no meta description."
+msgstr "沒有 meta 描述。"
+
+#: src/Support/HomeMeta.php:85
+msgid "Edit the home page"
+msgstr "編輯首頁"
+
+#: src/Support/HomeMeta.php:87
+msgid "Fill in the two home templates below."
+msgstr "請填寫下方的兩個首頁範本。"
+
+#. translators: %s: names of active performance plugins.
+#: src/Support/PerformancePlugins.php:79
+#, php-format
+msgid ""
+"A performance plugin is also active: %s. Let only one plugin combine, minify "
+"and defer files, handle critical CSS and set browser caching; two doing the "
+"same can break the layout."
+msgstr ""
+"另外也啟用了效能外掛：%s。請只讓一個外掛負責合併、壓縮與延遲載入檔案、處理關"
+"鍵 CSS 並設定瀏覽器快取；兩個外掛做同樣的事可能會破壞版面。"
+
+#: src/Support/RecommendedSetup.php:90
+msgid "Search engines"
+msgstr "搜尋引擎"
+
+#: src/Support/RecommendedSetup.php:91
+msgid "WordPress cleanup"
+msgstr "WordPress 清理"
+
+#: src/Support/RecommendedSetup.php:92
+msgid "Security headers"
+msgstr "安全性標頭"
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
+msgstr "使用本外掛的網站地圖，取代 WordPress 內建的 /wp-sitemap.xml"
+
+#: src/Support/RecommendedSetup.php:95
+msgid "Avoids two sitemaps listing the same pages."
+msgstr "避免兩個網站地圖列出相同的頁面。"
+
+#: src/Support/RecommendedSetup.php:96
+msgid "Publish /llms.txt"
+msgstr "發佈 /llms.txt"
+
+#: src/Support/RecommendedSetup.php:96
+msgid ""
+"A short overview of your pages for AI assistants; costs nothing when nobody "
+"requests it."
+msgstr "為 AI 助理提供的頁面簡短概覽；沒有人請求時不會產生任何成本。"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Redirect the old address when a published page's address changes (301)"
+msgstr "已發佈頁面的網址變更時，將舊網址轉址 (301)"
+
+#: src/Support/RecommendedSetup.php:97
+msgid "Keeps links and rankings when you rename a page."
+msgstr "重新命名頁面時保留連結與排名。"
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Change internal links to the new address as well"
+msgstr "同時將內部連結改為新網址"
+
+#: src/Support/RecommendedSetup.php:98
+msgid "Saves a redirect for every internal link."
+msgstr "省去為每個內部連結儲存轉址的負擔。"
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Redirect attachment pages to the post they belong to"
+msgstr "將附件頁面轉址到其所屬的文章"
+
+#: src/Support/RecommendedSetup.php:99
+msgid "Attachment pages hold only an image and count as thin content."
+msgstr "附件頁面只有一張圖片，會被視為內容單薄。"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Switch off author archives"
+msgstr "關閉作者彙整"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Only one person publishes here, so the author archive repeats the blog."
+msgstr "此處只有一個人發佈內容，因此作者彙整只是重複部落格內容。"
+
+#: src/Support/RecommendedSetup.php:100
+msgid "Several people publish here; keep author archives if readers use them."
+msgstr "此處有多人發佈內容；如果讀者會使用作者彙整，請保留。"
+
+#: src/Support/RecommendedSetup.php:101
+msgid "Switch off date archives"
+msgstr "關閉日期彙整"
+
+#: src/Support/RecommendedSetup.php:101
+msgid ""
+"They repeat the blog by month and year; keep them if your theme links to "
+"them."
+msgstr "它們只是依年月重複部落格內容；如果你的佈景主題有連結到它們，請保留。"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Leave post formats out of the sitemap"
+msgstr "不將文章格式納入網站地圖"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Format archives only repeat posts that are listed already."
+msgstr "格式彙整只是重複已列出的文章。"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Leave tag archives out of the sitemap"
+msgstr "不將標籤彙整納入網站地圖"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Keep them if you curate your tags and visitors use them."
+msgstr "如果你有整理標籤且訪客會使用，請保留。"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Switch off the Google News sitemap"
+msgstr "關閉 Google News 網站地圖"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Only news publishers need it; leave this off if you are one."
+msgstr "只有新聞發佈者需要它；如果你是新聞發佈者，請保持關閉此項。"
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Remove the WordPress version from the page source"
+msgstr "從頁面原始碼中移除 WordPress 版本"
+
+#: src/Support/RecommendedSetup.php:106
+msgid "Nothing on the site needs it."
+msgstr "網站上沒有任何功能需要它。"
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Remove the RSD link"
+msgstr "移除 RSD 連結"
+
+#: src/Support/RecommendedSetup.php:107
+msgid "Only old desktop publishing tools used it."
+msgstr "只有舊式桌面發佈工具會用到它。"
+
+#: src/Support/RecommendedSetup.php:108
+msgid "Remove the Windows Live Writer link"
+msgstr "移除 Windows Live Writer 連結"
+
+#: src/Support/RecommendedSetup.php:108
+msgid "The program no longer exists."
+msgstr "該程式已不存在。"
+
+#: src/Support/RecommendedSetup.php:109
+msgid "Remove the shortlink"
+msgstr "移除短網址"
+
+#: src/Support/RecommendedSetup.php:109
+msgid "The ?p= address duplicates the real one."
+msgstr "?p= 網址與真正的網址重複。"
+
+#: src/Support/RecommendedSetup.php:110
+msgid "Remove rel=\"prev\"/\"next\" links between posts"
+msgstr "移除文章之間的 rel=\"prev\"/\"next\" 連結"
+
+#: src/Support/RecommendedSetup.php:110
+msgid "Search engines no longer use them."
+msgstr "搜尋引擎已不再使用它們。"
+
+#: src/Support/RecommendedSetup.php:111
+msgid "Mostly used by spam pingbacks."
+msgstr "主要被垃圾 Pingback 利用。"
+
+#: src/Support/RecommendedSetup.php:112
+msgid "Themes style the widget themselves."
+msgstr "佈景主題會自行設定該小工具的樣式。"
+
+#: src/Support/RecommendedSetup.php:113
+msgid "Switch off the emoji script"
+msgstr "關閉表情符號腳本"
+
+#: src/Support/RecommendedSetup.php:113
+msgid "Browsers show emoji themselves; saves a script on every page."
+msgstr "瀏覽器會自行顯示表情符號；可省下每個頁面的一個腳本。"
+
+#: src/Support/RecommendedSetup.php:114
+msgid "Switch off self-pingbacks"
+msgstr "關閉自我 Pingback"
+
+#: src/Support/RecommendedSetup.php:114
+msgid "Linking to your own post no longer creates a comment on it."
+msgstr "連結到自己的文章時，不再於該文章產生留言。"
+
+#: src/Support/RecommendedSetup.php:115
+msgid "Fits the attachment redirect above."
+msgstr "與上方的附件轉址相符。"
+
+#: src/Support/RecommendedSetup.php:116
+msgid "Block username lookups (?author=1 and the public user list)"
+msgstr "阻擋使用者名稱查詢 (?author=1 與公開的使用者清單)"
+
+#: src/Support/RecommendedSetup.php:116
+msgid "Hides login names from bots."
+msgstr "向機器人隱藏登入名稱。"
+
+#: src/Support/RecommendedSetup.php:117
+msgid "The login no longer reveals whether a username exists."
+msgstr "登入時不再透露使用者名稱是否存在。"
+
+#: src/Support/RecommendedSetup.php:118
+msgid "Switch off XML-RPC"
+msgstr "關閉 XML-RPC"
+
+#: src/Support/RecommendedSetup.php:118
+msgid "Jetpack is active and needs XML-RPC — leave this off."
+msgstr "Jetpack 已啟用且需要 XML-RPC，請保持關閉此項。"
+
+#: src/Support/RecommendedSetup.php:118
+msgid ""
+"Only Jetpack and some old apps use it; a frequent target of login attacks."
+msgstr "只有 Jetpack 與部分舊式應用程式會用到；它也是登入攻擊的常見目標。"
+
+#: src/Support/RecommendedSetup.php:120
+msgid "Safe on practically every site."
+msgstr "幾乎在所有網站上都很安全。"
+
+#: src/Support/RecommendedSetup.php:121
+msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
+msgstr "傳送 Referrer-Policy (strict-origin-when-cross-origin)"
+
+#: src/Support/RecommendedSetup.php:121
+msgid "The browsers' own default, now stated explicitly."
+msgstr "瀏覽器本身的預設值，現在明確宣告。"
+
+#: src/Support/RecommendedSetup.php:122
+msgid "Send X-Frame-Options: SAMEORIGIN"
+msgstr "傳送 X-Frame-Options: SAMEORIGIN"
+
+#: src/Support/RecommendedSetup.php:122
+msgid ""
+"Other sites can no longer frame your pages; your own previews keep working."
+msgstr "其他網站無法再嵌入你的頁面；你自己的預覽仍可正常運作。"
+
+#: src/Support/RecommendedSetup.php:123
+msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
+msgstr "傳送 Permissions-Policy (關閉地理位置、相機、麥克風)"
+
+#: src/Support/RecommendedSetup.php:123
+msgid "Leave this off if the site uses one of them, e.g. a store locator."
+msgstr "如果網站有使用其中任何一項，例如店家定位器，請保持關閉此項。"
+
+#: src/Support/RecommendedSetup.php:131
+msgid ""
+"Already sent by the web server, a CDN or another plugin; switching it on "
+"would send it twice."
+msgstr "網頁伺服器、CDN 或其他外掛已傳送；開啟會導致重複傳送。"
+
+#: assets/admin/editor-sidebar.js:140
+msgid "The Cyrus SEO Toolkit fields aren’t available on this screen."
+msgstr "此畫面無法使用 Cyrus SEO Toolkit 欄位。"
+
+#: assets/admin/editor-sidebar.js:153
+msgid "Search & Social"
+msgstr "搜尋與社群"
+
+#: assets/admin/editor-sidebar.js:166
+msgid "SEO title"
+msgstr "SEO 標題"
+
+#: assets/admin/editor-sidebar.js:167
+msgid "Falls back to the post title when left empty."
+msgstr "留空時會使用文章標題。"
+
+#: assets/admin/editor-sidebar.js:192
+msgid ""
+"Open Graph, Schema, canonical and robots settings are still in the Cyrus SEO "
+"Toolkit box below the editor."
+msgstr ""
+"Open Graph、Schema、canonical 與 robots 設定仍在編輯器下方的 Cyrus SEO "
+"Toolkit 方塊中。"
+
+#: assets/admin/link-suggestions.js:132
+msgid "The phrase was not found in a text block — copy the link instead."
+msgstr "在文字區塊中找不到該詞句，請改為複製連結。"
+
+#: assets/admin/link-suggestions.js:139
+msgid ""
+"Pages on this site that fit the text. Where a phrase in your text matches, "
+"one click turns it into a link."
+msgstr ""
+"本網站上與文字相符的頁面。當你文字中的詞句相符時，只要點一下就能將它變成連"
+"結。"
+
+#: assets/admin/link-suggestions.js:140
+msgid "Searching…"
+msgstr "搜尋中…"
+
+#: assets/admin/link-suggestions.js:140
+msgid "Find link suggestions"
+msgstr "尋找連結建議"
+
+#: assets/admin/link-suggestions.js:143
+msgid "No further suggestions."
+msgstr "沒有更多建議。"
+
+#: assets/admin/link-suggestions.js:149
+msgid "Shared:"
+msgstr "已分享："
+
+#: assets/admin/link-suggestions.js:150
+msgid "Link the phrase:"
+msgstr "連結詞句："
+
+#: assets/admin/link-suggestions.js:154
+msgid "Link it"
+msgstr "加上連結"
+
+#: assets/admin/link-suggestions.js:155
+msgid "Copy link"
+msgstr "複製連結"
+
+#: assets/admin/link-suggestions.js:164
+msgid "Link suggestions"
+msgstr "連結建議"
+
+#: assets/blocks/blocks.js:39
+msgid "Link the current page"
+msgstr "連結到目前頁面"
+
+#: assets/blocks/blocks.js:51
+msgid ""
+"Breadcrumbs appear here on pages that have a trail (not on the home page)."
+msgstr "有導覽路徑的頁面 (首頁除外) 會在這裡顯示導覽路徑。"

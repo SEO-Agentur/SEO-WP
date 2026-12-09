@@ -442,7 +442,7 @@ final class Suggester {
 			if ( '' !== $language && function_exists( 'pll_get_post_language' ) && (string) pll_get_post_language( $candidate->ID ) !== $language ) {
 				continue;
 			}
-			if ( '1' === (string) get_post_meta( $candidate->ID, Robots::META_NOINDEX, true ) ) {
+			if ( Robots::post_is_noindex( $candidate ) ) {
 				continue;
 			}
 

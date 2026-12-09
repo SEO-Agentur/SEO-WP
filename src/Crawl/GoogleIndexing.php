@@ -121,7 +121,7 @@ final class GoogleIndexing {
 			return false;
 		}
 
-		if ( '1' === get_post_meta( $post->ID, Robots::META_NOINDEX, true ) ) {
+		if ( Robots::post_is_noindex( $post ) ) {
 			return false;
 		}
 

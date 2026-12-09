@@ -59,11 +59,66 @@ final class Organization {
 			);
 		}
 
+		$node = array_merge( $node, self::contact_fields( $settings ) );
+
+		$founder = trim( (string) ( $settings['identity_founder'] ?? '' ) );
+		if ( '' !== $founder ) {
+			$node['founder'] = array(
+				'@type' => 'Person',
+				'name'  => $founder,
+			);
+		}
+
 		if ( 'local_business' === $identity_type ) {
 			$node = $this->add_local_business_fields( $node, $settings );
 		}
 
 		return $node;
+	}
+
+	/**
+	 * Profile addresses and contact details, shared with the Person node.
+	 *
+	 * @param array<string,mixed> $settings Plugin settings.
+	 * @return array<string,mixed>
+	 */
+	public static function contact_fields( array $settings ): array {
+		$fields = array();
+
+		$profiles = self::profile_urls( (string) ( $settings['identity_same_as'] ?? '' ) );
+		if ( array() !== $profiles ) {
+			$fields['sameAs'] = $profiles;
+		}
+
+		foreach ( array(
+			'email'     => 'identity_email',
+			'telephone' => 'identity_phone',
+		) as $schema_key => $settings_key ) {
+			$value = trim( (string) ( $settings[ $settings_key ] ?? '' ) );
+			if ( '' !== $value ) {
+				$fields[ $schema_key ] = $value;
+			}
+		}
+
+		return $fields;
+	}
+
+	/**
+	 * The web addresses in a "one per line" field; anything else is dropped.
+	 *
+	 * @param string $text Field content.
+	 * @return string[]
+	 */
+	public static function profile_urls( string $text ): array {
+		$urls = array();
+
+		foreach ( preg_split( '/\s+/', trim( $text ) ) as $line ) {
+			if ( 1 === preg_match( '#^https?://[^\s<>"\']+\.[^\s<>"\']+$#i', $line ) ) {
+				$urls[] = $line;
+			}
+		}
+
+		return array_values( array_unique( $urls ) );
 	}
 
 	/**

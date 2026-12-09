@@ -14,7 +14,11 @@ use Seooptimierung\Toolkit\Performance\AssetOptimizer;
 use Seooptimierung\Toolkit\Performance\Htaccess;
 use Seooptimierung\Toolkit\Performance\ResourceHintScanner;
 use Seooptimierung\Toolkit\Performance\SecurityHeaderConfig;
+use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Schema\GraphBuilder;
+use Seooptimierung\Toolkit\Schema\Nodes\Organization;
+use Seooptimierung\Toolkit\Support\HomeMeta;
+use Seooptimierung\Toolkit\Support\PerformancePlugins;
 use Seooptimierung\Toolkit\Schema\LocalBusinessTypes;
 use Seooptimierung\Toolkit\Sitemaps\SitemapNames;
 use Seooptimierung\Toolkit\Support\StagingDetector;
@@ -97,6 +101,7 @@ final class Settings {
 			'remove_recent_comments_style',
 			'strip_attachment_links',
 			'remove_wp_version',
+			'remove_other_generators',
 			'remove_rsd_link',
 			'remove_wlwmanifest_link',
 			'remove_shortlink',
@@ -160,6 +165,8 @@ final class Settings {
 		'breadcrumb_separator',
 		'breadcrumb_home_label',
 		'identity_name',
+		'identity_founder',
+		'identity_phone',
 		'twitter_site',
 		'twitter_creator',
 		'verification_google',
@@ -441,6 +448,14 @@ final class Settings {
 				: 'organization';
 		}
 
+		if ( array_key_exists( 'identity_email', $input ) ) {
+			$clean['identity_email'] = sanitize_email( wp_unslash( (string) $input['identity_email'] ) );
+		}
+
+		if ( array_key_exists( 'identity_same_as', $input ) ) {
+			$clean['identity_same_as'] = implode( "\n", Organization::profile_urls( sanitize_textarea_field( wp_unslash( (string) $input['identity_same_as'] ) ) ) );
+		}
+
 		if ( array_key_exists( 'local_business_type', $input ) ) {
 			$type                         = sanitize_text_field( wp_unslash( (string) $input['local_business_type'] ) );
 			$clean['local_business_type'] = GraphBuilder::is_valid_schema_type( $type ) ? $type : 'LocalBusiness';
@@ -554,8 +569,14 @@ final class Settings {
 			}
 		}
 
-		$tab           = isset( $input['_tab'] ) ? (string) $input['_tab'] : '';
-		$checkbox_keys = 'sitemaps' === $tab ? $this->sitemap_checkbox_keys() : ( self::CHECKBOX_FIELDS_BY_TAB[ $tab ] ?? array() );
+		$tab = isset( $input['_tab'] ) ? (string) $input['_tab'] : '';
+		if ( 'sitemaps' === $tab ) {
+			$checkbox_keys = $this->sitemap_checkbox_keys();
+		} elseif ( 'content' === $tab ) {
+			$checkbox_keys = $this->noindex_checkbox_keys();
+		} else {
+			$checkbox_keys = self::CHECKBOX_FIELDS_BY_TAB[ $tab ] ?? array();
+		}
 
 		foreach ( $checkbox_keys as $checkbox_key ) {
 			$clean[ $checkbox_key ] = ! empty( $input[ $checkbox_key ] );
@@ -576,6 +597,26 @@ final class Settings {
 		}
 
 		return $clean;
+	}
+
+	/**
+	 * Checkbox keys for the Content Types tab: one noindex switch per
+	 * public post type and taxonomy.
+	 *
+	 * @return string[]
+	 */
+	private function noindex_checkbox_keys(): array {
+		$keys = array();
+
+		foreach ( get_post_types( array( 'public' => true ), 'names' ) as $post_type ) {
+			$keys[] = Robots::post_type_key( $post_type );
+		}
+
+		foreach ( get_taxonomies( array( 'public' => true ), 'names' ) as $taxonomy ) {
+			$keys[] = Robots::taxonomy_key( $taxonomy );
+		}
+
+		return $keys;
 	}
 
 	/**
@@ -625,7 +666,11 @@ final class Settings {
 
 		echo '<div class="wrap seo-wp-settings">';
 		echo '<h1>' . esc_html__( 'Cyrus SEO Toolkit Settings', 'cyrus-seo-toolkit' ) . '</h1>';
+		if ( 'performance' === $active_tab || 'server' === $active_tab ) {
+			PerformancePlugins::render_notice();
+		}
 		if ( 'general' === $active_tab ) {
+			HomeMeta::render_notice();
 			RecommendedSetupSection::render();
 		}
 		echo '<h2 class="nav-tab-wrapper">';
@@ -761,6 +806,11 @@ final class Settings {
 			'organization'
 		);
 		$this->text_field( 'identity_name', __( 'Organization/person/business name', 'cyrus-seo-toolkit' ), (string) get_bloginfo( 'name' ) );
+		$this->textarea_field( 'identity_same_as', __( 'Profile addresses (one per line)', 'cyrus-seo-toolkit' ) );
+		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'Pages elsewhere that are about you, for example LinkedIn, your Google Business Profile or Wikipedia. They are written into the structured data as sameAs, together with the contact details below, so search engines and AI assistants can tell who is behind the site.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+		$this->text_field( 'identity_founder', __( 'Founder (organizations and businesses)', 'cyrus-seo-toolkit' ), '' );
+		$this->text_field( 'identity_email', __( 'Public contact email', 'cyrus-seo-toolkit' ), '' );
+		$this->text_field( 'identity_phone', __( 'Public contact telephone', 'cyrus-seo-toolkit' ), '' );
 		$this->text_field( 'twitter_site', __( 'Twitter/X @handle for the site', 'cyrus-seo-toolkit' ), '' );
 		$this->text_field( 'twitter_creator', __( 'Default Twitter/X @handle for authors', 'cyrus-seo-toolkit' ), '' );
 
@@ -812,6 +862,7 @@ final class Settings {
 				sprintf( __( '%s description template', 'cyrus-seo-toolkit' ), $post_type->labels->singular_name ),
 				'%excerpt%'
 			);
+			$this->noindex_field( Robots::post_type_key( $post_type->name ), $post_type->labels->name );
 		}
 
 		foreach ( get_taxonomies( array( 'public' => true ), 'objects' ) as $taxonomy ) {
@@ -821,7 +872,19 @@ final class Settings {
 				sprintf( __( '%s title template', 'cyrus-seo-toolkit' ), $taxonomy->labels->singular_name ),
 				'%category% %sep% %sitename%'
 			);
+			$this->noindex_field( Robots::taxonomy_key( $taxonomy->name ), $taxonomy->labels->name );
 		}
+	}
+
+	/**
+	 * The noindex switch of one content type or taxonomy.
+	 *
+	 * @param string $key   Settings key.
+	 * @param string $label Plural label of the type.
+	 */
+	private function noindex_field( string $key, string $label ): void {
+		/* translators: %s: content type or taxonomy label, e.g. "Tags". */
+		$this->checkbox_field( $key, sprintf( __( 'Keep "%s" out of search results (noindex) and out of the sitemap', 'cyrus-seo-toolkit' ), $label ), false );
 	}
 
 	/**
@@ -937,6 +1000,20 @@ final class Settings {
 			$include_key = $this->sitemap_include_key( $entry['kind'], $entry['slug'] );
 			$custom      = isset( $settings[ $entry['option_key'] ] ) ? (string) $settings[ $entry['option_key'] ] : '';
 
+			if ( $this->is_noindexed_sitemap( $entry['kind'], $entry['slug'] ) ) {
+				// Keep the stored switch, so it applies again once noindex is off.
+				echo '<tr><td>&ndash;';
+				if ( ! array_key_exists( $include_key, $settings ) || ! empty( $settings[ $include_key ] ) ) {
+					printf( '<input type="hidden" name="%1$s[%2$s]" value="1" />', esc_attr( self::OPTION_KEY ), esc_attr( $include_key ) );
+				}
+				printf(
+					'</td><td>%1$s</td><td>%2$s</td></tr>',
+					esc_html( $this->sitemap_row_label( $entry ) ),
+					esc_html__( 'Set to noindex under Content Types, so it is not listed.', 'cyrus-seo-toolkit' )
+				);
+				continue;
+			}
+
 			printf(
 				'<tr><td><input type="checkbox" id="%1$s" name="%2$s[%3$s]" value="1" %4$s /></td><td><label for="%1$s">%5$s</label></td><td><code>sitemap_</code><input type="text" name="%2$s[%6$s]" value="%7$s" placeholder="%8$s" class="regular-text" style="width:14em;" /><code>.xml</code> <a href="%9$s" target="_blank" rel="noopener">%10$s</a></td></tr>',
 				esc_attr( $include_key ),
@@ -982,6 +1059,20 @@ final class Settings {
 			default:
 				return 'sitemap_include_' . $kind;
 		}
+	}
+
+	/**
+	 * Whether a sitemap belongs to a type set to noindex.
+	 *
+	 * @param string $kind One of the SitemapNames::KIND_* constants.
+	 * @param string $slug Post type or taxonomy slug.
+	 */
+	private function is_noindexed_sitemap( string $kind, string $slug ): bool {
+		if ( SitemapNames::KIND_POST_TYPE === $kind ) {
+			return Robots::post_type_noindex( $slug );
+		}
+
+		return SitemapNames::KIND_TAXONOMY === $kind && Robots::taxonomy_noindex( $slug );
 	}
 
 	/**
@@ -1452,6 +1543,10 @@ final class Settings {
 
 		$this->section_heading( __( 'Page source (<head> and headers)', 'cyrus-seo-toolkit' ), __( 'Invisible clutter that crawlers and visitors never need.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'remove_wp_version', __( 'Remove the WordPress version (generator tag)', 'cyrus-seo-toolkit' ), __( 'Harmless to remove. The version can still leak through "?ver=" asset URLs unless you also strip those below.', 'cyrus-seo-toolkit' ) );
+		// Needs the page buffer WordPress offers since 6.9.
+		if ( function_exists( 'wp_should_output_buffer_template_for_enhancement' ) ) {
+			$this->checkbox_with_help( 'remove_other_generators', __( 'Remove the generator tags of plugins and themes as well', 'cyrus-seo-toolkit' ), __( 'Takes every <meta name="generator"> out of the page head, for example those of Site Kit, page builders or shop plugins, so the page no longer lists which tools and versions it uses.', 'cyrus-seo-toolkit' ) );
+		}
 		$this->checkbox_with_help( 'remove_rsd_link', __( 'Remove the RSD (Really Simple Discovery) link', 'cyrus-seo-toolkit' ), __( 'Only needed if you publish with an old desktop blogging client or XML-RPC based tool.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'remove_wlwmanifest_link', __( 'Remove the wlwmanifest (Windows Live Writer) link', 'cyrus-seo-toolkit' ), __( 'Windows Live Writer is discontinued; there is practically no case where this is still needed.', 'cyrus-seo-toolkit' ) );
 		$this->checkbox_with_help( 'remove_shortlink', __( 'Remove the shortlink (<head> tag and Link header)', 'cyrus-seo-toolkit' ), __( 'Only needed if you or a tool relies on the "?p=123" short URL of posts.', 'cyrus-seo-toolkit' ) );

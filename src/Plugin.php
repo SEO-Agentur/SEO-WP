@@ -252,7 +252,18 @@ final class Plugin {
 		// guaranteeing it's autoloaded (a no-op if it already exists,
 		// preserving whatever autoload state it already has) means every
 		// one of those reads is an in-memory array lookup, never a query.
-		add_option( 'seo_wp_settings', array(), '', 'yes' );
+		// A new installation starts without the sitemaps most sites don't want.
+		// An existing settings array is never touched.
+		add_option(
+			'seo_wp_settings',
+			array(
+				'enable_news_sitemap'             => false,
+				'sitemap_include_tax_post_tag'    => false,
+				'sitemap_include_tax_post_format' => false,
+			),
+			'',
+			'yes'
+		);
 
 		flush_rewrite_rules();
 	}

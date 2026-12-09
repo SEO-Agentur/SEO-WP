@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Admin;
 
+use Seooptimierung\Toolkit\Crawl\RedirectedLinks;
 use Seooptimierung\Toolkit\Crawl\Redirects;
 use Seooptimierung\Toolkit\Crawl\SlugRedirects;
 
@@ -37,6 +38,12 @@ final class RedirectsPage {
 	 * Nonce field name.
 	 */
 	private const NONCE_NAME = 'seo_wp_redirects_nonce';
+
+	/**
+	 * Value of the relink form's address field that stands for the
+	 * trailing-slash fix rather than one redirect rule.
+	 */
+	private const SLASH_FIX = '__slash__';
 
 	/**
 	 * Maximum accepted CSV upload size for an import (2 MB — generous for
@@ -69,6 +76,7 @@ final class RedirectsPage {
 		add_action( 'admin_post_seo_wp_redirects_delete', array( $this, 'handle_delete' ) );
 		add_action( 'admin_post_seo_wp_redirects_export', array( $this, 'handle_export' ) );
 		add_action( 'admin_post_seo_wp_redirects_import', array( $this, 'handle_import' ) );
+		add_action( 'admin_post_seo_wp_redirects_relink', array( $this, 'handle_relink' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'maybe_enqueue_assets' ) );
 	}
 
@@ -121,11 +129,26 @@ final class RedirectsPage {
 			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Redirect saved.', 'cyrus-seo-toolkit' ) . '</p></div>';
 		}
 
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only success banner, not a state-changing action.
+		if ( isset( $_GET['relinked'] ) ) {
+			printf(
+				'<div class="notice notice-success is-dismissible"><p>%s</p></div>',
+				esc_html(
+					sprintf(
+						/* translators: %d: number of posts and menu items whose links were updated. */
+						_n( 'Links updated in %d post or menu item.', 'Links updated in %d posts and menu items.', (int) $_GET['relinked'], 'cyrus-seo-toolkit' ), // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- see above.
+						(int) $_GET['relinked'] // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- see above.
+					)
+				)
+			);
+		}
+
 		$this->maybe_render_import_notice();
 
 		$this->render_form( $edit_id, $editing, $prefill_src );
 		$this->render_import_export();
 		$this->render_table( $rules );
+		$this->render_redirected_links( $rules );
 		$this->render_auto_log();
 
 		echo '</div>';
@@ -377,6 +400,138 @@ final class RedirectsPage {
 		}
 
 		echo '</tbody></table>';
+	}
+
+	/**
+	 * Section below the rules: stored links that still point at a
+	 * redirected address, with a button that points them at the target.
+	 *
+	 * @param array<int,array<string,mixed>> $rules Every stored rule.
+	 */
+	private function render_redirected_links( array $rules ): void {
+		if ( ! current_user_can( 'edit_others_posts' ) ) {
+			return;
+		}
+
+		echo '<h2 id="redirected-links">' . esc_html__( 'Links that still go through a redirect', 'cyrus-seo-toolkit' ) . '</h2>';
+		echo '<p class="description">' . esc_html__( 'Pages and menus that link to an address you have redirected make visitors and search engines take an extra step. Check which ones do, then point them straight at the final address. Only permanent (301) redirects to a page on this site are offered; temporary redirects, patterns and redirects to other sites are left out.', 'cyrus-seo-toolkit' ) . '</p>';
+
+		$slash = RedirectedLinks::uses_trailing_slash();
+		$pairs = RedirectedLinks::pairs( $rules, home_url( '/' ), $slash );
+
+		$check_action = 'seo_wp_redirects_check_links';
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the nonce is verified on the next line; the flag only decides whether to run a read-only check.
+		$checked = isset( $_GET['check_links'] ) && isset( $_GET['_wpnonce'] ) && wp_verify_nonce( sanitize_text_field( wp_unslash( (string) $_GET['_wpnonce'] ) ), $check_action );
+
+		$check_url = wp_nonce_url(
+			add_query_arg(
+				array(
+					'page'        => self::PAGE_SLUG,
+					'check_links' => 1,
+				),
+				admin_url( 'admin.php' )
+			),
+			$check_action
+		) . '#redirected-links';
+
+		if ( ! $checked ) {
+			printf( '<p><a class="button" href="%1$s">%2$s</a></p>', esc_url( $check_url ), esc_html__( 'Check links now', 'cyrus-seo-toolkit' ) );
+			return;
+		}
+
+		$counts = RedirectedLinks::count( $pairs );
+		$fixes  = RedirectedLinks::scan_slashes( false );
+		if ( array() === $counts && 0 === $fixes['items'] ) {
+			echo '<p>' . esc_html__( 'No page or menu links to a redirected address. Nothing to do.', 'cyrus-seo-toolkit' ) . '</p>';
+			return;
+		}
+
+		echo '<table class="widefat striped"><thead><tr><th>' . esc_html__( 'Redirected address', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Final address', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Posts and menu items', 'cyrus-seo-toolkit' ) . '</th><th>' . esc_html__( 'Actions', 'cyrus-seo-toolkit' ) . '</th></tr></thead><tbody>';
+		foreach ( $counts as $old => $n ) {
+			echo '<tr>';
+			printf( '<td><code>%s</code></td><td><code>%s</code></td><td>%d</td><td>', esc_html( (string) wp_parse_url( $old, PHP_URL_PATH ) ), esc_html( $pairs[ $old ] ), (int) $n );
+			$this->relink_form( $old, __( 'Update links', 'cyrus-seo-toolkit' ), false );
+			echo '</td></tr>';
+		}
+		if ( $fixes['items'] > 0 ) {
+			echo '<tr>';
+			printf(
+				'<td colspan="2">%1$s</td><td>%2$s%3$d</td><td>',
+				esc_html(
+					$slash
+						? __( 'Links without the trailing slash that WordPress redirects to the address with it', 'cyrus-seo-toolkit' )
+						: __( 'Links with a trailing slash that WordPress redirects to the address without it', 'cyrus-seo-toolkit' )
+				),
+				$fixes['truncated'] ? '&ge; ' : '',
+				(int) $fixes['items']
+			);
+			$this->relink_form( self::SLASH_FIX, __( 'Update links', 'cyrus-seo-toolkit' ), false );
+			echo '</td></tr>';
+		}
+		echo '</tbody></table>';
+
+		if ( $fixes['truncated'] ) {
+			echo '<p class="description">' . esc_html__( 'The check stopped early on a large site. Update once, then check again to find the rest.', 'cyrus-seo-toolkit' ) . '</p>';
+		}
+
+		echo '<p>';
+		$this->relink_form( '', __( 'Update all links', 'cyrus-seo-toolkit' ), true );
+		echo '</p>';
+		echo '<p class="description">' . esc_html__( 'This rewrites the stored text of the posts and menu links concerned. Make a backup first if the site is important to you.', 'cyrus-seo-toolkit' ) . '</p>';
+	}
+
+	/**
+	 * One small form that posts to handle_relink().
+	 *
+	 * @param string $old     The redirected address, or '' for every one.
+	 * @param string $label   Button label.
+	 * @param bool   $primary Whether the button is the highlighted one.
+	 */
+	private function relink_form( string $old, string $label, bool $primary ): void {
+		echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"">';
+		echo '<input type="hidden" name="action" value="seo_wp_redirects_relink" />';
+		echo '<input type="hidden" name="old" value="' . esc_attr( $old ) . '" />';
+		wp_nonce_field( 'seo_wp_redirects_relink', 'seo_wp_redirects_relink_nonce' );
+		submit_button( $label, $primary ? 'primary' : 'secondary small', 'submit', false );
+		echo '</form>';
+	}
+
+	/**
+	 * Points the stored links at the final address of their redirect —
+	 * for one redirected address, or for every one.
+	 */
+	public function handle_relink(): void {
+		if ( ! current_user_can( self::CAPABILITY ) || ! current_user_can( 'edit_others_posts' ) ) {
+			wp_die( esc_html__( 'You are not allowed to do this.', 'cyrus-seo-toolkit' ) );
+		}
+
+		check_admin_referer( 'seo_wp_redirects_relink', 'seo_wp_redirects_relink_nonce' );
+
+		// The pairs are rebuilt from the stored rules; the posted value only picks one of them.
+		$pairs = RedirectedLinks::pairs( Redirects::all(), home_url( '/' ), RedirectedLinks::uses_trailing_slash() );
+		$old   = isset( $_POST['old'] ) ? sanitize_text_field( wp_unslash( (string) $_POST['old'] ) ) : '';
+
+		$changed = 0;
+		if ( self::SLASH_FIX !== $old ) {
+			if ( '' !== $old ) {
+				$pairs = isset( $pairs[ $old ] ) ? array( $old => $pairs[ $old ] ) : array();
+			}
+			$changed += array() !== $pairs ? SlugRedirects::rewrite_links( RedirectedLinks::with_variants( $pairs ), true ) : 0;
+		}
+		if ( '' === $old || self::SLASH_FIX === $old ) {
+			$changed += RedirectedLinks::scan_slashes( true )['items'];
+		}
+
+		wp_safe_redirect(
+			add_query_arg(
+				array(
+					'page'     => self::PAGE_SLUG,
+					'relinked' => $changed,
+				),
+				admin_url( 'admin.php' )
+			)
+		);
+		exit;
 	}
 
 	/**

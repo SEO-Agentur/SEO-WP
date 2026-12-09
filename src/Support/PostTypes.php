@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Seooptimierung\Toolkit\Support;
 
+use Seooptimierung\Toolkit\Meta\Robots;
 use Seooptimierung\Toolkit\Sitemaps\Inclusion;
 
 /**
@@ -44,12 +45,16 @@ final class PostTypes {
 
 	/**
 	 * Whether addresses of this type may be announced: always for normal
-	 * types (their own switches still apply), and for private types only
+	 * types (their own switches still apply), never for types set to noindex, and for private types only
 	 * once the site owner has switched their sitemap on.
 	 *
 	 * @param string $post_type Post type name.
 	 */
 	public static function may_announce( string $post_type ): bool {
+		if ( Robots::post_type_noindex( $post_type ) ) {
+			return false;
+		}
+
 		return ! self::is_private( $post_type ) || Inclusion::post_type( $post_type );
 	}
 }

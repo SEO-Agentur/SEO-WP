@@ -11,6 +11,7 @@ namespace Seooptimierung\Toolkit\Admin;
 
 use Seooptimierung\Toolkit\Import\PluginRegistry;
 use Seooptimierung\Toolkit\Support\CoexistenceMode;
+use Seooptimierung\Toolkit\Support\PerformancePlugins;
 use Seooptimierung\Toolkit\Support\RecommendedSetup;
 
 /**
@@ -53,7 +54,7 @@ final class RecommendedSetupSection {
 	/**
 	 * Facts about this site that decide what is ticked in advance.
 	 *
-	 * @return array<string,bool>
+	 * @return array<string,mixed>
 	 */
 	private function site(): array {
 		$authors = get_users(
@@ -67,7 +68,65 @@ final class RecommendedSetupSection {
 		return array(
 			'jetpack'       => defined( 'JETPACK__VERSION' ),
 			'single_author' => count( $authors ) <= 1,
+			'sent_headers'  => $this->sent_headers(),
 		);
+	}
+
+	/**
+	 * Security headers that reach visitors without this plugin sending
+	 * them. Asks the home page once and remembers the answer for as long as
+	 * this plugin's own header switches stay the same (12 hours at most).
+	 *
+	 * @return string[]
+	 */
+	private function sent_headers(): array {
+		$settings = $this->settings();
+		$off      = array();
+		foreach ( RecommendedSetup::HEADER_KEYS as $key => $header ) {
+			if ( ! RecommendedSetup::effective( $settings, $key ) ) {
+				$off[] = $header;
+			}
+		}
+
+		if ( array() === $off ) {
+			return array();
+		}
+
+		$state  = implode( ',', $off );
+		$cached = get_transient( 'seo_wp_sent_headers' );
+		if ( is_array( $cached ) && ( $cached['state'] ?? '' ) === $state ) {
+			return (array) $cached['sent'];
+		}
+
+		// The query argument gets past most page caches.
+		$response = wp_remote_head(
+			add_query_arg( 'seo_wp_headers', (string) time(), home_url( '/' ) ),
+			array(
+				'timeout'     => 5,
+				'redirection' => 3,
+			)
+		);
+
+		$sent = array();
+		if ( ! is_wp_error( $response ) ) {
+			foreach ( $off as $header ) {
+				$value = wp_remote_retrieve_header( $response, $header );
+				if ( '' !== $value && array() !== $value ) {
+					$sent[] = $header;
+				}
+			}
+		}
+
+		set_transient(
+			'seo_wp_sent_headers',
+			array(
+				'state' => $state,
+				'sent'  => $sent,
+			),
+			12 * HOUR_IN_SECONDS
+		);
+
+		return $sent;
 	}
 
 	/**
@@ -152,6 +211,7 @@ final class RecommendedSetupSection {
 		}
 
 		self::render_other_seo_plugins_warning();
+		PerformancePlugins::render_notice();
 
 		if ( array() === $plan['changes'] ) {
 			echo '<p>' . esc_html__( 'Everything on the list is already set as recommended.', 'cyrus-seo-toolkit' ) . '</p>';

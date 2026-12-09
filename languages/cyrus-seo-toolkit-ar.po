@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-08T16:01:05+00:00\n"
+"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,7 +15,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:249 src/Admin/Settings.php:250
+#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -73,7 +73,7 @@ msgstr "جارٍ الترجمة…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:317
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "حدث خطأ ما."
@@ -199,8 +199,8 @@ msgid "Output:"
 msgstr "المخرجات:"
 
 #: src/Admin/BulkEditor.php:365 src/Admin/BulkEditor.php:422
-#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:365
-#: src/Admin/CriticalCssPage.php:395 src/Admin/Diagnostics.php:136
+#: src/Admin/BulkEditor.php:504 src/Admin/CriticalCssPage.php:367
+#: src/Admin/CriticalCssPage.php:397 src/Admin/Diagnostics.php:136
 #: src/Admin/Diagnostics.php:240 src/Admin/DuplicateChecker.php:209
 #: src/Admin/GoogleIndexingPage.php:226 src/Admin/GoogleIndexingPage.php:277
 #: src/Admin/ImageSeo.php:295 src/Admin/ImageSeo.php:499
@@ -213,13 +213,13 @@ msgstr "المخرجات:"
 #: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
-#: src/Admin/RecommendedSetupSection.php:295
-#: src/Admin/RecommendedSetupSection.php:330 src/Admin/RedirectsPage.php:402
-#: src/Admin/RedirectsPage.php:437 src/Admin/RedirectsPage.php:454
-#: src/Admin/RedirectsPage.php:482 src/Admin/RoleManager.php:348
-#: src/Admin/Settings.php:369 src/Admin/Settings.php:1384
-#: src/Admin/Settings.php:1892 src/Crawl/StagingProtection.php:143
-#: src/Crawl/StagingProtection.php:162
+#: src/Admin/RecommendedSetupSection.php:355
+#: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
+#: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
+#: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "غير مسموح لك بتنفيذ هذا الإجراء."
 
@@ -309,8 +309,8 @@ msgid "Post"
 msgstr "المقالة"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
-#: src/Admin/RedirectsPage.php:255 src/Admin/RedirectsPage.php:319
-#: src/Admin/Settings.php:836 src/Schema/ContentTypes.php:1245
+#: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
+#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "النوع"
 
@@ -318,30 +318,30 @@ msgstr "النوع"
 msgid "Last updated"
 msgstr "آخر تحديث"
 
-#: src/Admin/CriticalCssPage.php:61 src/Admin/CriticalCssPage.php:62
-#: src/Admin/CriticalCssPage.php:220 src/Admin/Settings.php:1305
+#: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
 msgid "Critical CSS"
 msgstr "CSS الحرج"
 
 #. translators: 1: number of sample pages, 2: pages done so far.
-#: src/Admin/CriticalCssPage.php:96
+#: src/Admin/CriticalCssPage.php:97
 #, php-format
 msgid "Finding the templates of %1$d sample pages… (%2$d/%1$d)"
 msgstr "جارٍ تحديد النماذج المستخدمة في %1$d من الصفحات النموذجية… (%2$d/%1$d)"
 
 #. translators: 1: template key, 2: number done, 3: number in total.
-#: src/Admin/CriticalCssPage.php:98
+#: src/Admin/CriticalCssPage.php:99
 #, php-format
 msgid "Generating critical CSS for %1$s… (%2$d/%3$d)"
 msgstr "جارٍ توليد CSS الحرج لـ %1$s… (%2$d/%3$d)"
 
 #. translators: %d: number of templates.
-#: src/Admin/CriticalCssPage.php:100
+#: src/Admin/CriticalCssPage.php:101
 #, php-format
 msgid "Done: critical CSS saved for %d template(s). Reloading…"
 msgstr "تم: حُفظ CSS الحرج لعدد %d من النماذج. جارٍ إعادة التحميل…"
 
-#: src/Admin/CriticalCssPage.php:101
+#: src/Admin/CriticalCssPage.php:102
 msgid ""
 "The page did not report its template. Is the plugin active on the front end, "
 "and are you still logged in?"
@@ -350,34 +350,34 @@ msgstr ""
 "مسجّل الدخول؟"
 
 #. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:103
+#: src/Admin/CriticalCssPage.php:104
 #, php-format
 msgid "The result is larger than the limit and was not saved: %s"
 msgstr "النتيجة أكبر من الحد المسموح ولم تُحفظ: %s"
 
 #. translators: %s: template key.
-#: src/Admin/CriticalCssPage.php:105
+#: src/Admin/CriticalCssPage.php:106
 #, php-format
 msgid "No CSS found for %s (its stylesheets may come from another domain)."
 msgstr "لم يُعثر على CSS لـ %s (قد تكون ملفات التنسيق الخاصة به من نطاق آخر)."
 
 #. translators: %s: error message or address.
-#: src/Admin/CriticalCssPage.php:107
+#: src/Admin/CriticalCssPage.php:108
 #, php-format
 msgid "Something went wrong: %s"
 msgstr "حدث خطأ ما: %s"
 
 #. translators: %s: page address.
-#: src/Admin/CriticalCssPage.php:109
+#: src/Admin/CriticalCssPage.php:110
 #, php-format
 msgid "The page took too long to load: %s"
 msgstr "استغرق تحميل الصفحة وقتًا طويلًا جدًا: %s"
 
-#: src/Admin/CriticalCssPage.php:224
+#: src/Admin/CriticalCssPage.php:226
 msgid "Saved."
 msgstr "تم الحفظ."
 
-#: src/Admin/CriticalCssPage.php:227
+#: src/Admin/CriticalCssPage.php:229
 msgid ""
 "Critical CSS is the part of your stylesheets that the first screen of a page "
 "needs. It is placed directly in the page, so the visible part can be drawn "
@@ -388,7 +388,7 @@ msgstr ""
 "يُوضع مباشرة داخل الصفحة، بحيث يمكن رسم الجزء المرئي قبل تحميل ملفات التنسيق. "
 "وهو يعتمد على النموذج الذي يستخدمه قالبك للصفحة، لذلك يُولَّد لكل نموذج على حدة."
 
-#: src/Admin/CriticalCssPage.php:228
+#: src/Admin/CriticalCssPage.php:230
 msgid ""
 "The generator loads sample pages of your site in this browser window "
 "(hidden), at a desktop and a phone width, and keeps the rules that apply to "
@@ -401,74 +401,74 @@ msgstr ""
 "شيء إلى خدمة أخرى. ملفات التنسيق من النطاقات الأخرى (مثل خطوط الويب من خدمة "
 "خطوط) لا يمكن قراءتها وتستمر في التحميل كما كانت."
 
-#: src/Admin/CriticalCssPage.php:230
+#: src/Admin/CriticalCssPage.php:232
 msgid "Generate critical CSS for all templates"
 msgstr "توليد CSS الحرج لجميع النماذج"
 
-#: src/Admin/CriticalCssPage.php:248
+#: src/Admin/CriticalCssPage.php:250
 msgid "Templates"
 msgstr "النماذج"
 
-#: src/Admin/CriticalCssPage.php:251
+#: src/Admin/CriticalCssPage.php:253
 msgid "No critical CSS generated yet."
 msgstr "لم يُولَّد أي CSS حرج بعد."
 
-#: src/Admin/CriticalCssPage.php:256
+#: src/Admin/CriticalCssPage.php:258
 msgid "Template"
 msgstr "النموذج"
 
-#: src/Admin/CriticalCssPage.php:257
+#: src/Admin/CriticalCssPage.php:259
 msgid "Generated from"
 msgstr "مولَّد من"
 
-#: src/Admin/CriticalCssPage.php:258
+#: src/Admin/CriticalCssPage.php:260
 msgid "Size"
 msgstr "الحجم"
 
-#: src/Admin/CriticalCssPage.php:259
+#: src/Admin/CriticalCssPage.php:261
 msgid "State"
 msgstr "الحالة"
 
-#: src/Admin/CriticalCssPage.php:270
+#: src/Admin/CriticalCssPage.php:272
 msgid "Outdated (theme changed) — not used; generate again"
 msgstr "قديم (تغيّر القالب) — غير مستخدم؛ أعد التوليد"
 
-#: src/Admin/CriticalCssPage.php:272
+#: src/Admin/CriticalCssPage.php:274
 msgid "Switched off"
 msgstr "متوقف"
 
-#: src/Admin/CriticalCssPage.php:274
+#: src/Admin/CriticalCssPage.php:276
 msgid "In use"
 msgstr "قيد الاستخدام"
 
-#: src/Admin/CriticalCssPage.php:290
+#: src/Admin/CriticalCssPage.php:292
 msgid "Generate again"
 msgstr "إعادة التوليد"
 
-#: src/Admin/CriticalCssPage.php:292
+#: src/Admin/CriticalCssPage.php:294
 msgid "Switch off"
 msgstr "إيقاف"
 
-#: src/Admin/CriticalCssPage.php:292
+#: src/Admin/CriticalCssPage.php:294
 msgid "Switch on"
 msgstr "تشغيل"
 
-#: src/Admin/CriticalCssPage.php:293 src/Admin/RedirectsPage.php:374
+#: src/Admin/CriticalCssPage.php:295 src/Admin/RedirectsPage.php:397
 #: src/Crawl/IndexNow.php:151
 msgid "Delete"
 msgstr "حذف"
 
-#: src/Admin/CriticalCssPage.php:328 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:260
-#: src/Admin/Settings.php:261
+#: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
+#: src/Admin/Settings.php:268
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: src/Admin/CriticalCssPage.php:337
+#: src/Admin/CriticalCssPage.php:339
 msgid "Load all other stylesheets non-blocking"
 msgstr "تحميل جميع ملفات التنسيق الأخرى دون حظر العرض"
 
-#: src/Admin/CriticalCssPage.php:339
+#: src/Admin/CriticalCssPage.php:341
 msgid ""
 "Applies only to pages that have critical CSS; every other page loads its "
 "stylesheets as before. Check a few pages after switching this on — menus, "
@@ -478,11 +478,11 @@ msgstr ""
 "كما كانت. افحص بعض الصفحات بعد تشغيل هذا الخيار — فالقوائم وشرائح العرض "
 "ومنشئات الصفحات هي الأكثر عرضة للظهور بشكل خاطئ للحظة."
 
-#: src/Admin/CriticalCssPage.php:341
+#: src/Admin/CriticalCssPage.php:343
 msgid "Always include"
 msgstr "تضمين دائمًا"
 
-#: src/Admin/CriticalCssPage.php:342
+#: src/Admin/CriticalCssPage.php:344
 msgid ""
 "One CSS selector per line, for example .site-header or .main-navigation. "
 "Rules for these elements are always taken into the critical CSS, even when "
@@ -495,11 +495,11 @@ msgstr ""
 "مفيد للقوائم أو شرائح العرض أو اللافتات التي يعرضها سكربت بعد التحميل. أعد "
 "التوليد بعد تغيير هذه القائمة."
 
-#: src/Admin/CriticalCssPage.php:345
+#: src/Admin/CriticalCssPage.php:347
 msgid "Hand-written fallback"
 msgstr "بديل مكتوب يدويًا"
 
-#: src/Admin/CriticalCssPage.php:346
+#: src/Admin/CriticalCssPage.php:348
 msgid ""
 "Used only for templates that have no generated critical CSS. Leave it empty "
 "if you don't write critical CSS by hand."
@@ -507,16 +507,16 @@ msgstr ""
 "يُستخدم فقط للنماذج التي ليس لها CSS حرج مولَّد. اتركه فارغًا إن كنت لا تكتب CSS "
 "الحرج يدويًا."
 
-#: src/Admin/CriticalCssPage.php:350 src/Admin/GoogleIndexingPage.php:179
+#: src/Admin/CriticalCssPage.php:352 src/Admin/GoogleIndexingPage.php:179
 #: src/Admin/IndexNowPage.php:259
 msgid "Save settings"
 msgstr "حفظ الإعدادات"
 
-#: src/Admin/CriticalCssPage.php:376
+#: src/Admin/CriticalCssPage.php:378
 msgid "Nothing to save."
 msgstr "لا يوجد ما يُحفظ."
 
-#: src/Admin/CriticalCssPage.php:380
+#: src/Admin/CriticalCssPage.php:382
 msgid "The page is not part of this site."
 msgstr "هذه الصفحة ليست جزءًا من هذا الموقع."
 
@@ -617,7 +617,7 @@ msgstr "الأوصاف المكررة"
 msgid "No duplicates found."
 msgstr "لم يُعثر على تكرارات."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1548
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
 msgid "Value"
 msgstr "القيمة"
 
@@ -1066,7 +1066,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "تم الحفظ: الإضافة الأخرى متوقفة."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1204
+#: src/Admin/Settings.php:1295
 msgid "Instant Indexing"
 msgstr "الفهرسة الفورية"
 
@@ -1156,7 +1156,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "ملف المفتاح الحالي"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:951
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
 msgid "open"
 msgstr "فتح"
 
@@ -1208,7 +1208,7 @@ msgstr "التصنيفات"
 msgid "Start bulk indexing"
 msgstr "بدء الفهرسة الجماعية"
 
-#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:317
+#: src/Admin/IndexNowPage.php:347 src/Admin/RedirectsPage.php:340
 msgid "Source"
 msgstr "المصدر"
 
@@ -1216,7 +1216,7 @@ msgstr "المصدر"
 msgid "URLs"
 msgstr "الروابط"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1711
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "الحالة"
@@ -1454,7 +1454,7 @@ msgstr "إزالة"
 msgid "No image set"
 msgstr "لم تُعيَّن صورة"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:613
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "عام"
@@ -1569,7 +1569,7 @@ msgstr "مراقب 404 في Cyrus SEO Toolkit"
 msgid "No 404s recorded."
 msgstr "لم تُسجَّل أي أخطاء 404."
 
-#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:321
+#: src/Admin/NotFoundMonitorPage.php:111 src/Admin/RedirectsPage.php:344
 msgid "Hits"
 msgstr "الزيارات"
 
@@ -1581,7 +1581,8 @@ msgstr "المُحيل"
 msgid "Last seen"
 msgstr "آخر ظهور"
 
-#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:322
+#: src/Admin/NotFoundMonitorPage.php:114 src/Admin/RedirectsPage.php:345
+#: src/Admin/RedirectsPage.php:449
 msgid "Actions"
 msgstr "الإجراءات"
 
@@ -1589,12 +1590,12 @@ msgstr "الإجراءات"
 msgid "Create redirect"
 msgstr "إنشاء إعادة توجيه"
 
-#: src/Admin/RecommendedSetupSection.php:144
+#: src/Admin/RecommendedSetupSection.php:203
 msgid "Recommended setup"
 msgstr "الإعداد الموصى به"
 
 #. translators: %d: number of settings changed.
-#: src/Admin/RecommendedSetupSection.php:148
+#: src/Admin/RecommendedSetupSection.php:207
 #, php-format
 msgid "%d setting changed."
 msgid_plural "%d settings changed."
@@ -1605,16 +1606,16 @@ msgstr[3] "تغيّرت %d إعدادات."
 msgstr[4] "تغيّر %d إعدادًا."
 msgstr[5] "تغيّر %d إعداد."
 
-#: src/Admin/RecommendedSetupSection.php:151
+#: src/Admin/RecommendedSetupSection.php:210
 msgid "The previous values are back."
 msgstr "استُعيدت القيم السابقة."
 
-#: src/Admin/RecommendedSetupSection.php:157
+#: src/Admin/RecommendedSetupSection.php:217
 msgid "Everything on the list is already set as recommended."
 msgstr "كل ما في القائمة مضبوط بالفعل على النحو الموصى به."
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:163
+#: src/Admin/RecommendedSetupSection.php:223
 #, php-format
 msgid ""
 "%d recommended setting is not switched on yet. It is safe on practically "
@@ -1640,7 +1641,7 @@ msgstr[5] ""
 "التراجع عنها بنقرة واحدة."
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:177
+#: src/Admin/RecommendedSetupSection.php:237
 #, php-format
 msgid "Apply %d recommended setting"
 msgid_plural "Apply all %d recommended settings"
@@ -1651,11 +1652,11 @@ msgstr[3] "تطبيق كل الإعدادات الـ %d الموصى بها"
 msgstr[4] "تطبيق كل الإعدادات الموصى بها وعددها %d"
 msgstr[5] "تطبيق كل الإعدادات الموصى بها وعددها %d"
 
-#: src/Admin/RecommendedSetupSection.php:185
+#: src/Admin/RecommendedSetupSection.php:245
 msgid "Choose one by one"
 msgstr "الاختيار واحدًا تلو الآخر"
 
-#: src/Admin/RecommendedSetupSection.php:186
+#: src/Admin/RecommendedSetupSection.php:246
 msgid ""
 "Not on this list on purpose, because they can break a layout, a function or "
 "the reachability of a site: combining, minifying or deferring files, "
@@ -1669,16 +1670,16 @@ msgstr ""
 "وإشعارات الفهرسة، وحظر برامج الزحف، وتقييد REST API، وإيقاف التعليقات. "
 "اضبطها بنفسك بعد التحقق منها على موقعك."
 
-#: src/Admin/RecommendedSetupSection.php:191
+#: src/Admin/RecommendedSetupSection.php:251
 msgid "Apply ticked settings"
 msgstr "تطبيق الإعدادات المحددة"
 
-#: src/Admin/RecommendedSetupSection.php:195
+#: src/Admin/RecommendedSetupSection.php:255
 msgid "Already set as recommended"
 msgstr "مضبوطة بالفعل على النحو الموصى به"
 
 #. translators: %d: number of settings.
-#: src/Admin/RecommendedSetupSection.php:210
+#: src/Admin/RecommendedSetupSection.php:270
 #, php-format
 msgid "The last run changed %d setting."
 msgid_plural "The last run changed %d settings."
@@ -1689,12 +1690,12 @@ msgstr[3] "غيّر التشغيل الأخير %d إعدادات."
 msgstr[4] "غيّر التشغيل الأخير %d إعدادًا."
 msgstr[5] "غيّر التشغيل الأخير %d إعداد."
 
-#: src/Admin/RecommendedSetupSection.php:214
+#: src/Admin/RecommendedSetupSection.php:274
 msgid "Undo the last run"
 msgstr "التراجع عن التشغيل الأخير"
 
 #. translators: %s: names of active SEO plugins.
-#: src/Admin/RecommendedSetupSection.php:243
+#: src/Admin/RecommendedSetupSection.php:303
 #, php-format
 msgid ""
 "Also active: %s. Both plugins would print titles, meta tags and schema. "
@@ -1705,24 +1706,36 @@ msgstr ""
 "استورد بياناتها باستخدام معالج الاستيراد ثم عطّلها، أو شغّل وضع التعايش "
 "(الإعدادات > عام) قبل الاعتماد على مخرجات هذه الإضافة."
 
-#: src/Admin/RedirectsPage.php:81 src/Admin/RedirectsPage.php:82
+#: src/Admin/RedirectsPage.php:89 src/Admin/RedirectsPage.php:90
 #: src/Admin/RoleManager.php:280
 msgid "Redirects"
 msgstr "عمليات إعادة التوجيه"
 
-#: src/Admin/RedirectsPage.php:118
+#: src/Admin/RedirectsPage.php:126
 msgid "Cyrus SEO Toolkit Redirects"
 msgstr "عمليات إعادة التوجيه في Cyrus SEO Toolkit"
 
-#: src/Admin/RedirectsPage.php:121
+#: src/Admin/RedirectsPage.php:129
 msgid "Redirect saved."
 msgstr "حُفظت إعادة التوجيه."
 
-#: src/Admin/RedirectsPage.php:141
+#. translators: %d: number of posts and menu items whose links were updated.
+#: src/Admin/RedirectsPage.php:139
+#, php-format
+msgid "Links updated in %d post or menu item."
+msgid_plural "Links updated in %d posts and menu items."
+msgstr[0] "لم تُحدَّث الروابط في أي مقالة أو عنصر قائمة (%d)."
+msgstr[1] "حُدّثت الروابط في %d مقالة أو عنصر قائمة."
+msgstr[2] "حُدّثت الروابط في عنصرين (%d) من المقالات وعناصر القوائم."
+msgstr[3] "حُدّثت الروابط في %d من المقالات وعناصر القوائم."
+msgstr[4] "حُدّثت الروابط في %d من المقالات وعناصر القوائم."
+msgstr[5] "حُدّثت الروابط في %d من المقالات وعناصر القوائم."
+
+#: src/Admin/RedirectsPage.php:164
 msgid "Automatic changes after an address change"
 msgstr "التغييرات التلقائية بعد تغيير العنوان"
 
-#: src/Admin/RedirectsPage.php:142
+#: src/Admin/RedirectsPage.php:165
 msgid ""
 "When you change the address of a published page, the plugin redirects the "
 "old address and updates internal links to it (switch either off under "
@@ -1731,32 +1744,32 @@ msgstr ""
 "عندما تغيّر عنوان صفحة منشورة، تعيد الإضافة توجيه العنوان القديم وتحدّث "
 "الروابط الداخلية المشيرة إليه (يمكن إيقاف أيٍّ منهما من الإعدادات > الزحف)."
 
-#: src/Admin/RedirectsPage.php:145
+#: src/Admin/RedirectsPage.php:168
 msgid "Nothing yet."
 msgstr "لا شيء بعد."
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "When"
 msgstr "متى"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Old address"
 msgstr "العنوان القديم"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "New address"
 msgstr "العنوان الجديد"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Addresses"
 msgstr "العناوين"
 
-#: src/Admin/RedirectsPage.php:149
+#: src/Admin/RedirectsPage.php:172
 msgid "Posts/menu items with links updated"
 msgstr "المقالات/عناصر القوائم التي حُدّثت روابطها"
 
 #. translators: %s: maximum accepted upload size, e.g. "2 MB".
-#: src/Admin/RedirectsPage.php:174
+#: src/Admin/RedirectsPage.php:197
 #, php-format
 msgid ""
 "Import stopped: the uploaded file is larger than the %s limit. Split it into "
@@ -1766,7 +1779,7 @@ msgstr ""
 "واستوردها واحدًا تلو الآخر."
 
 #. translators: 1: number of rows imported, 2: number of rows skipped, 3: maximum field length, 4: maximum rows read per file.
-#: src/Admin/RedirectsPage.php:197
+#: src/Admin/RedirectsPage.php:220
 #, php-format
 msgid ""
 "Import complete: %1$d redirect(s) imported, %2$d row(s) skipped (missing "
@@ -1777,39 +1790,39 @@ msgstr ""
 "المتخطاة %2$d (مصدر مفقود، أو حقل يتجاوز حد الطول %3$s). يُقرأ من الملف "
 "الواحد %4$d صفًا على الأكثر — قسّم التصدير الأكبر إلى عدة ملفات عند الحاجة."
 
-#: src/Admin/RedirectsPage.php:221
+#: src/Admin/RedirectsPage.php:244
 msgid "Edit redirect"
 msgstr "تحرير إعادة التوجيه"
 
-#: src/Admin/RedirectsPage.php:221 src/Admin/RedirectsPage.php:268
+#: src/Admin/RedirectsPage.php:244 src/Admin/RedirectsPage.php:291
 msgid "Add redirect"
 msgstr "إضافة إعادة توجيه"
 
-#: src/Admin/RedirectsPage.php:232
+#: src/Admin/RedirectsPage.php:255
 msgid "Source path"
 msgstr "مسار المصدر"
 
-#: src/Admin/RedirectsPage.php:234
+#: src/Admin/RedirectsPage.php:257
 msgid "The exact site-relative path to match, e.g. /old-page/."
 msgstr "المسار النسبي الدقيق داخل الموقع المطلوب مطابقته، مثل /old-page/."
 
-#: src/Admin/RedirectsPage.php:238
+#: src/Admin/RedirectsPage.php:261
 msgid "Target URL"
 msgstr "الرابط الهدف"
 
-#: src/Admin/RedirectsPage.php:240
+#: src/Admin/RedirectsPage.php:263
 msgid "Can reference capture groups from the pattern above as $1, $2, …"
 msgstr "يمكن الإشارة إلى مجموعات الالتقاط من النمط أعلاه بالصيغة $1, $2, …"
 
-#: src/Admin/RedirectsPage.php:245
+#: src/Admin/RedirectsPage.php:268
 msgid "Pattern"
 msgstr "النمط"
 
-#: src/Admin/RedirectsPage.php:247
+#: src/Admin/RedirectsPage.php:270
 msgid "This is a regular expression, not a fixed path"
 msgstr "هذا تعبير نمطي وليس مسارًا ثابتًا"
 
-#: src/Admin/RedirectsPage.php:248
+#: src/Admin/RedirectsPage.php:271
 msgid ""
 "E.g. ^/blog/(.+)$ — no delimiters needed, they're added automatically. An "
 "invalid pattern is saved but will never match anything, and is flagged below."
@@ -1817,24 +1830,24 @@ msgstr ""
 "مثل ^/blog/(.+)$ — لا حاجة إلى محدِّدات، فهي تُضاف تلقائيًا. النمط غير الصالح "
 "يُحفظ لكنه لن يطابق شيئًا أبدًا، وتوضع عليه علامة أدناه."
 
-#: src/Admin/RedirectsPage.php:252
+#: src/Admin/RedirectsPage.php:275
 msgid "This pattern is not valid regex and will never match — double-check it."
 msgstr "هذا النمط ليس تعبيرًا نمطيًا صالحًا ولن يطابق شيئًا أبدًا — تحقق منه مجددًا."
 
-#: src/Admin/RedirectsPage.php:264 src/Admin/RedirectsPage.php:320
+#: src/Admin/RedirectsPage.php:287 src/Admin/RedirectsPage.php:343
 msgid "Active"
 msgstr "مفعّلة"
 
-#: src/Admin/RedirectsPage.php:268
+#: src/Admin/RedirectsPage.php:291
 msgid "Update redirect"
 msgstr "تحديث إعادة التوجيه"
 
-#: src/Admin/RedirectsPage.php:281
+#: src/Admin/RedirectsPage.php:304
 msgid "Import / export"
 msgstr "الاستيراد / التصدير"
 
 #. translators: %s: CSV column list.
-#: src/Admin/RedirectsPage.php:285
+#: src/Admin/RedirectsPage.php:308
 #, php-format
 msgid ""
 "CSV columns: %s. Importing always adds new rows — it never overwrites or "
@@ -1843,43 +1856,43 @@ msgstr ""
 "أعمدة CSV: %s. يضيف الاستيراد دائمًا صفوفًا جديدة — فهو لا يستبدل الصفوف "
 "الموجودة ولا يزيل المكرر منها، لذا راجع القائمة بعده."
 
-#: src/Admin/RedirectsPage.php:290
+#: src/Admin/RedirectsPage.php:313
 msgid "Export CSV"
 msgstr "تصدير CSV"
 
-#: src/Admin/RedirectsPage.php:296
+#: src/Admin/RedirectsPage.php:319
 msgid "Import CSV"
 msgstr "استيراد CSV"
 
-#: src/Admin/RedirectsPage.php:306
+#: src/Admin/RedirectsPage.php:329
 msgid "Existing redirects"
 msgstr "عمليات إعادة التوجيه الحالية"
 
-#: src/Admin/RedirectsPage.php:309
+#: src/Admin/RedirectsPage.php:332
 msgid "No redirects yet."
 msgstr "لا توجد عمليات إعادة توجيه بعد."
 
-#: src/Admin/RedirectsPage.php:318
+#: src/Admin/RedirectsPage.php:341
 msgid "Target"
 msgstr "الهدف"
 
-#: src/Admin/RedirectsPage.php:352
+#: src/Admin/RedirectsPage.php:375
 msgid "Regular expression"
 msgstr "تعبير نمطي"
 
-#: src/Admin/RedirectsPage.php:352
+#: src/Admin/RedirectsPage.php:375
 msgid "Invalid pattern — never matches"
 msgstr "نمط غير صالح — لا يطابق أبدًا"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:376
 msgid "regex"
 msgstr "تعبير نمطي"
 
-#: src/Admin/RedirectsPage.php:353
+#: src/Admin/RedirectsPage.php:376
 msgid "invalid regex"
 msgstr "تعبير نمطي غير صالح"
 
-#: src/Admin/RedirectsPage.php:359
+#: src/Admin/RedirectsPage.php:382
 msgid ""
 "Deactivated automatically: this pattern repeatedly hit PHP's PCRE backtrack/"
 "recursion limit against real requests, a sign it may be exploitable for "
@@ -1890,44 +1903,118 @@ msgstr ""
 "PHP مع طلبات حقيقية، وهذا مؤشر على احتمال استغلاله في هجمات حجب الخدمة. أعد "
 "كتابته (تجنّب المكمّمات المتداخلة مثل (a+)+) قبل إعادة تفعيله."
 
-#: src/Admin/RedirectsPage.php:360
+#: src/Admin/RedirectsPage.php:383
 msgid "auto-deactivated: unsafe pattern"
 msgstr "عُطّلت تلقائيًا: نمط غير آمن"
 
-#: src/Admin/RedirectsPage.php:366 src/Admin/Settings.php:1037
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "نعم"
 
-#: src/Admin/RedirectsPage.php:366
+#: src/Admin/RedirectsPage.php:389
 msgid "No"
 msgstr "لا"
 
-#: src/Admin/RedirectsPage.php:371
+#: src/Admin/RedirectsPage.php:394
 msgid "Edit"
 msgstr "تحرير"
 
-#: src/Admin/RedirectsPage.php:373
+#: src/Admin/RedirectsPage.php:396
 msgid "Delete this redirect?"
 msgstr "هل تريد حذف إعادة التوجيه هذه؟"
 
-#: src/Admin/RedirectsPage.php:389
+#: src/Admin/RedirectsPage.php:416
+msgid "Links that still go through a redirect"
+msgstr "روابط ما زالت تمر عبر إعادة توجيه"
+
+#: src/Admin/RedirectsPage.php:417
+msgid ""
+"Pages and menus that link to an address you have redirected make visitors "
+"and search engines take an extra step. Check which ones do, then point them "
+"straight at the final address. Only permanent (301) redirects to a page on "
+"this site are offered; temporary redirects, patterns and redirects to other "
+"sites are left out."
+msgstr ""
+"الصفحات والقوائم التي ترتبط بعنوان أعدتَ توجيهه تجعل الزوار ومحركات البحث "
+"يقطعون خطوة إضافية. تحقق من أيها يفعل ذلك، ثم وجّهها مباشرة إلى العنوان "
+"النهائي. لا تُعرض إلا عمليات إعادة التوجيه الدائمة (301) إلى صفحة في هذا "
+"الموقع؛ أما عمليات إعادة التوجيه المؤقتة والأنماط وإعادة التوجيه إلى مواقع "
+"أخرى فتُستبعد."
+
+#: src/Admin/RedirectsPage.php:438
+msgid "Check links now"
+msgstr "فحص الروابط الآن"
+
+#: src/Admin/RedirectsPage.php:445
+msgid "No page or menu links to a redirected address. Nothing to do."
+msgstr "لا توجد صفحة أو قائمة ترتبط بعنوان معاد توجيهه. لا شيء لفعله."
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Redirected address"
+msgstr "العنوان المعاد توجيهه"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Final address"
+msgstr "العنوان النهائي"
+
+#: src/Admin/RedirectsPage.php:449
+msgid "Posts and menu items"
+msgstr "المقالات وعناصر القوائم"
+
+#: src/Admin/RedirectsPage.php:453 src/Admin/RedirectsPage.php:468
+msgid "Update links"
+msgstr "تحديث الروابط"
+
+#: src/Admin/RedirectsPage.php:462
+msgid ""
+"Links without the trailing slash that WordPress redirects to the address "
+"with it"
+msgstr ""
+"روابط بلا شرطة مائلة لاحقة يعيد WordPress توجيهها إلى العنوان الذي تنتهي به"
+
+#: src/Admin/RedirectsPage.php:463
+msgid ""
+"Links with a trailing slash that WordPress redirects to the address without "
+"it"
+msgstr "روابط بشرطة مائلة لاحقة يعيد WordPress توجيهها إلى العنوان الخالي منها"
+
+#: src/Admin/RedirectsPage.php:474
+msgid ""
+"The check stopped early on a large site. Update once, then check again to "
+"find the rest."
+msgstr ""
+"توقف الفحص مبكرًا في موقع كبير. حدّث مرة واحدة ثم افحص مجددًا للعثور على الباقي."
+
+#: src/Admin/RedirectsPage.php:478
+msgid "Update all links"
+msgstr "تحديث جميع الروابط"
+
+#: src/Admin/RedirectsPage.php:480
+msgid ""
+"This rewrites the stored text of the posts and menu links concerned. Make a "
+"backup first if the site is important to you."
+msgstr ""
+"سيُعاد بذلك كتابة النص المخزَّن للمقالات وروابط القوائم المعنية. أنشئ نسخة "
+"احتياطية أولًا إن كان الموقع مهمًا بالنسبة إليك."
+
+#: src/Admin/RedirectsPage.php:544
 msgid "301 Permanent Redirect"
 msgstr "301 إعادة توجيه دائمة"
 
-#: src/Admin/RedirectsPage.php:390
+#: src/Admin/RedirectsPage.php:545
 msgid "302 Temporary Redirect"
 msgstr "302 إعادة توجيه مؤقتة"
 
-#: src/Admin/RedirectsPage.php:391
+#: src/Admin/RedirectsPage.php:546
 msgid "307 Temporary Redirect (method preserved)"
 msgstr "307 إعادة توجيه مؤقتة (مع الحفاظ على طريقة الطلب)"
 
-#: src/Admin/RedirectsPage.php:392
+#: src/Admin/RedirectsPage.php:547
 msgid "410 Gone"
 msgstr "410 المحتوى أُزيل نهائيًا"
 
-#: src/Admin/RedirectsPage.php:393
+#: src/Admin/RedirectsPage.php:548
 msgid "451 Unavailable For Legal Reasons"
 msgstr "451 غير متاح لأسباب قانونية"
 
@@ -1968,64 +2055,64 @@ msgstr "حُفظت الأدوار."
 msgid "Save roles"
 msgstr "حفظ الأدوار"
 
-#: src/Admin/Settings.php:48 src/Admin/Settings.php:615
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
 msgid "Sitemaps"
 msgstr "خرائط الموقع"
 
-#: src/Admin/Settings.php:49 src/Admin/Settings.php:617
-#: src/Admin/Settings.php:1183
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
+#: src/Admin/Settings.php:1274
 msgid "Webmaster Verification"
 msgstr "التحقق لدى أدوات مشرفي المواقع"
 
-#: src/Admin/Settings.php:50 src/Admin/Settings.php:619
-#: src/Admin/Settings.php:1327
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1418
 msgid "WordPress Cleanup"
 msgstr "تنظيف WordPress"
 
-#: src/Admin/Settings.php:51 src/Admin/Settings.php:620
-#: src/Admin/Settings.php:1825
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
+#: src/Admin/Settings.php:1920
 msgid "Security Headers"
 msgstr "ترويسات الأمان"
 
-#: src/Admin/Settings.php:314
+#: src/Admin/Settings.php:321
 msgid "Scanning your home page and a few sample pages…"
 msgstr "جارٍ فحص الصفحة الرئيسية وبعض الصفحات النموذجية…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:316
+#: src/Admin/Settings.php:323
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "عدد الصفحات المفحوصة: %d."
 
-#: src/Admin/Settings.php:318
+#: src/Admin/Settings.php:325
 msgid "No external resources found — nothing to suggest."
 msgstr "لم يُعثر على موارد خارجية — لا يوجد ما يُقترح."
 
-#: src/Admin/Settings.php:319
+#: src/Admin/Settings.php:326
 msgid "Origin"
 msgstr "الأصل (Origin)"
 
-#: src/Admin/Settings.php:320
+#: src/Admin/Settings.php:327
 msgid "What loads from it"
 msgstr "ما يُحمَّل منه"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:328
 msgid "Pages"
 msgstr "الصفحات"
 
-#: src/Admin/Settings.php:322
+#: src/Admin/Settings.php:329
 msgid "Suggested hint"
 msgstr "التلميح المقترح"
 
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:330
 msgid "already in your hints"
 msgstr "موجود بالفعل في تلميحاتك"
 
-#: src/Admin/Settings.php:324
+#: src/Admin/Settings.php:331
 msgid "Add checked to Resource Hints"
 msgstr "إضافة المحدد إلى تلميحات الموارد"
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:332
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2039,7 +2126,7 @@ msgstr ""
 "عليه المتصفح. اجعل القائمة قصيرة — فبضعة تلميحات مختارة بعناية أفضل من "
 "الكثير."
 
-#: src/Admin/Settings.php:573
+#: src/Admin/Settings.php:594
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2047,31 +2134,31 @@ msgstr ""
 "أُوقف HSTS preload: فهو يتطلب \"includeSubDomains\" وقيمة max-age لا تقل عن "
 "31536000 ثانية (سنة واحدة)."
 
-#: src/Admin/Settings.php:614
+#: src/Admin/Settings.php:655
 msgid "Content Types"
 msgstr "أنواع المحتوى"
 
-#: src/Admin/Settings.php:616
+#: src/Admin/Settings.php:657
 msgid "Crawl"
 msgstr "الزحف"
 
-#: src/Admin/Settings.php:618
+#: src/Admin/Settings.php:659
 msgid "Performance"
 msgstr "الأداء"
 
-#: src/Admin/Settings.php:621
+#: src/Admin/Settings.php:662
 msgid "Server"
 msgstr "الخادم"
 
-#: src/Admin/Settings.php:627
+#: src/Admin/Settings.php:668
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "إعدادات Cyrus SEO Toolkit"
 
-#: src/Admin/Settings.php:738
+#: src/Admin/Settings.php:783
 msgid "Coexistence with another SEO plugin"
 msgstr "التعايش مع إضافة SEO أخرى"
 
-#: src/Admin/Settings.php:738
+#: src/Admin/Settings.php:783
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2087,68 +2174,95 @@ msgstr ""
 "ذلك في العمل (خرائط الموقع، وإعادة التوجيه، ومراقب 404، وIndexNow، وتدقيق "
 "الروابط، والأداء)."
 
-#: src/Admin/Settings.php:741
+#: src/Admin/Settings.php:786
 msgid "Leave title/meta output to"
 msgstr "ترك مخرجات العنوان والبيانات التعريفية لـ"
 
-#: src/Admin/Settings.php:743
+#: src/Admin/Settings.php:788
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit نفسها (افتراضي)"
 
-#: src/Admin/Settings.php:744
+#: src/Admin/Settings.php:789
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:745
+#: src/Admin/Settings.php:790
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:750 src/Admin/Settings.php:772
+#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
 msgid "Separator"
 msgstr "الفاصل"
 
-#: src/Admin/Settings.php:751
+#: src/Admin/Settings.php:796
 msgid "Home title template"
 msgstr "نموذج عنوان الصفحة الرئيسية"
 
-#: src/Admin/Settings.php:752
+#: src/Admin/Settings.php:797
 msgid "Home description template"
 msgstr "نموذج وصف الصفحة الرئيسية"
 
-#: src/Admin/Settings.php:755
+#: src/Admin/Settings.php:800
 msgid "Site represents"
 msgstr "الموقع يمثّل"
 
-#: src/Admin/Settings.php:757
+#: src/Admin/Settings.php:802
 msgid "An organization"
 msgstr "مؤسسة"
 
-#: src/Admin/Settings.php:758
+#: src/Admin/Settings.php:803
 msgid "A person"
 msgstr "شخصًا"
 
-#: src/Admin/Settings.php:759
+#: src/Admin/Settings.php:804
 msgid "A local business"
 msgstr "نشاطًا تجاريًا محليًا"
 
-#: src/Admin/Settings.php:763
+#: src/Admin/Settings.php:808
 msgid "Organization/person/business name"
 msgstr "اسم المؤسسة/الشخص/النشاط التجاري"
 
-#: src/Admin/Settings.php:764
+#: src/Admin/Settings.php:809
+msgid "Profile addresses (one per line)"
+msgstr "عناوين الملفات الشخصية (عنوان في كل سطر)"
+
+#: src/Admin/Settings.php:810
+msgid ""
+"Pages elsewhere that are about you, for example LinkedIn, your Google "
+"Business Profile or Wikipedia. They are written into the structured data as "
+"sameAs, together with the contact details below, so search engines and AI "
+"assistants can tell who is behind the site."
+msgstr ""
+"صفحات في مواقع أخرى تتحدث عنك، مثل LinkedIn أو ملف نشاطك التجاري على Google "
+"أو Wikipedia. تُكتب في البيانات المنظَّمة بصفة sameAs مع بيانات الاتصال أدناه، "
+"لتتمكن محركات البحث ومساعدات الذكاء الاصطناعي من معرفة من يقف وراء الموقع."
+
+#: src/Admin/Settings.php:811
+msgid "Founder (organizations and businesses)"
+msgstr "المؤسِّس (للمؤسسات والأنشطة التجارية)"
+
+#: src/Admin/Settings.php:812
+msgid "Public contact email"
+msgstr "البريد الإلكتروني العام للتواصل"
+
+#: src/Admin/Settings.php:813
+msgid "Public contact telephone"
+msgstr "الهاتف العام للتواصل"
+
+#: src/Admin/Settings.php:814
 msgid "Twitter/X @handle for the site"
 msgstr "معرّف @ للموقع في Twitter/X"
 
-#: src/Admin/Settings.php:765
+#: src/Admin/Settings.php:815
 msgid "Default Twitter/X @handle for authors"
 msgstr "معرّف @ الافتراضي للكتّاب في Twitter/X"
 
-#: src/Admin/Settings.php:768 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "مسار التنقل"
 
-#: src/Admin/Settings.php:769
+#: src/Admin/Settings.php:819
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2160,70 +2274,70 @@ msgstr ""
 "seooptimierung_breadcrumbs() في قالبك. ويُكتب المسار نفسه في البيانات المنظَّمة "
 "(BreadcrumbList)."
 
-#: src/Admin/Settings.php:771
+#: src/Admin/Settings.php:821
 msgid "Label of the first crumb"
 msgstr "تسمية العنصر الأول في المسار"
 
-#: src/Admin/Settings.php:773
+#: src/Admin/Settings.php:823
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr "تضمين التصنيف للمقالات والمنتجات (الأعمق مع آبائه)"
 
-#: src/Admin/Settings.php:774
+#: src/Admin/Settings.php:824
 msgid "Link the current page in the trail"
 msgstr "إضافة رابط للصفحة الحالية في المسار"
 
-#: src/Admin/Settings.php:776
+#: src/Admin/Settings.php:826
 msgid "Local business details"
 msgstr "تفاصيل النشاط التجاري المحلي"
 
-#: src/Admin/Settings.php:776
+#: src/Admin/Settings.php:826
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr "تُستخدم فقط عند ضبط «الموقع يمثّل» أعلاه على «نشاطًا تجاريًا محليًا»."
 
-#: src/Admin/Settings.php:779 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "عنوان الشارع"
 
-#: src/Admin/Settings.php:780 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "المدينة"
 
-#: src/Admin/Settings.php:781
+#: src/Admin/Settings.php:831
 msgid "State/region"
 msgstr "الولاية/المنطقة"
 
-#: src/Admin/Settings.php:782 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "الرمز البريدي"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:833
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "الدولة (ISO 3166-1 alpha-2، مثل DE وCH وUS)"
 
-#: src/Admin/Settings.php:784
+#: src/Admin/Settings.php:834
 msgid "Telephone"
 msgstr "الهاتف"
 
-#: src/Admin/Settings.php:785
+#: src/Admin/Settings.php:835
 msgid "Price range (e.g. $$ or €€)"
 msgstr "نطاق الأسعار (مثل $$ أو €€)"
 
-#: src/Admin/Settings.php:786 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "خط العرض"
 
-#: src/Admin/Settings.php:787 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "خط الطول"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:839
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2233,34 +2347,40 @@ msgstr ""
 "HH:MM-HH:MM. مثال: \"Mo,Tu,We,Th,Fr 09:00-18:00\" و\"Sa 10:00-14:00\" في "
 "سطرين."
 
-#: src/Admin/Settings.php:790 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "ساعات العمل"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:806 src/Admin/Settings.php:821
+#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
 #, php-format
 msgid "%s title template"
 msgstr "نموذج عنوان %s"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:862
 #, php-format
 msgid "%s description template"
 msgstr "نموذج وصف %s"
 
-#: src/Admin/Settings.php:837
+#. translators: %s: content type or taxonomy label, e.g. "Tags".
+#: src/Admin/Settings.php:887
+#, php-format
+msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
+msgstr "إبقاء \"%s\" خارج نتائج البحث (noindex) وخارج خريطة الموقع"
+
+#: src/Admin/Settings.php:900
 msgid "Title template"
 msgstr "نموذج العنوان"
 
-#: src/Admin/Settings.php:838
+#: src/Admin/Settings.php:901
 msgid "Description template"
 msgstr "نموذج الوصف"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:899
+#: src/Admin/Settings.php:962
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2271,7 +2391,7 @@ msgstr ""
 "Google Search Console وBing Webmaster Tools — فهو يسرد كل خريطة موقع مشغّلة "
 "أدناه."
 
-#: src/Admin/Settings.php:907
+#: src/Admin/Settings.php:970
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2279,11 +2399,11 @@ msgstr ""
 "تعطيل الملف /wp-sitemap.xml الخاص بنواة WordPress (تحل خرائط الموقع في هذه "
 "الإضافة محله)"
 
-#: src/Admin/Settings.php:913
+#: src/Admin/Settings.php:976
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "تضمين بدائل hreflang (xhtml:link) في خرائط الموقع"
 
-#: src/Admin/Settings.php:917
+#: src/Admin/Settings.php:980
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2298,23 +2418,27 @@ msgstr ""
 "على الصفحات نفسها — فبعض الإعدادات تفضّل مصدرًا واحدًا للحقيقة بدلًا من موضعين "
 "قد تختلف محركات البحث نظريًا بشأنهما."
 
-#: src/Admin/Settings.php:922
+#: src/Admin/Settings.php:985
 msgid "On"
 msgstr "مشغّل"
 
-#: src/Admin/Settings.php:923
+#: src/Admin/Settings.php:986
 msgid "Sitemap"
 msgstr "خريطة الموقع"
 
-#: src/Admin/Settings.php:924
+#: src/Admin/Settings.php:987
 msgid "File name"
 msgstr "اسم الملف"
 
-#: src/Admin/Settings.php:930
+#: src/Admin/Settings.php:993
 msgid "Sitemap index"
 msgstr "فهرس خرائط الموقع"
 
-#: src/Admin/Settings.php:957
+#: src/Admin/Settings.php:1012
+msgid "Set to noindex under Content Types, so it is not listed."
+msgstr "مضبوط على noindex ضمن أنواع المحتوى، لذا لا يُدرج."
+
+#: src/Admin/Settings.php:1034
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2326,7 +2450,7 @@ msgstr ""
 "يتعارض مع خريطة موقع أخرى يُستبدل بالاسم الافتراضي. يُلحق رقم تلقائيًا بالصفحات "
 "التالية للأولى (sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:960
+#: src/Admin/Settings.php:1037
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2341,7 +2465,7 @@ msgstr ""
 "المضمَّنة، بشرط وجود صورة مصغّرة حقيقية فقط (Vimeo غير مؤهل حاليًا)؛ وعند "
 "إيقافها لا تُكتب أي مدخلات فيديو في أي مكان."
 
-#: src/Admin/Settings.php:963
+#: src/Admin/Settings.php:1040
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2355,40 +2479,40 @@ msgstr ""
 "نفسه فهو طلب منفصل."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:996
+#: src/Admin/Settings.php:1087
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (نوع محتوى)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:999
+#: src/Admin/Settings.php:1090
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (تصنيف)"
 
-#: src/Admin/Settings.php:1026
+#: src/Admin/Settings.php:1117
 msgid "Detected environment"
 msgstr "البيئة المكتشفة"
 
-#: src/Admin/Settings.php:1028
+#: src/Admin/Settings.php:1119
 msgid "Looks like staging/development"
 msgstr "تبدو بيئة تجريبية/تطويرية"
 
-#: src/Admin/Settings.php:1029
+#: src/Admin/Settings.php:1120
 msgid "Looks like production"
 msgstr "تبدو بيئة إنتاجية"
 
-#: src/Admin/Settings.php:1035
+#: src/Admin/Settings.php:1126
 msgid "Currently indexable by search engines"
 msgstr "قابل حاليًا للفهرسة من محركات البحث"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1041
+#: src/Admin/Settings.php:1132
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "لا — الفهرسة ممنوعة (%s)"
 
-#: src/Admin/Settings.php:1061
+#: src/Admin/Settings.php:1152
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2396,15 +2520,15 @@ msgstr ""
 "تجاوز البيئة التجريبية في هذه الإضافة، وإعداد «منع محركات البحث» الخاص بـ "
 "WordPress"
 
-#: src/Admin/Settings.php:1065
+#: src/Admin/Settings.php:1156
 msgid "this plugin's staging override, above"
 msgstr "تجاوز البيئة التجريبية في هذه الإضافة، أعلاه"
 
-#: src/Admin/Settings.php:1068
+#: src/Admin/Settings.php:1159
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr "إعداد WordPress نفسه: الإعدادات > القراءة > «منع محركات البحث»"
 
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1181
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2413,86 +2537,86 @@ msgstr ""
 "الصق الرمز أو الوسم التعريفي كاملًا كما تقدّمه لك الخدمة؛ يُطبع الوسم في ترويسة "
 "كل صفحة. استخدم هذه الحقول عندما تتيح لك الخدمة التحقق عبر وسم HTML."
 
-#: src/Admin/Settings.php:1093
+#: src/Admin/Settings.php:1184
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1093
+#: src/Admin/Settings.php:1184
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "الإعدادات > إثبات الملكية > علامة HTML (موقع ببادئة عنوان URL)."
 
-#: src/Admin/Settings.php:1094
+#: src/Admin/Settings.php:1185
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1094
+#: src/Admin/Settings.php:1185
 msgid "Add a site > HTML Meta Tag."
 msgstr "إضافة موقع > وسم HTML التعريفي."
 
-#: src/Admin/Settings.php:1095
+#: src/Admin/Settings.php:1186
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1095
+#: src/Admin/Settings.php:1186
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "الإعدادات > الحسابات المطالَب بها > المطالبة بموقعك > إضافة وسم HTML."
 
-#: src/Admin/Settings.php:1096
+#: src/Admin/Settings.php:1187
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1096 src/Admin/Settings.php:1101
+#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
 msgid "Add site > Meta tag."
 msgstr "إضافة موقع > وسم تعريفي."
 
-#: src/Admin/Settings.php:1097
+#: src/Admin/Settings.php:1188
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1097
+#: src/Admin/Settings.php:1188
 msgid "Site verification > HTML tag."
 msgstr "التحقق من الموقع > وسم HTML."
 
-#: src/Admin/Settings.php:1098
+#: src/Admin/Settings.php:1189
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1098
+#: src/Admin/Settings.php:1189
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "إعدادات النشاط التجاري > أمان العلامة التجارية > النطاقات > إضافة > التحقق "
 "بالوسم التعريفي."
 
-#: src/Admin/Settings.php:1099
+#: src/Admin/Settings.php:1190
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1099
+#: src/Admin/Settings.php:1190
 msgid "Project > Ownership verification > HTML tag."
 msgstr "المشروع > إثبات الملكية > وسم HTML."
 
-#: src/Admin/Settings.php:1100
+#: src/Admin/Settings.php:1191
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1100
+#: src/Admin/Settings.php:1191
 msgid "Site registration > HTML tag."
 msgstr "تسجيل الموقع > وسم HTML."
 
-#: src/Admin/Settings.php:1101
+#: src/Admin/Settings.php:1192
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1106
+#: src/Admin/Settings.php:1197
 msgid "Code or the whole meta tag"
 msgstr "الرمز أو الوسم التعريفي كاملًا"
 
-#: src/Admin/Settings.php:1110
+#: src/Admin/Settings.php:1201
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "وسوم تحقق أخرى (CJ Affiliate، وimpact.com، وAwin، وTikTok، …)"
 
-#: src/Admin/Settings.php:1111
+#: src/Admin/Settings.php:1202
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2506,7 +2630,7 @@ msgstr ""
 "الحقول أعلاه بالفعل لا يُطبع مرتين. إذا كانت الخدمة تطلب سكربتًا أو ملفًا بدلًا "
 "من ذلك، فاستخدم طريقتها الخاصة."
 
-#: src/Admin/Settings.php:1122
+#: src/Admin/Settings.php:1213
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2516,15 +2640,15 @@ msgstr ""
 "Jane Doe\" و\"Role: Editor\". اكتب فقط ما تريد نشره؛ فلا يُملأ أي شيء نيابةً "
 "عنك."
 
-#: src/Admin/Settings.php:1148
+#: src/Admin/Settings.php:1239
 msgid "Open the files"
 msgstr "فتح الملفات"
 
-#: src/Admin/Settings.php:1157
+#: src/Admin/Settings.php:1248
 msgid "(save first to see changes)"
 msgstr "(احفظ أولًا لرؤية التغييرات)"
 
-#: src/Admin/Settings.php:1166
+#: src/Admin/Settings.php:1257
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2534,7 +2658,7 @@ msgstr ""
 "هذا الإعداد نفسه — ومربع الاختيار هذا هو التجاوز ذاته، لكن يمكن الوصول إليه "
 "دون انتظار ذلك الإشعار."
 
-#: src/Admin/Settings.php:1167
+#: src/Admin/Settings.php:1258
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2542,27 +2666,27 @@ msgstr ""
 "منع فهرسة هذا الموقع بأكمله (تجاوز للبيئة التجريبية/التطويرية) — يتجاوز كل "
 "إعدادات الروبوتات الأخرى في جميع الصفحات"
 
-#: src/Admin/Settings.php:1169
+#: src/Admin/Settings.php:1260
 msgid "Custom robots.txt rules"
 msgstr "قواعد robots.txt مخصصة"
 
-#: src/Admin/Settings.php:1170
+#: src/Admin/Settings.php:1261
 msgid "Block known AI training crawlers"
 msgstr "حظر برامج الزحف المعروفة الخاصة بتدريب الذكاء الاصطناعي"
 
-#: src/Admin/Settings.php:1171
+#: src/Admin/Settings.php:1262
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "تفعيل /llms.txt (روابط مع الوصف التعريفي لكل صفحة)"
 
-#: src/Admin/Settings.php:1172
+#: src/Admin/Settings.php:1263
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "تفعيل /llms-full.txt (يتضمن إضافةً إلى ذلك نص محتوى كل صفحة)"
 
-#: src/Admin/Settings.php:1173
+#: src/Admin/Settings.php:1264
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "محتوى llms.txt مخصص (يُلحق بعد القائمة المولَّدة)"
 
-#: src/Admin/Settings.php:1174
+#: src/Admin/Settings.php:1265
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2570,24 +2694,24 @@ msgstr ""
 "محتوى llms-full.txt مخصص (يُلحق بعد القائمة المولَّدة؛ وما دام فارغًا يُستخدم نص "
 "llms.txt أعلاه)"
 
-#: src/Admin/Settings.php:1176
+#: src/Admin/Settings.php:1267
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr ""
 "تفعيل /humans.txt (ملاحظة نصية عادية عن الأشخاص والموقع الذي يقفون خلفه)"
 
-#: src/Admin/Settings.php:1177
+#: src/Admin/Settings.php:1268
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr "نص humans.txt (ما دام فارغًا، تُسرد بضع معلومات عن الموقع فقط)"
 
-#: src/Admin/Settings.php:1179
+#: src/Admin/Settings.php:1270
 msgid "Webmaster verification"
 msgstr "التحقق لدى أدوات مشرفي المواقع"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1182
+#: src/Admin/Settings.php:1273
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2596,14 +2720,14 @@ msgstr ""
 "انتقلت رموز التحقق الخاصة بـ Google وBing وPinterest وYandex وAhrefs وغيرها "
 "إلى %s."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1277
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
 msgstr ""
 "عند تغيّر عنوان صفحة منشورة، إعادة توجيه العنوان القديم إلى الجديد (301)"
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1278
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
@@ -2611,36 +2735,36 @@ msgstr ""
 "...وتغيير الروابط المشيرة إلى العنوان القديم في المحتوى والقوائم إلى العنوان "
 "الجديد"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1279
 msgid "Disable author archives"
 msgstr "تعطيل أرشيفات الكتّاب"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1280
 msgid "Disable date archives"
 msgstr "تعطيل أرشيفات التواريخ"
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1283
 msgid "Attachment pages"
 msgstr "صفحات المرفقات"
 
-#: src/Admin/Settings.php:1194
+#: src/Admin/Settings.php:1285
 msgid "Redirect to the parent post (recommended)"
 msgstr "إعادة التوجيه إلى المقالة الأم (موصى به)"
 
-#: src/Admin/Settings.php:1195
+#: src/Admin/Settings.php:1286
 msgid "Keep accessible, but noindex them"
 msgstr "إبقاؤها متاحة مع منع فهرستها"
 
-#: src/Admin/Settings.php:1196
+#: src/Admin/Settings.php:1287
 msgid "Leave to WordPress core"
 msgstr "تركها لنواة WordPress"
 
-#: src/Admin/Settings.php:1200
+#: src/Admin/Settings.php:1291
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing وYandex وSeznam وNaver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1203
+#: src/Admin/Settings.php:1294
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2649,11 +2773,11 @@ msgstr ""
 "انتقل إلى صفحة %s — فعّله هناك، وعيّن مفتاح API مخصصًا إن شئت، وأرسل الروابط "
 "يدويًا أو بنقرة واحدة."
 
-#: src/Admin/Settings.php:1209
+#: src/Admin/Settings.php:1300
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1304
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2663,11 +2787,11 @@ msgstr ""
 "روابط بلغات بديلة فعلًا — وإذا لم تكن أي منها مفعّلة، فلا تُخرَج أي وسوم "
 "hreflang أو x-default إطلاقًا."
 
-#: src/Admin/Settings.php:1226 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "نوع النشاط التجاري"
 
-#: src/Admin/Settings.php:1245
+#: src/Admin/Settings.php:1336
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2677,26 +2801,26 @@ msgstr ""
 "الدقيقة). اختر الأكثر تحديدًا مما يناسبك؛ أو «نشاط تجاري محلي (عام)» إن لم "
 "يناسبك أي منها."
 
-#: src/Admin/Settings.php:1256
+#: src/Admin/Settings.php:1347
 msgid "WPML/Polylang's default language"
 msgstr "اللغة الافتراضية في WPML/Polylang"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1348
 msgid "Off"
 msgstr "متوقف"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1371
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "دائمًا %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1391
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "CSS الحرج وملفات التنسيق غير الحاظرة"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1395
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2705,11 +2829,11 @@ msgstr ""
 "كل ما يتعلق بـ CSS الحرج، بما في ذلك تحميل ملفات التنسيق الأخرى دون حظر "
 "العرض، موجود في شاشة مستقلة: %s."
 
-#: src/Admin/Settings.php:1309
+#: src/Admin/Settings.php:1400
 msgid "Resource hints"
 msgstr "تلميحات الموارد"
 
-#: src/Admin/Settings.php:1309
+#: src/Admin/Settings.php:1400
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2719,15 +2843,15 @@ msgstr ""
 "رابط، ثم اختياريًا as=… وtype=… وcrossorigin — فمثلًا يغطي السطران أدناه "
 "إعدادًا معتادًا لـ Google Fonts."
 
-#: src/Admin/Settings.php:1314
+#: src/Admin/Settings.php:1405
 msgid "Resource hints (output early in <head>)"
 msgstr "تلميحات الموارد (تُخرَج مبكرًا في <head>)"
 
-#: src/Admin/Settings.php:1317
+#: src/Admin/Settings.php:1408
 msgid "Scan site for suggestions"
 msgstr "فحص الموقع بحثًا عن اقتراحات"
 
-#: src/Admin/Settings.php:1319
+#: src/Admin/Settings.php:1410
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2742,7 +2866,7 @@ msgstr ""
 "تلقائيًا."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1326
+#: src/Admin/Settings.php:1417
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2751,15 +2875,15 @@ msgstr ""
 "مفاتيح الرموز التعبيرية والمحتوى المضمَّن وDashicons والمراجعات وHeartbeat "
 "والتعليقات وغيرها من «ميزات WordPress غير المستخدمة» لها الآن صفحة خاصة: %s."
 
-#: src/Admin/Settings.php:1338
+#: src/Admin/Settings.php:1429
 msgid "The cache was cleared."
 msgstr "أُفرغت الذاكرة المؤقتة."
 
-#: src/Admin/Settings.php:1342
+#: src/Admin/Settings.php:1433
 msgid "Combine and minify stylesheets and scripts"
 msgstr "دمج ملفات التنسيق والسكربتات وتصغيرها"
 
-#: src/Admin/Settings.php:1343
+#: src/Admin/Settings.php:1434
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2778,15 +2902,15 @@ msgstr ""
 "— شغّل خيارًا واحدًا، وافتح موقعك في نافذة خاصة، وتصفّح الصفحات المهمة. أضف ?"
 "seo_wp_no_optimize=1 إلى أي عنوان لعرض تلك الصفحة دون أي من هذا."
 
-#: src/Admin/Settings.php:1346
+#: src/Admin/Settings.php:1437
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "دمج ملفات التنسيق (CSS) في ملف واحد"
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1438
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "تصغير ملفات التنسيق (يزيل التعليقات والمسافات الزائدة)"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1439
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2794,11 +2918,11 @@ msgstr ""
 "تحميل ملفات التنسيق دون حظر العرض (\"defer\") يُشغَّل من شاشة CSS الحرج، وينطبق "
 "على الملفات المدمجة أيضًا."
 
-#: src/Admin/Settings.php:1349
+#: src/Admin/Settings.php:1440
 msgid "Never touch these stylesheets"
 msgstr "عدم المساس بملفات التنسيق هذه أبدًا"
 
-#: src/Admin/Settings.php:1350
+#: src/Admin/Settings.php:1441
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2806,11 +2930,11 @@ msgstr ""
 "مدخل واحد في كل سطر: معرّف (مثل elementor-frontend) أو جزء من عنوان الملف "
 "(مثل /plugins/slider/). الأسطر التي تبدأ بـ # تعليقات."
 
-#: src/Admin/Settings.php:1352
+#: src/Admin/Settings.php:1443
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "دمج السكربتات (JavaScript) في ملف واحد"
 
-#: src/Admin/Settings.php:1353
+#: src/Admin/Settings.php:1444
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2818,16 +2942,16 @@ msgstr ""
 "تصغير السكربتات (بحذر: يزيل التعليقات والمسافات الزائدة؛ وتبقى الملفات "
 "المنتهية بـ .min.js كما هي)"
 
-#: src/Admin/Settings.php:1354
+#: src/Admin/Settings.php:1445
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "تحميل السكربتات باستخدام defer (تعمل بعد تحليل الصفحة)"
 
-#: src/Admin/Settings.php:1355
+#: src/Admin/Settings.php:1446
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr "تحميل السكربتات المستقلة باستخدام async (تعمل فور تحميلها)"
 
-#: src/Admin/Settings.php:1356
+#: src/Admin/Settings.php:1447
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2842,12 +2966,12 @@ msgstr ""
 "مضمَّنة. لهذا يُستثنى jQuery أدناه إلى أن تغيّر القائمة. إذا توقف شيء عن العمل، "
 "فأضف معرّف السكربت إلى القائمة أو أوقف الخيار."
 
-#: src/Admin/Settings.php:1362
+#: src/Admin/Settings.php:1453
 msgid "Never touch these scripts"
 msgstr "عدم المساس بهذه السكربتات أبدًا"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1462
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2856,11 +2980,11 @@ msgstr ""
 "الملفات المولَّدة: %1$s (%2$s). يُعاد بناؤها تلقائيًا عند تغيّر ملف، وتُزال عند "
 "تغيّر القالب أو إحدى الإضافات."
 
-#: src/Admin/Settings.php:1375
+#: src/Admin/Settings.php:1466
 msgid "Clear the cache now"
 msgstr "أفرغ الذاكرة المؤقتة الآن"
 
-#: src/Admin/Settings.php:1450
+#: src/Admin/Settings.php:1541
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -2871,19 +2995,19 @@ msgstr ""
 "طلبات أو مساحة للهجوم. كل مفتاح أدناه متوقف افتراضيًا — شغّل فقط ما يمكن "
 "لموقعك الاستغناء عنه فعلًا، واقرأ أولًا ملاحظة «لا تحتاجه إلا إذا»."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1544
 msgid "Page source (<head> and headers)"
 msgstr "مصدر الصفحة (<head> والترويسات)"
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1544
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "حشو غير مرئي لا تحتاجه برامج الزحف ولا الزوار أبدًا."
 
-#: src/Admin/Settings.php:1454
+#: src/Admin/Settings.php:1545
 msgid "Remove the WordPress version (generator tag)"
 msgstr "إزالة إصدار WordPress (وسم generator)"
 
-#: src/Admin/Settings.php:1454
+#: src/Admin/Settings.php:1545
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -2891,11 +3015,25 @@ msgstr ""
 "إزالته غير ضارة. قد يظل الإصدار ظاهرًا عبر \"?ver=\" في روابط الملفات ما لم "
 "تُزلها أيضًا أدناه."
 
-#: src/Admin/Settings.php:1455
+#: src/Admin/Settings.php:1548
+msgid "Remove the generator tags of plugins and themes as well"
+msgstr "إزالة وسوم generator الخاصة بالإضافات والقوالب أيضًا"
+
+#: src/Admin/Settings.php:1548
+msgid ""
+"Takes every <meta name=\"generator\"> out of the page head, for example "
+"those of Site Kit, page builders or shop plugins, so the page no longer "
+"lists which tools and versions it uses."
+msgstr ""
+"يزيل كل <meta name=\"generator\"> من رأس الصفحة (head)، مثل وسوم Site Kit أو "
+"منشئي الصفحات أو إضافات المتاجر، فلا تعود الصفحة تكشف عن الأدوات والإصدارات "
+"التي تستخدمها."
+
+#: src/Admin/Settings.php:1550
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "إزالة رابط RSD (Really Simple Discovery)"
 
-#: src/Admin/Settings.php:1455
+#: src/Admin/Settings.php:1550
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -2903,11 +3041,11 @@ msgstr ""
 "لا تحتاجه إلا إذا كنت تنشر باستخدام برنامج تدوين مكتبي قديم أو أداة تعتمد "
 "على XML-RPC."
 
-#: src/Admin/Settings.php:1456
+#: src/Admin/Settings.php:1551
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "إزالة رابط wlwmanifest (Windows Live Writer)"
 
-#: src/Admin/Settings.php:1456
+#: src/Admin/Settings.php:1551
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -2915,30 +3053,30 @@ msgstr ""
 "توقف تطوير Windows Live Writer؛ ولا توجد عمليًا حالة ما زال فيها هذا الرابط "
 "مطلوبًا."
 
-#: src/Admin/Settings.php:1457
+#: src/Admin/Settings.php:1552
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "إزالة الرابط المختصر (وسم <head> وترويسة Link)"
 
-#: src/Admin/Settings.php:1457
+#: src/Admin/Settings.php:1552
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "لا تحتاجه إلا إذا كنت أنت أو إحدى الأدوات تعتمدون على رابط المقالات القصير "
 "\"?p=123\"."
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1553
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "إزالة روابط rel=\"prev\"/\"next\" إلى المقالات المجاورة"
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1553
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr "لم تعد محركات البحث والمتصفحات تستخدمها للمقالات العادية."
 
-#: src/Admin/Settings.php:1459
+#: src/Admin/Settings.php:1554
 msgid "Remove RSS feed auto-discovery links"
 msgstr "إزالة روابط الاكتشاف التلقائي لخلاصات RSS"
 
-#: src/Admin/Settings.php:1459
+#: src/Admin/Settings.php:1554
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -2946,11 +3084,11 @@ msgstr ""
 "لا تحتاجها إلا إذا كان الزوار يشتركون بلصق عنوان موقعك في قارئ خلاصات؛ "
 "وتستمر الخلاصات نفسها في العمل."
 
-#: src/Admin/Settings.php:1460
+#: src/Admin/Settings.php:1555
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "إزالة روابط اكتشاف REST API (<head> وترويسات HTTP)"
 
-#: src/Admin/Settings.php:1460
+#: src/Admin/Settings.php:1555
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -2958,23 +3096,23 @@ msgstr ""
 "لا تحتاجها إلا إذا كان تطبيق أو أداة يعثر على REST API لديك عبر الاكتشاف؛ "
 "وتظل الواجهة نفسها متاحة."
 
-#: src/Admin/Settings.php:1461 src/Support/RecommendedSetup.php:95
+#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "إزالة ترويسة X-Pingback"
 
-#: src/Admin/Settings.php:1461
+#: src/Admin/Settings.php:1556
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr ""
 "لا تحتاجها إلا إذا أردت أن تتمكن المدونات الأخرى من إرسال التنبيهات المرتدة "
 "(pingbacks) إليك."
 
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1557
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 "تعطيل التضمين (اكتشاف oEmbed، ونقطة نهاية oEmbed JSON، وملف wp-embed.js)"
 
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1557
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -2982,23 +3120,23 @@ msgstr ""
 "لا تحتاجه إلا إذا كانت مواقع أخرى تضمّن مقالاتك كبطاقات معاينة، أو كنت تلصق "
 "روابط مقالاتك في المحرر وتتوقع ظهور بطاقة."
 
-#: src/Admin/Settings.php:1463 src/Support/RecommendedSetup.php:96
+#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "إزالة النمط المضمَّن لودجة «أحدث التعليقات»"
 
-#: src/Admin/Settings.php:1463
+#: src/Admin/Settings.php:1558
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr "لا يهم إلا إذا كنت تستخدم تلك الودجة وتعتمد على تباعدها الافتراضي."
 
-#: src/Admin/Settings.php:1465
+#: src/Admin/Settings.php:1560
 msgid "Scripts and styles loaded on every page"
 msgstr "السكربتات والأنماط المحمَّلة في كل صفحة"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1561
 msgid "Disable emoji scripts and styles"
 msgstr "تعطيل سكربتات وأنماط الرموز التعبيرية"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1561
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3006,11 +3144,11 @@ msgstr ""
 "ترسم المتصفحات الحديثة الرموز التعبيرية بنفسها؛ ولا تفقد صورها إلا المتصفحات "
 "القديمة جدًا."
 
-#: src/Admin/Settings.php:1467
+#: src/Admin/Settings.php:1562
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "تعطيل Dashicons للزوار غير المسجّلين دخولهم"
 
-#: src/Admin/Settings.php:1467
+#: src/Admin/Settings.php:1562
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3018,11 +3156,11 @@ msgstr ""
 "لا تحتاجه إلا إذا كان قالبك أو إحدى الإضافات يعرض أيقونات Dashicons في "
 "الموقع العام."
 
-#: src/Admin/Settings.php:1468
+#: src/Admin/Settings.php:1563
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr "إزالة ملفات تنسيق محرر المكوّنات في الواجهة الأمامية (wp-block-library)"
 
-#: src/Admin/Settings.php:1468
+#: src/Admin/Settings.php:1563
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3030,11 +3168,11 @@ msgstr ""
 "فقط للقوالب الكلاسيكية التي لا يستخدم محتواها تنسيق المكوّنات. قوالب المكوّنات "
 "والصفحات المبنية بالمكوّنات تحتاج هذه الأنماط — اختبر قبل التفعيل."
 
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1564
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "إزالة «الأنماط العامة» المضمَّنة ومرشّحات SVG ثنائية اللون"
 
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1564
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3042,11 +3180,11 @@ msgstr ""
 "فقط للقوالب الكلاسيكية التي لا تحتوي على theme.json. قوالب المكوّنات تبني "
 "مظهرها بالكامل من هذه الأنماط — اتركه متوقفًا فيها."
 
-#: src/Admin/Settings.php:1470
+#: src/Admin/Settings.php:1565
 msgid "Remove jQuery Migrate"
 msgstr "إزالة jQuery Migrate"
 
-#: src/Admin/Settings.php:1470
+#: src/Admin/Settings.php:1565
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3055,11 +3193,11 @@ msgstr ""
 "لا تحتاجه إلا إذا كان قالب أو إضافة قديمة ما زالت تستخدم دوال jQuery أُزيلت "
 "من الإصدار الحالي. إذا تعطّل شيء في الصفحة، فأوقف هذا الخيار."
 
-#: src/Admin/Settings.php:1471
+#: src/Admin/Settings.php:1566
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "إزالة \"?ver=\" من روابط السكربتات والأنماط"
 
-#: src/Admin/Settings.php:1471
+#: src/Admin/Settings.php:1566
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3069,11 +3207,11 @@ msgstr ""
 "المتصفحات أيضًا لن تعيد تنزيل الملف تلقائيًا بعد تحديث إضافة أو قالب — أفرغ "
 "ذاكرتك المؤقتة بعد التحديثات."
 
-#: src/Admin/Settings.php:1472
+#: src/Admin/Settings.php:1567
 msgid "Block Google Maps scripts from loading"
 msgstr "منع تحميل سكربتات Google Maps"
 
-#: src/Admin/Settings.php:1472
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3081,15 +3219,15 @@ msgstr ""
 "لا تحتاج السكربتات إلا إذا كان قالب أو إضافة يعرض خريطة Google. استخدم هذا "
 "الخيار عندما تحمّل إضافة واجهة Maps API في صفحات لا تحتوي على خريطة."
 
-#: src/Admin/Settings.php:1474 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "الصور"
 
-#: src/Admin/Settings.php:1475 src/Support/RecommendedSetup.php:99
+#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "عدم ربط الصور المدرجة بصفحة المرفق الخاصة بها"
 
-#: src/Admin/Settings.php:1475
+#: src/Admin/Settings.php:1570
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3097,20 +3235,20 @@ msgstr ""
 "يمنع الصور في المحتوى من الربط بصفحة مرفق ضعيفة المحتوى. لا تحتاج الربط إلا "
 "إذا أردت فعلًا أن يصل الزوار إلى صفحات المرفقات."
 
-#: src/Admin/Settings.php:1477
+#: src/Admin/Settings.php:1572
 msgid "Features and endpoints"
 msgstr "الميزات ونقاط النهاية"
 
-#: src/Admin/Settings.php:1477
+#: src/Admin/Settings.php:1572
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr "واجهات يكشفها WordPress افتراضيًا؛ والعديد منها أهداف شائعة للهجمات."
 
-#: src/Admin/Settings.php:1478
+#: src/Admin/Settings.php:1573
 msgid "Disable XML-RPC"
 msgstr "تعطيل XML-RPC"
 
-#: src/Admin/Settings.php:1478
+#: src/Admin/Settings.php:1573
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3118,11 +3256,11 @@ msgstr ""
 "لا تحتاجه إلا لـ Jetpack وبعض تطبيقات النشر القديمة على الجوال/سطح المكتب "
 "والتنبيهات المرتدة."
 
-#: src/Admin/Settings.php:1479
+#: src/Admin/Settings.php:1574
 msgid "Disable self-pingbacks"
 msgstr "تعطيل التنبيهات المرتدة الذاتية"
 
-#: src/Admin/Settings.php:1479
+#: src/Admin/Settings.php:1574
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3130,20 +3268,20 @@ msgstr ""
 "لن يرسل الربط بمقالاتك تنبيهًا إليها بعد الآن. نادرًا ما يوجد سبب للرغبة في "
 "تلك التنبيهات."
 
-#: src/Admin/Settings.php:1480
+#: src/Admin/Settings.php:1575
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "تعطيل خلاصات RSS تمامًا (تظهر للزوار رسالة بدلًا منها)"
 
-#: src/Admin/Settings.php:1480
+#: src/Admin/Settings.php:1575
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr "لا تحتاجها إلا إذا أردت أن يشترك الأشخاص أو مجمّعات الأخبار في محتواك."
 
-#: src/Admin/Settings.php:1481
+#: src/Admin/Settings.php:1576
 msgid "Restrict the REST API to logged-in users"
 msgstr "قصر REST API على المستخدمين المسجّلين دخولهم"
 
-#: src/Admin/Settings.php:1481
+#: src/Admin/Settings.php:1576
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3156,11 +3294,11 @@ msgstr ""
 "الخيار في بيئة الإنتاج. كما يوقف الاستدعاءات من خادم إلى خادم التي تصادق "
 "بمفتاح سري خاص بها بدلًا من جلسة WordPress؛ أدرجها أدناه."
 
-#: src/Admin/Settings.php:1482
+#: src/Admin/Settings.php:1577
 msgid "Routes that stay open"
 msgstr "المسارات التي تبقى مفتوحة"
 
-#: src/Admin/Settings.php:1482
+#: src/Admin/Settings.php:1577
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3173,11 +3311,11 @@ msgstr ""
 "المسارات المدرجة هنا فقط هي المفتوحة؛ ويبقى كل ما عداها مقفلًا. اتركه فارغًا "
 "إن لم يكن هناك ما يُستدعى من خارج هذا الموقع."
 
-#: src/Admin/Settings.php:1483
+#: src/Admin/Settings.php:1578
 msgid "Disable application passwords"
 msgstr "تعطيل كلمات مرور التطبيقات"
 
-#: src/Admin/Settings.php:1483
+#: src/Admin/Settings.php:1578
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3185,11 +3323,11 @@ msgstr ""
 "لا تحتاجها إلا إذا كان تطبيق أو سكربت أو تكامل يسجّل الدخول إلى REST API "
 "بكلمة مرور تطبيق (مثل واجهة أمامية منفصلة أو أداة أتمتة)."
 
-#: src/Admin/Settings.php:1484
+#: src/Admin/Settings.php:1579
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr "منع استكشاف أسماء المستخدمين (?author=1 وقائمة مستخدمي REST العامة)"
 
-#: src/Admin/Settings.php:1484
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3198,11 +3336,11 @@ msgstr ""
 "الكتّاب من REST API العامة. تستمر صفحات أرشيف الكتّاب في العمل على روابطها "
 "المعتادة."
 
-#: src/Admin/Settings.php:1485 src/Support/RecommendedSetup.php:101
+#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "عرض رسالة خطأ محايدة واحدة عند تسجيل الدخول"
 
-#: src/Admin/Settings.php:1485
+#: src/Admin/Settings.php:1580
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3210,11 +3348,11 @@ msgstr ""
 "تستبدل رسالتي «اسم مستخدم غير معروف» و«كلمة مرور خاطئة» برسالة واحدة، حتى لا "
 "يكشف نموذج الدخول أسماء المستخدمين الموجودة."
 
-#: src/Admin/Settings.php:1487
+#: src/Admin/Settings.php:1582
 msgid "Comments"
 msgstr "التعليقات"
 
-#: src/Admin/Settings.php:1488
+#: src/Admin/Settings.php:1583
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3222,7 +3360,7 @@ msgstr ""
 "تعطيل التعليقات في الموقع بأكمله (يغلق التعليقات والتنبيهات، ويخفي قائمة "
 "التعليقات في لوحة الإدارة)"
 
-#: src/Admin/Settings.php:1488
+#: src/Admin/Settings.php:1583
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3230,11 +3368,11 @@ msgstr ""
 "لا تحتاج التعليقات إلا إذا كان في موقعك نقاش. تبقى التعليقات الحالية محفوظة "
 "في قاعدة البيانات."
 
-#: src/Admin/Settings.php:1489
+#: src/Admin/Settings.php:1584
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr "عرض أسماء أصحاب التعليقات كنص عادي، دون رابط إلى مواقعهم"
 
-#: src/Admin/Settings.php:1489
+#: src/Admin/Settings.php:1584
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3242,15 +3380,15 @@ msgstr ""
 "يزيل الحافز الرئيسي لتعليقات الروابط المزعجة؛ فروابط المعلّقين لا تفيد إلا في "
 "مدونة مجتمعية منفتحة جدًا."
 
-#: src/Admin/Settings.php:1491
+#: src/Admin/Settings.php:1586
 msgid "Database and admin load"
 msgstr "حِمل قاعدة البيانات ولوحة الإدارة"
 
-#: src/Admin/Settings.php:1492
+#: src/Admin/Settings.php:1587
 msgid "Post revisions to keep"
 msgstr "عدد مراجعات المقالة المحتفظ بها"
 
-#: src/Admin/Settings.php:1492
+#: src/Admin/Settings.php:1587
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3259,36 +3397,36 @@ msgstr ""
 "تعطّل المراجعات تمامًا — لا تفعل ذلك إلا إذا كان لا أحد سيحتاج أبدًا إلى "
 "التراجع عن تعديل."
 
-#: src/Admin/Settings.php:1493
+#: src/Admin/Settings.php:1588
 msgid "Autosave interval (seconds)"
 msgstr "الفاصل الزمني للحفظ التلقائي (بالثواني)"
 
-#: src/Admin/Settings.php:1493
+#: src/Admin/Settings.php:1588
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "اتركه فارغًا لاستخدام الإعداد الافتراضي في WordPress (60 ثانية)."
 
-#: src/Admin/Settings.php:1496
+#: src/Admin/Settings.php:1591
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1498 src/Admin/Settings.php:1801
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1906
 msgid "Leave as-is"
 msgstr "تركها كما هي"
 
-#: src/Admin/Settings.php:1499
+#: src/Admin/Settings.php:1594
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "تعطيلها في كل مكان داخل wp-admin باستثناء محرر المقالات"
 
-#: src/Admin/Settings.php:1500
+#: src/Admin/Settings.php:1595
 msgid "Disable on the public site"
 msgstr "تعطيلها في الموقع العام"
 
-#: src/Admin/Settings.php:1501
+#: src/Admin/Settings.php:1596
 msgid "Disable everywhere"
 msgstr "تعطيلها في كل مكان"
 
-#: src/Admin/Settings.php:1505
+#: src/Admin/Settings.php:1600
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3300,11 +3438,11 @@ msgstr ""
 "الأخرى يخفف الحِمل على الخادم، وإيقافها في المحرر أيضًا يعني عدم ظهور تحذير "
 "قفل المقالة عندما يحرر شخصان المقالة نفسها."
 
-#: src/Admin/Settings.php:1506
+#: src/Admin/Settings.php:1601
 msgid "Heartbeat frequency (seconds)"
 msgstr "تكرار Heartbeat (بالثواني)"
 
-#: src/Admin/Settings.php:1506
+#: src/Admin/Settings.php:1601
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3312,12 +3450,12 @@ msgstr ""
 "اتركه فارغًا لاستخدام الإعداد الافتراضي في WordPress. يُتجاهل عندما تكون "
 "Heartbeat معطّلة تمامًا أعلاه."
 
-#: src/Admin/Settings.php:1507
+#: src/Admin/Settings.php:1602
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr "إزالة صناديق أخبار وفعاليات WordPress والمسودة السريعة من لوحة التحكم"
 
-#: src/Admin/Settings.php:1507
+#: src/Admin/Settings.php:1602
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3325,15 +3463,15 @@ msgstr ""
 "يؤثر فقط في لوحة تحكم الإدارة؛ فهذه الصناديق تحمّل محتوى خارجيًا عند كل زيارة "
 "للوحة التحكم."
 
-#: src/Admin/Settings.php:1510
+#: src/Admin/Settings.php:1605
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1511
+#: src/Admin/Settings.php:1606
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "تعطيل أجزاء سلة التسوق (طلب wc-ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1511
+#: src/Admin/Settings.php:1606
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3341,7 +3479,7 @@ msgstr ""
 "لا تحتاجها إلا إذا كان يجب تحديث السلة المصغّرة أو عدّاد السلة مباشرة في كل "
 "صفحة دون إعادة تحميل."
 
-#: src/Admin/Settings.php:1512
+#: src/Admin/Settings.php:1607
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3349,7 +3487,7 @@ msgstr ""
 "تحميل سكربتات وأنماط WooCommerce في صفحات المتجر والسلة وإتمام الطلب والحساب "
 "فقط"
 
-#: src/Admin/Settings.php:1512
+#: src/Admin/Settings.php:1607
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3357,7 +3495,7 @@ msgstr ""
 "لا تحتاجها في الصفحات الأخرى إلا إذا كنت تستخدم فيها مكوّنات WooCommerce أو "
 "رموزها القصيرة (مثل أزرار الإضافة إلى السلة)."
 
-#: src/Admin/Settings.php:1527
+#: src/Admin/Settings.php:1622
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3369,11 +3507,11 @@ msgstr ""
 "فعلًا — بما في ذلك الترويسات المرسلة مرتين لأن إضافة أمان أو خادم الويب يرسل "
 "الترويسات نفسها."
 
-#: src/Admin/Settings.php:1531 src/Support/RecommendedSetup.php:104
+#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "إرسال X-Content-Type-Options: nosniff"
 
-#: src/Admin/Settings.php:1532
+#: src/Admin/Settings.php:1627
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3381,16 +3519,16 @@ msgstr ""
 "يمنع المتصفحات من تخمين نوع الملف خلافًا لـ Content-Type المعلن. تفعيله آمن "
 "في جميع المواقع تقريبًا."
 
-#: src/Admin/Settings.php:1535
+#: src/Admin/Settings.php:1630
 msgid "Send the Referrer-Policy header"
 msgstr "إرسال ترويسة Referrer-Policy"
 
-#: src/Admin/Settings.php:1538 src/Admin/Settings.php:1561
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
+#: src/Admin/Settings.php:1682
 msgid "Policy"
 msgstr "السياسة"
 
-#: src/Admin/Settings.php:1542
+#: src/Admin/Settings.php:1637
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3402,19 +3540,19 @@ msgstr ""
 "شركاء التحليلات أو التسويق بالعمولة الذين يحتاجون العنوان الكامل في الروابط "
 "بين المواقع فقد يلزمهم قيمة أقل تشددًا."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1640
 msgid "Send the X-Frame-Options header"
 msgstr "إرسال ترويسة X-Frame-Options"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1645
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (موصى به)"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1646
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1650
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3424,11 +3562,11 @@ msgstr ""
 "فيمنع التأطير كليًا، مما يوقف أيضًا عمل معاينة منشئ الصفحات أو المُخصّص لديك في "
 "الواجهة الأمامية."
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1653
 msgid "Send the Permissions-Policy header"
 msgstr "إرسال ترويسة Permissions-Policy"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1660
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3438,15 +3576,15 @@ msgstr ""
 "والكاميرا والميكروفون — أزل المدخل إن كان موقعك يستخدم الميزة (فمثلًا يحتاج "
 "محدد مواقع المتاجر إلى تحديد الموقع الجغرافي)."
 
-#: src/Admin/Settings.php:1568
+#: src/Admin/Settings.php:1663
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "إرسال ترويسة Strict-Transport-Security (تُرسل عبر HTTPS فقط)"
 
-#: src/Admin/Settings.php:1571
+#: src/Admin/Settings.php:1666
 msgid "max-age (seconds)"
 msgstr "max-age (بالثواني)"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1669
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3454,11 +3592,11 @@ msgstr ""
 "المدة التي تتذكر فيها المتصفحات أن تستخدم HTTPS فقط. 31536000 = سنة واحدة "
 "(موصى بها بعد أن يعمل HTTPS في كل مكان)."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1671
 msgid "Include subdomains (includeSubDomains)"
 msgstr "تضمين النطاقات الفرعية (includeSubDomains)"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1672
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3466,11 +3604,11 @@ msgstr ""
 "يطبّق HSTS على كل نطاق فرعي. لا تفعّله إلا إذا كانت جميع النطاقات الفرعية تعمل "
 "عبر HTTPS."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1673
 msgid "Allow preloading (preload)"
 msgstr "السماح بالتحميل المسبق (preload)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1674
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3482,7 +3620,7 @@ msgstr ""
 "النطاق إلى hstspreload.org بعد ذلك. كما تخزّن المتصفحات HSTS نفسه طوال مدة "
 "max-age، لذا تأكد أولًا من أن HTTPS يعمل في الموقع بأكمله."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1677
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3490,11 +3628,11 @@ msgstr ""
 "إرسال ترويسة Content-Security-Policy (للصفحات العامة فقط، وليس لـ wp-admin "
 "أو شاشة تسجيل الدخول أبدًا)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1678
 msgid "Report-only mode (recommended while tuning)"
 msgstr "وضع الإبلاغ فقط (موصى به أثناء الضبط)"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1679
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3503,7 +3641,7 @@ msgstr ""
 "في وضع الإبلاغ فقط، يكتفي المتصفح بتسجيل المخالفات في وحدة تحكم المطوّر ولا "
 "يحظر شيئًا. أوقفه بعد التأكد من عدم الإبلاغ عن أي شيء في موقعك."
 
-#: src/Admin/Settings.php:1590
+#: src/Admin/Settings.php:1685
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3515,11 +3653,11 @@ msgstr ""
 "فعلًا، مثل fonts.googleapis.com في style-src وfonts.gstatic.com في font-src "
 "من أجل Google Fonts، أو مزوّدي التحليلات والفيديو لديك."
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1689
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "الملفات الثابتة (CSS وJavaScript والصور والخطوط)"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1690
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3532,11 +3670,11 @@ msgstr ""
 "تحصل أبدًا على هذه الترويسات. شغّل هذا الخيار لإرسال الترويسات أعلاه مع تلك "
 "الملفات أيضًا (باستثناء Content-Security-Policy التي تحكم الصفحات فقط)."
 
-#: src/Admin/Settings.php:1597
+#: src/Admin/Settings.php:1692
 msgid "Also send the headers above with static files"
 msgstr "إرسال الترويسات أعلاه مع الملفات الثابتة أيضًا"
 
-#: src/Admin/Settings.php:1598
+#: src/Admin/Settings.php:1693
 msgid ""
 "This needs web-server configuration. On Apache and LiteSpeed the rules are "
 "written to .htaccess with the button below the Save button; on nginx you "
@@ -3546,15 +3684,15 @@ msgstr ""
 "بالزر الموجود أسفل زر الحفظ؛ وفي nginx تنسخ الكتلة المعروضة إلى إعدادات "
 "الخادم. احفظ مربع الاختيار أولًا."
 
-#: src/Admin/Settings.php:1609
+#: src/Admin/Settings.php:1704
 msgid "Check headers now"
 msgstr "افحص الترويسات الآن"
 
-#: src/Admin/Settings.php:1641
+#: src/Admin/Settings.php:1736
 msgid "Home page"
 msgstr "الصفحة الرئيسية"
 
-#: src/Admin/Settings.php:1665
+#: src/Admin/Settings.php:1760
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3567,57 +3705,57 @@ msgstr ""
 "تزيلها مما يراه هذا الطلب أو لا يراه. بالنسبة إلى الصفحات، يُتوقع إرسال أحد "
 "صفّي CSP فقط؛ أما الملفات الثابتة فلا تحصل أبدًا على CSP من هذه الإضافة."
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1774
 msgid "Stylesheet (CSS)"
 msgstr "ملف التنسيق (CSS)"
 
-#: src/Admin/Settings.php:1680
+#: src/Admin/Settings.php:1775
 msgid "Script (JavaScript)"
 msgstr "السكربت (JavaScript)"
 
-#: src/Admin/Settings.php:1681
+#: src/Admin/Settings.php:1776
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "الصورة (WebP، وPNG، وJPEG)"
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1806
 msgid "Header"
 msgstr "الترويسة"
 
-#: src/Admin/Settings.php:1711
+#: src/Admin/Settings.php:1806
 msgid "Value sent"
 msgstr "القيمة المرسلة"
 
-#: src/Admin/Settings.php:1716
+#: src/Admin/Settings.php:1811
 msgid "sent, as configured"
 msgstr "مرسلة كما هو مضبوط"
 
-#: src/Admin/Settings.php:1719
+#: src/Admin/Settings.php:1814
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "مرسلة أكثر من مرة — إضافة أخرى أو الخادم يرسلها أيضًا"
 
-#: src/Admin/Settings.php:1722
+#: src/Admin/Settings.php:1817
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
 msgstr "تصل بقيمة مختلفة عن المضبوطة — شبكة CDN أو وكيل أو خادم الويب يستبدلها"
 
-#: src/Admin/Settings.php:1725
+#: src/Admin/Settings.php:1820
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr "مضبوطة لكنها لا تصل — ذاكرة مؤقتة أو الخادم يزيلها"
 
-#: src/Admin/Settings.php:1728
+#: src/Admin/Settings.php:1823
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr "مرسلة، لكن ليس من هذه الإضافة (إضافة أخرى أو الخادم أو شبكة CDN)"
 
-#: src/Admin/Settings.php:1731
+#: src/Admin/Settings.php:1826
 msgid "not configured, not sent"
 msgstr "غير مضبوطة وغير مرسلة"
 
-#: src/Admin/Settings.php:1747
+#: src/Admin/Settings.php:1842
 msgid "Headers for static files"
 msgstr "ترويسات الملفات الثابتة"
 
-#: src/Admin/Settings.php:1750
+#: src/Admin/Settings.php:1845
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3625,17 +3763,17 @@ msgstr ""
 "متوقف. حدّد «إرسال الترويسات أعلاه مع الملفات الثابتة أيضًا» ثم احفظ، وستظهر "
 "هنا قواعد ملفات CSS وJavaScript وWebP وغيرها."
 
-#: src/Admin/Settings.php:1756 src/Admin/Settings.php:1861
+#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
 msgid ".htaccess updated."
 msgstr "حُدّث ملف .htaccess."
 
-#: src/Admin/Settings.php:1768
+#: src/Admin/Settings.php:1863
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr "لم تُشغَّل أي من الترويسات أعلاه، لذا لا يوجد ما يُرسل مع الملفات الثابتة."
 
-#: src/Admin/Settings.php:1773
+#: src/Admin/Settings.php:1868
 msgid ""
 "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
 "in .htaccess (together with the Server tab's compression and caching rules). "
@@ -3645,12 +3783,12 @@ msgstr ""
 "في .htaccess (مع قواعد الضغط والتخزين المؤقت في تبويب الخادم). تتطلب "
 "mod_headers، وهو متوفر لدى معظم المستضيفين."
 
-#: src/Admin/Settings.php:1779 src/Admin/Settings.php:1851
-#: src/Admin/Settings.php:1882
+#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1977
 msgid "Apply to .htaccess"
 msgstr "تطبيق على .htaccess"
 
-#: src/Admin/Settings.php:1784
+#: src/Admin/Settings.php:1879
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3663,48 +3801,48 @@ msgstr ""
 "لاحظ أن nginx يُسقط ترويسات الكتلة المحيطة داخل location التي لها add_header "
 "خاص بها، لذا كرّر أي ترويسات أخرى هنا (مثل Cache-Control)."
 
-#: src/Admin/Settings.php:1794
+#: src/Admin/Settings.php:1889
 msgid "Redirects & URL normalization"
 msgstr "إعادة التوجيه وتوحيد الروابط"
 
-#: src/Admin/Settings.php:1796
+#: src/Admin/Settings.php:1891
 msgid "Redirect HTTP to HTTPS"
 msgstr "إعادة توجيه HTTP إلى HTTPS"
 
-#: src/Admin/Settings.php:1799
+#: src/Admin/Settings.php:1894
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ دون WWW"
 
-#: src/Admin/Settings.php:1802
+#: src/Admin/Settings.php:1897
 msgid "Redirect to www."
 msgstr "إعادة التوجيه إلى www."
 
-#: src/Admin/Settings.php:1803
+#: src/Admin/Settings.php:1898
 msgid "Redirect to the bare domain (non-www)"
 msgstr "إعادة التوجيه إلى النطاق المجرد (دون www)"
 
-#: src/Admin/Settings.php:1809
+#: src/Admin/Settings.php:1904
 msgid "Trailing slash"
 msgstr "الشرطة المائلة اللاحقة"
 
-#: src/Admin/Settings.php:1812
+#: src/Admin/Settings.php:1907
 msgid "Force a trailing slash"
 msgstr "فرض شرطة مائلة في نهاية الرابط"
 
-#: src/Admin/Settings.php:1813
+#: src/Admin/Settings.php:1908
 msgid "Remove the trailing slash"
 msgstr "إزالة الشرطة المائلة من نهاية الرابط"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1912
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "دمج الشرطات المائلة المكررة في مسار الرابط"
 
-#: src/Admin/Settings.php:1819
+#: src/Admin/Settings.php:1914
 msgid "Response headers"
 msgstr "ترويسات الاستجابة"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1824
+#: src/Admin/Settings.php:1919
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3714,29 +3852,29 @@ msgstr ""
 "تُضبط X-Content-Type-Options وX-Frame-Options وReferrer-Policy وPermissions-"
 "Policy وHSTS وContent-Security-Policy في صفحتها الخاصة: %s."
 
-#: src/Admin/Settings.php:1828
+#: src/Admin/Settings.php:1923
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "إرسال Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1829
+#: src/Admin/Settings.php:1924
 msgid "Allowed origin"
 msgstr "الأصل المسموح به"
 
-#: src/Admin/Settings.php:1829
+#: src/Admin/Settings.php:1924
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "مثل https://example.com — إذا تُرك فارغًا فلا تُرسل أي ترويسة CORS إطلاقًا"
 
-#: src/Admin/Settings.php:1830
+#: src/Admin/Settings.php:1925
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "السماح برفع ملفات WebP وAVIF وWOFF/WOFF2 وJSON"
 
-#: src/Admin/Settings.php:1832
+#: src/Admin/Settings.php:1927
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip وBrotli والتخزين المؤقت في المتصفح والحماية من الربط المباشر وتصفّح "
 "المجلدات"
 
-#: src/Admin/Settings.php:1832
+#: src/Admin/Settings.php:1927
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3744,27 +3882,27 @@ msgstr ""
 "تتطلب هذه ضبطًا فعليًا لخادم الويب، وليس مجرد خطّاف PHP — انظر أسفل زر الحفظ "
 "لمعرفة كيفية تطبيقها."
 
-#: src/Admin/Settings.php:1834
+#: src/Admin/Settings.php:1929
 msgid "Gzip compression"
 msgstr "ضغط Gzip"
 
-#: src/Admin/Settings.php:1835
+#: src/Admin/Settings.php:1930
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "ضغط Brotli (لا يسري إلا إذا كان الخادم يدعمه)"
 
-#: src/Admin/Settings.php:1836
+#: src/Admin/Settings.php:1931
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "التخزين المؤقت في المتصفح (Expires / Cache-Control) للملفات الثابتة"
 
-#: src/Admin/Settings.php:1837
+#: src/Admin/Settings.php:1932
 msgid "Hotlink protection for images"
 msgstr "حماية الصور من الربط المباشر"
 
-#: src/Admin/Settings.php:1838
+#: src/Admin/Settings.php:1933
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "تعطيل تصفّح المجلدات (Options -Indexes)"
 
-#: src/Admin/Settings.php:1854
+#: src/Admin/Settings.php:1949
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3775,7 +3913,7 @@ msgstr ""
 "(وهذا طبيعي في Nginx). الصق القواعد أدناه في إعدادات خادمك وأعد تحميله بدلًا "
 "من ذلك — لا تستطيع هذه الإضافة القيام بهذا الجزء نيابةً عنك."
 
-#: src/Admin/Settings.php:1856
+#: src/Admin/Settings.php:1951
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3784,7 +3922,7 @@ msgstr ""
 "يكتب القواعد أدناه في كتلة معلَّمة داخل ملف .htaccess لهذا الموقع (لا تُمَس سوى "
 "تلك الكتلة)، وفقًا لمربعات الاختيار أعلاه — احفظها أولًا ثم طبّق."
 
-#: src/Admin/Settings.php:1875
+#: src/Admin/Settings.php:1970
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -3881,15 +4019,15 @@ msgstr ""
 msgid "Writing to .htaccess failed for an unknown reason."
 msgstr "فشلت الكتابة في .htaccess لسبب غير معروف."
 
-#: src/Performance/Optimizations.php:517
+#: src/Performance/Optimizations.php:557
 msgid "No feed available, please visit our homepage."
 msgstr "لا تتوفر خلاصة، يُرجى زيارة صفحتنا الرئيسية."
 
-#: src/Performance/Optimizations.php:575
+#: src/Performance/Optimizations.php:615
 msgid "The REST API is restricted to logged-in users on this site."
 msgstr "REST API في هذا الموقع مقصورة على المستخدمين المسجّلين دخولهم."
 
-#: src/Performance/Optimizations.php:758
+#: src/Performance/Optimizations.php:798
 msgid "The username or password is incorrect."
 msgstr "اسم المستخدم أو كلمة المرور غير صحيحة."
 
@@ -6372,33 +6510,65 @@ msgstr ""
 msgid "Breadcrumb"
 msgstr "مسار التنقل"
 
-#: src/Support/RecommendedSetup.php:77
+#: src/Support/HomeMeta.php:73
+msgid "Your home page is not set up yet."
+msgstr "لم يتم إعداد الصفحة الرئيسية بعد."
+
+#: src/Support/HomeMeta.php:76
+msgid "Its title is only the site name."
+msgstr "عنوانها هو اسم الموقع فقط."
+
+#: src/Support/HomeMeta.php:79
+msgid "It has no meta description."
+msgstr "لا يوجد لها وصف تعريفي."
+
+#: src/Support/HomeMeta.php:85
+msgid "Edit the home page"
+msgstr "تحرير الصفحة الرئيسية"
+
+#: src/Support/HomeMeta.php:87
+msgid "Fill in the two home templates below."
+msgstr "املأ نموذجَي الصفحة الرئيسية أدناه."
+
+#. translators: %s: names of active performance plugins.
+#: src/Support/PerformancePlugins.php:79
+#, php-format
+msgid ""
+"A performance plugin is also active: %s. Let only one plugin combine, minify "
+"and defer files, handle critical CSS and set browser caching; two doing the "
+"same can break the layout."
+msgstr ""
+"هناك إضافة أداء أخرى مفعّلة أيضًا: %s. اترك إضافة واحدة فقط تتولى الدمج "
+"والتصغير وتأجيل تحميل الملفات، ومعالجة CSS الحرج وضبط التخزين المؤقت في "
+"المتصفح؛ فعمل إضافتين على الأمر نفسه قد يُفسد التخطيط."
+
+#: src/Support/RecommendedSetup.php:90
 msgid "Search engines"
 msgstr "محركات البحث"
 
-#: src/Support/RecommendedSetup.php:78
+#: src/Support/RecommendedSetup.php:91
 msgid "WordPress cleanup"
 msgstr "تنظيف WordPress"
 
-#: src/Support/RecommendedSetup.php:79
+#: src/Support/RecommendedSetup.php:92
 msgid "Security headers"
 msgstr "ترويسات الأمان"
 
-#: src/Support/RecommendedSetup.php:82
+#: src/Support/RecommendedSetup.php:95
 msgid "Use this plugin's sitemaps instead of WordPress' own /wp-sitemap.xml"
 msgstr ""
 "استخدام خرائط الموقع في هذه الإضافة بدلًا من /wp-sitemap.xml الخاص بـ "
 "WordPress"
 
-#: src/Support/RecommendedSetup.php:82
+#: src/Support/RecommendedSetup.php:95
 msgid "Avoids two sitemaps listing the same pages."
 msgstr "يتجنب وجود خريطتي موقع تسردان الصفحات نفسها."
 
-#: src/Support/RecommendedSetup.php:83
+#: src/Support/RecommendedSetup.php:96
 msgid "Publish /llms.txt"
 msgstr "نشر /llms.txt"
 
-#: src/Support/RecommendedSetup.php:83
+#: src/Support/RecommendedSetup.php:96
 msgid ""
 "A short overview of your pages for AI assistants; costs nothing when nobody "
 "requests it."
@@ -6406,179 +6576,210 @@ msgstr ""
 "نظرة عامة قصيرة على صفحاتك لمساعدي الذكاء الاصطناعي؛ لا تكلف شيئًا عندما لا "
 "يطلبها أحد."
 
-#: src/Support/RecommendedSetup.php:84
+#: src/Support/RecommendedSetup.php:97
 msgid "Redirect the old address when a published page's address changes (301)"
 msgstr "إعادة توجيه العنوان القديم عند تغيّر عنوان صفحة منشورة (301)"
 
-#: src/Support/RecommendedSetup.php:84
+#: src/Support/RecommendedSetup.php:97
 msgid "Keeps links and rankings when you rename a page."
 msgstr "يحافظ على الروابط والترتيب في نتائج البحث عند إعادة تسمية صفحة."
 
-#: src/Support/RecommendedSetup.php:85
+#: src/Support/RecommendedSetup.php:98
 msgid "Change internal links to the new address as well"
 msgstr "تغيير الروابط الداخلية إلى العنوان الجديد أيضًا"
 
-#: src/Support/RecommendedSetup.php:85
+#: src/Support/RecommendedSetup.php:98
 msgid "Saves a redirect for every internal link."
 msgstr "يوفّر عملية إعادة توجيه مع كل رابط داخلي."
 
-#: src/Support/RecommendedSetup.php:86
+#: src/Support/RecommendedSetup.php:99
 msgid "Redirect attachment pages to the post they belong to"
 msgstr "إعادة توجيه صفحات المرفقات إلى المقالة التابعة لها"
 
-#: src/Support/RecommendedSetup.php:86
+#: src/Support/RecommendedSetup.php:99
 msgid "Attachment pages hold only an image and count as thin content."
 msgstr "لا تحتوي صفحات المرفقات إلا على صورة، وتُعدّ محتوى ضعيفًا."
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Switch off author archives"
 msgstr "إيقاف أرشيفات الكتّاب"
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Only one person publishes here, so the author archive repeats the blog."
 msgstr "ينشر هنا شخص واحد فقط، لذا يكرر أرشيف الكاتب المدونة."
 
-#: src/Support/RecommendedSetup.php:87
+#: src/Support/RecommendedSetup.php:100
 msgid "Several people publish here; keep author archives if readers use them."
 msgstr "ينشر هنا عدة أشخاص؛ أبقِ أرشيفات الكتّاب إن كان القرّاء يستخدمونها."
 
-#: src/Support/RecommendedSetup.php:88
+#: src/Support/RecommendedSetup.php:101
 msgid "Switch off date archives"
 msgstr "إيقاف أرشيفات التواريخ"
 
-#: src/Support/RecommendedSetup.php:88
+#: src/Support/RecommendedSetup.php:101
 msgid ""
 "They repeat the blog by month and year; keep them if your theme links to "
 "them."
 msgstr "تكرر المدونة حسب الشهر والسنة؛ أبقِها إن كان قالبك يربط إليها."
 
-#: src/Support/RecommendedSetup.php:90
+#: src/Support/RecommendedSetup.php:102
+msgid "Leave post formats out of the sitemap"
+msgstr "استثناء تنسيقات المقالات من خريطة الموقع"
+
+#: src/Support/RecommendedSetup.php:102
+msgid "Format archives only repeat posts that are listed already."
+msgstr "أرشيفات التنسيقات لا تكرر إلا مقالات مدرجة بالفعل."
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Leave tag archives out of the sitemap"
+msgstr "استثناء أرشيفات الوسوم من خريطة الموقع"
+
+#: src/Support/RecommendedSetup.php:103
+msgid "Keep them if you curate your tags and visitors use them."
+msgstr "أبقِها إذا كنت تنتقي وسومك ويستخدمها الزوار."
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Switch off the Google News sitemap"
+msgstr "إيقاف خريطة موقع Google News"
+
+#: src/Support/RecommendedSetup.php:104
+msgid "Only news publishers need it; leave this off if you are one."
+msgstr "لا يحتاج إليها إلا ناشرو الأخبار؛ اترك الخيار غير محدد إن كنت أحدهم."
+
+#: src/Support/RecommendedSetup.php:106
 msgid "Remove the WordPress version from the page source"
 msgstr "إزالة إصدار WordPress من مصدر الصفحة"
 
-#: src/Support/RecommendedSetup.php:90
+#: src/Support/RecommendedSetup.php:106
 msgid "Nothing on the site needs it."
 msgstr "لا يحتاجه شيء في الموقع."
 
-#: src/Support/RecommendedSetup.php:91
+#: src/Support/RecommendedSetup.php:107
 msgid "Remove the RSD link"
 msgstr "إزالة رابط RSD"
 
-#: src/Support/RecommendedSetup.php:91
+#: src/Support/RecommendedSetup.php:107
 msgid "Only old desktop publishing tools used it."
 msgstr "لم تستخدمه سوى أدوات النشر المكتبية القديمة."
 
-#: src/Support/RecommendedSetup.php:92
+#: src/Support/RecommendedSetup.php:108
 msgid "Remove the Windows Live Writer link"
 msgstr "إزالة رابط Windows Live Writer"
 
-#: src/Support/RecommendedSetup.php:92
+#: src/Support/RecommendedSetup.php:108
 msgid "The program no longer exists."
 msgstr "لم يعد هذا البرنامج موجودًا."
 
-#: src/Support/RecommendedSetup.php:93
+#: src/Support/RecommendedSetup.php:109
 msgid "Remove the shortlink"
 msgstr "إزالة الرابط المختصر"
 
-#: src/Support/RecommendedSetup.php:93
+#: src/Support/RecommendedSetup.php:109
 msgid "The ?p= address duplicates the real one."
 msgstr "عنوان ?p= يكرر العنوان الحقيقي."
 
-#: src/Support/RecommendedSetup.php:94
+#: src/Support/RecommendedSetup.php:110
 msgid "Remove rel=\"prev\"/\"next\" links between posts"
 msgstr "إزالة روابط rel=\"prev\"/\"next\" بين المقالات"
 
-#: src/Support/RecommendedSetup.php:94
+#: src/Support/RecommendedSetup.php:110
 msgid "Search engines no longer use them."
 msgstr "لم تعد محركات البحث تستخدمها."
 
-#: src/Support/RecommendedSetup.php:95
+#: src/Support/RecommendedSetup.php:111
 msgid "Mostly used by spam pingbacks."
 msgstr "تُستخدم في الغالب من التنبيهات المرتدة المزعجة."
 
-#: src/Support/RecommendedSetup.php:96
+#: src/Support/RecommendedSetup.php:112
 msgid "Themes style the widget themselves."
 msgstr "تتولى القوالب تنسيق الودجة بنفسها."
 
-#: src/Support/RecommendedSetup.php:97
+#: src/Support/RecommendedSetup.php:113
 msgid "Switch off the emoji script"
 msgstr "إيقاف سكربت الرموز التعبيرية"
 
-#: src/Support/RecommendedSetup.php:97
+#: src/Support/RecommendedSetup.php:113
 msgid "Browsers show emoji themselves; saves a script on every page."
 msgstr "تعرض المتصفحات الرموز التعبيرية بنفسها؛ ويوفّر ذلك سكربتًا في كل صفحة."
 
-#: src/Support/RecommendedSetup.php:98
+#: src/Support/RecommendedSetup.php:114
 msgid "Switch off self-pingbacks"
 msgstr "إيقاف التنبيهات المرتدة الذاتية"
 
-#: src/Support/RecommendedSetup.php:98
+#: src/Support/RecommendedSetup.php:114
 msgid "Linking to your own post no longer creates a comment on it."
 msgstr "لن يؤدي الربط بمقالتك إلى إنشاء تعليق عليها بعد الآن."
 
-#: src/Support/RecommendedSetup.php:99
+#: src/Support/RecommendedSetup.php:115
 msgid "Fits the attachment redirect above."
 msgstr "يتوافق مع إعادة توجيه المرفقات أعلاه."
 
-#: src/Support/RecommendedSetup.php:100
+#: src/Support/RecommendedSetup.php:116
 msgid "Block username lookups (?author=1 and the public user list)"
 msgstr "منع الاستعلام عن أسماء المستخدمين (?author=1 وقائمة المستخدمين العامة)"
 
-#: src/Support/RecommendedSetup.php:100
+#: src/Support/RecommendedSetup.php:116
 msgid "Hides login names from bots."
 msgstr "يُخفي أسماء تسجيل الدخول عن الروبوتات."
 
-#: src/Support/RecommendedSetup.php:101
+#: src/Support/RecommendedSetup.php:117
 msgid "The login no longer reveals whether a username exists."
 msgstr "لم يعد تسجيل الدخول يكشف ما إذا كان اسم المستخدم موجودًا."
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid "Switch off XML-RPC"
 msgstr "إيقاف XML-RPC"
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid "Jetpack is active and needs XML-RPC — leave this off."
 msgstr "Jetpack مفعّلة وتحتاج XML-RPC — اترك هذا الخيار متوقفًا."
 
-#: src/Support/RecommendedSetup.php:102
+#: src/Support/RecommendedSetup.php:118
 msgid ""
 "Only Jetpack and some old apps use it; a frequent target of login attacks."
 msgstr ""
 "لا يستخدمه سوى Jetpack وبعض التطبيقات القديمة؛ وهو هدف متكرر لهجمات تسجيل "
 "الدخول."
 
-#: src/Support/RecommendedSetup.php:104
+#: src/Support/RecommendedSetup.php:120
 msgid "Safe on practically every site."
 msgstr "آمن في جميع المواقع تقريبًا."
 
-#: src/Support/RecommendedSetup.php:105
+#: src/Support/RecommendedSetup.php:121
 msgid "Send Referrer-Policy (strict-origin-when-cross-origin)"
 msgstr "إرسال Referrer-Policy (strict-origin-when-cross-origin)"
 
-#: src/Support/RecommendedSetup.php:105
+#: src/Support/RecommendedSetup.php:121
 msgid "The browsers' own default, now stated explicitly."
 msgstr "القيمة الافتراضية للمتصفحات نفسها، مصرَّحًا بها الآن."
 
-#: src/Support/RecommendedSetup.php:106
+#: src/Support/RecommendedSetup.php:122
 msgid "Send X-Frame-Options: SAMEORIGIN"
 msgstr "إرسال X-Frame-Options: SAMEORIGIN"
 
-#: src/Support/RecommendedSetup.php:106
+#: src/Support/RecommendedSetup.php:122
 msgid ""
 "Other sites can no longer frame your pages; your own previews keep working."
 msgstr ""
 "لن تتمكن المواقع الأخرى من تضمين صفحاتك في إطارات؛ وتستمر معاينات موقعك في "
 "العمل."
 
-#: src/Support/RecommendedSetup.php:107
+#: src/Support/RecommendedSetup.php:123
 msgid "Send Permissions-Policy (turns off geolocation, camera, microphone)"
 msgstr ""
 "إرسال Permissions-Policy (يوقف تحديد الموقع الجغرافي والكاميرا والميكروفون)"
 
-#: src/Support/RecommendedSetup.php:107
+#: src/Support/RecommendedSetup.php:123
 msgid "Leave this off if the site uses one of them, e.g. a store locator."
 msgstr ""
 "اترك هذا الخيار متوقفًا إن كان الموقع يستخدم إحداها، مثل محدد مواقع المتاجر."
+
+#: src/Support/RecommendedSetup.php:131
+msgid ""
+"Already sent by the web server, a CDN or another plugin; switching it on "
+"would send it twice."
+msgstr ""
+"تُرسَل بالفعل من خادم الويب أو CDN أو إضافة أخرى؛ وتفعيلها سيرسلها مرتين."
 
 #: assets/admin/editor-sidebar.js:140
 msgid "The Cyrus SEO Toolkit fields aren’t available on this screen."

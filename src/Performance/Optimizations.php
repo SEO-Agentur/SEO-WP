@@ -474,6 +474,13 @@ final class Optimizations {
 			add_filter( 'the_generator', '__return_empty_string' );
 		}
 
+		// Plugins and themes print their own generator tags from many hooks, so
+		// the finished page is filtered, through the buffer WordPress itself
+		// opens for this filter (6.9 and later).
+		if ( $this->enabled( 'remove_other_generators' ) ) {
+			add_filter( 'wp_template_enhancement_output_buffer', array( self::class, 'strip_head_generator_tags' ) );
+		}
+
 		if ( $this->enabled( 'remove_rsd_link' ) ) {
 			remove_action( 'wp_head', 'rsd_link' );
 		}
@@ -507,6 +514,39 @@ final class Optimizations {
 				add_action( $hook, array( $this, 'die_no_feed' ), 1 );
 			}
 		}
+	}
+
+	/**
+	 * Removes generator tags from the head of a finished page; the body is
+	 * left as it is.
+	 *
+	 * @param string $html The page.
+	 */
+	public static function strip_head_generator_tags( string $html ): string {
+		$end = stripos( $html, '</head>' );
+
+		if ( false === $end ) {
+			return $html;
+		}
+
+		return self::strip_generator_tags( substr( $html, 0, $end ) ) . substr( $html, $end );
+	}
+
+	/**
+	 * Removes every <meta name="generator"> tag from a piece of markup.
+	 *
+	 * @param string $html Markup.
+	 */
+	public static function strip_generator_tags( string $html ): string {
+		$cleaned = preg_replace_callback(
+			'/<meta(?=\s)(?:[^>"\']|"[^"]*"|\'[^\']*\')*>[ \t]*(?:\r?\n)?/i',
+			static function ( array $found ): string {
+				return 1 === preg_match( '/\sname\s*=\s*(["\']?)generator\1(?=[\s\/>])/i', $found[0] ) ? '' : $found[0];
+			},
+			$html
+		);
+
+		return null === $cleaned ? $html : $cleaned;
 	}
 
 	/**

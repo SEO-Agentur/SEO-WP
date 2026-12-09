@@ -38,11 +38,14 @@ final class Person {
 			return null;
 		}
 
-		return array(
-			'@type' => 'Person',
-			'@id'   => home_url( '/#identity' ),
-			'name'  => $name,
-			'url'   => home_url( '/' ),
+		return array_merge(
+			array(
+				'@type' => 'Person',
+				'@id'   => home_url( '/#identity' ),
+				'name'  => $name,
+				'url'   => home_url( '/' ),
+			),
+			Organization::contact_fields( $settings )
 		);
 	}
 }

@@ -54,6 +54,68 @@ final class Robots {
 	private const ADVANCED_DIRECTIVES = array( 'noarchive', 'nosnippet', 'noimageindex' );
 
 	/**
+	 * Settings key of a post type's noindex switch.
+	 *
+	 * @param string $post_type Post type slug.
+	 */
+	public static function post_type_key( string $post_type ): string {
+		return 'noindex_pt_' . $post_type;
+	}
+
+	/**
+	 * Settings key of a taxonomy's noindex switch.
+	 *
+	 * @param string $taxonomy Taxonomy slug.
+	 */
+	public static function taxonomy_key( string $taxonomy ): string {
+		return 'noindex_tax_' . $taxonomy;
+	}
+
+	/**
+	 * Whether a whole post type is set to noindex.
+	 *
+	 * @param string $post_type Post type slug.
+	 */
+	public static function post_type_noindex( string $post_type ): bool {
+		$settings = get_option( self::OPTION_KEY, array() );
+
+		return ! empty( $settings[ self::post_type_key( $post_type ) ] );
+	}
+
+	/**
+	 * Whether a whole taxonomy is set to noindex.
+	 *
+	 * @param string $taxonomy Taxonomy slug.
+	 */
+	public static function taxonomy_noindex( string $taxonomy ): bool {
+		$settings = get_option( self::OPTION_KEY, array() );
+
+		return ! empty( $settings[ self::taxonomy_key( $taxonomy ) ] );
+	}
+
+	/**
+	 * Whether a post is kept out of search results: its own choice wins,
+	 * otherwise its post type's. The static front page never inherits the
+	 * type's switch, so "noindex all pages" cannot hide the whole site's
+	 * entrance by accident.
+	 *
+	 * @param WP_Post $post Post to check.
+	 */
+	public static function post_is_noindex( WP_Post $post ): bool {
+		$own = (string) get_post_meta( $post->ID, self::META_NOINDEX, true );
+
+		if ( '' !== $own ) {
+			return '1' === $own;
+		}
+
+		if ( 'page' === get_option( 'show_on_front' ) && (int) get_option( 'page_on_front' ) === (int) $post->ID ) {
+			return false;
+		}
+
+		return self::post_type_noindex( (string) $post->post_type );
+	}
+
+	/**
 	 * Registers the wp_robots filter.
 	 */
 	public function register(): void {
@@ -116,9 +178,20 @@ final class Robots {
 			}
 
 			return array(
-				'noindex'  => (string) get_post_meta( $post->ID, self::META_NOINDEX, true ),
+				'noindex'  => self::post_is_noindex( $post ) ? '1' : (string) get_post_meta( $post->ID, self::META_NOINDEX, true ),
 				'nofollow' => (string) get_post_meta( $post->ID, self::META_NOFOLLOW, true ),
 				'advanced' => (array) get_post_meta( $post->ID, self::META_ADVANCED, true ),
+			);
+		}
+
+		if ( is_post_type_archive() ) {
+			$post_type = get_query_var( 'post_type' );
+			$post_type = is_array( $post_type ) ? (string) reset( $post_type ) : (string) $post_type;
+
+			return array(
+				'noindex'  => self::post_type_noindex( $post_type ) ? '1' : '',
+				'nofollow' => '',
+				'advanced' => array(),
 			);
 		}
 
@@ -128,8 +201,13 @@ final class Robots {
 				return array();
 			}
 
+			$noindex = (string) get_term_meta( $term->term_id, self::META_NOINDEX, true );
+			if ( '' === $noindex && self::taxonomy_noindex( (string) $term->taxonomy ) ) {
+				$noindex = '1';
+			}
+
 			return array(
-				'noindex'  => (string) get_term_meta( $term->term_id, self::META_NOINDEX, true ),
+				'noindex'  => $noindex,
 				'nofollow' => (string) get_term_meta( $term->term_id, self::META_NOFOLLOW, true ),
 				'advanced' => (array) get_term_meta( $term->term_id, self::META_ADVANCED, true ),
 			);

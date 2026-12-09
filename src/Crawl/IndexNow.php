@@ -172,7 +172,7 @@ final class IndexNow {
 			return false;
 		}
 
-		return '1' !== get_post_meta( $post->ID, Robots::META_NOINDEX, true );
+		return ! Robots::post_is_noindex( $post );
 	}
 
 	/**

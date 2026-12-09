@@ -41,11 +41,24 @@ final class RecommendedSetup {
 	 * @var array<string,bool|string>
 	 */
 	private const RUNTIME_DEFAULTS = array(
-		'disable_core_sitemap'       => true,
-		'enable_llms_txt'            => true,
-		'auto_redirect_slug_change'  => true,
-		'auto_update_internal_links' => true,
-		'attachment_handling'        => 'redirect',
+		'disable_core_sitemap'            => true,
+		'enable_llms_txt'                 => true,
+		'auto_redirect_slug_change'       => true,
+		'auto_update_internal_links'      => true,
+		'attachment_handling'             => 'redirect',
+		'enable_news_sitemap'             => true,
+		'sitemap_include_tax_post_tag'    => true,
+		'sitemap_include_tax_post_format' => true,
+	);
+
+	/**
+	 * Setting => response header it sends (lowercase).
+	 */
+	public const HEADER_KEYS = array(
+		'sec_x_content_type_options' => 'x-content-type-options',
+		'sec_referrer_policy'        => 'referrer-policy',
+		'sec_x_frame_options'        => 'x-frame-options',
+		'sec_permissions_policy'     => 'permissions-policy',
 	);
 
 	/**
@@ -67,7 +80,7 @@ final class RecommendedSetup {
 	 * Each item: key, recommended value, group, label, reason, and whether it
 	 * is ticked in advance. "preselect" may depend on the site (see $site).
 	 *
-	 * @param array<string,mixed> $site Facts about the site: jetpack (bool, Jetpack active), single_author (bool, only one user has published posts).
+	 * @param array<string,mixed> $site Facts about the site: jetpack (bool, Jetpack active), single_author (bool, only one user has published posts), sent_headers (string[], lowercase names of security headers something else already sends).
 	 * @return array<int,array{key:string,value:bool|string,group:string,label:string,reason:string,preselect:bool}>
 	 */
 	public static function catalogue( array $site ): array {
@@ -78,7 +91,7 @@ final class RecommendedSetup {
 		$cleanup  = __( 'WordPress cleanup', 'cyrus-seo-toolkit' );
 		$security = __( 'Security headers', 'cyrus-seo-toolkit' );
 
-		return array(
+		$items = array(
 			self::item( 'disable_core_sitemap', true, $seo, __( 'Use this plugin\'s sitemaps instead of WordPress\' own /wp-sitemap.xml', 'cyrus-seo-toolkit' ), __( 'Avoids two sitemaps listing the same pages.', 'cyrus-seo-toolkit' ), true ),
 			self::item( 'enable_llms_txt', true, $seo, __( 'Publish /llms.txt', 'cyrus-seo-toolkit' ), __( 'A short overview of your pages for AI assistants; costs nothing when nobody requests it.', 'cyrus-seo-toolkit' ), true ),
 			self::item( 'auto_redirect_slug_change', true, $seo, __( 'Redirect the old address when a published page\'s address changes (301)', 'cyrus-seo-toolkit' ), __( 'Keeps links and rankings when you rename a page.', 'cyrus-seo-toolkit' ), true ),
@@ -86,6 +99,9 @@ final class RecommendedSetup {
 			self::item( 'attachment_handling', 'redirect', $seo, __( 'Redirect attachment pages to the post they belong to', 'cyrus-seo-toolkit' ), __( 'Attachment pages hold only an image and count as thin content.', 'cyrus-seo-toolkit' ), true ),
 			self::item( 'disable_author_archives', true, $seo, __( 'Switch off author archives', 'cyrus-seo-toolkit' ), $single_author ? __( 'Only one person publishes here, so the author archive repeats the blog.', 'cyrus-seo-toolkit' ) : __( 'Several people publish here; keep author archives if readers use them.', 'cyrus-seo-toolkit' ), $single_author ),
 			self::item( 'disable_date_archives', true, $seo, __( 'Switch off date archives', 'cyrus-seo-toolkit' ), __( 'They repeat the blog by month and year; keep them if your theme links to them.', 'cyrus-seo-toolkit' ), false ),
+			self::item( 'sitemap_include_tax_post_format', false, $seo, __( 'Leave post formats out of the sitemap', 'cyrus-seo-toolkit' ), __( 'Format archives only repeat posts that are listed already.', 'cyrus-seo-toolkit' ), true ),
+			self::item( 'sitemap_include_tax_post_tag', false, $seo, __( 'Leave tag archives out of the sitemap', 'cyrus-seo-toolkit' ), __( 'Keep them if you curate your tags and visitors use them.', 'cyrus-seo-toolkit' ), false ),
+			self::item( 'enable_news_sitemap', false, $seo, __( 'Switch off the Google News sitemap', 'cyrus-seo-toolkit' ), __( 'Only news publishers need it; leave this off if you are one.', 'cyrus-seo-toolkit' ), false ),
 
 			self::item( 'remove_wp_version', true, $cleanup, __( 'Remove the WordPress version from the page source', 'cyrus-seo-toolkit' ), __( 'Nothing on the site needs it.', 'cyrus-seo-toolkit' ), true ),
 			self::item( 'remove_rsd_link', true, $cleanup, __( 'Remove the RSD link', 'cyrus-seo-toolkit' ), __( 'Only old desktop publishing tools used it.', 'cyrus-seo-toolkit' ), true ),
@@ -106,6 +122,17 @@ final class RecommendedSetup {
 			self::item( 'sec_x_frame_options', true, $security, __( 'Send X-Frame-Options: SAMEORIGIN', 'cyrus-seo-toolkit' ), __( 'Other sites can no longer frame your pages; your own previews keep working.', 'cyrus-seo-toolkit' ), true ),
 			self::item( 'sec_permissions_policy', true, $security, __( 'Send Permissions-Policy (turns off geolocation, camera, microphone)', 'cyrus-seo-toolkit' ), __( 'Leave this off if the site uses one of them, e.g. a store locator.', 'cyrus-seo-toolkit' ), false ),
 		);
+
+		// A header something else already sends would arrive twice.
+		$sent = (array) ( $site['sent_headers'] ?? array() );
+		foreach ( $items as $index => $item ) {
+			if ( isset( self::HEADER_KEYS[ $item['key'] ] ) && in_array( self::HEADER_KEYS[ $item['key'] ], $sent, true ) ) {
+				$items[ $index ]['preselect'] = false;
+				$items[ $index ]['reason']    = __( 'Already sent by the web server, a CDN or another plugin; switching it on would send it twice.', 'cyrus-seo-toolkit' );
+			}
+		}
+
+		return $items;
 	}
 
 	/**

@@ -2,6 +2,11 @@
 
 Older entries, moved out of readme.txt (WordPress.org truncates the changelog at 5,000 characters). Recent versions are in readme.txt.
 
+## 1.14.0
+* New: **Critical CSS per template** (Cyrus SEO Toolkit > Critical CSS). One click loads sample pages of your site in your own browser, finds out which theme template each one uses, and keeps the CSS rules the first screen needs at desktop and phone width. Nothing is sent to another service. The CSS is placed in the page for every page that uses that template; after a theme update it counts as outdated and is no longer used until you generate it again. Each template can be switched off or deleted, and selectors for menus or sliders can be added to always be included.
+* Changed: "Load all other stylesheets non-blocking" now applies only to pages that have critical CSS, so pages without it no longer show unstyled for a moment. The manual critical CSS field became the fallback for templates without generated CSS.
+* New: **Recommended setup**: one button switches on the settings that are safe on practically every site (sitemaps, redirects on address changes, removing unneeded WordPress output, basic security headers), or you choose them one by one. Nothing changes until you click; the previous values are kept and can be restored with one click. Settings that can break a site (combining or deferring files, HSTS, CSP, .htaccess rules and others) are deliberately not on the list.
+
 ## 1.13.1
 * Changed: the AI actions now use only the AI client built into WordPress 7.0 and later. The direct connections to outside AI and translation providers, their API-key fields and the code behind them are removed; the plugin no longer stores AI keys and no longer contacts any AI service itself. Keys saved by an earlier version are deleted automatically. The "AI" screen is now a status page.
 * Changed: the Bulk Editor's "Translate" action (WPML sites) translates through the same WordPress AI client instead of DeepL.

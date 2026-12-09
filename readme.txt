@@ -5,7 +5,7 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.16.2
+Stable tag: 1.17.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,16 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 == Changelog ==
 
+= 1.17.0 =
+* New: noindex per content type and taxonomy (Content Types tab).
+* New: profile addresses, founder and public contact details for the site's structured data.
+* New: a warning while the home page has no title or meta description of its own.
+* New: a switch that removes the generator tags of plugins and themes (WordPress 6.9+).
+* New: the recommended setup no longer ticks security headers that are already sent, and names an active performance plugin.
+* New: the Redirects screen lists links in pages and menus that still point at a redirected address and points them at the final one (permanent redirects to pages on the same site only).
+* New: translation files for Chinese (simplified and traditional), Czech, Indonesian, Japanese, Korean, Portuguese (Portugal), Romanian, Turkish and Vietnamese, machine-made and not yet reviewed by native speakers.
+* Changed: new installations start without the Google News, tag and post format sitemaps; existing sites keep theirs and see them as suggestions.
+
 = 1.16.2 =
 * Fixed: the block editor sidebar showed the old name and stayed in English; it now says Cyrus SEO Toolkit and is translated.
 * Changed: Dutch (Belgium) follows the locale glossary.
@@ -128,10 +138,5 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 
 = 1.14.1 =
 * Changed: the recommended setup is now one box at the top of Settings > General, with the one-click button, the list to choose from and the undo in the same place. It no longer has its own menu entry or a link in the plugin list.
-
-= 1.14.0 =
-* New: **Critical CSS per template** (Cyrus SEO Toolkit > Critical CSS). One click loads sample pages of your site in your own browser, finds out which theme template each one uses, and keeps the CSS rules the first screen needs at desktop and phone width. Nothing is sent to another service. The CSS is placed in the page for every page that uses that template; after a theme update it counts as outdated and is no longer used until you generate it again. Each template can be switched off or deleted, and selectors for menus or sliders can be added to always be included.
-* Changed: "Load all other stylesheets non-blocking" now applies only to pages that have critical CSS, so pages without it no longer show unstyled for a moment. The manual critical CSS field became the fallback for templates without generated CSS.
-* New: **Recommended setup**: one button switches on the settings that are safe on practically every site (sitemaps, redirects on address changes, removing unneeded WordPress output, basic security headers), or you choose them one by one. Nothing changes until you click; the previous values are kept and can be restored with one click. Settings that can break a site (combining or deferring files, HSTS, CSP, .htaccess rules and others) are deliberately not on the list.
 
 Earlier versions are listed in the changelog on GitHub: https://github.com/SEO-Agentur/SEO-WP/blob/main/docs/CHANGELOG-ARCHIVE.md
