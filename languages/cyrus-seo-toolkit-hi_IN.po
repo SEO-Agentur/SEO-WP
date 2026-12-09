@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "Language: hi_IN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -216,7 +216,7 @@ msgstr "आउटपुट:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "आपको ऐसा करने की अनुमति नहीं है।"
@@ -2035,7 +2035,7 @@ msgid "WordPress Cleanup"
 msgstr "WordPress क्लीनअप"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "सुरक्षा हेडर"
 
@@ -3361,8 +3361,8 @@ msgstr "WordPress के अपने डिफ़ॉल्ट (60 सेकं�
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "जैसा है वैसा रहने दें"
 
@@ -3625,14 +3625,8 @@ msgid "Also send the headers above with static files"
 msgstr "ऊपर के हेडर स्थिर फ़ाइलों के साथ भी भेजें"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
-msgstr ""
-"इसके लिए वेब-सर्वर कॉन्फ़िगरेशन चाहिए। Apache और LiteSpeed पर सहेजें बटन के नीचे वाले "
-"बटन से नियम .htaccess में लिखे जाते हैं; nginx पर आप दिखाया गया ब्लॉक सर्वर कॉन्फ़िगरेशन "
-"में कॉपी करते हैं। पहले चेकबॉक्स सहेजें।"
+msgid "This needs web-server configuration. Save the checkbox first."
+msgstr "इसके लिए वेब सर्वर का कॉन्फ़िगरेशन चाहिए। पहले चेकबॉक्स सहेजें।"
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3715,33 +3709,30 @@ msgstr ""
 "बंद है। \"ऊपर के हेडर स्थिर फ़ाइलों के साथ भी भेजें\" पर निशान लगाएँ और सहेजें, तब CSS, "
 "JavaScript, WebP और अन्य फ़ाइलों के नियम यहाँ दिखाई देंगे।"
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess अपडेट हो गया।"
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr ""
 "ऊपर का कोई भी हेडर चालू नहीं है, इसलिए स्थिर फ़ाइलों के साथ भेजने के लिए कुछ नहीं है।"
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: ये नियम उस ब्लॉक का हिस्सा हैं जिसे यह प्लगइन .htaccess में रखता है "
-"(सर्वर टैब के कम्प्रेशन और कैशिंग नियमों के साथ)। इसके लिए mod_headers चाहिए, जो अधिकतर "
-"होस्ट के पास होता है।"
+"Apache और LiteSpeed पर ये नियम %s के “.htaccess पर लागू करें” अनुभाग से .htaccess में "
+"लिखे जाते हैं, संपीड़न और कैशिंग के नियमों के साथ। इसके लिए mod_headers चाहिए, जो "
+"ज़्यादातर होस्टिंग में होता है।"
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr ".htaccess पर लागू करें"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "सर्वर टैब"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3754,48 +3745,48 @@ msgstr ""
 "दें कि जिस location में अपना add_header हो, उसके अंदर nginx आसपास के ब्लॉक के हेडर छोड़ "
 "देता है, इसलिए अन्य हेडर (जैसे Cache-Control) यहाँ दोहराएँ।"
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "रीडायरेक्ट और URL नॉर्मलाइज़ेशन"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP को HTTPS पर रीडायरेक्ट करें"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ non-WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "www. पर रीडायरेक्ट करें"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "बेयर डोमेन (non-www) पर रीडायरेक्ट करें"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "अंत का स्लैश (trailing slash)"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "अंत में स्लैश अनिवार्य करें"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "अंत का स्लैश हटाएँ"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "URL पथ में दोहरे स्लैश को एक करें"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "रिस्पॉन्स हेडर"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3805,27 +3796,27 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS और Content-Security-Policy अपने अलग पृष्ठ पर कॉन्फ़िगर होते हैं: %s।"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin (CORS) भेजें"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "अनुमत ओरिजिन"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "जैसे https://example.com — खाली छोड़ने पर कोई CORS हेडर नहीं भेजा जाता"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "WebP, AVIF, WOFF/WOFF2 और JSON फ़ाइलें अपलोड करने की अनुमति दें"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, ब्राउज़र कैशिंग, हॉटलिंक सुरक्षा और डायरेक्टरी ब्राउज़िंग"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3833,27 +3824,31 @@ msgstr ""
 "इनके लिए केवल PHP हुक नहीं, बल्कि वास्तविक वेब-सर्वर कॉन्फ़िगरेशन चाहिए — ये कैसे लागू होते "
 "हैं, यह सहेजें बटन के नीचे देखें।"
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Gzip कम्प्रेशन"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli कम्प्रेशन (केवल सर्वर के समर्थन करने पर प्रभावी)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "स्थिर एसेट के लिए ब्राउज़र कैशिंग (Expires / Cache-Control)"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "चित्रों के लिए हॉटलिंक सुरक्षा"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "डायरेक्टरी ब्राउज़िंग अक्षम करें (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr ".htaccess पर लागू करें"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3864,7 +3859,7 @@ msgstr ""
 "होता (Nginx पर यह सामान्य है)। इसके बजाय नीचे के नियम अपने सर्वर के कॉन्फ़िगरेशन में पेस्ट "
 "करें और उसे पुनः लोड करें — यह हिस्सा प्लगइन आपके लिए नहीं कर सकता।"
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3873,7 +3868,11 @@ msgstr ""
 "ऊपर के चेकबॉक्स के आधार पर नीचे के नियम इस साइट की .htaccess में एक चिह्नित ब्लॉक में "
 "लिखता है (केवल उसी ब्लॉक को छुआ जाता है) — पहले उन्हें सहेजें, फिर लागू करें।"
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess अपडेट हो गया।"
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6839,3 +6838,22 @@ msgstr "वर्तमान पृष्ठ को लिंक करें"
 msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr "ब्रेडक्रंब उन पृष्ठों पर यहाँ दिखाई देते हैं जिनका पथ होता है (होम पेज पर नहीं)।"
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "इसके लिए वेब-सर्वर कॉन्फ़िगरेशन चाहिए। Apache और LiteSpeed पर सहेजें बटन के नीचे वाले "
+#~ "बटन से नियम .htaccess में लिखे जाते हैं; nginx पर आप दिखाया गया ब्लॉक सर्वर "
+#~ "कॉन्फ़िगरेशन में कॉपी करते हैं। पहले चेकबॉक्स सहेजें।"
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: ये नियम उस ब्लॉक का हिस्सा हैं जिसे यह प्लगइन .htaccess में रखता "
+#~ "है (सर्वर टैब के कम्प्रेशन और कैशिंग नियमों के साथ)। इसके लिए mod_headers चाहिए, जो "
+#~ "अधिकतर होस्ट के पास होता है।"

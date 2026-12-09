@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Indonesian\n"
@@ -221,7 +221,7 @@ msgstr "Output:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Anda tidak diizinkan melakukan ini."
@@ -2072,7 +2072,7 @@ msgid "WordPress Cleanup"
 msgstr "Pembersihan WordPress"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "Header Keamanan"
 
@@ -3449,8 +3449,8 @@ msgstr "Biarkan kosong untuk bawaan WordPress (60 detik)."
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Biarkan apa adanya"
 
@@ -3722,15 +3722,8 @@ msgid "Also send the headers above with static files"
 msgstr "Kirim juga header di atas bersama file statis"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
-msgstr ""
-"Ini memerlukan konfigurasi server web. Di Apache dan LiteSpeed aturan "
-"ditulis ke .htaccess dengan tombol di bawah tombol Simpan; di nginx Anda "
-"menyalin blok yang ditampilkan ke konfigurasi server. Simpan kotak centang "
-"terlebih dahulu."
+msgid "This needs web-server configuration. Save the checkbox first."
+msgstr "Ini memerlukan konfigurasi server web. Simpan dulu kotak centang."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3815,11 +3808,7 @@ msgstr ""
 "simpan, dan aturan untuk CSS, JavaScript, WebP, dan file lain akan muncul di "
 "sini."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess diperbarui."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3827,22 +3816,23 @@ msgstr ""
 "Tidak ada header di atas yang diaktifkan, jadi tidak ada yang dikirim "
 "bersama file statis."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: aturan ini adalah bagian dari blok yang disimpan plugin "
-"ini di .htaccess (bersama aturan kompresi dan caching dari tab Server). "
-"Memerlukan mod_headers, yang dimiliki sebagian besar host."
+"Di Apache dan LiteSpeed, aturan ini ditulis ke .htaccess dari bagian "
+"“Terapkan ke .htaccess” di %s, bersama aturan kompresi dan caching. "
+"Memerlukan mod_headers, yang dimiliki sebagian besar hosting."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Terapkan ke .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "tab Server"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3856,48 +3846,48 @@ msgstr ""
 "di dalam sebuah location dengan add_header sendiri, jadi ulangi yang lain di "
 "sini (misalnya Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Pengalihan & normalisasi URL"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Alihkan HTTP ke HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ non-WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Alihkan ke www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Alihkan ke domain polos (tanpa www)"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Garis miring di akhir"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Paksa garis miring di akhir"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Hapus garis miring di akhir"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Ciutkan garis miring ganda di path URL"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "Header respons"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3908,30 +3898,30 @@ msgstr ""
 "Policy, HSTS, dan Content-Security-Policy dikonfigurasi di laman tersendiri: "
 "%s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Kirim Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Origin yang diizinkan"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "mis. https://example.com — jika dikosongkan, tidak ada header CORS yang "
 "dikirim sama sekali"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Izinkan pengunggahan file WebP, AVIF, WOFF/WOFF2, dan JSON"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, caching browser, perlindungan hotlink & penelusuran direktori"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3939,27 +3929,31 @@ msgstr ""
 "ini memerlukan konfigurasi server web yang sebenarnya, bukan sekadar hook "
 "PHP — lihat di bawah tombol Simpan untuk cara penerapannya."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Kompresi Gzip"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Kompresi Brotli (hanya berlaku jika server mendukungnya)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Caching browser (Expires / Cache-Control) untuk aset statis"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Perlindungan hotlink untuk gambar"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Nonaktifkan penelusuran direktori (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Terapkan ke .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3971,7 +3965,7 @@ msgstr ""
 "konfigurasi server Anda sendiri dan muat ulang — plugin ini tidak dapat "
 "melakukan bagian itu untuk Anda."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3981,7 +3975,11 @@ msgstr ""
 "itu yang pernah disentuh), menggunakan kotak centang di atas — simpan "
 "dahulu, lalu terapkan."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess diperbarui."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6977,3 +6975,23 @@ msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr ""
 "Breadcrumb muncul di sini pada laman yang memiliki jejak (tidak di beranda)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Ini memerlukan konfigurasi server web. Di Apache dan LiteSpeed aturan "
+#~ "ditulis ke .htaccess dengan tombol di bawah tombol Simpan; di nginx Anda "
+#~ "menyalin blok yang ditampilkan ke konfigurasi server. Simpan kotak "
+#~ "centang terlebih dahulu."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: aturan ini adalah bagian dari blok yang disimpan plugin "
+#~ "ini di .htaccess (bersama aturan kompresi dan caching dari tab Server). "
+#~ "Memerlukan mod_headers, yang dimiliki sebagian besar host."

@@ -3,7 +3,7 @@ Contributors: seooptimierung
 Donate link: https://buymeacoffee.com/cyrusbadde
 Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Stable tag: 1.17.0
 License: GPLv2 or later
@@ -99,8 +99,9 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 * New: a warning while the home page has no title or meta description of its own.
 * New: a switch that removes the generator tags of plugins and themes (WordPress 6.9+).
 * New: the recommended setup no longer ticks security headers that are already sent, and names an active performance plugin.
+* Changed: the Security Headers screen no longer has its own "Apply to .htaccess" button; the rules for static files are written from the Server tab together with the other .htaccess rules.
 * New: the Redirects screen lists links in pages and menus that still point at a redirected address and points them at the final one (permanent redirects to pages on the same site only).
-* New: translation files for Chinese (simplified and traditional), Czech, Indonesian, Japanese, Korean, Portuguese (Portugal), Romanian, Turkish and Vietnamese, machine-made and not yet reviewed by native speakers.
+* New: translation files for Albanian, Belarusian, Bengali, Bosnian, Bulgarian, Chinese (simplified and traditional), Czech, Estonian, Filipino, Finnish, Greek, Hebrew, Hungarian, Indonesian, Japanese, Korean, Latvian, Lithuanian, Malay, Punjabi, Portuguese (Portugal), Romanian, Thai, Turkish, Urdu and Vietnamese, machine-made and not yet reviewed by native speakers.
 * Changed: new installations start without the Google News, tag and post format sitemaps; existing sites keep theirs and see them as suggestions.
 
 = 1.16.2 =

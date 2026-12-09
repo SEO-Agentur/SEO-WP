@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Czech\n"
@@ -221,7 +221,7 @@ msgstr "Výstup:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Nemáte oprávnění to udělat."
@@ -2072,7 +2072,7 @@ msgid "WordPress Cleanup"
 msgstr "Úklid WordPressu"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "Bezpečnostní hlavičky"
 
@@ -3432,8 +3432,8 @@ msgstr "Nechte prázdné pro výchozí hodnotu WordPressu (60 sekund)."
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Ponechat beze změny"
 
@@ -3704,14 +3704,9 @@ msgid "Also send the headers above with static files"
 msgstr "Odesílat výše uvedené hlavičky i se statickými soubory"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
+msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
-"Vyžaduje to konfiguraci webového serveru. U Apache a LiteSpeed se pravidla "
-"zapisují do .htaccess tlačítkem pod tlačítkem Uložit; u nginx zkopírujete "
-"zobrazený blok do konfigurace serveru. Nejprve uložte zaškrtávací pole."
+"To vyžaduje nastavení webového serveru. Nejprve uložte zaškrtávací políčko."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3796,11 +3791,7 @@ msgstr ""
 "soubory“, uložte a pravidla pro CSS, JavaScript, WebP a další soubory se zde "
 "zobrazí."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess byl aktualizován."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3808,22 +3799,23 @@ msgstr ""
 "Žádná z výše uvedených hlaviček není zapnutá, takže není co odesílat se "
 "statickými soubory."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: tato pravidla jsou součástí bloku, který tento plugin "
-"udržuje v .htaccess (spolu s pravidly komprese a mezipaměti z karty Server). "
-"Vyžaduje mod_headers, který má většina hostingů."
+"V Apache a LiteSpeed se tato pravidla zapisují do .htaccess z části „Použít "
+"do .htaccess“ na %s spolu s pravidly komprese a cachování. Vyžaduje "
+"mod_headers, který má většina hostingů."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Použít do .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "kartě Server"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3837,48 +3829,48 @@ msgstr ""
 "hlavičky okolního bloku, proto zde zopakujte všechny ostatní (například "
 "Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Přesměrování a normalizace URL"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Přesměrovat HTTP na HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ bez WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Přesměrovat na www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Přesměrovat na holou doménu (bez www)"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Koncové lomítko"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Vynutit koncové lomítko"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Odebrat koncové lomítko"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Sloučit duplicitní lomítka v cestě URL"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "Hlavičky odpovědí"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3888,31 +3880,31 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS a Content-Security-Policy se nastavují na vlastní stránce: %s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Odesílat Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Povolený původ"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "např. https://example.com – ponecháte-li prázdné, žádná hlavička CORS se "
 "neodešle"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Povolit nahrávání souborů WebP, AVIF, WOFF/WOFF2 a JSON"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, mezipaměť prohlížeče, ochrana proti hotlinkingu a procházení "
 "adresářů"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3920,27 +3912,31 @@ msgstr ""
 "vyžadují skutečnou konfiguraci webového serveru, nejen hák PHP – způsob "
 "jejich použití viz pod tlačítkem Uložit."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Komprese Gzip"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Komprese Brotli (projeví se jen tehdy, pokud ji server podporuje)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Mezipaměť prohlížeče (Expires / Cache-Control) pro statické soubory"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Ochrana obrázků proti hotlinkingu"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Zakázat procházení adresářů (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Použít do .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3952,7 +3948,7 @@ msgstr ""
 "konfigurace serveru a znovu ji načtěte – tuto část za vás plugin udělat "
 "nemůže."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3962,7 +3958,11 @@ msgstr ""
 "(upravuje se vždy jen tento blok) podle zaškrtávacích polí výše – nejprve je "
 "uložte, poté použijte."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess byl aktualizován."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6937,3 +6937,23 @@ msgid ""
 msgstr ""
 "Drobečková navigace se zde zobrazí na stránkách, které mají cestu (ne na "
 "domovské stránce)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Vyžaduje to konfiguraci webového serveru. U Apache a LiteSpeed se "
+#~ "pravidla zapisují do .htaccess tlačítkem pod tlačítkem Uložit; u nginx "
+#~ "zkopírujete zobrazený blok do konfigurace serveru. Nejprve uložte "
+#~ "zaškrtávací pole."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: tato pravidla jsou součástí bloku, který tento plugin "
+#~ "udržuje v .htaccess (spolu s pravidly komprese a mezipaměti z karty "
+#~ "Server). Vyžaduje mod_headers, který má většina hostingů."

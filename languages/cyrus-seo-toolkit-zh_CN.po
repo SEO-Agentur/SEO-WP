@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Chinese (China)\n"
@@ -218,7 +218,7 @@ msgstr "输出："
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "您无权执行此操作。"
@@ -1983,7 +1983,7 @@ msgid "WordPress Cleanup"
 msgstr "WordPress 清理"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "安全标头"
 
@@ -3268,8 +3268,8 @@ msgstr "留空则使用 WordPress 自己的默认值（60 秒）。"
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "保持不变"
 
@@ -3521,14 +3521,8 @@ msgid "Also send the headers above with static files"
 msgstr "同时将上述标头发送给静态文件"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
-msgstr ""
-"这需要网页服务器配置。在 Apache 和 LiteSpeed 上，规则会通过“保存”按钮下方的按"
-"钮写入 .htaccess；在 nginx 上，请将显示的代码块复制到服务器配置中。请先保存此"
-"复选框。"
+msgid "This needs web-server configuration. Save the checkbox first."
+msgstr "这需要配置网络服务器。请先保存该复选框。"
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3608,31 +3602,28 @@ msgstr ""
 "已关闭。勾选“同时将上述标头发送给静态文件”并保存后，CSS、JavaScript、WebP 及"
 "其他文件的规则就会显示在此处。"
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess 已更新。"
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr "上述标头均未开启，因此没有可随静态文件发送的内容。"
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed：这些规则属于本插件在 .htaccess 中维护的代码块的一部分（与"
-"“服务器”标签页的压缩和缓存规则一起）。需要 mod_headers，大多数主机都有。"
+"在 Apache 和 LiteSpeed 上，这些规则会通过%s中的“应用到 .htaccess”部分写"
+"入 .htaccess，与压缩和缓存规则一起。需要 mod_headers，大多数主机都提供。"
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "应用到 .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "“服务器”选项卡"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3645,48 +3636,48 @@ msgstr ""
 "add_header 的 location 内会丢弃外层代码块的标头，因此请在此处重复其他任何标头"
 "（例如 Cache-Control）。"
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "重定向与 URL 规范化"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "将 HTTP 重定向到 HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ 非 WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "重定向到 www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "重定向到裸域名（非 www）"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "末尾斜杠"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "强制添加末尾斜杠"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "移除末尾斜杠"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "合并 URL 路径中重复的斜杠"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "响应标头"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3696,27 +3687,27 @@ msgstr ""
 "X-Content-Type-Options、X-Frame-Options、Referrer-Policy、Permissions-"
 "Policy、HSTS 和 Content-Security-Policy 在其自己的页面上配置：%s。"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "发送 Access-Control-Allow-Origin（CORS）"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "允许的来源"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "例如 https://example.com — 留空则完全不发送 CORS 标头"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "允许上传 WebP、AVIF、WOFF/WOFF2 和 JSON 文件"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip、Brotli、浏览器缓存、防盗链和目录浏览"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3724,27 +3715,31 @@ msgstr ""
 "这些需要实际的网页服务器配置，而不仅仅是一个 PHP 钩子——应用方式请参见“保存”按"
 "钮下方。"
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Gzip 压缩"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli 压缩（仅在服务器支持时生效）"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "静态资源的浏览器缓存（Expires / Cache-Control）"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "图片防盗链"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "停用目录浏览（Options -Indexes）"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "应用到 .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3755,7 +3750,7 @@ msgstr ""
 "Nginx 上很正常）。请将下方的规则粘贴到服务器自己的配置中并重新加载——这一步本"
 "插件无法代您完成。"
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3764,7 +3759,11 @@ msgstr ""
 "根据上方的复选框，将下方规则写入此网站 .htaccess 中带标记的代码块（只会改动该"
 "代码块）——请先保存复选框，然后再应用。"
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess 已更新。"
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6668,3 +6667,22 @@ msgstr "链接当前页面"
 msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr "在有导航路径的页面上，面包屑导航会显示在此处（首页上不显示）。"
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "这需要网页服务器配置。在 Apache 和 LiteSpeed 上，规则会通过“保存”按钮下方"
+#~ "的按钮写入 .htaccess；在 nginx 上，请将显示的代码块复制到服务器配置中。请"
+#~ "先保存此复选框。"
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed：这些规则属于本插件在 .htaccess 中维护的代码块的一部分"
+#~ "（与“服务器”标签页的压缩和缓存规则一起）。需要 mod_headers，大多数主机都"
+#~ "有。"

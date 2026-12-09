@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Korean\n"
@@ -220,7 +220,7 @@ msgstr "출력:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "이 작업을 수행할 권한이 없습니다."
@@ -2039,7 +2039,7 @@ msgid "WordPress Cleanup"
 msgstr "WordPress 정리"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "보안 헤더"
 
@@ -3371,8 +3371,8 @@ msgstr "비워 두면 WordPress 기본값(60초)을 사용합니다."
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "그대로 두기"
 
@@ -3636,14 +3636,8 @@ msgid "Also send the headers above with static files"
 msgstr "정적 파일에도 위의 헤더 함께 전송"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
-msgstr ""
-"웹 서버 설정이 필요합니다. Apache와 LiteSpeed에서는 저장 버튼 아래의 버튼으"
-"로 규칙이 .htaccess에 기록되고, nginx에서는 표시된 블록을 서버 설정에 복사합"
-"니다. 먼저 체크박스를 저장하세요."
+msgid "This needs web-server configuration. Save the checkbox first."
+msgstr "웹 서버 설정이 필요합니다. 먼저 체크박스를 저장하세요."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3724,33 +3718,30 @@ msgstr ""
 "꺼져 있습니다. \"정적 파일에도 위의 헤더 함께 전송\"을 선택하고 저장하면 "
 "CSS, JavaScript, WebP 등의 파일에 대한 규칙이 여기에 표시됩니다."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess를 업데이트했습니다."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr ""
 "위의 헤더가 하나도 켜져 있지 않으므로 정적 파일과 함께 보낼 항목이 없습니다."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: 이 규칙은 이 플러그인이 .htaccess에 유지하는 블록의 일부입"
-"니다(서버 탭의 압축 및 캐싱 규칙과 함께). 대부분의 호스트에 있는 mod_headers"
-"가 필요합니다."
+"Apache와 LiteSpeed에서는 이 규칙이 %s의 “.htaccess에 적용” 섹션에서 압축 및 "
+"캐시 규칙과 함께 .htaccess에 기록됩니다. 대부분의 호스팅이 제공하는 "
+"mod_headers가 필요합니다."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr ".htaccess에 적용"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "서버 탭"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3763,48 +3754,48 @@ msgstr ""
 "는 자체 add_header가 있는 location 안에서 상위 블록의 헤더를 무시하므로, 다"
 "른 헤더(예: Cache-Control)도 여기에 반복해서 작성해야 합니다."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "리디렉션 및 URL 정규화"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP를 HTTPS로 리디렉션"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ WWW 없음"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "www.로 리디렉션"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "순수 도메인(www 없음)으로 리디렉션"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "끝 슬래시"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "끝 슬래시 강제"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "끝 슬래시 제거"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "URL 경로의 중복 슬래시를 하나로 합치기"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "응답 헤더"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3814,27 +3805,27 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS, Content-Security-Policy는 별도의 페이지에서 설정합니다: %s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin(CORS) 전송"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "허용할 출처"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "예: https://example.com — 비워 두면 CORS 헤더가 전혀 전송되지 않습니다"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "WebP, AVIF, WOFF/WOFF2, JSON 파일 업로드 허용"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, 브라우저 캐싱, 핫링크 방지 및 디렉터리 탐색"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3842,27 +3833,31 @@ msgstr ""
 "이 항목은 PHP 훅만으로는 안 되고 실제 웹 서버 설정이 필요합니다. 적용 방법은 "
 "저장 버튼 아래를 참고하세요."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Gzip 압축"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli 압축(서버가 지원하는 경우에만 적용됨)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "정적 에셋의 브라우저 캐싱(Expires / Cache-Control)"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "이미지 핫링크 방지"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "디렉터리 탐색 비활성화(Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr ".htaccess에 적용"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3873,7 +3868,7 @@ msgstr ""
 "가 없습니다(Nginx에서는 정상입니다). 아래 규칙을 서버 자체 설정에 붙여넣고 다"
 "시 로드하세요. 이 부분은 플러그인이 대신할 수 없습니다."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3882,7 +3877,11 @@ msgstr ""
 "위의 체크박스를 사용하여 아래 규칙을 이 사이트의 .htaccess 안에 표시된 블록으"
 "로 기록합니다(해당 블록만 수정됩니다). 먼저 저장한 다음 적용하세요."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess를 업데이트했습니다."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6840,3 +6839,22 @@ msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr ""
 "이동 경로가 있는 페이지(홈페이지 제외)에 이동 경로가 여기에 표시됩니다."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "웹 서버 설정이 필요합니다. Apache와 LiteSpeed에서는 저장 버튼 아래의 버튼"
+#~ "으로 규칙이 .htaccess에 기록되고, nginx에서는 표시된 블록을 서버 설정에 복"
+#~ "사합니다. 먼저 체크박스를 저장하세요."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: 이 규칙은 이 플러그인이 .htaccess에 유지하는 블록의 일부"
+#~ "입니다(서버 탭의 압축 및 캐싱 규칙과 함께). 대부분의 호스트에 있는 "
+#~ "mod_headers가 필요합니다."

@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Romanian\n"
@@ -223,7 +223,7 @@ msgstr "Rezultat:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Nu aveți permisiunea de a face acest lucru."
@@ -2103,7 +2103,7 @@ msgid "WordPress Cleanup"
 msgstr "Curățare WordPress"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "Antete de securitate"
 
@@ -3505,8 +3505,8 @@ msgstr "Lăsați gol pentru valoarea implicită WordPress (60 de secunde)."
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Lasă neschimbat"
 
@@ -3782,15 +3782,10 @@ msgid "Also send the headers above with static files"
 msgstr "Trimite anteturile de mai sus și cu fișierele statice"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
+msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
-"Aceasta necesită configurarea serverului web. Pe Apache și LiteSpeed "
-"regulile sunt scrise în .htaccess cu butonul de sub butonul Salvează; pe "
-"nginx copiați blocul afișat în configurația serverului. Salvați mai întâi "
-"caseta de bifare."
+"Acest lucru necesită configurarea serverului web. Salvați mai întâi caseta "
+"de bifare."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3876,11 +3871,7 @@ msgstr ""
 "salvați, iar regulile pentru CSS, JavaScript, WebP și alte fișiere vor "
 "apărea aici."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess a fost actualizat."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3888,22 +3879,23 @@ msgstr ""
 "Niciunul dintre anteturile de mai sus nu este activat, deci nu există nimic "
 "de trimis cu fișierele statice."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: aceste reguli fac parte din blocul pe care acest plugin îl "
-"păstrează în .htaccess (împreună cu regulile de compresie și cache din fila "
-"Server). Necesită mod_headers, pe care îl au majoritatea gazdelor."
+"Pe Apache și LiteSpeed, aceste reguli sunt scrise în .htaccess din secțiunea "
+"„Aplică în .htaccess” din %s, împreună cu regulile de comprimare și de "
+"cache. Necesită mod_headers, pe care îl au majoritatea găzduirilor."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Aplică în .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "fila Server"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3917,48 +3909,48 @@ msgstr ""
 "înconjurător într-un location cu propriul add_header, așa că repetați aici "
 "orice altele (de exemplu Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Redirecționări și normalizarea URL-urilor"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Redirecționează HTTP către HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ fără WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Redirecționează către www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Redirecționează către domeniul simplu (fără www)"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Slash final"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Impune slash final"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Elimină slash-ul final"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Restrânge slash-urile duplicate din calea URL"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "Anteturi de răspuns"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3969,29 +3961,29 @@ msgstr ""
 "Policy, HSTS și Content-Security-Policy sunt configurate pe propria pagină: "
 "%s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Trimite Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Origine permisă"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "de ex. https://example.com — lăsat gol, nu se trimite deloc antet CORS"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Permite încărcarea fișierelor WebP, AVIF, WOFF/WOFF2 și JSON"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, cache în browser, protecție împotriva hotlinking-ului și "
 "navigarea în directoare"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3999,27 +3991,31 @@ msgstr ""
 "acestea necesită configurare efectivă a serverului web, nu doar un hook PHP "
 "— vedeți sub butonul Salvează cum sunt aplicate."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Compresie Gzip"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Compresie Brotli (are efect doar dacă serverul o acceptă)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Cache în browser (Expires / Cache-Control) pentru resursele statice"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Protecție împotriva hotlinking-ului pentru imagini"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Dezactivează navigarea în directoare (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Aplică în .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -4031,7 +4027,7 @@ msgstr ""
 "regulile de mai jos în configurația proprie a serverului și reîncărcați-o — "
 "acest plugin nu poate face această parte pentru dvs."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -4041,7 +4037,11 @@ msgstr ""
 "(doar acel bloc este modificat vreodată), folosind casetele de bifare de mai "
 "sus — salvați-le mai întâi, apoi aplicați."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess a fost actualizat."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -7033,3 +7033,23 @@ msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr ""
 "Breadcrumbs apar aici pe paginile care au un traseu (nu pe pagina de start)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Aceasta necesită configurarea serverului web. Pe Apache și LiteSpeed "
+#~ "regulile sunt scrise în .htaccess cu butonul de sub butonul Salvează; pe "
+#~ "nginx copiați blocul afișat în configurația serverului. Salvați mai întâi "
+#~ "caseta de bifare."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: aceste reguli fac parte din blocul pe care acest plugin "
+#~ "îl păstrează în .htaccess (împreună cu regulile de compresie și cache din "
+#~ "fila Server). Necesită mod_headers, pe care îl au majoritatea gazdelor."

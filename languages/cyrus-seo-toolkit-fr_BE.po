@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "Language: fr_BE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -220,7 +220,7 @@ msgstr "Sortie :"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Vous n’avez pas l’autorisation d’effectuer cette action."
@@ -2107,7 +2107,7 @@ msgid "WordPress Cleanup"
 msgstr "Nettoyage de WordPress"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "En-têtes de sécurité"
 
@@ -3525,8 +3525,8 @@ msgstr "Laissez vide pour la valeur par défaut de WordPress (60 secondes)."
 msgid "Heartbeat API"
 msgstr "API Heartbeat"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Laisser tel quel"
 
@@ -3807,15 +3807,9 @@ msgid "Also send the headers above with static files"
 msgstr "Envoyer aussi les en-têtes ci-dessus avec les fichiers statiques"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
+msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
-"Cela nécessite une configuration du serveur web. Sur Apache et LiteSpeed, "
-"les règles sont écrites dans .htaccess à l’aide du bouton situé sous le "
-"bouton d’enregistrement ; sur nginx, copiez le bloc affiché dans la "
-"configuration du serveur. Enregistrez d’abord la case à cocher."
+"Cela demande une configuration du serveur web. Enregistrez d’abord la case."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3902,11 +3896,7 @@ msgstr ""
 "statiques », enregistrez, et les règles pour les fichiers CSS, JavaScript, "
 "WebP et autres apparaîtront ici."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess mis à jour."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3914,23 +3904,24 @@ msgstr ""
 "Aucun des en-têtes ci-dessus n’est activé, il n’y a donc rien à envoyer avec "
 "les fichiers statiques."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed : ces règles font partie du bloc que cette extension gère "
-"dans .htaccess (avec les règles de compression et de mise en cache de "
-"l’onglet Serveur). Nécessite mod_headers, disponible chez la plupart des "
-"hébergeurs."
+"Sur Apache et LiteSpeed, ces règles sont écrites dans le fichier .htaccess "
+"depuis la section « Appliquer à .htaccess » de l’%s, avec les règles de "
+"compression et de mise en cache. Nécessite mod_headers, que la plupart des "
+"hébergeurs proposent."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Appliquer à .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "onglet Serveur"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3944,48 +3935,48 @@ msgstr ""
 "l’intérieur d’un location possédant son propre add_header : répétez donc ici "
 "les autres en-têtes (par exemple Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Redirections et normalisation des URL"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Rediriger HTTP vers HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ sans WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Rediriger vers www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Rediriger vers le domaine nu (sans www)"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Barre oblique finale"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Forcer une barre oblique finale"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Supprimer la barre oblique finale"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Fusionner les barres obliques en double dans le chemin de l’URL"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "En-têtes de réponse"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3996,31 +3987,31 @@ msgstr ""
 "Policy, HSTS et Content-Security-Policy se configurent sur leur propre "
 "page : %s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Envoyer Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Origine autorisée"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "par exemple https://example.com. Si le champ est vide, aucun en-tête CORS "
 "n’est envoyé"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Autoriser le téléversement de fichiers WebP, AVIF, WOFF/WOFF2 et JSON"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, mise en cache du navigateur, protection contre le hotlinking "
 "et navigation dans les répertoires"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -4029,30 +4020,34 @@ msgstr ""
 "seulement un hook PHP ; leur application est expliquée sous le bouton "
 "d’enregistrement."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Compression Gzip"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr ""
 "Compression Brotli (ne prend effet que si le serveur la prend en charge)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr ""
 "Mise en cache du navigateur (Expires / Cache-Control) pour les ressources "
 "statiques"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Protection des images contre le hotlinking"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Désactiver la navigation dans les répertoires (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Appliquer à .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -4064,7 +4059,7 @@ msgstr ""
 "dans la configuration de votre serveur, puis rechargez-la : cette extension "
 "ne peut pas le faire à votre place."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -4074,7 +4069,11 @@ msgstr ""
 "site (seul ce bloc est modifié), d’après les cases cochées ci-dessus : "
 "enregistrez-les d’abord, puis appliquez."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess mis à jour."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -7108,3 +7107,24 @@ msgid ""
 msgstr ""
 "Le fil d’Ariane apparaît ici sur les pages disposant d’un chemin (pas sur la "
 "page d’accueil)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Cela nécessite une configuration du serveur web. Sur Apache et LiteSpeed, "
+#~ "les règles sont écrites dans .htaccess à l’aide du bouton situé sous le "
+#~ "bouton d’enregistrement ; sur nginx, copiez le bloc affiché dans la "
+#~ "configuration du serveur. Enregistrez d’abord la case à cocher."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed : ces règles font partie du bloc que cette extension "
+#~ "gère dans .htaccess (avec les règles de compression et de mise en cache "
+#~ "de l’onglet Serveur). Nécessite mod_headers, disponible chez la plupart "
+#~ "des hébergeurs."

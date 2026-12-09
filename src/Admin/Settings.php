@@ -1690,7 +1690,7 @@ final class Settings {
 			__( 'The headers above are sent by PHP, but the web server answers CSS, JavaScript, WebP and other images, fonts and media files on its own, without running PHP — so they never get these headers. Switch this on to send the headers above (except the Content-Security-Policy, which only governs pages) with those files too.', 'cyrus-seo-toolkit' )
 		);
 		$this->checkbox_field( 'sec_static_files', __( 'Also send the headers above with static files', 'cyrus-seo-toolkit' ), false );
-		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'This needs web-server configuration. On Apache and LiteSpeed the rules are written to .htaccess with the button below the Save button; on nginx you copy the shown block into the server configuration. Save the checkbox first.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'This needs web-server configuration. Save the checkbox first.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
 	}
 
 	/**
@@ -1846,16 +1846,6 @@ final class Settings {
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only banners reflecting a prior action's redirect.
-		if ( isset( $_GET['htaccess_applied'] ) ) {
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( '.htaccess updated.', 'cyrus-seo-toolkit' ) . '</p></div>';
-		}
-		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only banner.
-		if ( isset( $_GET['htaccess_error'] ) ) {
-			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only banner, value only ever originates from this class's own redirect.
-			printf( '<div class="notice notice-error is-dismissible"><p>%s</p></div>', esc_html( sanitize_text_field( wp_unslash( (string) $_GET['htaccess_error'] ) ) ) );
-		}
-
 		$is_ssl  = 0 === strpos( home_url( '/' ), 'https://' );
 		$headers = SecurityHeaderConfig::static_headers( $settings, $is_ssl );
 
@@ -1865,14 +1855,14 @@ final class Settings {
 		}
 
 		if ( $htaccess->server_supports_htaccess() ) {
-			echo '<p class="description">' . esc_html__( 'Apache/LiteSpeed: these rules are part of the block this plugin keeps in .htaccess (together with the Server tab\'s compression and caching rules). Needs mod_headers, which most hosts have.', 'cyrus-seo-toolkit' ) . '</p>';
-			printf( '<textarea readonly rows="9" class="large-text code">%s</textarea>', esc_textarea( SecurityHeaderConfig::apache_rules( $headers ) ) );
-			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
-			echo '<input type="hidden" name="action" value="seo_wp_apply_htaccess" />';
-			echo '<input type="hidden" name="return_tab" value="security" />';
-			wp_nonce_field( 'seo_wp_apply_htaccess', 'seo_wp_apply_htaccess_nonce' );
-			submit_button( __( 'Apply to .htaccess', 'cyrus-seo-toolkit' ), 'secondary', 'submit', false );
-			echo '</form>';
+			printf(
+				'<p class="description">%s</p>',
+				sprintf(
+					/* translators: %s: link to the Server tab of the settings. */
+					esc_html__( 'On Apache and LiteSpeed these rules are written to .htaccess from the "Apply to .htaccess" section of the %s, together with the compression and caching rules. Needs mod_headers, which most hosts have.', 'cyrus-seo-toolkit' ),
+					'<a href="' . esc_url( $this->tab_url( 'server' ) . '#apply-htaccess' ) . '">' . esc_html__( 'Server tab', 'cyrus-seo-toolkit' ) . '</a>'
+				)
+			);
 			return;
 		}
 
@@ -1943,7 +1933,7 @@ final class Settings {
 	private function render_htaccess_section(): void {
 		$htaccess = new Htaccess();
 
-		echo '<h2>' . esc_html__( 'Apply to .htaccess', 'cyrus-seo-toolkit' ) . '</h2>';
+		echo '<h2 id="apply-htaccess">' . esc_html__( 'Apply to .htaccess', 'cyrus-seo-toolkit' ) . '</h2>';
 
 		if ( ! $htaccess->server_supports_htaccess() ) {
 			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'This server doesn\'t look like Apache or LiteSpeed, so .htaccess has no effect here (this is normal on Nginx). Paste the rules below into your server\'s own configuration and reload it instead — this plugin can\'t do that part for you.', 'cyrus-seo-toolkit' ) . '</p></div>';
@@ -1991,14 +1981,10 @@ final class Settings {
 
 		$result = ( new Htaccess() )->write();
 
-		$return_tab = isset( $_POST['return_tab'] ) ? sanitize_key( wp_unslash( $_POST['return_tab'] ) ) : 'server';
-		$args       = array(
+		$args = array(
 			'page' => self::PAGE_SLUG,
-			'tab'  => 'security' === $return_tab ? 'security' : 'server',
+			'tab'  => 'server',
 		);
-		if ( 'security' === $return_tab ) {
-			$args['page'] = self::PAGE_SLUG . '-security';
-		}
 
 		if ( is_wp_error( $result ) ) {
 			$args['htaccess_error'] = $result->get_error_message();
@@ -2006,7 +1992,7 @@ final class Settings {
 			$args['htaccess_applied'] = 1;
 		}
 
-		wp_safe_redirect( add_query_arg( $args, admin_url( 'admin.php' ) ) );
+		wp_safe_redirect( add_query_arg( $args, admin_url( 'admin.php' ) ) . '#apply-htaccess' );
 		exit;
 	}
 

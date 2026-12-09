@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "Language: da_DK\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -218,7 +218,7 @@ msgstr "Output:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Du har ikke tilladelse til at gøre dette."
@@ -2075,7 +2075,7 @@ msgid "WordPress Cleanup"
 msgstr "WordPress-oprydning"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "Sikkerhedsheadere"
 
@@ -3454,8 +3454,8 @@ msgstr "Lad feltet være tomt for WordPress' egen standard (60 sekunder)."
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Lad være uændret"
 
@@ -3728,14 +3728,8 @@ msgid "Also send the headers above with static files"
 msgstr "Send også headerne ovenfor med statiske filer"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
-msgstr ""
-"Dette kræver konfiguration af webserveren. På Apache og LiteSpeed skrives "
-"reglerne til .htaccess med knappen under Gem-knappen; på nginx kopierer du "
-"den viste blok ind i serverkonfigurationen. Gem afkrydsningsfeltet først."
+msgid "This needs web-server configuration. Save the checkbox first."
+msgstr "Det kræver konfiguration af webserveren. Gem først afkrydsningsfeltet."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3821,11 +3815,7 @@ msgstr ""
 "Slået fra. Markér \"Send også headerne ovenfor med statiske filer\", gem, så "
 "vises reglerne for CSS, JavaScript, WebP og andre filer her."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess er opdateret."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3833,22 +3823,23 @@ msgstr ""
 "Ingen af headerne ovenfor er slået til, så der er intet at sende med "
 "statiske filer."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: disse regler er en del af den blok, som dette plugin "
-"vedligeholder i .htaccess (sammen med komprimerings- og cachingreglerne fra "
-"fanen Server). Kræver mod_headers, som de fleste webhoteller har."
+"På Apache og LiteSpeed skrives disse regler til .htaccess fra afsnittet "
+"“Anvend på .htaccess” på %s sammen med reglerne for komprimering og caching. "
+"Kræver mod_headers, som de fleste hosts har."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Anvend på .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "fanen Server"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3862,48 +3853,48 @@ msgstr ""
 "location med sin egen add_header, så gentag eventuelle andre her (for "
 "eksempel Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Viderestillinger og URL-normalisering"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Viderestil HTTP til HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ uden WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Viderestil til www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Viderestil til det rene domæne (uden www)"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Afsluttende skråstreg"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Gennemtving en afsluttende skråstreg"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Fjern den afsluttende skråstreg"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Slå gentagne skråstreger i URL-stien sammen"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "Svarheadere"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3913,29 +3904,29 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS og Content-Security-Policy konfigureres på deres egen side: %s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Send Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Tilladt origin"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "f.eks. https://example.com — er feltet tomt, sendes der slet ingen CORS-"
 "header"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Tillad upload af WebP-, AVIF-, WOFF/WOFF2- og JSON-filer"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, browsercaching, hotlink-beskyttelse og mappevisning"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3943,27 +3934,31 @@ msgstr ""
 "dette kræver reel konfiguration af webserveren, ikke bare en PHP-hook — se "
 "under Gem-knappen, hvordan det anvendes."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Gzip-komprimering"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli-komprimering (virker kun, hvis serveren understøtter det)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Browsercaching (Expires / Cache-Control) af statiske ressourcer"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Hotlink-beskyttelse af billeder"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Deaktiver mappevisning (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Anvend på .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3975,7 +3970,7 @@ msgstr ""
 "din servers egen konfiguration, og genindlæs den — den del kan dette plugin "
 "ikke gøre for dig."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3985,7 +3980,11 @@ msgstr ""
 "den blok bliver nogensinde ændret) ud fra afkrydsningsfelterne ovenfor — gem "
 "dem først, og anvend derefter."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess er opdateret."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6970,3 +6969,23 @@ msgstr "Link til den aktuelle side"
 msgid ""
 "Breadcrumbs appear here on pages that have a trail (not on the home page)."
 msgstr "Brødkrummer vises her på sider, der har en sti (ikke på forsiden)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Dette kræver konfiguration af webserveren. På Apache og LiteSpeed skrives "
+#~ "reglerne til .htaccess med knappen under Gem-knappen; på nginx kopierer "
+#~ "du den viste blok ind i serverkonfigurationen. Gem afkrydsningsfeltet "
+#~ "først."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: disse regler er en del af den blok, som dette plugin "
+#~ "vedligeholder i .htaccess (sammen med komprimerings- og cachingreglerne "
+#~ "fra fanen Server). Kræver mod_headers, som de fleste webhoteller har."

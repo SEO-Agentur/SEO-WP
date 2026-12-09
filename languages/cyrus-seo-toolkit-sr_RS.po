@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T21:20:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
 "Language: sr_RS\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -219,7 +219,7 @@ msgstr "Излаз:"
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
 #: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1987
+#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Није вам дозвољено да ово урадите."
@@ -2083,7 +2083,7 @@ msgid "WordPress Cleanup"
 msgstr "Чишћење WordPress-а"
 
 #: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1910
 msgid "Security Headers"
 msgstr "Безбедносна заглавља"
 
@@ -3454,8 +3454,8 @@ msgstr "Оставите празно за WordPress подразумевану 
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1896
-#: src/Admin/Settings.php:1906
+#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:1896
 msgid "Leave as-is"
 msgstr "Остави како јесте"
 
@@ -3726,15 +3726,9 @@ msgid "Also send the headers above with static files"
 msgstr "Шаљи горња заглавља и уз статичке датотеке"
 
 #: src/Admin/Settings.php:1693
-msgid ""
-"This needs web-server configuration. On Apache and LiteSpeed the rules are "
-"written to .htaccess with the button below the Save button; on nginx you "
-"copy the shown block into the server configuration. Save the checkbox first."
+msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
-"Ово захтева подешавање веб сервера. На Apache и LiteSpeed серверима правила "
-"се уписују у .htaccess дугметом испод дугмета за чување; на nginx-у "
-"приказани блок копирате у конфигурацију сервера. Прво сачувајте поље за "
-"потврду."
+"За ово је потребно подешавање веб сервера. Прво сачувајте поље за потврду."
 
 #: src/Admin/Settings.php:1704
 msgid "Check headers now"
@@ -3818,11 +3812,7 @@ msgstr ""
 "Искључено. Означите „Шаљи горња заглавља и уз статичке датотеке“, сачувајте, "
 "и овде ће се појавити правила за CSS, JavaScript, WebP и друге датотеке."
 
-#: src/Admin/Settings.php:1851 src/Admin/Settings.php:1956
-msgid ".htaccess updated."
-msgstr ".htaccess је ажуриран."
-
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1853
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3830,22 +3820,23 @@ msgstr ""
 "Ниједно од горњих заглавља није укључено, па нема шта да се шаље уз статичке "
 "датотеке."
 
-#: src/Admin/Settings.php:1868
+#. translators: %s: link to the Server tab of the settings.
+#: src/Admin/Settings.php:1862
+#, php-format
 msgid ""
-"Apache/LiteSpeed: these rules are part of the block this plugin keeps "
-"in .htaccess (together with the Server tab's compression and caching rules). "
-"Needs mod_headers, which most hosts have."
+"On Apache and LiteSpeed these rules are written to .htaccess from the "
+"\"Apply to .htaccess\" section of the %s, together with the compression and "
+"caching rules. Needs mod_headers, which most hosts have."
 msgstr ""
-"Apache/LiteSpeed: ова правила су део блока који овај додатак одржава "
-"у .htaccess (заједно са правилима за компресију и кеширање са картице "
-"Сервер). Потребан је mod_headers, који већина хостинга има."
+"На Apache и LiteSpeed ова правила се уписују у .htaccess из одељка „Примени "
+"на .htaccess“ на %s, заједно са правилима за компресију и кеширање. Потребан "
+"је mod_headers, који има већина хостинга."
 
-#: src/Admin/Settings.php:1874 src/Admin/Settings.php:1946
-#: src/Admin/Settings.php:1977
-msgid "Apply to .htaccess"
-msgstr "Примени на .htaccess"
+#: src/Admin/Settings.php:1863
+msgid "Server tab"
+msgstr "картици „Сервер“"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1869
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3859,48 +3850,48 @@ msgstr ""
 "одбацује заглавља спољног блока, па овде поновите и сва остала (на пример "
 "Cache-Control)."
 
-#: src/Admin/Settings.php:1889
+#: src/Admin/Settings.php:1879
 msgid "Redirects & URL normalization"
 msgstr "Преусмерења и нормализација URL адреса"
 
-#: src/Admin/Settings.php:1891
+#: src/Admin/Settings.php:1881
 msgid "Redirect HTTP to HTTPS"
 msgstr "Преусмери HTTP на HTTPS"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1884
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ без WWW"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1887
 msgid "Redirect to www."
 msgstr "Преусмери на www."
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1888
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Преусмери на домен без www"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1894
 msgid "Trailing slash"
 msgstr "Завршна коса црта"
 
-#: src/Admin/Settings.php:1907
+#: src/Admin/Settings.php:1897
 msgid "Force a trailing slash"
 msgstr "Наметни завршну косу црту"
 
-#: src/Admin/Settings.php:1908
+#: src/Admin/Settings.php:1898
 msgid "Remove the trailing slash"
 msgstr "Уклони завршну косу црту"
 
-#: src/Admin/Settings.php:1912
+#: src/Admin/Settings.php:1902
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Сажми удвостручене косе црте у путањи URL адресе"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1904
 msgid "Response headers"
 msgstr "Заглавља одговора"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1909
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3911,30 +3902,30 @@ msgstr ""
 "Policy, HSTS и Content-Security-Policy подешавају се на посебној страници: "
 "%s."
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1913
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Шаљи Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "Allowed origin"
 msgstr "Дозвољено порекло"
 
-#: src/Admin/Settings.php:1924
+#: src/Admin/Settings.php:1914
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "нпр. https://example.com — ако је празно, CORS заглавље се уопште не шаље"
 
-#: src/Admin/Settings.php:1925
+#: src/Admin/Settings.php:1915
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Дозволи отпремање WebP, AVIF, WOFF/WOFF2 и JSON датотека"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, кеширање у прегледачу, заштита од директног повезивања и "
 "прегледање директоријума"
 
-#: src/Admin/Settings.php:1927
+#: src/Admin/Settings.php:1917
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3942,27 +3933,31 @@ msgstr ""
 "ово захтева стварно подешавање веб сервера, а не само PHP куку — испод "
 "дугмета за чување погледајте како се примењује."
 
-#: src/Admin/Settings.php:1929
+#: src/Admin/Settings.php:1919
 msgid "Gzip compression"
 msgstr "Gzip компресија"
 
-#: src/Admin/Settings.php:1930
+#: src/Admin/Settings.php:1920
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli компресија (делује само ако је сервер подржава)"
 
-#: src/Admin/Settings.php:1931
+#: src/Admin/Settings.php:1921
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Кеширање у прегледачу (Expires / Cache-Control) за статичке ресурсе"
 
-#: src/Admin/Settings.php:1932
+#: src/Admin/Settings.php:1922
 msgid "Hotlink protection for images"
 msgstr "Заштита слика од директног повезивања (hotlink)"
 
-#: src/Admin/Settings.php:1933
+#: src/Admin/Settings.php:1923
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Онемогући прегледање директоријума (Options -Indexes)"
 
-#: src/Admin/Settings.php:1949
+#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+msgid "Apply to .htaccess"
+msgstr "Примени на .htaccess"
+
+#: src/Admin/Settings.php:1939
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3974,7 +3969,7 @@ msgstr ""
 "конфигурацију свог сервера и поново је учитајте — овај додатак тај део не "
 "може да уради уместо вас."
 
-#: src/Admin/Settings.php:1951
+#: src/Admin/Settings.php:1941
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3984,7 +3979,11 @@ msgstr ""
 "се само тај блок), на основу горњих поља за потврду — прво их сачувајте, па "
 "примените."
 
-#: src/Admin/Settings.php:1970
+#: src/Admin/Settings.php:1946
+msgid ".htaccess updated."
+msgstr ".htaccess је ажуриран."
+
+#: src/Admin/Settings.php:1960
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"
@@ -6957,3 +6956,23 @@ msgid ""
 msgstr ""
 "Навигационе мрвице се овде појављују на страницама које имају путању (не на "
 "почетној)."
+
+#~ msgid ""
+#~ "This needs web-server configuration. On Apache and LiteSpeed the rules "
+#~ "are written to .htaccess with the button below the Save button; on nginx "
+#~ "you copy the shown block into the server configuration. Save the checkbox "
+#~ "first."
+#~ msgstr ""
+#~ "Ово захтева подешавање веб сервера. На Apache и LiteSpeed серверима "
+#~ "правила се уписују у .htaccess дугметом испод дугмета за чување; на nginx-"
+#~ "у приказани блок копирате у конфигурацију сервера. Прво сачувајте поље за "
+#~ "потврду."
+
+#~ msgid ""
+#~ "Apache/LiteSpeed: these rules are part of the block this plugin keeps "
+#~ "in .htaccess (together with the Server tab's compression and caching "
+#~ "rules). Needs mod_headers, which most hosts have."
+#~ msgstr ""
+#~ "Apache/LiteSpeed: ова правила су део блока који овај додатак одржава "
+#~ "у .htaccess (заједно са правилима за компресију и кеширање са картице "
+#~ "Сервер). Потребан је mod_headers, који већина хостинга има."
