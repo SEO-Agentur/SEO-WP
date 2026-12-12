@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Vietnamese\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -76,7 +76,7 @@ msgstr "Đang dịch…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Đã xảy ra lỗi."
@@ -122,7 +122,7 @@ msgstr ""
 "Gợi ý và bản dịch của AI sẽ xuất hiện ở đây sau khi bạn kết nối nhà cung cấp "
 "AI tại Cài đặt → Kết nối trong WordPress."
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "Nội dung"
 
@@ -212,16 +212,16 @@ msgstr "Kết quả hiển thị:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Bạn không có quyền thực hiện thao tác này."
@@ -308,7 +308,7 @@ msgstr "Bài viết"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Loại"
 
@@ -317,7 +317,7 @@ msgid "Last updated"
 msgstr "Cập nhật lần cuối"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "CSS quan trọng"
 
@@ -460,8 +460,8 @@ msgid "Delete"
 msgstr "Xóa"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "Cài đặt"
 
@@ -619,7 +619,7 @@ msgstr "Mô tả trùng lặp"
 msgid "No duplicates found."
 msgstr "Không tìm thấy nội dung trùng lặp."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "Giá trị"
 
@@ -627,7 +627,7 @@ msgstr "Giá trị"
 msgid "Posts"
 msgstr "Bài viết"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "Một lần quét đang được thực hiện."
 
@@ -737,7 +737,7 @@ msgstr "Chưa có lượt gửi nào."
 msgid "Clear history"
 msgstr "Xóa lịch sử"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1079,7 +1079,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "Đã lưu: plugin kia đã được tắt."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Lập chỉ mục tức thì"
 
@@ -1164,7 +1164,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "Tệp khóa hiện tại"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "mở"
 
@@ -1225,7 +1225,7 @@ msgstr "Nguồn"
 msgid "URLs"
 msgstr "URL"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Trạng thái"
@@ -1354,76 +1354,76 @@ msgstr "Hằng tháng"
 msgid "Automatic background check"
 msgstr "Tự động kiểm tra trong nền"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "Trang mồ côi"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "Không tìm thấy trang mồ côi nào."
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "Trang"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "Kết quả kiểm tra liên kết"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "Chưa tìm thấy liên kết hỏng hoặc chuyển hướng nào."
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "Phát hiện"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "Đích đến / chuỗi"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "Được liên kết từ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "Khu vực nguồn"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "Đã kiểm tra"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "Đang chuẩn bị quét nội dung…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(không có tiêu đề)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "Đang chuẩn bị kiểm tra liên kết…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "Template / phần tử được hiển thị"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "Menu điều hướng"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "Widget"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "Menu"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "Hơn 10 chuyển hướng"
 
@@ -1458,7 +1458,7 @@ msgstr "Gỡ bỏ"
 msgid "No image set"
 msgstr "Chưa đặt hình ảnh"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Chung"
@@ -1883,7 +1883,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "tự động hủy kích hoạt: mẫu không an toàn"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Có"
@@ -2037,64 +2037,64 @@ msgstr "Đã lưu các vai trò."
 msgid "Save roles"
 msgstr "Lưu vai trò"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "Sitemap"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "Xác minh quản trị website"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "Dọn dẹp WordPress"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "Security Headers"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "Đang quét trang chủ và một vài trang mẫu của bạn…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "Đã quét %d trang."
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "Không tìm thấy tài nguyên bên ngoài nào — không có gì để gợi ý."
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "Nguồn gốc"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "Những gì được tải từ đó"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "Trang"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "Gợi ý đề xuất"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "đã có trong gợi ý của bạn"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "Thêm mục đã chọn vào Resource Hints"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2108,7 +2108,7 @@ msgstr ""
 "trình duyệt tự tìm thấy. Hãy giữ danh sách ngắn — vài gợi ý được chọn kỹ tốt "
 "hơn nhiều gợi ý."
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2116,31 +2116,31 @@ msgstr ""
 "HSTS preload đã bị tắt: nó yêu cầu \"includeSubDomains\" và max-age tối "
 "thiểu 31536000 giây (một năm)."
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "Loại nội dung"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "Thu thập dữ liệu"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "Hiệu suất"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "Máy chủ"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit Cài đặt"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "Cùng tồn tại với plugin SEO khác"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2156,59 +2156,59 @@ msgstr ""
 "hàng loạt sẽ sửa các trường của nó. Mọi thứ còn lại (sitemap, chuyển hướng, "
 "giám sát 404, IndexNow, Kiểm tra liên kết, hiệu suất) vẫn hoạt động."
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "Giao việc xuất tiêu đề/meta cho"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Chính Cyrus SEO Toolkit (mặc định)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "Dấu phân cách"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "Mẫu tiêu đề trang chủ"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "Mẫu mô tả trang chủ"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "Website đại diện cho"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "Một tổ chức"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "Một cá nhân"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "Một doanh nghiệp địa phương"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "Tên tổ chức/cá nhân/doanh nghiệp"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "Địa chỉ hồ sơ (mỗi dòng một địa chỉ)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2220,32 +2220,32 @@ msgstr ""
 "cùng với thông tin liên hệ bên dưới, để công cụ tìm kiếm và trợ lý AI biết "
 "ai đứng sau website."
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "Người sáng lập (tổ chức và doanh nghiệp)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "Email liên hệ công khai"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "Số điện thoại liên hệ công khai"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "@handle Twitter/X của website"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "@handle Twitter/X mặc định cho tác giả"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "Breadcrumb"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2257,74 +2257,74 @@ msgstr ""
 "seooptimierung_breadcrumbs() trong giao diện của bạn. Cùng đường dẫn này "
 "cũng được ghi vào dữ liệu có cấu trúc (BreadcrumbList)."
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "Nhãn của mục breadcrumb đầu tiên"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 "Với bài viết và sản phẩm, bao gồm cả chuyên mục (chuyên mục sâu nhất và các "
 "chuyên mục cha)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "Đặt liên kết cho trang hiện tại trong đường dẫn"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "Thông tin doanh nghiệp địa phương"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "chỉ được dùng khi \"Website đại diện cho\" ở trên được đặt là \"Một doanh "
 "nghiệp địa phương\"."
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "Địa chỉ đường phố"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "Thành phố"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "Tỉnh/bang/khu vực"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "Mã bưu chính"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "Quốc gia (ISO 3166-1 alpha-2, ví dụ DE, CH, US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "Điện thoại"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "Mức giá (ví dụ $$ hoặc €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "Vĩ độ"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "Kinh độ"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2334,40 +2334,40 @@ msgstr ""
 "bằng dấu phẩy, một khoảng trắng, rồi HH:MM-HH:MM. Ví dụ: \"Mo,Tu,We,Th,Fr "
 "09:00-18:00\" và \"Sa 10:00-14:00\" trên hai dòng."
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "Giờ mở cửa"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "Mẫu tiêu đề của %s"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "Mẫu mô tả của %s"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr "Giữ \"%s\" ngoài kết quả tìm kiếm (noindex) và ngoài sitemap"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "Mẫu tiêu đề"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "Mẫu mô tả"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2378,7 +2378,7 @@ msgstr ""
 "Google Search Console và Bing Webmaster Tools — nó liệt kê mọi sitemap được "
 "bật bên dưới."
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2386,11 +2386,11 @@ msgstr ""
 "Tắt /wp-sitemap.xml gốc của lõi WordPress (sitemap của plugin này thay thế "
 "nó)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "Đưa các phiên bản thay thế hreflang (xhtml:link) vào sitemap"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2406,27 +2406,27 @@ msgstr ""
 "chuộng một nguồn thông tin duy nhất thay vì hai nơi mà công cụ tìm kiếm về "
 "lý thuyết có thể không khớp nhau."
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "Bật"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "Sitemap"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "Tên tệp"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "Chỉ mục sitemap"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "Đã đặt noindex trong Loại nội dung nên không được liệt kê."
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2438,7 +2438,7 @@ msgstr ""
 "tên mặc định. Các trang sau trang đầu tiên được tự động thêm số vào cuối "
 "(sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2454,7 +2454,7 @@ msgstr ""
 "(Vimeo hiện không đủ điều kiện); khi tắt, không có mục video nào được ghi ở "
 "bất kỳ đâu."
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2468,40 +2468,40 @@ msgstr ""
 "điều kiện — việc đăng ký Google News là một đơn đăng ký riêng."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (loại nội dung)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (taxonomy)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "Môi trường được phát hiện"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "Có vẻ là staging/phát triển"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "Có vẻ là môi trường chính thức"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "Hiện công cụ tìm kiếm có thể lập chỉ mục"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "Không — đã noindex (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2509,17 +2509,17 @@ msgstr ""
 "tùy chọn ghi đè staging của plugin này và cài đặt \"Đề nghị các công cụ tìm "
 "kiếm không đánh chỉ mục trang web này\" của WordPress"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "tùy chọn ghi đè staging của plugin này, ở trên"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "cài đặt Cài đặt > Đọc > \"Đề nghị các công cụ tìm kiếm không đánh chỉ mục "
 "trang web này\" của WordPress"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2529,87 +2529,87 @@ msgstr ""
 "head của mọi trang. Hãy dùng các trường này khi dịch vụ cho phép xác minh "
 "bằng thẻ HTML."
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "Cài đặt > Xác minh quyền sở hữu > Thẻ HTML (thuộc tính tiền tố URL)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Thêm website > Thẻ meta HTML."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr ""
 "Cài đặt > Tài khoản đã xác nhận > Xác nhận website của bạn > thêm thẻ HTML."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Thêm website > Thẻ meta."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Xác minh website > Thẻ HTML."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Cài đặt doanh nghiệp > An toàn thương hiệu > Tên miền > Thêm > Xác minh bằng "
 "thẻ meta."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Dự án > Xác minh quyền sở hữu > Thẻ HTML."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Đăng ký website > Thẻ HTML."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "Mã hoặc toàn bộ thẻ meta"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "Các thẻ xác minh khác (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2623,7 +2623,7 @@ msgstr ""
 "mà một trường ở trên đã in thì không được in hai lần. Nếu dịch vụ yêu cầu "
 "script hoặc tệp, hãy dùng phương pháp riêng của nó."
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2633,15 +2633,15 @@ msgstr ""
 "dòng như \"Name: Jane Doe\" và \"Role: Editor\". Chỉ viết những gì bạn muốn "
 "công bố; không có gì được điền sẵn cho bạn."
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "Mở các tệp"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(hãy lưu trước để xem thay đổi)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2651,7 +2651,7 @@ msgstr ""
 "quản trị có thể đóng, đề xuất chính cài đặt này — hộp kiểm này là cùng một "
 "tùy chọn ghi đè, chỉ là có thể truy cập mà không cần chờ thông báo đó."
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2659,27 +2659,27 @@ msgstr ""
 "Noindex toàn bộ website này (ghi đè staging/phát triển) — ghi đè mọi cài đặt "
 "robots khác trên mọi trang"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "Quy tắc robots.txt tùy chỉnh"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "Chặn các trình thu thập dữ liệu huấn luyện AI đã biết"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "Bật /llms.txt (liên kết cùng mô tả meta của từng trang)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "Bật /llms-full.txt (bao gồm thêm nội dung thân bài của từng trang)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "Nội dung llms.txt tùy chỉnh (nối vào sau danh sách được tạo)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2687,25 +2687,25 @@ msgstr ""
 "Nội dung llms-full.txt tùy chỉnh (nối vào sau danh sách được tạo; khi để "
 "trống, dùng văn bản llms.txt ở trên)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr ""
 "Bật /humans.txt (ghi chú văn bản thuần về những người và website đứng sau nó)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr ""
 "Nội dung humans.txt (khi để trống, chỉ liệt kê vài thông tin về website)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "Xác minh quản trị website"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2714,7 +2714,7 @@ msgstr ""
 "Các mã xác minh cho Google, Bing, Pinterest, Yandex, Ahrefs và các dịch vụ "
 "khác đã được chuyển sang %s."
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
@@ -2722,7 +2722,7 @@ msgstr ""
 "Khi địa chỉ của một trang đã đăng thay đổi, chuyển hướng địa chỉ cũ sang địa "
 "chỉ mới (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
@@ -2730,36 +2730,36 @@ msgstr ""
 "…và đổi các liên kết tới địa chỉ cũ trong nội dung và menu của bạn thành địa "
 "chỉ mới"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "Tắt trang lưu trữ tác giả"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "Tắt trang lưu trữ theo ngày"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "Trang tệp đính kèm"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "Chuyển hướng tới bài viết cha (khuyến nghị)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "Vẫn cho truy cập nhưng đặt noindex"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "Để lõi WordPress xử lý"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2768,11 +2768,11 @@ msgstr ""
 "Đã chuyển sang trang %s — hãy bật nó, tùy chọn đặt khóa API riêng, và gửi "
 "URL thủ công hoặc chỉ bằng một cú nhấp tại đó."
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "hreflang x-default"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2782,11 +2782,47 @@ msgstr ""
 "hreflang) thực sự cung cấp URL ngôn ngữ thay thế — nếu không có plugin nào "
 "hoạt động, sẽ không có thẻ hreflang hay x-default nào được xuất ra."
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "Trợ lý AI"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "Yêu cầu WordPress 6.9 trở lên."
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"Cho phép các trợ lý AI mà bạn kết nối với WordPress đọc dữ liệu SEO của "
+"trang web này, ví dụ thông qua plugin MCP Adapter. Mặc định là tắt. Mỗi thao "
+"tác đều kiểm tra quyền của người dùng đang đăng nhập. Những gì trợ lý đọc "
+"được sẽ được gửi đến dịch vụ AI mà bạn đã kết nối ở đó."
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"Cho phép trợ lý AI đọc dữ liệu SEO (tiêu đề, mô tả, chuyển hướng, trang 404, "
+"kiểm tra liên kết, hình ảnh không có văn bản alt)"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...và để chúng thay đổi tiêu đề, mô tả và noindex, thêm chuyển hướng và đặt "
+"văn bản alt"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "Loại hình doanh nghiệp"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2796,26 +2832,26 @@ msgstr ""
 "giá trị chính xác). Hãy chọn loại cụ thể nhất phù hợp; chọn \"Doanh nghiệp "
 "địa phương (chung)\" nếu không có loại nào phù hợp."
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "Ngôn ngữ mặc định của WPML/Polylang"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "Tắt"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "Luôn là %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "CSS quan trọng và stylesheet không chặn hiển thị"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2824,11 +2860,11 @@ msgstr ""
 "Mọi thứ về CSS quan trọng, kể cả việc tải các stylesheet khác không chặn "
 "hiển thị, nằm trên màn hình riêng: %s."
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Resource hints"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2838,15 +2874,15 @@ msgstr ""
 "URL, và tùy chọn as=…, type=… và crossorigin — ví dụ hai dòng bên dưới đủ "
 "cho một thiết lập Google Fonts thông thường."
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Resource hints (xuất sớm trong <head>)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "Quét website để lấy gợi ý"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2861,7 +2897,7 @@ msgstr ""
 "không có gì được chèn hay lưu tự động."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2870,15 +2906,15 @@ msgstr ""
 "Emoji, nội dung nhúng, Dashicons, bản sửa đổi, Heartbeat, bình luận và các "
 "công tắc \"tính năng WordPress không dùng\" khác nay có trang riêng: %s."
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "Đã xóa bộ nhớ đệm."
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "Gộp và thu nhỏ stylesheet và script"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2898,15 +2934,15 @@ msgstr ""
 "xem qua các trang quan trọng. Thêm ?seo_wp_no_optimize=1 vào bất kỳ địa chỉ "
 "nào để xem trang đó mà không có bất kỳ tối ưu nào ở trên."
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "Gộp stylesheet (CSS) thành một tệp"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "Thu nhỏ stylesheet (loại bỏ chú thích và khoảng trắng thừa)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2914,11 +2950,11 @@ msgstr ""
 "Việc tải stylesheet không chặn hiển thị (\"defer\") được bật trên màn hình "
 "CSS quan trọng và cũng áp dụng cho các tệp đã gộp."
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "Không bao giờ động đến các stylesheet này"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2926,11 +2962,11 @@ msgstr ""
 "Mỗi dòng một mục: một handle (ví dụ elementor-frontend) hoặc một phần địa "
 "chỉ tệp (ví dụ /plugins/slider/). Các dòng bắt đầu bằng # là chú thích."
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "Gộp script (JavaScript) thành một tệp"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2938,16 +2974,16 @@ msgstr ""
 "Thu nhỏ script (cẩn thận: loại bỏ chú thích và khoảng trắng thừa; các tệp "
 "kết thúc bằng .min.js được giữ nguyên)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "Tải script với defer (chạy sau khi trang được phân tích)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr "Tải các script độc lập với async (chạy ngay khi tải xong)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2963,12 +2999,12 @@ msgstr ""
 "sách. Nếu có gì ngừng hoạt động, hãy thêm handle của script vào danh sách "
 "hoặc tắt tùy chọn này."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "Không bao giờ động đến các script này"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2977,11 +3013,11 @@ msgstr ""
 "Tệp đã tạo: %1$s (%2$s). Chúng được tự động dựng lại khi một tệp thay đổi và "
 "bị xóa khi giao diện hoặc plugin thay đổi."
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "Xóa bộ nhớ đệm ngay"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -2993,21 +3029,21 @@ msgstr ""
 "đều tắt theo mặc định — chỉ bật những gì website của bạn thực sự không cần, "
 "và hãy đọc ghi chú \"chỉ cần nếu\" trước."
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "Mã nguồn trang (<head> và header)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr ""
 "Những thứ rườm rà vô hình mà trình thu thập dữ liệu và khách truy cập không "
 "bao giờ cần."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "Xóa phiên bản WordPress (thẻ generator)"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -3015,11 +3051,11 @@ msgstr ""
 "Xóa đi là vô hại. Phiên bản vẫn có thể bị lộ qua URL tài nguyên \"?ver=\" "
 "trừ khi bạn cũng loại bỏ chúng bên dưới."
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "Cũng xóa thẻ generator của plugin và giao diện"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -3029,11 +3065,11 @@ msgstr ""
 "Site Kit, trình tạo trang hoặc plugin cửa hàng, để trang không còn liệt kê "
 "công cụ và phiên bản nó dùng."
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "Xóa liên kết RSD (Really Simple Discovery)"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -3041,11 +3077,11 @@ msgstr ""
 "Chỉ cần nếu bạn đăng bài bằng ứng dụng blog máy tính cũ hoặc công cụ dựa "
 "trên XML-RPC."
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "Xóa liên kết wlwmanifest (Windows Live Writer)"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -3053,31 +3089,31 @@ msgstr ""
 "Windows Live Writer đã ngừng phát triển; hầu như không có trường hợp nào còn "
 "cần đến."
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "Xóa shortlink (thẻ <head> và header Link)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "Chỉ cần nếu bạn hoặc một công cụ dựa vào URL ngắn \"?p=123\" của bài viết."
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "Xóa các liên kết rel=\"prev\"/\"next\" tới bài viết lân cận"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "Công cụ tìm kiếm và trình duyệt không còn dùng chúng cho bài viết thông "
 "thường."
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "Xóa các liên kết tự động phát hiện nguồn cấp RSS"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3085,11 +3121,11 @@ msgstr ""
 "Chỉ cần nếu khách truy cập đăng ký bằng cách dán địa chỉ website của bạn vào "
 "trình đọc nguồn cấp; bản thân các nguồn cấp vẫn hoạt động."
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "Xóa các liên kết khám phá REST API (<head> và header HTTP)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3097,20 +3133,20 @@ msgstr ""
 "Chỉ cần nếu một ứng dụng hoặc công cụ tìm thấy REST API của bạn qua cơ chế "
 "khám phá; bản thân API vẫn truy cập được."
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "Xóa header X-Pingback"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "Chỉ cần nếu các blog khác cần có thể gửi pingback cho bạn."
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr "Tắt nhúng (khám phá oEmbed, endpoint JSON oEmbed và wp-embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3119,24 +3155,24 @@ msgstr ""
 "hoặc bạn dán liên kết tới bài viết của chính mình vào trình soạn thảo và "
 "mong đợi một thẻ."
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "Xóa style nội tuyến của widget \"Bình luận gần đây\""
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "Chỉ quan trọng nếu bạn dùng widget đó và dựa vào khoảng cách mặc định của nó."
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "Script và style được tải trên mọi trang"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "Tắt script và style của emoji"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3144,11 +3180,11 @@ msgstr ""
 "Các trình duyệt hiện đại tự vẽ emoji; chỉ những trình duyệt rất cũ mới mất "
 "hình ảnh emoji."
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "Tắt Dashicons đối với khách truy cập chưa đăng nhập"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3156,11 +3192,11 @@ msgstr ""
 "Chỉ cần nếu giao diện hoặc plugin của bạn hiển thị biểu tượng Dashicons trên "
 "website công khai."
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr "Xóa stylesheet front-end của trình soạn thảo khối (wp-block-library)"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3169,11 +3205,11 @@ msgstr ""
 "Giao diện khối và các trang tạo bằng khối cần các style này — hãy thử nghiệm "
 "trước khi bật."
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "Xóa \"global styles\" nội tuyến và bộ lọc duotone SVG"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3181,11 +3217,11 @@ msgstr ""
 "Chỉ dành cho giao diện cổ điển không có theme.json. Giao diện khối dựng toàn "
 "bộ diện mạo từ các style này — hãy để tắt ở đó."
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "Xóa jQuery Migrate"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3194,11 +3230,11 @@ msgstr ""
 "Chỉ cần nếu giao diện hoặc plugin cũ vẫn dùng các hàm jQuery đã bị gỡ khỏi "
 "jQuery hiện tại. Nếu có gì trên trang bị hỏng, hãy tắt lại."
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "Xóa \"?ver=\" khỏi URL của script và style"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3208,11 +3244,11 @@ msgstr ""
 "duyệt cũng không còn tự động tải lại tệp sau khi cập nhật plugin hoặc giao "
 "diện — hãy xóa bộ nhớ đệm sau các lần cập nhật."
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "Chặn tải script của Google Maps"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3220,15 +3256,15 @@ msgstr ""
 "Chỉ cần nếu giao diện hoặc plugin hiển thị bản đồ Google. Hãy dùng khi một "
 "plugin tải Maps API trên các trang không có bản đồ."
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "Hình ảnh"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "Không liên kết hình ảnh được chèn tới trang tệp đính kèm của chúng"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3236,22 +3272,22 @@ msgstr ""
 "Ngăn hình ảnh trong nội dung liên kết tới trang tệp đính kèm nghèo nội dung. "
 "Chỉ cần nếu bạn thực sự muốn khách truy cập vào các trang tệp đính kèm."
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "Tính năng và endpoint"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "Các giao diện mà WordPress mở theo mặc định; nhiều giao diện là mục tiêu tấn "
 "công phổ biến."
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "Tắt XML-RPC"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3259,11 +3295,11 @@ msgstr ""
 "Chỉ cần cho Jetpack, một số ứng dụng xuất bản di động/máy tính cũ và "
 "pingback."
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "Tắt self-pingback"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3271,22 +3307,22 @@ msgstr ""
 "Liên kết tới bài viết của chính bạn không còn ping chúng. Hiếm khi có lý do "
 "để muốn các ping đó."
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "Tắt hoàn toàn nguồn cấp RSS (khách truy cập sẽ nhận một thông báo)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "Chỉ cần nếu bạn muốn mọi người hoặc các trình tổng hợp đăng ký nội dung của "
 "bạn."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "Giới hạn REST API cho người dùng đã đăng nhập"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3300,11 +3336,11 @@ msgstr ""
 "máy chủ với máy chủ đăng nhập bằng một khóa bí mật riêng thay vì phiên "
 "WordPress; hãy liệt kê chúng bên dưới."
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "Các route vẫn mở"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3318,11 +3354,11 @@ msgstr ""
 "mọi thứ khác vẫn bị khóa. Để trống nếu không có gì trên website này được gọi "
 "từ bên ngoài."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "Tắt mật khẩu ứng dụng"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3330,12 +3366,12 @@ msgstr ""
 "Chỉ cần nếu một ứng dụng, script hoặc tích hợp đăng nhập vào REST API bằng "
 "mật khẩu ứng dụng (ví dụ front end headless hoặc công cụ tự động hóa)."
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 "Chặn dò tên người dùng (?author=1 và danh sách người dùng REST công khai)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3343,11 +3379,11 @@ msgstr ""
 "Chỉ cần nếu một front end hoặc ứng dụng đọc dữ liệu tác giả từ REST API công "
 "khai. Các trang lưu trữ tác giả vẫn hoạt động tại URL thông thường."
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "Hiển thị một thông báo lỗi đăng nhập trung tính"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3355,11 +3391,11 @@ msgstr ""
 "Thay \"tên người dùng không xác định\" / \"sai mật khẩu\" bằng một thông báo "
 "duy nhất để biểu mẫu đăng nhập không tiết lộ tên người dùng nào tồn tại."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "Bình luận"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3367,7 +3403,7 @@ msgstr ""
 "Tắt bình luận trên toàn website (đóng bình luận và ping, ẩn menu quản trị "
 "Bình luận)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3375,13 +3411,13 @@ msgstr ""
 "Chỉ cần nếu website của bạn có thảo luận. Các bình luận hiện có vẫn được giữ "
 "trong cơ sở dữ liệu."
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr ""
 "Hiển thị tên tác giả bình luận dưới dạng văn bản thuần, không có liên kết "
 "tới URL của họ"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3389,15 +3425,15 @@ msgstr ""
 "Loại bỏ động lực chính của bình luận spam liên kết; liên kết của người bình "
 "luận chỉ hữu ích trên một blog cộng đồng rất cởi mở."
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "Cơ sở dữ liệu và tải của trang quản trị"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "Số bản sửa đổi bài viết cần giữ"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3405,36 +3441,36 @@ msgstr ""
 "Để trống để dùng mặc định của WordPress (không giới hạn). 0 tắt hoàn toàn "
 "bản sửa đổi — chỉ làm vậy nếu không ai cần khôi phục một chỉnh sửa."
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "Khoảng thời gian tự động lưu (giây)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "Để trống để dùng mặc định của WordPress (60 giây)."
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "Giữ nguyên"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "Tắt ở mọi nơi trong wp-admin trừ trình soạn thảo bài viết"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "Tắt trên website công khai"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "Tắt ở mọi nơi"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3446,11 +3482,11 @@ msgstr ""
 "giúp giảm tải máy chủ, tắt cả ở đó nữa nghĩa là không có cảnh báo khóa bài "
 "viết khi hai người cùng sửa một bài."
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Tần suất Heartbeat (giây)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3458,13 +3494,13 @@ msgstr ""
 "Để trống để dùng mặc định của WordPress. Bị bỏ qua khi Heartbeat đã bị tắt "
 "hoàn toàn ở trên."
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 "Xóa các hộp Tin tức WordPress, Sự kiện và Bản nháp nhanh khỏi bảng điều khiển"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3472,15 +3508,15 @@ msgstr ""
 "Chỉ ảnh hưởng đến bảng điều khiển quản trị; các hộp này tải nội dung bên "
 "ngoài ở mỗi lần truy cập bảng điều khiển."
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "Tắt cart fragments (yêu cầu wc-ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3488,7 +3524,7 @@ msgstr ""
 "Chỉ cần nếu mini-cart hoặc bộ đếm giỏ hàng phải cập nhật trực tiếp trên mọi "
 "trang mà không tải lại."
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3496,7 +3532,7 @@ msgstr ""
 "Chỉ tải script/style của WooCommerce trên các trang cửa hàng, giỏ hàng, "
 "thanh toán và tài khoản"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3504,7 +3540,7 @@ msgstr ""
 "Chỉ cần nếu bạn dùng khối hoặc shortcode của WooCommerce (ví dụ nút thêm vào "
 "giỏ hàng) trên các trang khác."
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3516,11 +3552,11 @@ msgstr ""
 "xem website của bạn thực sự gửi gì — kể cả các header bị gửi hai lần vì "
 "plugin bảo mật hoặc máy chủ web gửi chính những header đó."
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "Gửi X-Content-Type-Options: nosniff"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3528,16 +3564,16 @@ msgstr ""
 "Ngăn trình duyệt đoán loại tệp trái với Content-Type đã khai báo. An toàn để "
 "bật trên hầu như mọi website."
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "Gửi header Referrer-Policy"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "Chính sách"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3550,19 +3586,19 @@ msgstr ""
 "cần địa chỉ đầy đủ trên liên kết giữa các website có thể cần giá trị lỏng "
 "hơn."
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "Gửi header X-Frame-Options"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (khuyến nghị)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3572,11 +3608,11 @@ msgstr ""
 "trong khung; DENY chặn mọi khung, điều này cũng làm bản xem trước của trình "
 "tạo trang hoặc Customizer không hoạt động trên front end."
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "Gửi header Permissions-Policy"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3586,15 +3622,15 @@ msgstr ""
 "camera và micrô — hãy xóa một mục nếu website của bạn dùng nó (ví dụ trình "
 "tìm cửa hàng cần định vị)."
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "Gửi header Strict-Transport-Security (chỉ gửi qua HTTPS)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (giây)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3602,11 +3638,11 @@ msgstr ""
 "Thời gian trình duyệt ghi nhớ chỉ dùng HTTPS. 31536000 = một năm (khuyến "
 "nghị khi HTTPS đã hoạt động ở mọi nơi)."
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "Bao gồm tên miền phụ (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3614,11 +3650,11 @@ msgstr ""
 "Áp dụng HSTS cho mọi tên miền phụ. Chỉ bật nếu mọi tên miền phụ đều phục vụ "
 "HTTPS."
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "Cho phép preload (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3631,7 +3667,7 @@ msgstr ""
 "trong toàn bộ max-age, vì vậy hãy đảm bảo HTTPS hoạt động trên toàn website "
 "trước."
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3639,11 +3675,11 @@ msgstr ""
 "Gửi header Content-Security-Policy (chỉ các trang công khai, không bao giờ "
 "wp-admin hay màn hình đăng nhập)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "Chế độ chỉ báo cáo (khuyến nghị khi đang tinh chỉnh)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3653,7 +3689,7 @@ msgstr ""
 "khiển dành cho nhà phát triển và không chặn gì. Hãy tắt nó khi bạn đã xác "
 "nhận không có gì trên website bị báo cáo."
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3666,11 +3702,11 @@ msgstr ""
 "fonts.gstatic.com trong font-src cho Google Fonts, hoặc các nhà cung cấp "
 "phân tích và video của bạn."
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "Tệp tĩnh (CSS, JavaScript, hình ảnh, phông chữ)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3684,23 +3720,23 @@ msgstr ""
 "header ở trên (trừ Content-Security-Policy, vốn chỉ áp dụng cho trang) cùng "
 "với các tệp đó."
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "Cũng gửi các header ở trên cùng với tệp tĩnh"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr "Việc này cần cấu hình máy chủ web. Hãy lưu hộp kiểm trước."
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "Kiểm tra header ngay"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "Trang chủ"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3714,35 +3750,35 @@ msgstr ""
 "trang, chỉ một trong hai hàng CSP được kỳ vọng là được gửi; tệp tĩnh không "
 "bao giờ nhận CSP từ plugin này."
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "Stylesheet (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "Script (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "Hình ảnh (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "Header"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "Giá trị đã gửi"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "đã gửi, đúng như cấu hình"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "được gửi nhiều hơn một lần — plugin khác hoặc máy chủ cũng gửi nó"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3750,25 +3786,25 @@ msgstr ""
 "đến với giá trị khác với cấu hình — CDN, proxy hoặc máy chủ web đã thay thế "
 "nó"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr ""
 "đã cấu hình nhưng không đến nơi — bộ nhớ đệm hoặc máy chủ đã loại bỏ nó"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "đã gửi, nhưng không phải bởi plugin này (plugin khác, máy chủ hoặc CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "chưa cấu hình, không gửi"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "Header cho tệp tĩnh"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3776,7 +3812,7 @@ msgstr ""
 "Đã tắt. Hãy đánh dấu \"Cũng gửi các header ở trên cùng với tệp tĩnh\", lưu, "
 "và các quy tắc cho tệp CSS, JavaScript, WebP và tệp khác sẽ xuất hiện ở đây."
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3784,7 +3820,7 @@ msgstr ""
 "Không có header nào ở trên được bật nên không có gì để gửi cùng tệp tĩnh."
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3795,11 +3831,11 @@ msgstr ""
 "dụng vào .htaccess” trong %s, cùng với các quy tắc nén và bộ nhớ đệm. Cần "
 "mod_headers, mà hầu hết nhà cung cấp hosting đều có."
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "tab Máy chủ"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3813,48 +3849,48 @@ msgstr ""
 "add_header riêng, vì vậy hãy lặp lại những header khác ở đây (ví dụ Cache-"
 "Control)."
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "Chuyển hướng và chuẩn hóa URL"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "Chuyển hướng HTTP sang HTTPS"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ không WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "Chuyển hướng sang www."
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Chuyển hướng sang tên miền trần (không www)"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "Dấu gạch chéo ở cuối"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "Bắt buộc có dấu gạch chéo ở cuối"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "Xóa dấu gạch chéo ở cuối"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Gộp các dấu gạch chéo trùng lặp trong đường dẫn URL"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "Header phản hồi"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3864,27 +3900,27 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS và Content-Security-Policy được cấu hình trên trang riêng: %s."
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Gửi Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "Nguồn gốc được phép"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "ví dụ https://example.com — để trống thì không gửi header CORS nào cả"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Cho phép tải lên tệp WebP, AVIF, WOFF/WOFF2 và JSON"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, bộ nhớ đệm trình duyệt, chống hotlink và duyệt thư mục"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3892,31 +3928,31 @@ msgstr ""
 "những mục này cần cấu hình máy chủ web thực sự, không chỉ một hook PHP — xem "
 "bên dưới nút Lưu để biết cách chúng được áp dụng."
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Nén Gzip"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Nén Brotli (chỉ có hiệu lực nếu máy chủ hỗ trợ)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "Bộ nhớ đệm trình duyệt (Expires / Cache-Control) cho tài nguyên tĩnh"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "Chống hotlink cho hình ảnh"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Tắt duyệt thư mục (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr "Áp dụng vào .htaccess"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3928,7 +3964,7 @@ msgstr ""
 "cấu hình riêng của máy chủ rồi tải lại — plugin này không thể làm phần đó "
 "thay bạn."
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3938,11 +3974,11 @@ msgstr ""
 "website này (chỉ khối đó bị động đến), dựa trên các hộp kiểm ở trên — hãy "
 "lưu chúng trước, rồi áp dụng."
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr "Đã cập nhật .htaccess."
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

@@ -87,6 +87,10 @@ final class Abilities {
 	 * Registers the ability category.
 	 */
 	public function register_category(): void {
+		if ( ! function_exists( 'wp_register_ability_category' ) ) {
+			return;
+		}
+
 		wp_register_ability_category(
 			self::CATEGORY,
 			array(

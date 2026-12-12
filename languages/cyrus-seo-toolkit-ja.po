@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Japanese\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -75,7 +75,7 @@ msgstr "翻訳中…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "問題が発生しました。"
@@ -122,7 +122,7 @@ msgstr ""
 "WordPress の設定 → コネクターで AI プロバイダーを接続すると、AI による提案と"
 "翻訳がここに表示されます。"
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "コンテンツ"
 
@@ -212,16 +212,16 @@ msgstr "出力:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "この操作を行う権限がありません。"
@@ -310,7 +310,7 @@ msgstr "投稿"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "タイプ"
 
@@ -319,7 +319,7 @@ msgid "Last updated"
 msgstr "最終更新"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "クリティカル CSS"
 
@@ -465,8 +465,8 @@ msgid "Delete"
 msgstr "削除"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "設定"
 
@@ -624,7 +624,7 @@ msgstr "重複したディスクリプション"
 msgid "No duplicates found."
 msgstr "重複は見つかりませんでした。"
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "値"
 
@@ -632,7 +632,7 @@ msgstr "値"
 msgid "Posts"
 msgstr "投稿"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "スキャンはすでに実行中です。"
 
@@ -743,7 +743,7 @@ msgstr "送信履歴はまだありません。"
 msgid "Clear history"
 msgstr "履歴を消去"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1089,7 +1089,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "保存しました: もう一方のプラグインをオフにしました。"
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "即時インデックス登録"
 
@@ -1177,7 +1177,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "現在のキーファイル"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "開く"
 
@@ -1237,7 +1237,7 @@ msgstr "ソース"
 msgid "URLs"
 msgstr "URL"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "ステータス"
@@ -1367,76 +1367,76 @@ msgstr "毎月"
 msgid "Automatic background check"
 msgstr "自動バックグラウンドチェック"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "孤立ページ"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "孤立ページは見つかりませんでした。"
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "ページ"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "リンクの検出結果"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "リンク切れやリダイレクトはまだ見つかっていません。"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "検出内容"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "リンク先 / 経路"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "リンク元"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "ソースエリア"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "確認日時"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "コンテンツスキャンを準備中…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(タイトルなし)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "リンクチェックを準備中…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "テンプレート / レンダリングされた要素"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "ナビゲーションメニュー"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "ウィジェット"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "メニュー"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "10回を超えるリダイレクト"
 
@@ -1471,7 +1471,7 @@ msgstr "削除"
 msgid "No image set"
 msgstr "画像が未設定"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "一般"
@@ -1899,7 +1899,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "自動無効化: 安全でないパターン"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "はい"
@@ -2053,64 +2053,64 @@ msgstr "ロールを保存しました。"
 msgid "Save roles"
 msgstr "ロールを保存"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "サイトマップ"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "ウェブマスター認証"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "WordPress のクリーンアップ"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "セキュリティヘッダー"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "ホームページといくつかのサンプルページをスキャン中…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "%d ページをスキャンしました。"
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "外部リソースが見つかりません — 提案はありません。"
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "オリジン"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "読み込まれるもの"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "ページ"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "推奨ヒント"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "すでにヒントに含まれています"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "チェックしたものをリソースヒントに追加"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2124,7 +2124,7 @@ msgstr ""
 "定のファイル (フォントなど) を取得します。リストは短くしてください。多数のヒ"
 "ントより、厳選した少数のヒントのほうが効果的です。"
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2132,31 +2132,31 @@ msgstr ""
 "HSTS preload をオフにしました。\"includeSubDomains\" と 31536000 秒 (1年) 以"
 "上の max-age が必要です。"
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "コンテンツタイプ"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "クロール"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "パフォーマンス"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "サーバー"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit 設定"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "他の SEO プラグインとの共存"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2173,59 +2173,59 @@ msgstr ""
 "れ以外のすべて (サイトマップ、リダイレクト、404 モニター、IndexNow、リンク監"
 "査、パフォーマンス) は引き続き動作します。"
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "タイトル / メタの出力を任せる対象"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit 自身 (デフォルト)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "区切り文字"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "ホームのタイトルテンプレート"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "ホームのディスクリプションテンプレート"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "サイトの主体"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "組織"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "個人"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "ローカルビジネス"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "組織 / 個人 / ビジネスの名前"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "プロフィールのアドレス (1行に1つ)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2236,32 +2236,32 @@ msgstr ""
 "ページです。下の連絡先情報とともに sameAs として構造化データに書き込まれ、検"
 "索エンジンや AI アシスタントがサイトの運営者を把握できるようになります。"
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "創業者 (組織とビジネス)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "公開用の連絡先メールアドレス"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "公開用の連絡先電話番号"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "サイトの Twitter/X @ハンドル"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "投稿者のデフォルトの Twitter/X @ハンドル"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "パンくずリスト"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2273,72 +2273,72 @@ msgstr ""
 "ページまでの経路を表示します。同じ経路が構造化データ (BreadcrumbList) にも書"
 "き込まれます。"
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "最初のパンくずのラベル"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr "投稿と商品では、カテゴリー (最も深い階層のものとその親) を含める"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "経路内で現在のページにリンクする"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "ローカルビジネスの詳細"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "上の「サイトの主体」が「ローカルビジネス」に設定されている場合にのみ使用され"
 "ます。"
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "番地"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "市区町村"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "都道府県 / 地域"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "郵便番号"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "国 (ISO 3166-1 alpha-2。例: DE、CH、US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "電話番号"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "価格帯 (例: $$ または €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "緯度"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "経度"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2348,40 +2348,40 @@ msgstr ""
 "HH:MM-HH:MM。例: 「Mo,Tu,We,Th,Fr 09:00-18:00」と「Sa 10:00-14:00」を2行に分"
 "けて入力します。"
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "営業時間"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "%s のタイトルテンプレート"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "%s のディスクリプションテンプレート"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr "「%s」を検索結果 (noindex) とサイトマップから除外する"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "タイトルテンプレート"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "ディスクリプションテンプレート"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2392,7 +2392,7 @@ msgstr ""
 "スを Google Search Console と Bing Webmaster Tools に送信してください。下でオ"
 "ンにしているすべてのサイトマップが一覧に含まれます。"
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2400,11 +2400,11 @@ msgstr ""
 "WordPress コア標準の /wp-sitemap.xml を無効にする (このプラグインのサイトマッ"
 "プが代わりになります)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "サイトマップに hreflang の代替言語 (xhtml:link) を含める"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2420,27 +2420,27 @@ msgstr ""
 "ます。検索エンジンの判断が食い違う可能性のある場所を2つ持つより、情報源を1つ"
 "にしたい構成もあります。"
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "オン"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "サイトマップ"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "ファイル名"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "サイトマップインデックス"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "コンテンツタイプで noindex に設定されているため、掲載されません。"
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2452,7 +2452,7 @@ msgstr ""
 "ルトに置き換えられます。2ページ目以降は番号が自動的に付加されます "
 "(sitemap_posts_2.xml)。"
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2468,7 +2468,7 @@ msgstr ""
 "ルがあるものに限ります (Vimeo は現在対象外)。オフにすると、動画エントリーはど"
 "こにも書き込まれません。"
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2482,40 +2482,40 @@ msgstr ""
 "は別の申請です。"
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (コンテンツタイプ)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (タクソノミー)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "検出された環境"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "ステージング / 開発環境のようです"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "本番環境のようです"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "現在、検索エンジンにインデックスされる状態"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "いいえ — noindex です (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2523,17 +2523,17 @@ msgstr ""
 "このプラグインのステージング用の上書き設定と、WordPress 標準の「検索エンジン"
 "がサイトをインデックスしないようにする」設定"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "上にあるこのプラグインのステージング用の上書き設定"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "WordPress 標準の 設定 > 表示設定 > 「検索エンジンがサイトをインデックスしない"
 "ようにする」"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2543,85 +2543,85 @@ msgstr ""
 "さい。タグはすべてのページの head 内に出力されます。サービス側で HTML タグに"
 "よる認証が可能な場合に、これらのフィールドを使用します。"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "設定 > 所有権の確認 > HTML タグ (URL プレフィックスのプロパティ)。"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "サイトを追加 > HTML メタタグ。"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "設定 > 申請済みアカウント > ウェブサイトを申請 > HTML タグを追加。"
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "サイトを追加 > メタタグ。"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "サイトの認証 > HTML タグ。"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "ビジネス設定 > ブランドセーフティ > ドメイン > 追加 > メタタグによる認証。"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "プロジェクト > 所有権の確認 > HTML タグ。"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "サイト登録 > HTML タグ。"
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "コードまたは meta タグ全体"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "その他の認証タグ (CJ Affiliate、impact.com、Awin、TikTok など)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2636,7 +2636,7 @@ msgstr ""
 "がスクリプトやファイルを求める場合は、そのサービス独自の方法を使用してくださ"
 "い。"
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2646,15 +2646,15 @@ msgstr ""
 "や「Role: Editor」のような行を続けます。公開したい内容だけを書いてください。"
 "自動で入力されるものはありません。"
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "ファイルを開く"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(変更を確認するには先に保存してください)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2664,7 +2664,7 @@ msgstr ""
 "画面の通知も自動的に表示されます。このチェックボックスはそれと同じ上書き設定"
 "で、通知を待たずに利用できます。"
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2672,27 +2672,27 @@ msgstr ""
 "サイト全体を noindex にする (ステージング / 開発用の上書き) — すべてのページ"
 "で他のすべての robots 設定を上書きします"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "カスタム robots.txt ルール"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "既知の AI 学習用クローラーをブロックする"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "/llms.txt を有効にする (リンクと各ページのメタディスクリプション)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "/llms-full.txt を有効にする (さらに各ページの本文も含む)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "カスタム llms.txt コンテンツ (生成されたリストの後に追加されます)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2700,7 +2700,7 @@ msgstr ""
 "カスタム llms-full.txt コンテンツ (生成されたリストの後に追加されます。空の場"
 "合は、上の llms.txt のテキストが使われます)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
@@ -2708,19 +2708,19 @@ msgstr ""
 "/humans.txt を有効にする (サイトとその運営に関わる人々についてのプレーンテキ"
 "ストのメモ)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr ""
 "humans.txt のテキスト (空の場合は、サイトに関する少数の事実のみが記載されま"
 "す)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "ウェブマスター認証"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2729,7 +2729,7 @@ msgstr ""
 "Google、Bing、Pinterest、Yandex、Ahrefs などの認証コードは %s に移動しまし"
 "た。"
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
@@ -2737,43 +2737,43 @@ msgstr ""
 "公開済みページのアドレスが変更されたら、旧アドレスを新アドレスにリダイレクト"
 "する (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
 msgstr ""
 "…そして、コンテンツとメニュー内の旧アドレスへのリンクを新アドレスに変更する"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "投稿者アーカイブを無効にする"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "日付アーカイブを無効にする"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "添付ファイルページ"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "親投稿にリダイレクトする (推奨)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "アクセス可能なままにして noindex にする"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "WordPress コアの設定に任せる"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing、Yandex、Seznam、Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2782,11 +2782,11 @@ msgstr ""
 "%s ページに移動しました。有効化、任意のカスタム API キーの設定、手動またはワ"
 "ンクリックでの URL 送信はそちらで行います。"
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2796,11 +2796,47 @@ msgstr ""
 "言語の URL を提供している場合にのみ有効です。いずれも有効でない場合、"
 "hreflang や x-default タグはまったく出力されません。"
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "AI アシスタント"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "WordPress 6.9 以降が必要です。"
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"WordPress に接続した AI アシスタントが、MCP Adapter プラグインなどを通じてこ"
+"のサイトの SEO データを読み取れるようにします。デフォルトではオフです。各操作"
+"でログイン中のユーザーの権限が確認されます。アシスタントが読み取った内容は、"
+"そこで接続した AI サービスに送信されます。"
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"AI アシスタントに SEO データ(タイトル、ディスクリプション、リダイレクト、404 "
+"ページ、リンク監査、代替テキストのない画像)の読み取りを許可します"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...そして、タイトルやディスクリプション、noindex の変更、リダイレクトの追加、"
+"代替テキストの設定を任せられます"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "ビジネスタイプ"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2810,26 +2846,26 @@ msgstr ""
 "す)。当てはまるもののうち最も具体的なものを選んでください。該当するものがない"
 "場合は「ローカルビジネス (一般)」を選択します。"
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "WPML/Polylang のデフォルト言語"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "オフ"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "常に %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "クリティカル CSS と非ブロッキングのスタイルシート"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2838,11 +2874,11 @@ msgstr ""
 "他のスタイルシートを非ブロッキングで読み込む設定を含め、クリティカル CSS に関"
 "するすべては専用の画面にあります: %s。"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "リソースヒント"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2852,15 +2888,15 @@ msgstr ""
 "よび任意の as=…、type=…、crossorigin。例: 下の2行で一般的な Google Fonts の構"
 "成をカバーできます。"
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "リソースヒント (<head> の先頭で出力)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "サイトをスキャンして提案を取得"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2875,7 +2911,7 @@ msgstr ""
 "い。自動的に挿入または保存されるものはありません。"
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2884,15 +2920,15 @@ msgstr ""
 "絵文字、埋め込み、Dashicons、リビジョン、Heartbeat、コメントなど、その他の"
 "「未使用の WordPress 機能」のスイッチは、専用のページに移動しました: %s。"
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "キャッシュを消去しました。"
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "スタイルシートとスクリプトを結合して最小化"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2912,15 +2948,15 @@ msgstr ""
 "ださい。任意のアドレスに ?seo_wp_no_optimize=1 を付けると、これらをすべて適用"
 "しない状態のページを表示できます。"
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "スタイルシート (CSS) を1つのファイルに結合する"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "スタイルシートを最小化する (コメントと余分なスペースを削除)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2928,11 +2964,11 @@ msgstr ""
 "スタイルシートの非ブロッキング読み込み (「defer」) はクリティカル CSS 画面で"
 "切り替えます。結合されたファイルにも適用されます。"
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "これらのスタイルシートには手を加えない"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2940,11 +2976,11 @@ msgstr ""
 "1行に1エントリー: ハンドル (例: elementor-frontend) またはファイルアドレスの"
 "一部 (例: /plugins/slider/)。# で始まる行はコメントです。"
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "スクリプト (JavaScript) を1つのファイルに結合する"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2952,17 +2988,17 @@ msgstr ""
 "スクリプトを最小化する (注意: コメントと余分なスペースを削除します。.min.js "
 "で終わるファイルはそのままです)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "スクリプトを defer で読み込む (ページの解析後に実行されます)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 "独立したスクリプトを async で読み込む (読み込み完了後すぐに実行されます)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2978,12 +3014,12 @@ msgstr ""
 "ています。何かが動作しなくなった場合は、そのスクリプトのハンドルをリストに追"
 "加するか、オプションをオフにしてください。"
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "これらのスクリプトには手を加えない"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2992,11 +3028,11 @@ msgstr ""
 "生成されたファイル: %1$s (%2$s)。ファイルが変更されると自動的に再構築され、"
 "テーマまたはプラグインが変更されると削除されます。"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "キャッシュを今すぐ消去"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -3008,19 +3044,19 @@ msgstr ""
 "す。サイトが本当に必要としないものだけをオンにし、先に「必要になるのは次の場"
 "合のみ」の注記をお読みください。"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "ページソース (<head> とヘッダー)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "クローラーにも訪問者にも不要な、目に見えない余分なもの。"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "WordPress のバージョン (generator タグ) を削除する"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -3028,11 +3064,11 @@ msgstr ""
 "削除しても問題ありません。下で「?ver=」を含むアセット URL も削除しない限り、"
 "バージョンはそこから漏れる可能性があります。"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "プラグインとテーマの generator タグも削除する"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -3042,11 +3078,11 @@ msgstr ""
 "からすべての <meta name=\"generator\"> を削除し、ページが使用しているツールや"
 "バージョンを公開しないようにします。"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "RSD (Really Simple Discovery) リンクを削除する"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -3054,11 +3090,11 @@ msgstr ""
 "古いデスクトップのブログクライアントや XML-RPC ベースのツールで投稿する場合に"
 "のみ必要です。"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "wlwmanifest (Windows Live Writer) リンクを削除する"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -3066,31 +3102,31 @@ msgstr ""
 "Windows Live Writer は提供終了しており、これが必要になるケースはほぼありませ"
 "ん。"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "ショートリンクを削除する (<head> タグと Link ヘッダー)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "自分またはツールが投稿の「?p=123」形式の短縮 URL に依存している場合にのみ必要"
 "です。"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "隣接する投稿への rel=\"prev\" / \"next\" リンクを削除する"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "検索エンジンやブラウザーは、通常の投稿についてこれらをもう使用していません。"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "RSS フィードの自動検出リンクを削除する"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3098,11 +3134,11 @@ msgstr ""
 "訪問者がサイトのアドレスをフィードリーダーに貼り付けて購読する場合にのみ必要"
 "です。フィード自体は引き続き動作します。"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "REST API の検出リンクを削除する (<head> と HTTP ヘッダー)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3110,21 +3146,21 @@ msgstr ""
 "アプリやツールが検出によって REST API を見つける場合にのみ必要です。API 自体"
 "には引き続きアクセスできます。"
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "X-Pingback ヘッダーを削除する"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "他のブログからピンバックを受け取る必要がある場合にのみ必要です。"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 "埋め込みを無効にする (oEmbed の検出、oEmbed JSON エンドポイント、wp-embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3133,25 +3169,25 @@ msgstr ""
 "のリンクをエディターに貼り付けてカードが表示されることを期待する場合にのみ必"
 "要です。"
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "「最近のコメント」ウィジェットのインラインスタイルを削除する"
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "そのウィジェットを使用し、デフォルトの余白に依存している場合にのみ関係しま"
 "す。"
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "すべてのページで読み込まれるスクリプトとスタイル"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "絵文字のスクリプトとスタイルを無効にする"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3159,11 +3195,11 @@ msgstr ""
 "最新のブラウザーは絵文字をネイティブに描画します。絵文字の画像が表示されなく"
 "なるのは、非常に古いブラウザーのみです。"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "ログインしていない訪問者に対して Dashicons を無効にする"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3171,13 +3207,13 @@ msgstr ""
 "テーマまたはプラグインが公開サイトで Dashicons のアイコンを表示する場合にのみ"
 "必要です。"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr ""
 "ブロックエディターのフロントエンド用スタイルシート (wp-block-library) を削除"
 "する"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3186,12 +3222,12 @@ msgstr ""
 "す。ブロックテーマやブロックで作成したページにはこれらのスタイルが必要です。"
 "有効にする前にテストしてください。"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr ""
 "インラインの「グローバルスタイル」と SVG デュオトーンフィルターを削除する"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3199,11 +3235,11 @@ msgstr ""
 "theme.json のないクラシックテーマのみが対象です。ブロックテーマはこれらのスタ"
 "イルから見た目全体を構築するため、オフのままにしてください。"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "jQuery Migrate を削除する"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3213,11 +3249,11 @@ msgstr ""
 "用している場合にのみ必要です。ページ上で何かが壊れた場合は、オフに戻してくだ"
 "さい。"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "スクリプトとスタイルの URL から「?ver=」を削除する"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3227,11 +3263,11 @@ msgstr ""
 "ウザーもプラグインやテーマの更新後にファイルを自動的に再ダウンロードしなくな"
 "ります。更新後はキャッシュを消去してください。"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "Google Maps のスクリプトの読み込みをブロックする"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3239,15 +3275,15 @@ msgstr ""
 "テーマまたはプラグインが Google マップを表示する場合にのみ必要です。マップの"
 "ないページでプラグインが Maps API を読み込んでいる場合に使用してください。"
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "画像"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "挿入した画像を添付ファイルページにリンクしない"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3255,22 +3291,22 @@ msgstr ""
 "コンテンツ内の画像が、内容の薄い添付ファイルページにリンクされるのを防ぎま"
 "す。訪問者に添付ファイルページへアクセスさせたい場合にのみ必要です。"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "機能とエンドポイント"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "WordPress がデフォルトで公開しているインターフェースです。そのうち複数は攻撃"
 "の標的になりやすいものです。"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "XML-RPC を無効にする"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3278,11 +3314,11 @@ msgstr ""
 "Jetpack、一部の古いモバイル / デスクトップの投稿アプリ、ピンバックにのみ必要"
 "です。"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "セルフピンバックを無効にする"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3290,21 +3326,21 @@ msgstr ""
 "自分の投稿へのリンクが、その投稿に ping を送らなくなります。その ping が必要"
 "になることはほとんどありません。"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "RSS フィードを完全に無効にする (訪問者にはメッセージが表示されます)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "ユーザーやアグリゲーターにコンテンツを購読してもらいたい場合にのみ必要です。"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "REST API をログイン中のユーザーに制限する"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3318,11 +3354,11 @@ msgstr ""
 "サインインするサーバー間のコールバックも停止されます。その場合は下に記載して"
 "ください。"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "開放したままにするルート"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3336,11 +3372,11 @@ msgstr ""
 "開放され、それ以外はロックされたままです。このサイトで外部から呼び出されるも"
 "のがない場合は、空欄のままにしてください。"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "アプリケーションパスワードを無効にする"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3348,11 +3384,11 @@ msgstr ""
 "アプリ、スクリプト、連携ツールがアプリケーションパスワードで REST API にログ"
 "インする場合 (例: ヘッドレスのフロントエンドや自動化ツール) にのみ必要です。"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr "ユーザー名の列挙をブロックする (?author=1 と公開 REST のユーザー一覧)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3360,11 +3396,11 @@ msgstr ""
 "フロントエンドやアプリが公開 REST API から投稿者データを読み取る場合にのみ必"
 "要です。投稿者アーカイブページは通常の URL で引き続き動作します。"
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "中立的なログインエラーメッセージを1つだけ表示する"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3373,11 +3409,11 @@ msgstr ""
 "き換え、ログインフォームがどのユーザー名が存在するかを明かさないようにしま"
 "す。"
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "コメント"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3385,7 +3421,7 @@ msgstr ""
 "サイト全体でコメントを無効にする (コメントとピンバックを受け付けず、管理メ"
 "ニューのコメントを非表示にします)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3393,11 +3429,11 @@ msgstr ""
 "サイトにディスカッションがある場合にのみ必要です。既存のコメントはデータベー"
 "スに残ります。"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr "コメント投稿者名を、URL へのリンクなしのプレーンテキストで表示する"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3405,15 +3441,15 @@ msgstr ""
 "リンクスパムコメントの主な動機をなくします。コメント投稿者のリンクが役立つの"
 "は、非常にオープンなコミュニティブログだけです。"
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "データベースと管理画面の負荷"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "保持する投稿リビジョン数"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3422,36 +3458,36 @@ msgstr ""
 "ジョンが完全に無効になります。編集内容を元に戻す必要が誰にもない場合にのみ設"
 "定してください。"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "自動保存の間隔 (秒)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "空欄にすると WordPress 標準のデフォルト (60秒) になります。"
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "そのままにする"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "投稿エディター以外の wp-admin 全体で無効にする"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "公開サイトで無効にする"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "すべての場所で無効にする"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3463,11 +3499,11 @@ msgstr ""
 "の場所でオフにするとサーバー負荷が減ります。エディターでもオフにすると、2人が"
 "同じ投稿を編集していても投稿ロックの警告が表示されません。"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Heartbeat の頻度 (秒)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3475,14 +3511,14 @@ msgstr ""
 "空欄にすると WordPress 標準のデフォルトになります。上で Heartbeat が完全に無"
 "効になっている場合は無視されます。"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 "ダッシュボードから WordPress ニュース、イベント、クイックドラフトのボックスを"
 "削除する"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3490,16 +3526,16 @@ msgstr ""
 "管理ダッシュボードにのみ影響します。これらのボックスは、ダッシュボードを開く"
 "たびに外部コンテンツを読み込みます。"
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr ""
 "カートフラグメントを無効にする (wc-ajax=get_refreshed_fragments リクエスト)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3507,7 +3543,7 @@ msgstr ""
 "ミニカートやカートの個数表示を、再読み込みなしですべてのページでリアルタイム"
 "に更新する必要がある場合にのみ必要です。"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3515,7 +3551,7 @@ msgstr ""
 "ショップ、カート、チェックアウト、アカウントのページでのみ WooCommerce のスク"
 "リプト / スタイルを読み込む"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3523,7 +3559,7 @@ msgstr ""
 "他のページで WooCommerce のブロックやショートコード (例: カートに追加ボタン) "
 "を使用する場合にのみ必要です。"
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3536,11 +3572,11 @@ msgstr ""
 "バーが同じヘッダーを送信するために二重に送信されているヘッダーも確認できま"
 "す。"
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "X-Content-Type-Options: nosniff を送信する"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3548,16 +3584,16 @@ msgstr ""
 "ブラウザーが宣言された Content-Type に反してファイルの種類を推測するのを防ぎ"
 "ます。ほぼすべてのサイトで安全に有効にできます。"
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "Referrer-Policy ヘッダーを送信する"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "ポリシー"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3569,19 +3605,19 @@ msgstr ""
 "妥当な選択です。サイト間リンクで完全なアドレスを必要とする解析ツールやアフィ"
 "リエイトパートナーには、より緩い値が必要な場合があります。"
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "X-Frame-Options ヘッダーを送信する"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (推奨)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3591,11 +3627,11 @@ msgstr ""
 "許可し、DENY はすべてのフレーム表示をブロックします。後者では、ページビルダー"
 "やカスタマイザーのフロントエンドでのプレビューも動作しなくなります。"
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "Permissions-Policy ヘッダーを送信する"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3605,15 +3641,15 @@ msgstr ""
 "がオフになります。サイトで使用する場合は、そのエントリーを削除してください "
 "(例: 店舗検索には位置情報が必要です)。"
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "Strict-Transport-Security ヘッダーを送信する (HTTPS 経由でのみ送信)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (秒)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3621,11 +3657,11 @@ msgstr ""
 "ブラウザーが HTTPS のみを使用することを記憶する期間です。31536000 = 1年 (すべ"
 "ての場所で HTTPS が動作するようになったら推奨)。"
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "サブドメインを含める (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3633,11 +3669,11 @@ msgstr ""
 "HSTS をすべてのサブドメインに適用します。すべてのサブドメインが HTTPS を提供"
 "している場合にのみ有効にしてください。"
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "プリロードを許可する (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3650,7 +3686,7 @@ msgstr ""
 "にキャッシュされるため、まずサイト全体で HTTPS が動作することを確認してくださ"
 "い。"
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3658,11 +3694,11 @@ msgstr ""
 "Content-Security-Policy ヘッダーを送信する (公開ページのみ。wp-admin とログイ"
 "ン画面には送信しません)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "レポート専用モード (調整中は推奨)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3672,7 +3708,7 @@ msgstr ""
 "何もブロックしません。サイト上で報告されるものがないことを確認したらオフにし"
 "てください。"
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3684,11 +3720,11 @@ msgstr ""
 "ください。たとえば Google Fonts では style-src に fonts.googleapis.com、font-"
 "src に fonts.gstatic.com、あるいは解析や動画の提供元などです。"
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "静的ファイル (CSS、JavaScript、画像、フォント)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3702,25 +3738,25 @@ msgstr ""
 "にも上記のヘッダーが送信されます (ページにのみ適用される Content-Security-"
 "Policy を除く)。"
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "静的ファイルにも上記のヘッダーを送信する"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
 "これにはウェブサーバーの設定が必要です。先にチェックボックスを保存してくださ"
 "い。"
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "ヘッダーを今すぐチェック"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "ホームページ"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3734,35 +3770,35 @@ msgstr ""
 "す。ページについては、2つの CSP の行のうち一方のみが送信される想定です。静的"
 "ファイルには、このプラグインから CSP が送信されることはありません。"
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "スタイルシート (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "スクリプト (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "画像 (WebP、PNG、JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "ヘッダー"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "送信された値"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "設定どおりに送信されています"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "複数回送信されています — 他のプラグインまたはサーバーも送信しています"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3770,27 +3806,27 @@ msgstr ""
 "設定とは異なる値で届いています — CDN、プロキシ、またはウェブサーバーが置き換"
 "えています"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr ""
 "設定されていますが、届いていません — キャッシュまたはサーバーが取り除いていま"
 "す"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "送信されていますが、このプラグインによるものではありません (他のプラグイン、"
 "サーバー、または CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "未設定で、送信されていません"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "静的ファイル用のヘッダー"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3799,7 +3835,7 @@ msgstr ""
 "て保存すると、CSS、JavaScript、WebP などのファイル用のルールがここに表示され"
 "ます。"
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3808,7 +3844,7 @@ msgstr ""
 "りません。"
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3819,11 +3855,11 @@ msgstr ""
 "から、圧縮とキャッシュのルールと一緒に .htaccess へ書き込まれます。"
 "mod_headers が必要ですが、ほとんどのホスティングで利用できます。"
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "「サーバー」タブ"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3837,48 +3873,48 @@ msgstr ""
 "ブロックのヘッダーが破棄されるため、他のもの (例: Cache-Control) もここで繰り"
 "返し指定してください。"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "リダイレクトと URL の正規化"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP を HTTPS にリダイレクトする"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ non-WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "www. にリダイレクトする"
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "ドメイン単体 (non-www) にリダイレクトする"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "末尾のスラッシュ"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "末尾のスラッシュを強制する"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "末尾のスラッシュを削除する"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "URL パス内の連続したスラッシュをまとめる"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "レスポンスヘッダー"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3888,29 +3924,29 @@ msgstr ""
 "X-Content-Type-Options、X-Frame-Options、Referrer-Policy、Permissions-"
 "Policy、HSTS、Content-Security-Policy は専用のページで設定します: %s。"
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin (CORS) を送信する"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "許可するオリジン"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "例: https://example.com — 空欄の場合、CORS ヘッダーはまったく送信されません"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "WebP、AVIF、WOFF/WOFF2、JSON ファイルのアップロードを許可する"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip、Brotli、ブラウザーキャッシュ、ホットリンク保護、ディレクトリ一覧表示"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3918,31 +3954,31 @@ msgstr ""
 "これらには PHP のフックだけでなく、実際のウェブサーバーの設定が必要です。適用"
 "方法は保存ボタンの下を参照してください。"
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Gzip 圧縮"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli 圧縮 (サーバーが対応している場合のみ有効)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "静的アセットのブラウザーキャッシュ (Expires / Cache-Control)"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "画像のホットリンク保護"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "ディレクトリ一覧表示を無効にする (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr ".htaccess に適用"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3954,7 +3990,7 @@ msgstr ""
 "ルールをサーバー自体の設定に貼り付けて再読み込みしてください。この部分はプラ"
 "グインでは行えません。"
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3964,11 +4000,11 @@ msgstr ""
 "印付きブロックに書き込みます (変更されるのはそのブロックのみです)。先にチェッ"
 "クボックスを保存してから適用してください。"
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr ".htaccess を更新しました。"
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

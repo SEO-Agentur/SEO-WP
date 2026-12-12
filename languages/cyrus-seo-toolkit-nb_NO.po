@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Cyrus SEO Toolkit\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -14,7 +14,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -73,7 +73,7 @@ msgstr "Oversetter …"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Noe gikk galt."
@@ -119,7 +119,7 @@ msgstr ""
 "KI-forslag og oversettelser vises her når en KI-leverandør er tilkoblet "
 "under Innstillinger → Tilkoblinger i WordPress."
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "Innhold"
 
@@ -209,16 +209,16 @@ msgstr "Utdata:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Du har ikke tillatelse til å gjøre dette."
@@ -306,7 +306,7 @@ msgstr "Innlegg"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Type"
 
@@ -315,7 +315,7 @@ msgid "Last updated"
 msgstr "Sist oppdatert"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "Kritisk CSS"
 
@@ -457,8 +457,8 @@ msgid "Delete"
 msgstr "Slett"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "Innstillinger"
 
@@ -617,7 +617,7 @@ msgstr "Dupliserte beskrivelser"
 msgid "No duplicates found."
 msgstr "Fant ingen duplikater."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "Verdi"
 
@@ -625,7 +625,7 @@ msgstr "Verdi"
 msgid "Posts"
 msgstr "Innlegg"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "En skanning pågår allerede."
 
@@ -737,7 +737,7 @@ msgstr "Ingen innsendinger ennå."
 msgid "Clear history"
 msgstr "Tøm historikken"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1079,7 +1079,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "Lagret: den andre utvidelsen er slått av."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Umiddelbar indeksering"
 
@@ -1168,7 +1168,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "Gjeldende nøkkelfil"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "åpne"
 
@@ -1230,7 +1230,7 @@ msgstr "Kilde"
 msgid "URLs"
 msgstr "URL-er"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Status"
@@ -1360,76 +1360,76 @@ msgstr "Månedlig"
 msgid "Automatic background check"
 msgstr "Automatisk kontroll i bakgrunnen"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "Foreldreløse sider"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "Fant ingen foreldreløse sider."
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "Side"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "Lenkefunn"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "Ingen brutte lenker eller omdirigeringer funnet ennå."
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "Funn"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "Mål / kjede"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "Lenket fra"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "Kildeområde"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "Kontrollert"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "Forbereder innholdsskanning …"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(uten tittel)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "Forbereder lenkekontroller …"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "Mal / gjengitt element"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "Navigasjonsmeny"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "Widget"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "Meny"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "Mer enn 10 omdirigeringer"
 
@@ -1464,7 +1464,7 @@ msgstr "Fjern"
 msgid "No image set"
 msgstr "Inget bilde angitt"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Generelt"
@@ -1902,7 +1902,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "automatisk deaktivert: utrygt mønster"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Ja"
@@ -2055,64 +2055,64 @@ msgstr "Rollene er lagret."
 msgid "Save roles"
 msgstr "Lagre roller"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "Nettstedskart"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "Webmasterverifisering"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "WordPress-opprydding"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "Sikkerhetsheadere"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "Skanner forsiden din og noen eksempelsider …"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "Skannet %d side(r)."
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "Fant ingen eksterne ressurser – ingenting å foreslå."
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "Opprinnelse"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "Hva som lastes inn derfra"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "Sider"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "Foreslått hint"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "finnes allerede blant hintene dine"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "Legg til de avmerkede i Ressurshint"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2126,7 +2126,7 @@ msgstr ""
 "(en font) før nettleseren ville ha funnet den. Hold listen kort – en "
 "håndfull gjennomtenkte hint er bedre enn mange."
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2134,31 +2134,31 @@ msgstr ""
 "HSTS preload ble slått av: det krever «includeSubDomains» og en max-age på "
 "minst 31536000 sekunder (ett år)."
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "Innholdstyper"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "Gjennomsøking"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "Ytelse"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "Server"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit Innstillinger"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "Sameksistens med en annen SEO-utvidelse"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2175,59 +2175,59 @@ msgstr ""
 "(nettstedskart, omdirigeringer, 404-overvåking, IndexNow, Lenkerevisjon, "
 "ytelse) fortsetter å virke."
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "Overlat utskriften av tittel/meta til"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit selv (standard)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "Skilletegn"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "Tittelmal for forsiden"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "Beskrivelsesmal for forsiden"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "Nettstedet representerer"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "En organisasjon"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "En person"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "En lokal bedrift"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "Navn på organisasjon/person/bedrift"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "Profiladresser (én per linje)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2239,32 +2239,32 @@ msgstr ""
 "som sameAs, sammen med kontaktopplysningene nedenfor, slik at søkemotorer og "
 "KI-assistenter kan se hvem som står bak nettstedet."
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "Grunnlegger (organisasjoner og bedrifter)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "Offentlig kontakt-e-post"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "Offentlig kontakttelefon"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "Twitter/X @brukernavn for nettstedet"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "Standard Twitter/X @brukernavn for forfattere"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "Brødsmulesti"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2276,73 +2276,73 @@ msgstr ""
 "temaet ditt. Den samme stien skrives inn i de strukturerte dataene "
 "(BreadcrumbList)."
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "Etikett for det første leddet"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 "For innlegg og produkter, ta med kategorien (den dypeste og dens overordnede)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "Lenk den gjeldende siden i stien"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "Opplysninger om lokal bedrift"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "brukes bare når «Nettstedet representerer» ovenfor er satt til «En lokal "
 "bedrift»."
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "Gateadresse"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "Poststed"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "Fylke/region"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "Postnummer"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "Land (ISO 3166-1 alpha-2, f.eks. DE, CH, US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "Telefon"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "Prisklasse (f.eks. $$ eller €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "Breddegrad"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "Lengdegrad"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2352,41 +2352,41 @@ msgstr ""
 "et mellomrom og deretter TT:MM-TT:MM. Eksempel: «Mo,Tu,We,Th,Fr 09:00-18:00» "
 "og «Sa 10:00-14:00» på to linjer."
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "Åpningstider"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "Tittelmal for %s"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "Beskrivelsesmal for %s"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr ""
 "Hold \"%s\" utenfor søkeresultatene (noindex) og utenfor nettstedskartet"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "Tittelmal"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "Beskrivelsesmal"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2397,7 +2397,7 @@ msgstr ""
 "til Google Search Console og Bing Webmaster Tools – den viser alle "
 "nettstedskart som er slått på nedenfor."
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2405,11 +2405,11 @@ msgstr ""
 "Deaktiver WordPress-kjernens egen /wp-sitemap.xml (nettstedskartene fra "
 "denne utvidelsen erstatter den)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "Ta med hreflang-alternativer (xhtml:link) i nettstedskartene"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2425,27 +2425,27 @@ msgstr ""
 "sidene – noen oppsett foretrekker én enkelt kilde til sannhet fremfor to "
 "steder der søkemotorer i teorien kan få ulik informasjon."
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "På"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "Nettstedskart"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "Filnavn"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "Nettstedskartindeks"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "Satt til noindex under Innholdstyper, så den er ikke oppført."
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2457,7 +2457,7 @@ msgstr ""
 "annet nettstedskart, erstattes med standardnavnet. Sider utover den første "
 "får automatisk et nummer lagt til (sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2473,7 +2473,7 @@ msgstr ""
 "YouTube-innbygginger, men bare med et ekte miniatyrbilde (Vimeo kvalifiserer "
 "foreløpig ikke); er det slått av, skrives ingen videooppføringer noe sted."
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2487,40 +2487,40 @@ msgstr ""
 "ingenting kvalifiserer – selve opptaket i Google News krever en egen søknad."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (innholdstype)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (taksonomi)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "Registrert miljø"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "Ser ut som test-/utviklingsmiljø"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "Ser ut som produksjonsmiljø"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "Kan for øyeblikket indekseres av søkemotorer"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "Nei – satt til noindex (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2528,16 +2528,16 @@ msgstr ""
 "overstyringen for testmiljø i denne utvidelsen, og WordPress' egen "
 "innstilling «Be søkemotorer om ikke å indeksere»"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "overstyringen for testmiljø i denne utvidelsen, ovenfor"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "WordPress' egne Innstillinger > Lesing > «Be søkemotorer om ikke å indeksere»"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2547,86 +2547,86 @@ msgstr ""
 "ut i head-delen på alle sider. Bruk disse feltene når tjenesten lar deg "
 "verifisere med en HTML-tagg."
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr ""
 "Settings > Ownership verification > HTML tag (egenskap med URL-prefiks)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "Settings > Claimed accounts > Claim your website > add HTML tag."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "Koden eller hele metataggen"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "Andre verifiseringstagger (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2641,7 +2641,7 @@ msgstr ""
 "ikke ut to ganger. Hvis en tjeneste krever et skript eller en fil i stedet, "
 "bruker du tjenestens egen metode."
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2651,15 +2651,15 @@ msgstr ""
 "som «Name: Jane Doe» og «Role: Editor». Skriv bare det du vil publisere; "
 "ingenting fylles inn for deg."
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "Åpne filene"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(lagre først for å se endringene)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2670,7 +2670,7 @@ msgstr ""
 "innstillingen – denne avmerkingsboksen er den samme overstyringen, bare "
 "tilgjengelig uten at du må vente på varselet."
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2678,28 +2678,28 @@ msgstr ""
 "Sett noindex på hele nettstedet (overstyring for test-/utviklingsmiljø) – "
 "overstyrer alle andre robotinnstillinger på alle sider"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "Egendefinerte regler for robots.txt"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "Blokker kjente søkeroboter for KI-trening"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "Aktiver /llms.txt (lenker pluss metabeskrivelsen til hver side)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "Aktiver /llms-full.txt (inneholder i tillegg brødteksten på hver side)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr ""
 "Egendefinert innhold i llms.txt (legges til etter den genererte listen)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2707,26 +2707,26 @@ msgstr ""
 "Egendefinert innhold i llms-full.txt (legges til etter den genererte listen; "
 "så lenge feltet er tomt, brukes llms.txt-teksten ovenfor)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr ""
 "Aktiver /humans.txt (en notis i ren tekst om menneskene og nettstedet bak)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr ""
 "Tekst i humans.txt (så lenge feltet er tomt, listes bare noen få fakta om "
 "nettstedet)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "Webmasterverifisering"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2735,7 +2735,7 @@ msgstr ""
 "Verifiseringskodene for Google, Bing, Pinterest, Yandex, Ahrefs og andre er "
 "flyttet til %s."
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
@@ -2743,7 +2743,7 @@ msgstr ""
 "Når adressen til en publisert side endres, omdiriger den gamle adressen til "
 "den nye (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
@@ -2751,36 +2751,36 @@ msgstr ""
 "… og endre lenker til den gamle adressen i innholdet og menyene dine til den "
 "nye"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "Deaktiver forfatterarkiver"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "Deaktiver datoarkiver"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "Vedleggssider"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "Omdiriger til det overordnede innlegget (anbefalt)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "Behold dem tilgjengelige, men sett noindex"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "Overlat til WordPress-kjernen"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2789,11 +2789,11 @@ msgstr ""
 "Flyttet til siden %s – der kan du aktivere det, eventuelt angi en "
 "egendefinert API-nøkkel, og sende inn URL-er manuelt eller med ett klikk."
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "x-default for hreflang"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2804,11 +2804,47 @@ msgstr ""
 "dem aktive, skrives det ikke ut noen hreflang- eller x-default-tagger i det "
 "hele tatt."
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "KI-assistenter"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "Krever WordPress 6.9 eller nyere."
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"Lar KI-assistenter som du kobler til WordPress, lese SEO-data for dette "
+"nettstedet, for eksempel via MCP Adapter-utvidelsen. Av som standard. Hver "
+"handling sjekker rettighetene til den innloggede brukeren. Det en assistent "
+"leser, sendes til KI-tjenesten du koblet til der."
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"La KI-assistenter lese SEO-data (titler, beskrivelser, omdirigeringer, 404-"
+"sider, lenkerevisjon, bilder uten alternativ tekst)"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...og la dem endre titler, beskrivelser og noindex, legge til omdirigeringer "
+"og angi alternativ tekst"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "Bedriftstype"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2818,26 +2854,26 @@ msgstr ""
 "parentes er den nøyaktige verdien). Velg den mest spesifikke som passer; "
 "«Lokal bedrift (generisk)» hvis ingen gjør det."
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "Standardspråket i WPML/Polylang"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "Av"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "Alltid %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Kritisk CSS og stilark uten blokkering"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2846,11 +2882,11 @@ msgstr ""
 "Alt om kritisk CSS, inkludert innlasting av de andre stilarkene uten "
 "blokkering, finnes på en egen skjerm: %s."
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Ressurshint"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2860,15 +2896,15 @@ msgstr ""
 "eventuelt as=…, type=… og crossorigin – f.eks. dekker de to linjene nedenfor "
 "et typisk oppsett for Google Fonts."
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Ressurshint (skrives ut tidlig i <head>)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "Skann nettstedet for å få forslag"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2884,7 +2920,7 @@ msgstr ""
 "automatisk."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2894,15 +2930,15 @@ msgstr ""
 "kommentarer og andre «ubrukte WordPress-funksjoner» har nå fått sin egen "
 "side: %s."
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "Hurtigbufferen er tømt."
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "Slå sammen og minifiser stilark og skript"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2923,15 +2959,15 @@ msgstr ""
 "sidene. Legg til ?seo_wp_no_optimize=1 i en hvilken som helst adresse for å "
 "se siden uten noe av dette."
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "Slå sammen stilark (CSS) til én fil"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "Minifiser stilark (fjerner kommentarer og overflødige mellomrom)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2939,11 +2975,11 @@ msgstr ""
 "Innlasting av stilark uten blokkering («defer») slås på på skjermen Kritisk "
 "CSS og gjelder også de sammenslåtte filene."
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "Rør aldri disse stilarkene"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2952,11 +2988,11 @@ msgstr ""
 "av filadressen (f.eks. /plugins/slider/). Linjer som starter med #, er "
 "kommentarer."
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "Slå sammen skript (JavaScript) til én fil"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2964,17 +3000,17 @@ msgstr ""
 "Minifiser skript (vær forsiktig: fjerner kommentarer og overflødige "
 "mellomrom; filer som slutter på .min.js, forblir som de er)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "Last inn skript med defer (de kjøres etter at siden er tolket)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 "Last inn uavhengige skript med async (de kjøres så snart de er lastet inn)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2990,12 +3026,12 @@ msgstr ""
 "listen. Hvis noe slutter å virke, legg til skriptets håndtak i listen eller "
 "slå av valget."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "Rør aldri disse skriptene"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -3004,11 +3040,11 @@ msgstr ""
 "Genererte filer: %1$s (%2$s). De bygges automatisk på nytt når en fil "
 "endres, og fjernes når temaet eller en utvidelse endres."
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "Tøm hurtigbufferen nå"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -3020,19 +3056,19 @@ msgstr ""
 "nedenfor er slått av som standard – slå bare på det nettstedet ditt virkelig "
 "klarer seg uten, og les merknaden «trengs bare hvis» først."
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "Kildekoden til siden (<head> og headere)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "Usynlig rot som verken søkeroboter eller besøkende trenger."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "Fjern WordPress-versjonen (generator-taggen)"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -3040,11 +3076,11 @@ msgstr ""
 "Ufarlig å fjerne. Versjonen kan fortsatt lekke via «?ver=» i URL-er til "
 "ressurser med mindre du også fjerner dem nedenfor."
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "Fjern også generator-taggene fra utvidelser og temaer"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -3054,11 +3090,11 @@ msgstr ""
 "fra Site Kit, sidebyggere eller nettbutikkutvidelser, slik at siden ikke "
 "lenger viser hvilke verktøy og versjoner den bruker."
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "Fjern RSD-lenken (Really Simple Discovery)"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -3066,11 +3102,11 @@ msgstr ""
 "Trengs bare hvis du publiserer med en gammel bloggklient for datamaskin "
 "eller et verktøy basert på XML-RPC."
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "Fjern wlwmanifest-lenken (Windows Live Writer)"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -3078,31 +3114,31 @@ msgstr ""
 "Windows Live Writer er avviklet; det finnes så godt som ingen tilfeller der "
 "dette fortsatt trengs."
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "Fjern kortlenken (tagg i <head> og Link-header)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "Trengs bare hvis du eller et verktøy er avhengig av den korte URL-en «?"
 "p=123» til innlegg."
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "Fjern rel=\"prev\"/\"next\"-lenker til tilstøtende innlegg"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "Søkemotorer og nettlesere bruker ikke lenger disse for vanlige innlegg."
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "Fjern lenker for automatisk oppdagelse av RSS-strømmer"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3110,11 +3146,11 @@ msgstr ""
 "Trengs bare hvis besøkende abonnerer ved å lime inn nettstedsadressen din i "
 "en strømleser; selve strømmene fortsetter å virke."
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "Fjern lenker for oppdagelse av REST API (<head> og HTTP-headere)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3122,22 +3158,22 @@ msgstr ""
 "Trengs bare hvis en app eller et verktøy finner REST API-et ditt via "
 "oppdagelse; selve API-et er fortsatt tilgjengelig."
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "Fjern X-Pingback-headeren"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "Trengs bare hvis andre blogger skal kunne sende deg pingbacks."
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 "Deaktiver innbygginger (oEmbed-oppdagelse, oEmbed JSON-endepunktet og wp-"
 "embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3146,25 +3182,25 @@ msgstr ""
 "forhåndsvisningskort, eller du limer inn lenker til dine egne innlegg i "
 "redigeringsverktøyet og forventer et kort."
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "Fjern den innebygde stilen til widgeten «Nylige kommentarer»"
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "Har bare betydning hvis du bruker denne widgeten og er avhengig av "
 "standardavstanden."
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "Skript og stiler som lastes inn på alle sider"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "Deaktiver skript og stiler for emoji"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3172,11 +3208,11 @@ msgstr ""
 "Moderne nettlesere tegner emoji selv; bare svært gamle nettlesere mister "
 "emojibildene."
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "Deaktiver Dashicons for besøkende som ikke er innlogget"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3184,12 +3220,12 @@ msgstr ""
 "Trengs bare hvis temaet ditt eller en utvidelse viser Dashicons-ikoner på "
 "det offentlige nettstedet."
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr ""
 "Fjern blokkredigeringens stilark på forsiden av nettstedet (wp-block-library)"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3197,11 +3233,11 @@ msgstr ""
 "Bare for klassiske temaer der innholdet ikke bruker blokkstiler. Blokktemaer "
 "og sider bygget med blokker trenger disse stilene – test før du aktiverer."
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "Fjern innebygde «globale stiler» og SVG-duotonefiltre"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3209,11 +3245,11 @@ msgstr ""
 "Bare for klassiske temaer uten theme.json. Blokktemaer bygger hele utseendet "
 "sitt på disse stilene – la dette være av der."
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "Fjern jQuery Migrate"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3223,11 +3259,11 @@ msgstr ""
 "jQuery-funksjoner som er fjernet fra nyere jQuery. Hvis noe på siden slutter "
 "å virke, slå det av igjen."
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "Fjern «?ver=» fra URL-er til skript og stiler"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3238,11 +3274,11 @@ msgstr ""
 "oppdatering av en utvidelse eller et tema – tøm hurtigbufferen etter "
 "oppdateringer."
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "Blokker innlasting av Google Maps-skript"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3250,15 +3286,15 @@ msgstr ""
 "Trengs bare hvis et tema eller en utvidelse viser et Google-kart. Bruk dette "
 "når en utvidelse laster inn Maps API på sider uten kart."
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "Bilder"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "Ikke lenk innsatte bilder til vedleggssiden deres"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3266,22 +3302,22 @@ msgstr ""
 "Hindrer at bilder i innholdet lenker til en innholdsfattig vedleggsside. "
 "Trengs bare hvis du faktisk vil at besøkende skal havne på vedleggssider."
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "Funksjoner og endepunkter"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "Grensesnitt WordPress eksponerer som standard; flere av dem er vanlige "
 "angrepsmål."
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "Deaktiver XML-RPC"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3289,11 +3325,11 @@ msgstr ""
 "Trengs bare for Jetpack, noen gamle publiseringsapper for mobil/datamaskin "
 "og pingbacks."
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "Deaktiver pingbacks til eget nettsted"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3301,22 +3337,22 @@ msgstr ""
 "Lenker til dine egne innlegg sender ikke lenger pingbacks til dem. Det er "
 "sjelden noen grunn til å ønske slike."
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "Deaktiver RSS-strømmer helt (besøkende får en melding i stedet)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "Trengs bare hvis du vil at folk eller innholdsaggregatorer skal kunne "
 "abonnere på innholdet ditt."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "Begrens REST API til innloggede brukere"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3330,11 +3366,11 @@ msgstr ""
 "fra server til server som logger inn med sin egen hemmelighet i stedet for "
 "en WordPress-økt; før opp disse nedenfor."
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "Ruter som forblir åpne"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3348,11 +3384,11 @@ msgstr ""
 "her, er åpne; alt annet forblir låst. La feltet stå tomt hvis ingenting på "
 "dette nettstedet kalles utenfra."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "Deaktiver applikasjonspassord"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3361,13 +3397,13 @@ msgstr ""
 "API med et applikasjonspassord (f.eks. en hodeløs frontend eller et "
 "automatiseringsverktøy)."
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 "Blokker kartlegging av brukernavn (?author=1 og den offentlige brukerlisten "
 "i REST)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3376,11 +3412,11 @@ msgstr ""
 "offentlige REST API-et. Forfatterarkivsidene fortsetter å virke på sine "
 "vanlige URL-er."
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "Vis én nøytral feilmelding ved innlogging"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3388,11 +3424,11 @@ msgstr ""
 "Erstatter «ukjent brukernavn» / «feil passord» med én enkelt melding, slik "
 "at innloggingsskjemaet ikke røper hvilke brukernavn som finnes."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "Kommentarer"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3400,7 +3436,7 @@ msgstr ""
 "Deaktiver kommentarer på hele nettstedet (stenger kommentarer og ping, og "
 "skjuler Kommentarer-menyen i administrasjonen)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3408,12 +3444,12 @@ msgstr ""
 "Trengs bare hvis nettstedet ditt har en diskusjon. Eksisterende kommentarer "
 "beholdes i databasen."
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr ""
 "Vis navn på kommentarforfattere som ren tekst, uten lenke til URL-en deres"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3421,15 +3457,15 @@ msgstr ""
 "Fjerner hovedmotivasjonen for lenkespam i kommentarer; lenkene til de som "
 "kommenterer, er bare nyttige på en svært åpen fellesskapsblogg."
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "Database og belastning i administrasjonen"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "Antall innleggsrevisjoner som beholdes"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3438,36 +3474,36 @@ msgstr ""
 "revisjoner helt – gjør det bare hvis ingen noen gang trenger å tilbakestille "
 "en redigering."
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "Intervall for automatisk lagring (sekunder)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "La feltet stå tomt for WordPress' egen standard (60 sekunder)."
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "La stå som det er"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "Deaktiver overalt i wp-admin unntatt i innleggsredigeringen"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "Deaktiver på det offentlige nettstedet"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "Deaktiver overalt"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3480,11 +3516,11 @@ msgstr ""
 "serverbelastning; slår du det av der også, får du ingen varsling om låst "
 "innlegg når to personer redigerer det samme innlegget."
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Frekvens for Heartbeat (sekunder)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3492,14 +3528,14 @@ msgstr ""
 "La feltet stå tomt for WordPress' egen standard. Ignoreres når Heartbeat er "
 "helt deaktivert ovenfor."
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 "Fjern boksene med WordPress-nyheter, arrangementer og Hurtigkladd fra "
 "kontrollpanelet"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3507,17 +3543,17 @@ msgstr ""
 "Påvirker bare kontrollpanelet i administrasjonen; boksene laster inn "
 "eksternt innhold hver gang du besøker kontrollpanelet."
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr ""
 "Deaktiver handlekurvfragmenter (forespørselen wc-"
 "ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3525,7 +3561,7 @@ msgstr ""
 "Trengs bare hvis en minihandlekurv eller handlekurvteller må oppdateres "
 "direkte på alle sider uten ny innlasting."
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3533,7 +3569,7 @@ msgstr ""
 "Last inn WooCommerce-skript/-stiler bare på butikk-, handlekurv-, kasse- og "
 "kontosider"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3541,7 +3577,7 @@ msgstr ""
 "Trengs bare hvis du bruker WooCommerce-blokker eller -kortkoder (f.eks. "
 "«legg i handlekurv»-knapper) på andre sider."
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3553,11 +3589,11 @@ msgstr ""
 "for å se hva nettstedet ditt faktisk sender – inkludert headere som sendes "
 "to ganger fordi en sikkerhetsutvidelse eller webserveren sender de samme."
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "Send X-Content-Type-Options: nosniff"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3565,16 +3601,16 @@ msgstr ""
 "Hindrer nettlesere i å gjette filtypen i strid med den oppgitte Content-"
 "Type. Trygt å aktivere på så godt som alle nettsteder."
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "Send Referrer-Policy-headeren"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "Policy"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3586,19 +3622,19 @@ msgstr ""
 "fornuftig valg; analyse- eller affiliatepartnere som trenger hele adressen "
 "på lenker mellom nettsteder, kan trenge en mindre streng verdi."
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "Send X-Frame-Options-headeren"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (anbefalt)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3608,11 +3644,11 @@ msgstr ""
 "ramme; DENY blokkerer all innramming, noe som også hindrer forhåndsvisningen "
 "i sidebyggeren eller tilpasseren din i å virke på forsiden av nettstedet."
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "Send Permissions-Policy-headeren"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3622,15 +3658,15 @@ msgstr ""
 "geolokalisering, kamera og mikrofon – fjern en oppføring hvis nettstedet "
 "ditt bruker den (f.eks. trenger en butikkfinner geolokalisering)."
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "Send Strict-Transport-Security-headeren (sendes bare over HTTPS)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (sekunder)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3638,11 +3674,11 @@ msgstr ""
 "Hvor lenge nettlesere husker at de bare skal bruke HTTPS. 31536000 = ett år "
 "(anbefales når HTTPS virker overalt)."
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "Inkluder underdomener (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3650,11 +3686,11 @@ msgstr ""
 "Bruker HSTS på alle underdomener. Aktiver bare hvis alle underdomener "
 "leveres over HTTPS."
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "Tillat forhåndslasting (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3667,7 +3703,7 @@ msgstr ""
 "nettlesere i hele max-age-perioden, så sørg først for at HTTPS virker på "
 "hele nettstedet."
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3675,11 +3711,11 @@ msgstr ""
 "Send Content-Security-Policy-headeren (bare offentlige sider, aldri wp-admin "
 "eller innloggingsskjermen)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "Kun rapportering (anbefales mens du justerer)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3689,7 +3725,7 @@ msgstr ""
 "blokkerer ingenting. Slå det av når du har bekreftet at ingenting på "
 "nettstedet ditt rapporteres."
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3701,11 +3737,11 @@ msgstr ""
 "laster inn fra, f.eks. fonts.googleapis.com i style-src og fonts.gstatic.com "
 "i font-src for Google Fonts, eller leverandørene dine for analyse og video."
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "Statiske filer (CSS, JavaScript, bilder, fonter)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3719,24 +3755,24 @@ msgstr ""
 "(unntatt Content-Security-Policy, som bare gjelder sider) også med disse "
 "filene."
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "Send også headerne ovenfor med statiske filer"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
 "Dette krever konfigurasjon av webserveren. Lagre avkryssingsboksen først."
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "Sjekk headere nå"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "Forside"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3750,36 +3786,36 @@ msgstr ""
 "sider forventes bare én av de to CSP-radene å bli sendt; statiske filer får "
 "aldri en CSP fra denne utvidelsen."
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "Stilark (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "Skript (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "Bilde (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "Header"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "Sendt verdi"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "sendt, som konfigurert"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr ""
 "sendt mer enn én gang – en annen utvidelse eller serveren sender den også"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3787,27 +3823,27 @@ msgstr ""
 "kommer frem med en annen verdi enn konfigurert – en CDN, proxy eller "
 "webserveren erstatter den"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr ""
 "konfigurert, men kommer ikke frem – en hurtigbuffer eller serveren fjerner "
 "den"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "sendt, men ikke av denne utvidelsen (en annen utvidelse, serveren eller en "
 "CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "ikke konfigurert, ikke sendt"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "Headere for statiske filer"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3815,7 +3851,7 @@ msgstr ""
 "Slått av. Merk av for «Send også headerne ovenfor med statiske filer», "
 "lagre, så vises reglene for CSS, JavaScript, WebP og andre filer her."
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3824,7 +3860,7 @@ msgstr ""
 "statiske filer."
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3835,11 +3871,11 @@ msgstr ""
 "til .htaccess» på %s, sammen med reglene for komprimering og hurtigbufring. "
 "Krever mod_headers, som de fleste vertene har."
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "fanen Server"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3853,48 +3889,48 @@ msgstr ""
 "headerne fra den omkringliggende blokken inne i en location med egen "
 "add_header, så gjenta eventuelle andre her (for eksempel Cache-Control)."
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "Omdirigeringer og normalisering av URL-er"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "Omdiriger HTTP til HTTPS"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ uten WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "Omdiriger til www."
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Omdiriger til domenet uten www"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "Avsluttende skråstrek"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "Krev avsluttende skråstrek"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "Fjern avsluttende skråstrek"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Slå sammen doble skråstreker i URL-stien"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "Svarheadere"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3904,31 +3940,31 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS og Content-Security-Policy konfigureres på en egen side: %s."
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Send Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "Tillatt opprinnelse"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "f.eks. https://example.com – står feltet tomt, sendes ingen CORS-header i "
 "det hele tatt"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Tillat opplasting av WebP-, AVIF-, WOFF/WOFF2- og JSON-filer"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, hurtigbufring i nettleseren, beskyttelse mot direktelenking og "
 "mappevisning"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3936,32 +3972,32 @@ msgstr ""
 "disse krever faktisk konfigurering av webserveren, ikke bare en PHP-krok – "
 "se under Lagre-knappen for hvordan de tas i bruk."
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Gzip-komprimering"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli-komprimering (har bare effekt hvis serveren støtter det)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr ""
 "Hurtigbufring i nettleseren (Expires / Cache-Control) for statiske ressurser"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "Beskyttelse mot direktelenking av bilder"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Deaktiver mappevisning (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr "Skriv til .htaccess"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3973,7 +4009,7 @@ msgstr ""
 "nedenfor inn i serverens egen konfigurasjon og last den på nytt – denne "
 "utvidelsen kan ikke gjøre den delen for deg."
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3983,11 +4019,11 @@ msgstr ""
 "nettstedet (bare den blokken røres noen gang), basert på avmerkingsboksene "
 "ovenfor – lagre dem først, og ta dem deretter i bruk."
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr ".htaccess er oppdatert."
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

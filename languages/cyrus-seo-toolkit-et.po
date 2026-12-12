@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Estonian\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -76,7 +76,7 @@ msgstr "Tõlgin…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Midagi läks valesti."
@@ -123,7 +123,7 @@ msgstr ""
 "Tehisintellekti soovitused ja tõlked ilmuvad siia, kui WordPressi jaotises "
 "Seaded → Ühendused on tehisintellekti pakkuja ühendatud."
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "Sisu"
 
@@ -213,16 +213,16 @@ msgstr "Väljund:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Sul ei ole selleks luba."
@@ -310,7 +310,7 @@ msgstr "Postitus"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Tüüp"
 
@@ -319,7 +319,7 @@ msgid "Last updated"
 msgstr "Viimati uuendatud"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "Critical CSS"
 
@@ -463,8 +463,8 @@ msgid "Delete"
 msgstr "Kustuta"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "Seaded"
 
@@ -623,7 +623,7 @@ msgstr "Dubleeritud kirjeldused"
 msgid "No duplicates found."
 msgstr "Duplikaate ei leitud."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "Väärtus"
 
@@ -631,7 +631,7 @@ msgstr "Väärtus"
 msgid "Posts"
 msgstr "Postitused"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "Skannimine on juba käimas."
 
@@ -744,7 +744,7 @@ msgstr "Saatmisi veel pole."
 msgid "Clear history"
 msgstr "Tühjenda ajalugu"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1086,7 +1086,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "Salvestatud: teine plugin on välja lülitatud."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Kiirindekseerimine"
 
@@ -1175,7 +1175,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "Praegune võtmefail"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "ava"
 
@@ -1238,7 +1238,7 @@ msgstr "Allikas"
 msgid "URLs"
 msgstr "URL-id"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Olek"
@@ -1368,76 +1368,76 @@ msgstr "Iga kuu"
 msgid "Automatic background check"
 msgstr "Automaatne taustakontroll"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "Orbelehed"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "Orbelehti ei leitud."
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "Leht"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "Linkide tulemused"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "Katkiseid linke ega ümbersuunamisi pole veel leitud."
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "Tulemus"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "Sihtkoht / ahel"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "Lingitud lehelt"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "Allika piirkond"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "Kontrollitud"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "Sisu skannimise ettevalmistamine…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(pealkirjata)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "Linkide kontrollide ettevalmistamine…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "Mall / renderdatud element"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "Navigeerimismenüü"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "Vidin"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "Menüü"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "Rohkem kui 10 ümbersuunamist"
 
@@ -1472,7 +1472,7 @@ msgstr "Eemalda"
 msgid "No image set"
 msgstr "Pilti pole määratud"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Üldine"
@@ -1909,7 +1909,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "automaatselt deaktiveeritud: ebaturvaline muster"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Jah"
@@ -2062,64 +2062,64 @@ msgstr "Rollid salvestatud."
 msgid "Save roles"
 msgstr "Salvesta rollid"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "Saidikaardid"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "Veebihalduri kinnitus"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "WordPressi puhastus"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "Turvapäised"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "Skannin sinu avalehte ja mõnda näidislehte…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "Skannitud lehti: %d."
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "Väliseid ressursse ei leitud – pole midagi soovitada."
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "Päritolu"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "Mis sealt laaditakse"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "Lehed"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "Soovitatud vihje"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "juba sinu vihjete hulgas"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "Lisa märgitud ressursivihjetele"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2133,7 +2133,7 @@ msgstr ""
 "kindla faili (fondi) enne, kui brauser selle ise leiaks. Hoia loend lühike – "
 "käputäis hästi valitud vihjeid on parem kui palju."
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2141,31 +2141,31 @@ msgstr ""
 "HSTS preload lülitati välja: see nõuab „includeSubDomains“ ja max-age "
 "väärtust vähemalt 31536000 sekundit (üks aasta)."
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "Sisutüübid"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "Roomamine"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "Jõudlus"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "Server"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit Seaded"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "Kooseksisteerimine teise SEO-pluginaga"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2181,59 +2181,59 @@ msgstr ""
 "selle välju. Kõik muu (saidikaardid, ümbersuunamised, 404-monitor, IndexNow, "
 "linkide audit, jõudlus) töötab edasi."
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "Pealkirja/metaandmete väljund jäta"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit ise (vaikimisi)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "Eraldaja"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "Avalehe pealkirja mall"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "Avalehe kirjelduse mall"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "Sait esindab"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "Organisatsiooni"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "Isikut"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "Kohalikku ettevõtet"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "Organisatsiooni/isiku/ettevõtte nimi"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "Profiilide aadressid (üks rea kohta)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2245,32 +2245,32 @@ msgstr ""
 "kui sameAs koos allolevate kontaktandmetega, et otsingumootorid ja "
 "tehisintellekti assistendid saaksid aru, kes saidi taga on."
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "Asutaja (organisatsioonid ja ettevõtted)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "Avalik kontakt-e-post"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "Avalik kontakttelefon"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "Saidi Twitteri/X-i @kasutajanimi"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "Autorite vaikimisi Twitteri/X-i @kasutajanimi"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "Navigeerimisrada"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2282,73 +2282,73 @@ msgstr ""
 "seooptimierung_breadcrumbs() oma kujunduses. Sama rada kirjutatakse ka "
 "struktureeritud andmetesse (BreadcrumbList)."
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "Esimese elemendi silt"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 "Postituste ja toodete puhul lisa rubriik (sügavaim ja selle ülemrubriigid)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "Lingi praegune leht rajal"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "Kohaliku ettevõtte andmed"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "kasutatakse ainult siis, kui ülaltoodud „Sait esindab“ on seatud väärtusele "
 "„Kohalikku ettevõtet“."
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "Tänav ja maja"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "Linn"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "Maakond/piirkond"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "Postiindeks"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "Riik (ISO 3166-1 alpha-2, nt DE, CH, US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "Telefon"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "Hinnaklass (nt $$ või €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "Laiuskraad"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "Pikkuskraad"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2358,40 +2358,40 @@ msgstr ""
 "päevakood, tühik, seejärel HH:MM-HH:MM. Näide: „Mo,Tu,We,Th,Fr 09:00-18:00“ "
 "ja „Sa 10:00-14:00“ kahel real."
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "Lahtiolekuajad"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "%s pealkirja mall"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "%s kirjelduse mall"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr "Hoia „%s“ otsingutulemustest (noindex) ja saidikaardist väljas"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "Pealkirja mall"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "Kirjelduse mall"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2402,7 +2402,7 @@ msgstr ""
 "Search Console'ile ja Bing Webmaster Toolsile – see loetleb kõik allpool "
 "sisselülitatud saidikaardid."
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2410,11 +2410,11 @@ msgstr ""
 "Lülita välja WordPressi enda /wp-sitemap.xml (selle plugina saidikaardid "
 "asendavad seda)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "Kaasa saidikaartidesse hreflang-alternatiivid (xhtml:link)"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2430,27 +2430,27 @@ msgstr ""
 "eelistavad ühte tõeallikat kahe koha asemel, kus otsingumootorid võiksid "
 "teoreetiliselt eri meelt olla."
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "Sees"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "Saidikaart"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "Failinimi"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "Saidikaardi register"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "Jaotises Sisutüübid on määratud noindex, seega seda ei loetleta."
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2462,7 +2462,7 @@ msgstr ""
 "kokku põrkav nimi asendatakse vaikenimega. Esimesest kaugemad lehed saavad "
 "automaatselt numbri lõppu (sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2478,7 +2478,7 @@ msgstr ""
 "(Vimeo praegu ei sobi); väljalülitatuna ei kirjutata videokirjeid mitte "
 "kuhugi."
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2492,40 +2492,40 @@ msgstr ""
 "hetkel ükski ei sobi – Google Newsiga liitumine ise on eraldi taotlus."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (sisutüüp)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (taksonoomia)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "Tuvastatud keskkond"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "Paistab olevat staging/arendus"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "Paistab olevat toodang"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "Otsingumootoritele praegu indekseeritav"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "Ei – noindex (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2533,17 +2533,17 @@ msgstr ""
 "selle plugina staging-alistus ja WordPressi enda säte „Keela "
 "otsingumootoritel saidi indekseerimine“"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "selle plugina staging-alistus, ülal"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "WordPressi enda Seaded > Lugemine > „Keela otsingumootoritel saidi "
 "indekseerimine“"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2553,85 +2553,85 @@ msgstr ""
 "väljastatakse iga lehe peas. Kasuta neid välju, kui teenus lubab kinnitada "
 "HTML-sildiga."
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "Settings > Ownership verification > HTML tag (URL-prefix property)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "Settings > Claimed accounts > Claim your website > add HTML tag."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "Kood või kogu metasilt"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "Muud kinnitussildid (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2646,7 +2646,7 @@ msgstr ""
 "ei väljastata kaks korda. Kui teenus soovib hoopis skripti või faili, kasuta "
 "selle enda meetodit."
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2656,15 +2656,15 @@ msgstr ""
 "read nagu „Name: Jane Doe“ ja „Role: Editor“. Kirjuta ainult see, mida "
 "soovid avaldada; midagi ei täideta sinu eest."
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "Ava failid"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(muudatuste nägemiseks salvesta esmalt)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2674,7 +2674,7 @@ msgstr ""
 "teatega, mis soovitab sama seadet – see märkeruut on sama alistus, lihtsalt "
 "kättesaadav ilma selle teate ootamata."
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2682,27 +2682,27 @@ msgstr ""
 "Määra kogu sait noindex (staging-/arendusalistus) – alistab iga lehe kõik "
 "muud robots-seaded"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "Kohandatud robots.txt reeglid"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "Blokeeri tuntud tehisintellekti treeningroomajad"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "Luba /llms.txt (lingid pluss iga lehe metakirjeldus)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "Luba /llms-full.txt (lisaks iga lehe põhitekst)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "Kohandatud llms.txt sisu (lisatakse genereeritud loendi järele)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2710,24 +2710,24 @@ msgstr ""
 "Kohandatud llms-full.txt sisu (lisatakse genereeritud loendi järele; kui "
 "tühi, kasutatakse ülaltoodud llms.txt teksti)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr ""
 "Luba /humans.txt (lihttekstis märge inimeste ja nende taga oleva saidi kohta)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr "humans.txt tekst (kui tühi, loetletakse vaid mõned faktid saidi kohta)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "Veebihalduri kinnitus"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2736,48 +2736,48 @@ msgstr ""
 "Google'i, Bingi, Pinteresti, Yandexi, Ahrefsi ja teiste kinnituskoodid "
 "kolisid siia: %s."
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
 msgstr "Kui avaldatud lehe aadress muutub, suuna vana aadress uuele (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
 msgstr "…ja muuda vanale aadressile viivad lingid oma sisus ja menüüdes uueks"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "Keela autoriarhiivid"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "Keela kuupäevaarhiivid"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "Manuselehed"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "Suuna ümber ülempostituse juurde (soovitatav)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "Hoia ligipääsetav, kuid noindex"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "Jäta WordPressi tuuma otsustada"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2786,11 +2786,11 @@ msgstr ""
 "Kolis lehele %s – lülita see sisse, määra soovi korral oma API võti ning "
 "saada URL-e käsitsi või ühe klõpsuga seal."
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2800,11 +2800,47 @@ msgstr ""
 "tõepoolest pakub teise keele URL-e – kui ükski pole aktiivne, ei väljastata "
 "hreflang- ega x-default-silte üldse."
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "AI-assistendid"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "Vajab WordPress 6.9 või uuemat versiooni."
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"Võimaldab AI-assistentidel, mis on ühendatud platvormiga WordPress, lugeda "
+"selle saidi SEO-andmeid, näiteks pistikprogrammi MCP Adapter kaudu. "
+"Vaikimisi väljas. Iga toiming kontrollib sisselogitud kasutaja õigusi. Mida "
+"assistent loeb, saadetakse sinna ühendatud AI-teenusele."
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"Lase AI-assistentidel lugeda SEO-andmeid (pealkirjad, kirjeldused, "
+"ümbersuunamised, 404-lehed, linkide audit, pildid ilma alt-tekstita)"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...ja lase neil muuta pealkirju, kirjeldusi ja noindex-seadet, lisada "
+"ümbersuunamisi ning määrata alt-teksti"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "Ettevõtte tüüp"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2814,26 +2850,26 @@ msgstr ""
 "nimi on täpne väärtus). Vali kõige täpsem sobiv; kui ükski ei sobi, vali "
 "„Kohalik ettevõte (üldine)“."
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "WPML-i/Polylangi vaikekeel"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "Väljas"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "Alati %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Critical CSS ja mitteblokeerivad stiililehed"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2842,11 +2878,11 @@ msgstr ""
 "Kõik critical CSS-i kohta, sealhulgas muude stiililehtede mitteblokeeriv "
 "laadimine, on eraldi ekraanil: %s."
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Ressursivihjed"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2856,15 +2892,15 @@ msgstr ""
 "valikuline as=…, type=… ja crossorigin – nt allolevad kaks rida katavad "
 "tüüpilise Google Fontsi seadistuse."
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Ressursivihjed (väljastatakse <head> alguses)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "Skanni saiti soovituste leidmiseks"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2879,7 +2915,7 @@ msgstr ""
 "vihjeid lisada; midagi ei sisestata ega salvestata automaatselt."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2888,15 +2924,15 @@ msgstr ""
 "Emoji, manused, Dashicons, redaktsioonid, Heartbeat, kommentaarid ja teised "
 "„kasutamata WordPressi funktsioonide“ lülitid on nüüd omal lehel: %s."
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "Vahemälu tühjendati."
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "Kombineeri ja minimeeri stiililehed ning skriptid"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2916,15 +2952,15 @@ msgstr ""
 "oma sait privaataknas ja vaata olulised lehed läbi. Lisa mis tahes "
 "aadressile ?seo_wp_no_optimize=1, et näha seda lehte ilma selleta."
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "Kombineeri stiililehed (CSS) üheks failiks"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "Minimeeri stiililehed (eemaldab kommentaarid ja liigsed tühikud)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2932,11 +2968,11 @@ msgstr ""
 "Stiililehtede mitteblokeeriv laadimine („defer“) lülitatakse sisse ekraanil "
 "Critical CSS ja see kehtib ka kombineeritud failidele."
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "Ära puuduta kunagi neid stiililehti"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2944,11 +2980,11 @@ msgstr ""
 "Üks kirje rea kohta: handle (nt elementor-frontend) või osa faili aadressist "
 "(nt /plugins/slider/). Reaga # algavad read on kommentaarid."
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "Kombineeri skriptid (JavaScript) üheks failiks"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2956,17 +2992,17 @@ msgstr ""
 "Minimeeri skriptid (ettevaatust: eemaldab kommentaarid ja liigsed tühikud; "
 "faile, mis lõppevad .min.js, ei puudutata)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "Laadi skriptid defer-iga (need käivituvad pärast lehe parsimist)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 "Laadi sõltumatud skriptid async-iga (need käivituvad kohe, kui on laaditud)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2982,12 +3018,12 @@ msgstr ""
 "Kui miski lakkab töötamast, lisa skripti handle loendisse või lülita valik "
 "välja."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "Ära puuduta kunagi neid skripte"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2996,11 +3032,11 @@ msgstr ""
 "Genereeritud failid: %1$s (%2$s). Need ehitatakse automaatselt uuesti, kui "
 "fail muutub, ja eemaldatakse, kui kujundus või plugin muutub."
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "Tühjenda vahemälu kohe"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -3012,19 +3048,19 @@ msgstr ""
 "lülitid on vaikimisi väljas – lülita sisse ainult see, millest sinu sait "
 "tõepoolest loobub, ja loe esmalt märkust „vajalik ainult siis, kui“."
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "Lehe lähtekood (<head> ja päised)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "Nähtamatu praht, mida roomajad ja külastajad kunagi ei vaja."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "Eemalda WordPressi versioon (generator-silt)"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -3032,11 +3068,11 @@ msgstr ""
 "Eemaldamine on kahjutu. Versioon võib endiselt lekkida „?ver=“ ressursi-URL-"
 "ide kaudu, kui sa neid allpool samuti ei eemalda."
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "Eemalda ka pluginate ja kujunduste generator-sildid"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -3046,11 +3082,11 @@ msgstr ""
 "Kiti, lehekujundajate või poepluginate omad, nii et leht ei loetle enam, "
 "milliseid tööriistu ja versioone ta kasutab."
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "Eemalda RSD (Really Simple Discovery) link"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -3058,11 +3094,11 @@ msgstr ""
 "Vajalik ainult siis, kui avaldad vana töölauablogikliendi või XML-RPC-põhise "
 "tööriistaga."
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "Eemalda wlwmanifest (Windows Live Writer) link"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -3070,31 +3106,31 @@ msgstr ""
 "Windows Live Writer on lõpetatud; praktiliselt pole juhtumit, kus seda veel "
 "vaja oleks."
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "Eemalda lühilink (<head> silt ja Link-päis)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "Vajalik ainult siis, kui sina või mõni tööriist toetub postituste lühikesele "
 "URL-ile „?p=123“."
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "Eemalda rel=\"prev\"/\"next\" lingid naaberpostitustele"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "Otsingumootorid ja brauserid ei kasuta neid tavaliste postituste puhul enam."
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "Eemalda RSS-voo automaatse tuvastamise lingid"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3102,11 +3138,11 @@ msgstr ""
 "Vajalik ainult siis, kui külastajad tellivad sisu, kleepides saidi aadressi "
 "voolugejasse; vood ise töötavad edasi."
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "Eemalda REST API tuvastuslingid (<head> ja HTTP-päised)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3114,21 +3150,21 @@ msgstr ""
 "Vajalik ainult siis, kui rakendus või tööriist leiab sinu REST API "
 "tuvastamise teel; API ise jääb kättesaadavaks."
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "Eemalda X-Pingback-päis"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr ""
 "Vajalik ainult siis, kui teised blogid peaksid saama sulle pingbacke saata."
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr "Keela manused (oEmbed tuvastus, oEmbed JSON-lõpp-punkt ja wp-embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3137,25 +3173,25 @@ msgstr ""
 "eelvaatekaartidena või kleebid redaktorisse linke oma postitustele ja ootad "
 "kaarti."
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "Eemalda vidina „Viimased kommentaarid“ inline-stiil"
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "Oluline ainult siis, kui kasutad seda vidinat ja tugined selle vaikimisi "
 "vahedele."
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "Igal lehel laaditavad skriptid ja stiilid"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "Keela emoji skriptid ja stiilid"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3163,11 +3199,11 @@ msgstr ""
 "Tänapäevased brauserid joonistavad emojid ise; ainult väga vanad brauserid "
 "kaotavad emoji pildid."
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "Keela Dashicons mittesisselogitud külastajatele"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3175,11 +3211,11 @@ msgstr ""
 "Vajalik ainult siis, kui sinu kujundus või plugin kuvab avalikul saidil "
 "Dashiconsi ikoone."
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr "Eemalda plokiredaktori esikülje stiililehed (wp-block-library)"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3188,11 +3224,11 @@ msgstr ""
 "Plokkkujundused ja plokkidega ehitatud lehed vajavad neid stiile – testi "
 "enne sisselülitamist."
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "Eemalda inline-„globaalsed stiilid“ ja SVG duotone-filtrid"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3200,11 +3236,11 @@ msgstr ""
 "Ainult klassikaliste kujunduste jaoks ilma theme.json-ita. Plokkkujundused "
 "ehitavad kogu oma välimuse nendest stiilidest – jäta seal välja."
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "Eemalda jQuery Migrate"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3214,11 +3250,11 @@ msgstr ""
 "funktsioone, mis on praegusest jQuery'st eemaldatud. Kui lehel miski läheb "
 "katki, lülita see tagasi välja."
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "Eemalda skriptide ja stiilide URL-idest „?ver=“"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3228,11 +3264,11 @@ msgstr ""
 "brauserid ei laadi faili pärast plugina või kujunduse uuendust enam "
 "automaatselt uuesti alla – tühjenda pärast uuendusi oma vahemälu."
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "Blokeeri Google Mapsi skriptide laadimine"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3240,15 +3276,15 @@ msgstr ""
 "Vajalik ainult siis, kui kujundus või plugin kuvab Google'i kaarti. Kasuta "
 "seda, kui plugin laadib Maps API-t lehtedel, millel kaarti pole."
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "Pildid"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "Ära lingi lisatud pilte nende manuselehele"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3256,21 +3292,21 @@ msgstr ""
 "Takistab sisus olevate piltide linkimist õhukesele manuselehele. Vajalik "
 "ainult siis, kui tahad tõesti, et külastajad manuselehtedele jõuaksid."
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "Funktsioonid ja lõpp-punktid"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "Liidesed, mille WordPress vaikimisi avab; mitu neist on levinud ründesihid."
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "Keela XML-RPC"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3278,11 +3314,11 @@ msgstr ""
 "Vajalik ainult Jetpacki, mõne vana mobiili-/töölaua avaldamisrakenduse ja "
 "pingbackide jaoks."
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "Keela enda pingbackid"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3290,22 +3326,22 @@ msgstr ""
 "Oma postitustele linkimine ei pingi neid enam. Harva on põhjust neid pingi "
 "soovida."
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "Keela RSS-vood täielikult (külastajad saavad selle asemel teate)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "Vajalik ainult siis, kui soovid, et inimesed või koondajad sinu sisu tellida "
 "saaksid."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "Piira REST API sisselogitud kasutajatega"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3319,11 +3355,11 @@ msgstr ""
 "server tagasikutsed, mis logivad sisse WordPressi sessiooni asemel omaenda "
 "saladusega; loetle need allpool."
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "Avatuks jäävad marsruudid"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3337,11 +3373,11 @@ msgstr ""
 "loetletud marsruudid; kõik muu jääb lukku. Jäta tühjaks, kui sellel saidil "
 "ei kutsuta midagi väljastpoolt."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "Keela rakenduse paroolid"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3350,13 +3386,13 @@ msgstr ""
 "sse sisse rakenduse parooliga (nt headless esikülg või "
 "automatiseerimistööriist)."
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 "Blokeeri kasutajanimede loendamine (?author=1 ja avalik REST-kasutajate "
 "loend)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3364,11 +3400,11 @@ msgstr ""
 "Vajalik ainult siis, kui esikülg või rakendus loeb autoriandmeid avalikust "
 "REST API-st. Autoriarhiivi lehed töötavad edasi oma tavaliste URL-idega."
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "Näita ühte neutraalset sisselogimisviga"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3376,11 +3412,11 @@ msgstr ""
 "Asendab „tundmatu kasutajanimi“ / „vale parool“ ühe teatega, et "
 "sisselogimisvorm ei paljastaks, millised kasutajanimed on olemas."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "Kommentaarid"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3388,7 +3424,7 @@ msgstr ""
 "Keela kommentaarid kogu saidil (sulgeb kommentaarid ja pingid, peidab "
 "administraatori menüü Kommentaarid)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3396,12 +3432,12 @@ msgstr ""
 "Vajalik ainult siis, kui sinu saidil on arutelu. Olemasolevad kommentaarid "
 "jäävad andmebaasi."
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr ""
 "Näita kommentaaride autorite nimesid lihttekstina, ilma lingita nende URL-ile"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3409,15 +3445,15 @@ msgstr ""
 "Võtab ära peamise stiimuli linkide rämpskommentaaride jaoks; kommenteerijate "
 "lingid on kasulikud ainult väga avatud kogukonnablogis."
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "Andmebaasi ja administraatori koormus"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "Säilitatavad postituse redaktsioonid"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3426,36 +3462,36 @@ msgstr ""
 "redaktsioonid täielikult – tee seda ainult siis, kui keegi ei vaja kunagi "
 "muudatuse tagasivõtmist."
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "Automaatsalvestuse intervall (sekundites)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "Jäta tühjaks WordPressi enda vaikimisi väärtuse jaoks (60 sekundit)."
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "Jäta nii nagu on"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "Keela kõikjal wp-adminis peale postituse redaktori"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "Keela avalikul saidil"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "Keela kõikjal"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3467,11 +3503,11 @@ msgstr ""
 "mujal väljalülitamine säästab serveri koormust, seal ka väljalülitamine "
 "tähendab, et kahe inimese sama postitust muutes lukuhoiatust ei kuvata."
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Heartbeat'i sagedus (sekundites)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3479,12 +3515,12 @@ msgstr ""
 "Jäta tühjaks WordPressi enda vaikimisi väärtuse jaoks. Eiratakse, kui "
 "Heartbeat on ülal täielikult keelatud."
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr "Eemalda töölaualt WordPressi uudiste, sündmuste ja kiirkavandi kastid"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3492,15 +3528,15 @@ msgstr ""
 "Mõjutab ainult administraatori töölauda; kastid laadivad välist sisu iga "
 "töölaua külastuse ajal."
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "Keela ostukorvi fragmendid (päring wc-ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3508,7 +3544,7 @@ msgstr ""
 "Vajalik ainult siis, kui minikorv või ostukorvi loendur peab igal lehel ilma "
 "uuesti laadimata reaalajas uuenema."
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3516,7 +3552,7 @@ msgstr ""
 "Laadi WooCommerce'i skripte/stiile ainult poe-, ostukorvi-, kassa- ja konto "
 "lehtedel"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3524,7 +3560,7 @@ msgstr ""
 "Vajalik ainult siis, kui kasutad WooCommerce'i plokke või lühikoode (nt "
 "nupud „Lisa ostukorvi“) teistel lehtedel."
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3536,11 +3572,11 @@ msgstr ""
 "päiseid kohe“, et näha, mida sinu sait tegelikult saadab – sealhulgas kaks "
 "korda saadetud päiseid, sest turvaplugin või veebiserver saadab samu."
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "Saada X-Content-Type-Options: nosniff"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3548,16 +3584,16 @@ msgstr ""
 "Takistab brauseritel faili tüübi arvamist deklareeritud Content-Type'i "
 "vastu. Ohutu lubada praktiliselt igal saidil."
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "Saada Referrer-Policy päis"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "Poliitika"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3570,19 +3606,19 @@ msgstr ""
 "vajavad saitidevahelistel linkidel täielikku aadressi, võivad vajada "
 "leebemat väärtust."
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "Saada X-Frame-Options päis"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (soovitatav)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3592,11 +3628,11 @@ msgstr ""
 "blokeerib igasuguse raamimise, mis peatab ka sinu enda lehekujundaja või "
 "kohandaja eelvaate töötamise esiküljel."
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "Saada Permissions-Policy päis"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3606,15 +3642,15 @@ msgstr ""
 "välja geolokatsioon, kaamera ja mikrofon – eemalda kirje, kui sinu sait seda "
 "kasutab (nt poeotsija vajab geolokatsiooni)."
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "Saada Strict-Transport-Security päis (saadetakse ainult HTTPS-i kaudu)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (sekundites)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3622,11 +3658,11 @@ msgstr ""
 "Kui kaua brauserid mäletavad kasutada ainult HTTPS-i. 31536000 = üks aasta "
 "(soovitatav, kui HTTPS töötab kõikjal)."
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "Kaasa alamdomeenid (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3634,11 +3670,11 @@ msgstr ""
 "Rakendab HSTS-i igale alamdomeenile. Luba ainult siis, kui iga alamdomeen "
 "serveerib HTTPS-i."
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "Luba eellaadimine (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3651,7 +3687,7 @@ msgstr ""
 "HSTS-i vahemälus kogu max-age'i vältel, seega veendu esmalt, et HTTPS töötab "
 "kogu saidil."
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3659,11 +3695,11 @@ msgstr ""
 "Saada Content-Security-Policy päis (ainult avalikud lehed, mitte kunagi wp-"
 "admin ega sisselogimiskuva)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "Ainult aruandlusrežiim (soovitatav häälestamise ajal)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3673,7 +3709,7 @@ msgstr ""
 "arendajakonsooli ega blokeeri midagi. Lülita välja, kui oled veendunud, et "
 "sinu saidil ei teatata millestki."
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3686,11 +3722,11 @@ msgstr ""
 "font-src jaoks Google Fontsi puhul või oma analüütika- ja videoteenuse "
 "pakkujad."
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "Staatilised failid (CSS, JavaScript, pildid, fondid)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3704,23 +3740,23 @@ msgstr ""
 "ülaltoodud päised (välja arvatud Content-Security-Policy, mis reguleerib "
 "ainult lehti) ka nende failidega."
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "Saada ülaltoodud päised ka staatiliste failidega"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr "See nõuab veebiserveri seadistamist. Salvesta esmalt märkeruut."
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "Kontrolli päiseid kohe"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "Avaleht"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3734,35 +3770,35 @@ msgstr ""
 "saadetavaks ainult ühte kahest CSP-reast; staatilised failid ei saa sellelt "
 "pluginalt kunagi CSP-d."
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "Stiilileht (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "Skript (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "Pilt (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "Päis"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "Saadetud väärtus"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "saadetud, nagu seadistatud"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "saadetud mitu korda – ka mõni teine plugin või server saadab seda"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3770,24 +3806,24 @@ msgstr ""
 "saabub seadistatust erineva väärtusega – CDN, puhverserver või veebiserver "
 "asendab selle"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr "seadistatud, kuid ei saabu – vahemälu või server eemaldab selle"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "saadetud, kuid mitte selle plugina poolt (teine plugin, server või CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "seadistamata, ei saadeta"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "Päised staatilistele failidele"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3795,7 +3831,7 @@ msgstr ""
 "Välja lülitatud. Märgi „Saada ülaltoodud päised ka staatiliste failidega“, "
 "salvesta ning CSS-i, JavaScripti, WebP ja muude failide reeglid ilmuvad siia."
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3804,7 +3840,7 @@ msgstr ""
 "failidega midagi saata."
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3815,11 +3851,11 @@ msgstr ""
 "jaotisest „Rakenda .htaccessi“ koos tihendus- ja vahemäluga reeglitega. "
 "Vajab moodulit mod_headers, mis on enamikul majutusteenustel olemas."
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "vahekaardi Server"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3832,48 +3868,48 @@ msgstr ""
 "Pane tähele, et nginx jätab ümbritseva ploki päised maha asukohas, millel on "
 "oma add_header, seega korda seal kõiki teisi (näiteks Cache-Control)."
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "Ümbersuunamised ja URL-ide normaliseerimine"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "Suuna HTTP ümber HTTPS-ile"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ ilma WWW-ta"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "Suuna ümber www.-le"
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Suuna ümber paljale domeenile (ilma www-ta)"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "Lõpu kaldkriips"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "Nõua lõpu kaldkriipsu"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "Eemalda lõpu kaldkriips"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Ühenda URL-i teel korduvad kaldkriipsud"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "Vastusepäised"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3883,29 +3919,29 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS ja Content-Security-Policy on seadistatud omal lehel: %s."
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Saada Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "Lubatud päritolu"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "nt https://example.com – tühjaks jäetuna ei saadeta CORS-päist üldse"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "Luba WebP, AVIF, WOFF/WOFF2 ja JSON-failide üleslaadimine"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, brauseri vahemälu, otselinkimise kaitse ja kataloogide "
 "sirvimine"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3913,32 +3949,32 @@ msgstr ""
 "need vajavad tegelikku veebiserveri seadistust, mitte ainult PHP haaki – "
 "vaata nupu Salvesta alt, kuidas neid rakendatakse."
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Gzip-tihendus"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli-tihendus (mõjub ainult siis, kui server seda toetab)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr ""
 "Brauseri vahemälu (Expires / Cache-Control) staatilistele ressurssidele"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "Piltide otselinkimise kaitse"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Keela kataloogide sirvimine (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr "Rakenda .htaccessi"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3950,7 +3986,7 @@ msgstr ""
 "oma serveri enda seadistusse ja laadi see uuesti – seda osa see plugin sinu "
 "eest teha ei saa."
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3960,11 +3996,11 @@ msgstr ""
 "(puudutatakse ainult seda plokki), kasutades ülaltoodud märkeruute – "
 "salvesta need esmalt, seejärel rakenda."
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr ".htaccess uuendatud."
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

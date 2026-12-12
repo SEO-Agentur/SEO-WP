@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Hungarian\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -76,7 +76,7 @@ msgstr "Fordítás…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "Valami hiba történt."
@@ -122,7 +122,7 @@ msgstr ""
 "Az AI-javaslatok és -fordítások itt jelennek meg, amint a WordPress "
 "Beállítások → Connectors menüpontjában csatlakoztatva van egy AI-szolgáltató."
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "Tartalom"
 
@@ -212,16 +212,16 @@ msgstr "Kimenet:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "Ehhez nincs jogosultságod."
@@ -309,7 +309,7 @@ msgstr "Bejegyzés"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "Típus"
 
@@ -318,7 +318,7 @@ msgid "Last updated"
 msgstr "Utoljára frissítve"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "Kritikus CSS"
 
@@ -463,8 +463,8 @@ msgid "Delete"
 msgstr "Törlés"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "Beállítások"
 
@@ -624,7 +624,7 @@ msgstr "Duplikált leírások"
 msgid "No duplicates found."
 msgstr "Nem találhatók duplikátumok."
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "Érték"
 
@@ -632,7 +632,7 @@ msgstr "Érték"
 msgid "Posts"
 msgstr "Bejegyzések"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "Egy vizsgálat már folyamatban van."
 
@@ -747,7 +747,7 @@ msgstr "Még nincs beküldés."
 msgid "Clear history"
 msgstr "Előzmények törlése"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1097,7 +1097,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "Mentve: a másik bővítmény ki van kapcsolva."
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Azonnali indexelés"
 
@@ -1187,7 +1187,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "Jelenlegi kulcsfájl"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "megnyitás"
 
@@ -1250,7 +1250,7 @@ msgstr "Forrás"
 msgid "URLs"
 msgstr "URL-ek"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "Állapot"
@@ -1381,76 +1381,76 @@ msgstr "Havonta"
 msgid "Automatic background check"
 msgstr "Automatikus háttérellenőrzés"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "Árva oldalak"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "Nem találhatók árva oldalak."
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "Oldal"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "Hivatkozási találatok"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "Még nem találhatók hibás hivatkozások vagy átirányítások."
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "Találat"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "Cél / lánc"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "Hivatkozik rá"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "Forrásterület"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "Ellenőrizve"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "Tartalomvizsgálat előkészítése…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(nincs cím)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "Hivatkozás-ellenőrzések előkészítése…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "Sablon / renderelt elem"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "Navigációs menü"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "Widget"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "Menü"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "Több mint 10 átirányítás"
 
@@ -1485,7 +1485,7 @@ msgstr "Eltávolítás"
 msgid "No image set"
 msgstr "Nincs kép beállítva"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "Általános"
@@ -1923,7 +1923,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "automatikusan deaktiválva: nem biztonságos minta"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "Igen"
@@ -2077,64 +2077,64 @@ msgstr "A szerepkörök mentve."
 msgid "Save roles"
 msgstr "Szerepkörök mentése"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "Webhelytérképek"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "Webmester-ellenőrzés"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "WordPress-tisztítás"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "Biztonsági fejlécek"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "A kezdőoldal és néhány mintaoldal vizsgálata…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "%d oldal vizsgálva."
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "Nem találhatók külső erőforrások – nincs mit javasolni."
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "Eredet"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "Mi töltődik be belőle"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "Oldalak"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "Javasolt tipp"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "már szerepel a tippjeid között"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "Kijelöltek hozzáadása az Erőforrás-tippekhez"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2149,7 +2149,7 @@ msgstr ""
 "megtalálná. Tartsd rövidre a listát – néhány jól megválasztott tipp többet "
 "ér, mint sok."
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2157,31 +2157,31 @@ msgstr ""
 "A HSTS preload ki lett kapcsolva: az „includeSubDomains” értéket és legalább "
 "31536000 másodperces (egy év) max-age értéket igényel."
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "Tartalomtípusok"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "Bejárás"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "Teljesítmény"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "Szerver"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit Beállítások"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "Együttélés másik SEO-bővítménnyel"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2198,59 +2198,59 @@ msgstr ""
 "(webhelytérképek, átirányítások, 404-figyelő, IndexNow, Hivatkozás-"
 "ellenőrzés, teljesítmény) tovább működik."
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "A cím/meta kiírását bízd erre"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Maga a Cyrus SEO Toolkit (alapértelmezett)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "Elválasztó"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "Kezdőlap címsablonja"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "Kezdőlap leírássablonja"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "A webhely képviseli"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "Egy szervezetet"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "Egy személyt"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "Egy helyi vállalkozást"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "Szervezet/személy/vállalkozás neve"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "Profilcímek (soronként egy)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2262,32 +2262,32 @@ msgstr ""
 "kerülnek a strukturált adatokba, hogy a keresőmotorok és az AI-asszisztensek "
 "tudják, ki áll a webhely mögött."
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "Alapító (szervezetek és vállalkozások)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "Nyilvános kapcsolati e-mail-cím"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "Nyilvános kapcsolati telefonszám"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "A webhely Twitter/X @felhasználóneve"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "A szerzők alapértelmezett Twitter/X @felhasználóneve"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "Morzsamenü"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2299,74 +2299,74 @@ msgstr ""
 "seooptimierung_breadcrumbs() függvénnyel jelenítheted meg. Ugyanez az "
 "útvonal bekerül a strukturált adatokba is (BreadcrumbList)."
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "Az első morzsa felirata"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr ""
 "Bejegyzéseknél és termékeknél a kategória szerepeljen (a legmélyebb és a "
 "szülői)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "Az aktuális oldal hivatkozásként szerepeljen az útvonalban"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "Helyi vállalkozás adatai"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "csak akkor használatos, ha a fenti „A webhely képviseli” beállítás értéke "
 "„Egy helyi vállalkozást”."
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "Utca, házszám"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "Város"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "Állam/régió"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "Irányítószám"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "Ország (ISO 3166-1 alpha-2, pl. HU, DE, AT)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "Telefonszám"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "Árkategória (pl. $$ vagy €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "Szélességi fok"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "Hosszúsági fok"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2376,42 +2376,42 @@ msgstr ""
 "egy szóköz, majd HH:MM-HH:MM. Példa: „Mo,Tu,We,Th,Fr 09:00-18:00” és „Sa "
 "10:00-14:00” két sorban."
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "Nyitvatartás"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "%s címsablonja"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "%s leírássablonja"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr ""
 "A(z) „%s” tartalom ne jelenjen meg a keresési találatokban (noindex) és a "
 "webhelytérképen"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "Címsablon"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "Leírássablon"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2422,7 +2422,7 @@ msgstr ""
 "Google Search Console-nak és a Bing Webmaster Toolsnak – az alább bekapcsolt "
 "összes webhelytérképet felsorolja."
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
@@ -2430,11 +2430,11 @@ msgstr ""
 "A WordPress core saját /wp-sitemap.xml fájljának letiltása (a bővítmény "
 "webhelytérképei helyettesítik)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "hreflang alternatívák (xhtml:link) felvétele a webhelytérképekbe"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2451,28 +2451,28 @@ msgstr ""
 "hiteles forrást részesítenek előnyben két olyan hely helyett, ahol a "
 "keresőmotorok elvileg eltérő adatot találhatnának."
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "Be"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "Webhelytérkép"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "Fájlnév"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "Webhelytérkép-index"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr ""
 "A Tartalomtípusok alatt noindexre van állítva, ezért nem szerepel a listán."
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2484,7 +2484,7 @@ msgstr ""
 "másik webhelytérképpel ütköző nevet az alapértelmezett vált fel. Az első "
 "után következő oldalak automatikusan sorszámot kapnak (sitemap_posts_2.xml)."
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2500,7 +2500,7 @@ msgstr ""
 "YouTube-beágyazásokat sorolja fel, de csak valódi bélyegképpel (a Vimeo "
 "jelenleg nem felel meg); kikapcsolva sehol nem íródnak videóbejegyzések."
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2515,40 +2515,40 @@ msgstr ""
 "jelentkezés szükséges."
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (tartalomtípus)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (taxonómia)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "Felismert környezet"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "Tesztkörnyezetnek (staging/fejlesztői) tűnik"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "Éles környezetnek tűnik"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "Jelenleg indexelhető a keresőmotorok számára"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "Nem – noindex (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2556,17 +2556,17 @@ msgstr ""
 "a bővítmény tesztkörnyezeti felülbírálása és a WordPress saját „Kérd a "
 "keresőmotoroktól, hogy ne indexeljék ezt a webhelyet” beállítása"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "a bővítmény fenti tesztkörnyezeti felülbírálása"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr ""
 "a WordPress saját Beállítások > Olvasás > „Kérd a keresőmotoroktól, hogy ne "
 "indexeljék ezt a webhelyet” beállítása"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2576,85 +2576,85 @@ msgstr ""
 "címke minden oldal fejlécébe kiíródik. Akkor használd ezeket a mezőket, ha a "
 "szolgáltatás HTML-címkével engedi az ellenőrzést."
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "Settings > Ownership verification > HTML tag (URL-prefix property)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "Settings > Claimed accounts > Claim your website > add HTML tag."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "Kód vagy a teljes meta címke"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "További ellenőrző címkék (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2669,7 +2669,7 @@ msgstr ""
 "címke nem íródik ki kétszer. Ha egy szolgáltatás inkább szkriptet vagy fájlt "
 "kér, használd annak saját módszerét."
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2679,15 +2679,15 @@ msgstr ""
 "mint „Name: Jane Doe” és „Role: Editor”. Csak azt írd le, amit közzé "
 "szeretnél tenni; semmi sem töltődik ki helyetted."
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "Fájlok megnyitása"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(a módosítások megtekintéséhez előbb mentsd)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2698,7 +2698,7 @@ msgstr ""
 "beállítást javasolja – ez a jelölőnégyzet ugyanaz a felülbírálás, csak az "
 "értesítésre várakozás nélkül elérhető."
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2706,27 +2706,27 @@ msgstr ""
 "A teljes webhely noindex (tesztkörnyezeti/fejlesztői felülbírálás) – minden "
 "oldalon felülír minden más robots-beállítást"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "Egyéni robots.txt szabályok"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "Ismert AI-tanítási bejárók blokkolása"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "/llms.txt engedélyezése (hivatkozások és az oldalak meta leírása)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "/llms-full.txt engedélyezése (az oldalak törzsszövegét is tartalmazza)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "Egyéni llms.txt tartalom (a létrehozott lista után fűzve)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2734,7 +2734,7 @@ msgstr ""
 "Egyéni llms-full.txt tartalom (a létrehozott lista után fűzve; ha üres, a "
 "fenti llms.txt szöveg kerül felhasználásra)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
@@ -2742,17 +2742,17 @@ msgstr ""
 "/humans.txt engedélyezése (egyszerű szöveges jegyzet a webhely mögött álló "
 "emberekről)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr "A humans.txt szövege (ha üres, csak néhány tény szerepel a webhelyről)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "Webmester-ellenőrzés"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2761,7 +2761,7 @@ msgstr ""
 "A Google, a Bing, a Pinterest, a Yandex, az Ahrefs és mások ellenőrző kódjai "
 "ide költöztek: %s."
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
@@ -2769,7 +2769,7 @@ msgstr ""
 "Ha egy közzétett oldal címe megváltozik, a régi cím átirányítása az újra "
 "(301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
@@ -2777,36 +2777,36 @@ msgstr ""
 "…és a tartalmaidban és menüidben a régi címre mutató hivatkozások átírása az "
 "újra"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "Szerzői archívumok letiltása"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "Dátumarchívumok letiltása"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "Mellékletoldalak"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "Átirányítás a szülő bejegyzésre (ajánlott)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "Maradjanak elérhetők, de noindex legyen rajtuk"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "A WordPress core-ra bízás"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2815,11 +2815,11 @@ msgstr ""
 "Átkerült a(z) %s oldalra – ott engedélyezheted, megadhatsz egyéni API-"
 "kulcsot, és kézzel vagy egy kattintással küldhetsz be URL-eket."
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2829,11 +2829,50 @@ msgstr ""
 "(pl. slim-hreflang) ténylegesen alternatív nyelvű URL-eket biztosít – ha "
 "egyik sem aktív, egyáltalán nem íródnak ki hreflang vagy x-default címkék."
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "MI-asszisztensek"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "WordPress 6.9 vagy újabb szükséges."
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"Lehetővé teszi, hogy a WordPresshez csatlakoztatott MI-asszisztensek "
+"olvassák az oldal SEO-adatait, például az MCP Adapter bővítményen keresztül. "
+"Alapértelmezés szerint ki van kapcsolva. Minden művelet ellenőrzi a "
+"bejelentkezett felhasználó jogosultságait. Amit egy asszisztens elolvas, azt "
+"az ott csatlakoztatott MI-szolgáltatásnak küldi el a rendszer."
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"Engedd, hogy az MI-asszisztensek olvassák az SEO-adatokat (címek, leírások, "
+"átirányítások, 404-es oldalak, hivatkozás-ellenőrzés, alternatív szöveg "
+"nélküli képek)"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...és engedd meg nekik, hogy módosítsák a címeket, a leírásokat és a "
+"noindexet, átirányításokat adjanak hozzá, és alternatív szöveget állítsanak "
+"be"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "Vállalkozás típusa"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2843,26 +2882,26 @@ msgstr ""
 "érték). Válaszd a legpontosabb megfelelőt; ha egyik sem illik, a „Helyi "
 "vállalkozás (általános)” értéket."
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "A WPML/Polylang alapértelmezett nyelve"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "Ki"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "Mindig %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Kritikus CSS és nem blokkoló stíluslapok"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2871,11 +2910,11 @@ msgstr ""
 "A kritikus CSS-sel kapcsolatos minden, beleértve a többi stíluslap nem "
 "blokkoló betöltését is, a saját képernyőjén található: %s."
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Erőforrás-tippek"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2885,15 +2924,15 @@ msgstr ""
 "valamint opcionális as=…, type=… és crossorigin – pl. az alábbi két sor egy "
 "tipikus Google Fonts-beállítást fed le."
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Erőforrás-tippek (a <head> elején kiírva)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "Webhely vizsgálata javaslatokért"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2909,7 +2948,7 @@ msgstr ""
 "kerül be vagy mentésre automatikusan."
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2919,15 +2958,15 @@ msgstr ""
 "hozzászólások és a többi „nem használt WordPress-funkció” kapcsoló mostantól "
 "saját oldalon található: %s."
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "A gyorsítótár kiürítve."
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "Stíluslapok és szkriptek összevonása és minifikálása"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2948,17 +2987,17 @@ msgstr ""
 "ablakban, és nézd végig a fontos oldalakat. Egy oldal ezek nélküli "
 "megtekintéséhez fűzd hozzá bármely címhez: ?seo_wp_no_optimize=1."
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "Stíluslapok (CSS) összevonása egyetlen fájlba"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr ""
 "Stíluslapok minifikálása (eltávolítja a megjegyzéseket és a felesleges "
 "szóközöket)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2966,11 +3005,11 @@ msgstr ""
 "A stíluslapok nem blokkoló („defer”) betöltése a Kritikus CSS képernyőn "
 "kapcsolható be, és az összevont fájlokra is vonatkozik."
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "Ezek a stíluslapok mindig érintetlenek maradnak"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2979,11 +3018,11 @@ msgstr ""
 "a fájlcím egy része (pl. /plugins/slider/). A #-tel kezdődő sorok "
 "megjegyzések."
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "Szkriptek (JavaScript) összevonása egyetlen fájlba"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2991,19 +3030,19 @@ msgstr ""
 "Szkriptek minifikálása (vigyázat: eltávolítja a megjegyzéseket és a "
 "felesleges szóközöket; a .min.js végű fájlok változatlanok maradnak)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr ""
 "Szkriptek betöltése defer attribútummal (az oldal értelmezése után futnak le)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr ""
 "Független szkriptek betöltése async attribútummal (betöltődésük után azonnal "
 "lefutnak)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -3019,12 +3058,12 @@ msgstr ""
 "meg nem változtatod a listát. Ha valami nem működik tovább, add hozzá a "
 "szkript azonosítóját (handle) a listához, vagy kapcsold ki a beállítást."
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "Ezek a szkriptek mindig érintetlenek maradnak"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -3033,11 +3072,11 @@ msgstr ""
 "Létrehozott fájlok: %1$s (%2$s). Fájlváltozáskor automatikusan újraépülnek, "
 "a téma vagy egy bővítmény megváltozásakor pedig törlődnek."
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "Gyorsítótár ürítése most"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -3050,21 +3089,21 @@ msgstr ""
 "azt kapcsold be, amire a webhelyednek valóban nincs szüksége, és előbb "
 "olvasd el a „csak akkor szükséges, ha” megjegyzést."
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "Oldalforrás (<head> és fejlécek)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr ""
 "Láthatatlan felesleg, amelyre sem a bejárók, sem a látogatók nem tartanak "
 "igényt."
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "A WordPress-verzió eltávolítása (generator címke)"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -3072,11 +3111,11 @@ msgstr ""
 "Eltávolítása ártalmatlan. A verzió a „?ver=” erőforrás-URL-eken keresztül "
 "továbbra is kiszivároghat, hacsak azokat is nem távolítod el lent."
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "A bővítmények és témák generator címkéinek eltávolítása is"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -3086,11 +3125,11 @@ msgstr ""
 "a Site Kit, az oldalszerkesztők vagy a webáruház-bővítmények címkéit, így az "
 "oldal már nem sorolja fel, milyen eszközöket és verziókat használ."
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "Az RSD (Really Simple Discovery) hivatkozás eltávolítása"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -3098,11 +3137,11 @@ msgstr ""
 "Csak akkor szükséges, ha régi asztali blogkliensből vagy XML-RPC-alapú "
 "eszközből teszel közzé."
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "A wlwmanifest (Windows Live Writer) hivatkozás eltávolítása"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
@@ -3110,35 +3149,35 @@ msgstr ""
 "A Windows Live Writer megszűnt; gyakorlatilag nincs olyan eset, amikor erre "
 "még szükség lenne."
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "A shortlink eltávolítása (<head> címke és Link fejléc)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "Csak akkor szükséges, ha te vagy egy eszköz a bejegyzések „?p=123” rövid URL-"
 "jére támaszkodik."
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr ""
 "A szomszédos bejegyzésekre mutató rel=\"prev\"/\"next\" hivatkozások "
 "eltávolítása"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr ""
 "A keresőmotorok és a böngészők már nem használják ezeket a hagyományos "
 "bejegyzésekhez."
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr ""
 "Az RSS-hírcsatorna automatikus felderítési hivatkozásainak eltávolítása"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3146,12 +3185,12 @@ msgstr ""
 "Csak akkor szükséges, ha a látogatók úgy iratkoznak fel, hogy a webhelyed "
 "címét beillesztik egy hírolvasóba; maguk a hírcsatornák továbbra is működnek."
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr ""
 "A REST API felderítési hivatkozásainak eltávolítása (<head> és HTTP-fejlécek)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3159,24 +3198,24 @@ msgstr ""
 "Csak akkor szükséges, ha egy alkalmazás vagy eszköz felderítéssel találja "
 "meg a REST API-t; maga az API továbbra is elérhető marad."
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "Az X-Pingback fejléc eltávolítása"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr ""
 "Csak akkor szükséges, ha azt szeretnéd, hogy más blogok pingbackeket "
 "küldhessenek neked."
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr ""
 "Beágyazások letiltása (oEmbed-felderítés, az oEmbed JSON végpont és a wp-"
 "embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3185,25 +3224,25 @@ msgstr ""
 "bejegyzéseidet, vagy a saját bejegyzéseidre mutató hivatkozásokat illesztesz "
 "be a szerkesztőbe, és kártyát vársz."
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "A „Legutóbbi hozzászólások” widget beágyazott stílusának eltávolítása"
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "Csak akkor számít, ha használod ezt a widgetet, és az alapértelmezett "
 "térközeire támaszkodsz."
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "Minden oldalon betöltődő szkriptek és stílusok"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "Az emoji szkriptek és stílusok letiltása"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3211,11 +3250,11 @@ msgstr ""
 "A modern böngészők natívan rajzolják az emojikat; csak a nagyon régi "
 "böngészők veszítik el az emoji képeket."
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "A Dashicons letiltása a nem bejelentkezett látogatók számára"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
@@ -3223,12 +3262,12 @@ msgstr ""
 "Csak akkor szükséges, ha a témád vagy egy bővítmény Dashicons ikonokat "
 "jelenít meg a nyilvános webhelyen."
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr ""
 "A blokkszerkesztő előoldali stíluslapjainak (wp-block-library) eltávolítása"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3237,11 +3276,11 @@ msgstr ""
 "blokkstílusokat. A blokktémák és a blokkokkal épített oldalak igénylik "
 "ezeket a stílusokat – bekapcsolás előtt tesztelj."
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "A beágyazott „globális stílusok” és az SVG duotone szűrők eltávolítása"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3249,11 +3288,11 @@ msgstr ""
 "Csak theme.json nélküli klasszikus témákhoz. A blokktémák a teljes "
 "megjelenésüket ezekből a stílusokból építik – ott hagyd kikapcsolva."
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "A jQuery Migrate eltávolítása"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3263,11 +3302,11 @@ msgstr ""
 "függvényeket használ, amelyeket az aktuális jQuery már eltávolított. Ha "
 "valami elromlik az oldalon, kapcsold vissza."
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "A „?ver=” eltávolítása a szkript- és stíluslap-URL-ekből"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3277,11 +3316,11 @@ msgstr ""
 "de a böngészők bővítmény- vagy témafrissítés után a fájlt sem töltik le "
 "automatikusan újra – frissítések után ürítsd a gyorsítótárat."
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "A Google Maps szkriptek betöltésének blokkolása"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3290,15 +3329,15 @@ msgstr ""
 "meg. Akkor használd, ha egy bővítmény olyan oldalakon is betölti a Maps API-"
 "t, ahol nincs térkép."
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "Képek"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "A beszúrt képek ne hivatkozzanak a mellékletoldalukra"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3307,22 +3346,22 @@ msgstr ""
 "mellékletoldalra hivatkozzanak. Csak akkor szükséges, ha tényleg azt "
 "szeretnéd, hogy a látogatók mellékletoldalakra érkezzenek."
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "Funkciók és végpontok"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr ""
 "A WordPress által alapértelmezetten elérhetővé tett felületek; többen is "
 "gyakori támadási célpontok."
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "Az XML-RPC letiltása"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
@@ -3330,11 +3369,11 @@ msgstr ""
 "Csak a Jetpackhez, néhány régi mobil/asztali közzétételi alkalmazáshoz és a "
 "pingbackekhez szükséges."
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "Az önpingbackek letiltása"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3342,23 +3381,23 @@ msgstr ""
 "A saját bejegyzéseidre mutató hivatkozások már nem pingelik azokat. Ritkán "
 "van ok arra, hogy ezekre a pingekre szükség legyen."
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr ""
 "Az RSS-hírcsatornák teljes letiltása (a látogatók helyette üzenetet kapnak)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "Csak akkor szükséges, ha azt szeretnéd, hogy emberek vagy aggregátorok "
 "feliratkozhassanak a tartalmaidra."
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "A REST API korlátozása a bejelentkezett felhasználókra"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3372,11 +3411,11 @@ msgstr ""
 "szerverek közötti visszahívásokat is, amelyek WordPress-munkamenet helyett "
 "saját titkos kulccsal jelentkeznek be; ezeket sorold fel alább."
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "Nyitva maradó útvonalak"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3390,11 +3429,11 @@ msgstr ""
 "felsorolt útvonalak nyitottak; minden más zárva marad. Hagyd üresen, ha a "
 "webhelyen semmit nem hívnak kívülről."
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "Alkalmazásjelszavak letiltása"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3403,13 +3442,13 @@ msgstr ""
 "alkalmazásjelszóval jelentkezik be a REST API-ba (pl. egy headless előoldal "
 "vagy egy automatizálási eszköz)."
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr ""
 "A felhasználónevek felderítésének blokkolása (?author=1 és a nyilvános REST "
 "felhasználólista)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3418,11 +3457,11 @@ msgstr ""
 "a nyilvános REST API-ból. A szerzői archívumoldalak a szokásos URL-jeiken "
 "továbbra is működnek."
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "Egyetlen semleges bejelentkezési hibaüzenet megjelenítése"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3431,11 +3470,11 @@ msgstr ""
 "üzenettel váltja fel, így a bejelentkezési űrlap nem árulja el, mely "
 "felhasználónevek léteznek."
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "Hozzászólások"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3443,7 +3482,7 @@ msgstr ""
 "Hozzászólások letiltása a teljes webhelyen (lezárja a hozzászólásokat és a "
 "pingeket, elrejti a Hozzászólások adminisztrációs menüt)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3451,13 +3490,13 @@ msgstr ""
 "Csak akkor szükséges, ha a webhelyeden van beszélgetés. A meglévő "
 "hozzászólások megmaradnak az adatbázisban."
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr ""
 "A hozzászólók nevének megjelenítése egyszerű szövegként, az URL-jükre mutató "
 "hivatkozás nélkül"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3465,15 +3504,15 @@ msgstr ""
 "Elvonja a linkspam-hozzászólások fő ösztönzőjét; a hozzászólók hivatkozásai "
 "csak egy nagyon nyitott közösségi blogon lehetnek hasznosak."
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "Adatbázis- és adminisztrációs terhelés"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "Megőrzendő bejegyzésváltozatok"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3482,36 +3521,36 @@ msgstr ""
 "letiltja a változatokat – csak akkor tedd, ha soha senkinek nem kell "
 "visszaállítania egy szerkesztést."
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "Automatikus mentés időköze (másodperc)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "Hagyd üresen a WordPress saját alapértelmezéséhez (60 másodperc)."
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "Változatlanul hagyás"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "Letiltás a wp-adminban mindenhol, kivéve a bejegyzésszerkesztőt"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "Letiltás a nyilvános webhelyen"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "Letiltás mindenhol"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3524,11 +3563,11 @@ msgstr ""
 "ott is kikapcsolva viszont nincs bejegyzészárolási figyelmeztetés, ha ketten "
 "szerkesztik ugyanazt a bejegyzést."
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Heartbeat gyakorisága (másodperc)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3536,14 +3575,14 @@ msgstr ""
 "Hagyd üresen a WordPress saját alapértelmezéséhez. Figyelmen kívül marad, ha "
 "a Heartbeat fent teljesen le van tiltva."
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr ""
 "A WordPress hírek, események és Gyors vázlat dobozok eltávolítása az "
 "irányítópultról"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3551,15 +3590,15 @@ msgstr ""
 "Csak az adminisztrációs irányítópultot érinti; a dobozok minden irányítópult-"
 "látogatáskor külső tartalmat töltenek be."
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "A kosárfragmensek letiltása (a wc-ajax=get_refreshed_fragments kérés)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3567,7 +3606,7 @@ msgstr ""
 "Csak akkor szükséges, ha egy minikosárnak vagy kosárszámlálónak minden "
 "oldalon újratöltés nélkül, élőben kell frissülnie."
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
@@ -3575,7 +3614,7 @@ msgstr ""
 "A WooCommerce szkriptek/stílusok betöltése csak az üzlet-, kosár-, pénztár- "
 "és fiókoldalakon"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3583,7 +3622,7 @@ msgstr ""
 "Csak akkor szükséges, ha a WooCommerce blokkokat vagy shortcode-okat (pl. "
 "kosárba gombokat) más oldalakon is használsz."
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3596,11 +3635,11 @@ msgstr ""
 "– beleértve a kétszer küldött fejléceket is, ha egy biztonsági bővítmény "
 "vagy a webszerver ugyanazokat küldi."
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "X-Content-Type-Options: nosniff küldése"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3609,16 +3648,16 @@ msgstr ""
 "kitalálják a fájl típusát. Gyakorlatilag minden webhelyen biztonságosan "
 "bekapcsolható."
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "A Referrer-Policy fejléc küldése"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "Szabályzat"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3631,19 +3670,19 @@ msgstr ""
 "akiknek a teljes címre van szükségük webhelyek közötti hivatkozásoknál, "
 "lazább értéket igényelhetnek."
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "Az X-Frame-Options fejléc küldése"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (ajánlott)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3654,11 +3693,11 @@ msgstr ""
 "ami a saját oldalszerkesztőd vagy a testreszabó előnézetét is leállítja az "
 "előoldalon."
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "A Permissions-Policy fejléc küldése"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3668,16 +3707,16 @@ msgstr ""
 "helymeghatározást, a kamerát és a mikrofont – távolíts el egy bejegyzést, ha "
 "a webhelyed használja (pl. egy üzletkereső igényli a helymeghatározást)."
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr ""
 "A Strict-Transport-Security fejléc küldése (csak HTTPS-en keresztül küldve)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (másodperc)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3685,11 +3724,11 @@ msgstr ""
 "Mennyi ideig jegyzik meg a böngészők, hogy csak HTTPS-t használjanak. "
 "31536000 = egy év (ajánlott, ha a HTTPS már mindenhol működik)."
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "Aldomainek felvétele (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
@@ -3697,11 +3736,11 @@ msgstr ""
 "A HSTS-t minden aldomainre alkalmazza. Csak akkor kapcsold be, ha minden "
 "aldomain HTTPS-t szolgáltat."
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "Előtöltés engedélyezése (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3714,7 +3753,7 @@ msgstr ""
 "Magát a HSTS-t a böngészők a teljes max-age ideig gyorsítótárazzák, ezért "
 "előbb győződj meg róla, hogy a HTTPS a teljes webhelyen működik."
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3722,11 +3761,11 @@ msgstr ""
 "A Content-Security-Policy fejléc küldése (csak nyilvános oldalakon, soha nem "
 "a wp-adminon vagy a bejelentkezési képernyőn)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "Csak jelentési mód (ajánlott finomhangolás közben)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3736,7 +3775,7 @@ msgstr ""
 "szabálysértéseket, és semmit nem blokkol. Kapcsold ki, amint "
 "megbizonyosodtál róla, hogy a webhelyeden semmit nem jelent."
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3749,11 +3788,11 @@ msgstr ""
 "style-src-ben és a fonts.gstatic.com a font-src-ben a Google Fontshoz, vagy "
 "az analitikai és videószolgáltatóidat."
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "Statikus fájlok (CSS, JavaScript, képek, betűtípusok)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3768,24 +3807,24 @@ msgstr ""
 "amely csak az oldalakat szabályozza) ezekkel a fájlokkal is elküldésre "
 "kerüljenek."
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "A fenti fejlécek küldése a statikus fájlokkal is"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr ""
 "Ehhez a webszerver beállítása szükséges. Előbb mentsd el a jelölőnégyzetet."
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "Fejlécek ellenőrzése most"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "Kezdőoldal"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3799,35 +3838,35 @@ msgstr ""
 "ez a kérés lát vagy nem lát. Oldalaknál a két CSP-sor közül csak az egyik "
 "küldése várt; a statikus fájlok ettől a bővítménytől soha nem kapnak CSP-t."
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "Stíluslap (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "Szkript (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "Kép (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "Fejléc"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "Elküldött érték"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "elküldve, a beállítás szerint"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "többször elküldve – egy másik bővítmény vagy a szerver is elküldi"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
@@ -3835,26 +3874,26 @@ msgstr ""
 "a beállítottól eltérő értékkel érkezik – egy CDN, proxy vagy a webszerver "
 "lecseréli"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr ""
 "beállítva, de nem érkezik meg – egy gyorsítótár vagy a szerver eltávolítja"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr ""
 "elküldve, de nem ettől a bővítménytől (másik bővítmény, a szerver vagy egy "
 "CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "nincs beállítva, nincs elküldve"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "Fejlécek statikus fájlokhoz"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3863,7 +3902,7 @@ msgstr ""
 "lehetőséget, mentsd el, és a CSS-, JavaScript-, WebP- és más fájlokra "
 "vonatkozó szabályok itt jelennek meg."
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
@@ -3872,7 +3911,7 @@ msgstr ""
 "fájlokkal."
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3884,11 +3923,11 @@ msgstr ""
 "szabályokkal együtt. Szükséges hozzá a mod_headers, amellyel a legtöbb "
 "tárhely rendelkezik."
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "Szerver fül"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3902,48 +3941,48 @@ msgstr ""
 "utasítással rendelkező location blokkban eldobja a környező blokk fejléceit, "
 "ezért ismételd meg itt a többit is (például a Cache-Control-t)."
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "Átirányítások és URL-normalizálás"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP átirányítása HTTPS-re"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ nem WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "Átirányítás www.-re"
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "Átirányítás a csupasz domainre (www nélkül)"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "Záró perjel"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "Záró perjel kényszerítése"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "A záró perjel eltávolítása"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "Ismétlődő perjelek összevonása az URL-útvonalban"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "Válaszfejlécek"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3954,29 +3993,29 @@ msgstr ""
 "Permissions-Policy, a HSTS és a Content-Security-Policy beállításai saját "
 "oldalon találhatók: %s."
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin küldése (CORS)"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "Engedélyezett eredet"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr ""
 "pl. https://example.com – üresen hagyva egyáltalán nem küld CORS-fejlécet"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "WebP, AVIF, WOFF/WOFF2 és JSON fájlok feltöltésének engedélyezése"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr ""
 "Gzip, Brotli, böngészős gyorsítótárazás, hotlink-védelem és könyvtárböngészés"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3984,32 +4023,32 @@ msgstr ""
 "ezekhez tényleges webszerver-konfiguráció kell, nem csak PHP-hook – az "
 "alkalmazásukról lásd a Mentés gomb alatti részt."
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Gzip tömörítés"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli tömörítés (csak akkor lép életbe, ha a szerver támogatja)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr ""
 "Böngészős gyorsítótárazás (Expires / Cache-Control) a statikus erőforrásokhoz"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "Hotlink-védelem a képekhez"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "Könyvtárböngészés letiltása (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr "Alkalmazás a .htaccess fájlra"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -4021,7 +4060,7 @@ msgstr ""
 "saját konfigurációjába, és töltsd újra – ezt a részt a bővítmény nem tudja "
 "elvégezni helyetted."
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -4031,11 +4070,11 @@ msgstr ""
 "írja (csak ehhez a blokkhoz nyúl), a fenti jelölőnégyzetek alapján – előbb "
 "mentsd őket, majd alkalmazd."
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr "A .htaccess frissítve."
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

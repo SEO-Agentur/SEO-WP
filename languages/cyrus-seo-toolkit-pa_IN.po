@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Punjabi\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -74,7 +74,7 @@ msgstr "ਅਨੁਵਾਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ।"
@@ -120,7 +120,7 @@ msgstr ""
 "AI ਸੁਝਾਅ ਅਤੇ ਅਨੁਵਾਦ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ, ਜਦੋਂ WordPress ਵਿੱਚ ਸੈਟਿੰਗਾਂ → Connectors ਹੇਠ ਇੱਕ AI "
 "ਪ੍ਰਦਾਤਾ ਜੁੜ ਜਾਵੇਗਾ।"
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "ਸਮੱਗਰੀ"
 
@@ -210,16 +210,16 @@ msgstr "ਆਊਟਪੁੱਟ:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "ਤੁਹਾਨੂੰ ਇਹ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।"
@@ -307,7 +307,7 @@ msgstr "ਪੋਸਟ"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "ਕਿਸਮ"
 
@@ -316,7 +316,7 @@ msgid "Last updated"
 msgstr "ਆਖਰੀ ਵਾਰ ਅੱਪਡੇਟ ਹੋਈ"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "Critical CSS"
 
@@ -457,8 +457,8 @@ msgid "Delete"
 msgstr "ਮਿਟਾਓ"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "ਸੈਟਿੰਗਾਂ"
 
@@ -615,7 +615,7 @@ msgstr "ਡੁਪਲੀਕੇਟ ਵੇਰਵੇ"
 msgid "No duplicates found."
 msgstr "ਕੋਈ ਡੁਪਲੀਕੇਟ ਨਹੀਂ ਮਿਲਿਆ।"
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "ਮੁੱਲ"
 
@@ -623,7 +623,7 @@ msgstr "ਮੁੱਲ"
 msgid "Posts"
 msgstr "ਪੋਸਟਾਂ"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "ਇੱਕ ਸਕੈਨ ਪਹਿਲਾਂ ਹੀ ਚੱਲ ਰਿਹਾ ਹੈ।"
 
@@ -729,7 +729,7 @@ msgstr "ਹਾਲੇ ਕੋਈ ਜਮ੍ਹਾਂ ਨਹੀਂ ਹੋਇਆ।"
 msgid "Clear history"
 msgstr "ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰੋ"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1062,7 +1062,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "ਸੰਭਾਲਿਆ ਗਿਆ: ਦੂਜਾ ਪਲੱਗਇਨ ਬੰਦ ਹੈ।"
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Instant Indexing"
 
@@ -1147,7 +1147,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "ਮੌਜੂਦਾ ਕੁੰਜੀ ਫਾਈਲ"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "ਖੋਲ੍ਹੋ"
 
@@ -1207,7 +1207,7 @@ msgstr "ਸਰੋਤ"
 msgid "URLs"
 msgstr "URL"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "ਸਥਿਤੀ"
@@ -1336,76 +1336,76 @@ msgstr "ਮਹੀਨਾਵਾਰ"
 msgid "Automatic background check"
 msgstr "ਆਟੋਮੈਟਿਕ ਬੈਕਗ੍ਰਾਊਂਡ ਜਾਂਚ"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "ਅਨਾਥ ਪੰਨੇ"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "ਕੋਈ ਅਨਾਥ ਪੰਨਾ ਨਹੀਂ ਮਿਲਿਆ।"
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "ਪੰਨਾ"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "ਲਿੰਕ ਨਤੀਜੇ"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "ਹਾਲੇ ਤੱਕ ਕੋਈ ਟੁੱਟਿਆ ਲਿੰਕ ਜਾਂ ਰੀਡਾਇਰੈਕਟ ਨਹੀਂ ਮਿਲਿਆ।"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "ਨਤੀਜਾ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "ਮੰਜ਼ਿਲ / ਲੜੀ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "ਇੱਥੋਂ ਲਿੰਕ ਕੀਤਾ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "ਸਰੋਤ ਖੇਤਰ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "ਜਾਂਚਿਆ ਗਿਆ"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "ਸਮੱਗਰੀ ਸਕੈਨ ਦੀ ਤਿਆਰੀ ਹੋ ਰਹੀ ਹੈ…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(ਕੋਈ ਸਿਰਲੇਖ ਨਹੀਂ)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "ਲਿੰਕ ਜਾਂਚਾਂ ਦੀ ਤਿਆਰੀ ਹੋ ਰਹੀ ਹੈ…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "ਟੈਂਪਲੇਟ / ਰੈਂਡਰ ਕੀਤਾ ਐਲੀਮੈਂਟ"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "ਨੈਵੀਗੇਸ਼ਨ ਮੀਨੂ"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "ਵਿਜੇਟ"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "ਮੀਨੂ"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "10 ਤੋਂ ਵੱਧ ਰੀਡਾਇਰੈਕਟ"
 
@@ -1440,7 +1440,7 @@ msgstr "ਹਟਾਓ"
 msgid "No image set"
 msgstr "ਕੋਈ ਚਿੱਤਰ ਸੈੱਟ ਨਹੀਂ"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "ਆਮ"
@@ -1867,7 +1867,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "ਆਪਣੇ-ਆਪ ਅਕਿਰਿਆਸ਼ੀਲ: ਅਸੁਰੱਖਿਅਤ ਪੈਟਰਨ"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "ਹਾਂ"
@@ -2013,64 +2013,64 @@ msgstr "ਭੂਮਿਕਾਵਾਂ ਸੰਭਾਲੀਆਂ ਗਈਆਂ।"
 msgid "Save roles"
 msgstr "ਭੂਮਿਕਾਵਾਂ ਸੰਭਾਲੋ"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "ਸਾਈਟਮੈਪ"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "Webmaster ਤਸਦੀਕ"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "WordPress ਸਫ਼ਾਈ"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "ਸੁਰੱਖਿਆ ਹੈਡਰ"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "ਤੁਹਾਡਾ ਹੋਮ ਪੰਨਾ ਅਤੇ ਕੁਝ ਨਮੂਨਾ ਪੰਨੇ ਸਕੈਨ ਕੀਤੇ ਜਾ ਰਹੇ ਹਨ…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "%d ਪੰਨੇ ਸਕੈਨ ਕੀਤੇ ਗਏ।"
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "ਕੋਈ ਬਾਹਰੀ ਸਰੋਤ ਨਹੀਂ ਮਿਲਿਆ — ਸੁਝਾਉਣ ਲਈ ਕੁਝ ਨਹੀਂ।"
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "ਮੂਲ"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "ਇਸ ਤੋਂ ਕੀ ਲੋਡ ਹੁੰਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "ਪੰਨੇ"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "ਸੁਝਾਇਆ ਹਿੰਟ"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "ਪਹਿਲਾਂ ਹੀ ਤੁਹਾਡੇ ਹਿੰਟਾਂ ਵਿੱਚ"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "ਨਿਸ਼ਾਨਬੱਧ ਨੂੰ Resource Hints ਵਿੱਚ ਜੋੜੋ"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2083,7 +2083,7 @@ msgstr ""
 "ਲਈ ਢੁਕਵਾਂ ਹੈ; preload ਕਿਸੇ ਖਾਸ ਫਾਈਲ (ਫੌਂਟ) ਨੂੰ ਬ੍ਰਾਊਜ਼ਰ ਦੇ ਲੱਭਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਲੈ ਆਉਂਦਾ ਹੈ। ਸੂਚੀ "
 "ਛੋਟੀ ਰੱਖੋ — ਕੁਝ ਸੋਚ-ਸਮਝ ਕੇ ਚੁਣੇ ਹਿੰਟ ਬਹੁਤਿਆਂ ਨਾਲੋਂ ਬਿਹਤਰ ਹੁੰਦੇ ਹਨ।"
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2091,31 +2091,31 @@ msgstr ""
 "HSTS preload ਬੰਦ ਕਰ ਦਿੱਤਾ ਗਿਆ: ਇਸ ਲਈ \"includeSubDomains\" ਅਤੇ ਘੱਟੋ-ਘੱਟ 31536000 "
 "ਸਕਿੰਟ (ਇੱਕ ਸਾਲ) ਦੀ max-age ਲੋੜੀਂਦੀ ਹੈ।"
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "ਸਮੱਗਰੀ ਕਿਸਮਾਂ"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "ਕ੍ਰੌਲ"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "ਪ੍ਰਦਰਸ਼ਨ"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "ਸਰਵਰ"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "Cyrus SEO Toolkit ਸੈਟਿੰਗਾਂ"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "ਕਿਸੇ ਹੋਰ SEO ਪਲੱਗਇਨ ਨਾਲ ਸਹਿ-ਹੋਂਦ"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2130,59 +2130,59 @@ msgstr ""
 "ਦਿਸੇ, ਅਤੇ ਬਲਕ ਸੰਪਾਦਕ ਉਸ ਦੇ ਖੇਤਰ ਸੰਪਾਦਿਤ ਕਰਦਾ ਹੈ। ਬਾਕੀ ਸਭ ਕੁਝ (ਸਾਈਟਮੈਪ, ਰੀਡਾਇਰੈਕਟ, 404 "
 "ਮਾਨੀਟਰ, IndexNow, ਲਿੰਕ ਆਡਿਟ, ਪ੍ਰਦਰਸ਼ਨ) ਕੰਮ ਕਰਦਾ ਰਹਿੰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "ਸਿਰਲੇਖ/ਮੈਟਾ ਆਊਟਪੁੱਟ ਇਸ ਨੂੰ ਸੌਂਪੋ"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit ਆਪ (ਮੂਲ)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "ਵੱਖਰਾਕਾਰ"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "ਹੋਮ ਸਿਰਲੇਖ ਟੈਂਪਲੇਟ"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "ਹੋਮ ਵੇਰਵਾ ਟੈਂਪਲੇਟ"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "ਸਾਈਟ ਕਿਸ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਰਦੀ ਹੈ"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "ਇੱਕ ਸੰਸਥਾ"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "ਇੱਕ ਵਿਅਕਤੀ"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "ਇੱਕ ਸਥਾਨਕ ਕਾਰੋਬਾਰ"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "ਸੰਸਥਾ/ਵਿਅਕਤੀ/ਕਾਰੋਬਾਰ ਦਾ ਨਾਮ"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "ਪ੍ਰੋਫਾਈਲ ਪਤੇ (ਹਰ ਲਾਈਨ ਵਿੱਚ ਇੱਕ)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2193,32 +2193,32 @@ msgstr ""
 "ਜਾਂ Wikipedia। ਇਹ ਹੇਠਾਂ ਦਿੱਤੇ ਸੰਪਰਕ ਵੇਰਵਿਆਂ ਸਮੇਤ ਸਟ੍ਰਕਚਰਡ ਡੇਟਾ ਵਿੱਚ sameAs ਵਜੋਂ ਲਿਖੇ ਜਾਂਦੇ "
 "ਹਨ, ਤਾਂ ਜੋ ਖੋਜ ਇੰਜਣ ਅਤੇ AI ਸਹਾਇਕ ਜਾਣ ਸਕਣ ਕਿ ਸਾਈਟ ਪਿੱਛੇ ਕੌਣ ਹੈ।"
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "ਸੰਸਥਾਪਕ (ਸੰਸਥਾਵਾਂ ਅਤੇ ਕਾਰੋਬਾਰ)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "ਜਨਤਕ ਸੰਪਰਕ ਈਮੇਲ"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "ਜਨਤਕ ਸੰਪਰਕ ਟੈਲੀਫ਼ੋਨ"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "ਸਾਈਟ ਲਈ Twitter/X @handle"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "ਲੇਖਕਾਂ ਲਈ ਮੂਲ Twitter/X @handle"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "ਬ੍ਰੈੱਡਕ੍ਰੰਬ"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2229,72 +2229,72 @@ msgstr ""
 "seooptimierung_breadcrumbs() ਨਾਲ ਹੋਮ ਪੰਨੇ ਤੋਂ ਮੌਜੂਦਾ ਪੰਨੇ ਤੱਕ ਦਾ ਰਾਹ ਦਿਖਾਓ। ਇਹੀ ਰਾਹ "
 "ਸਟ੍ਰਕਚਰਡ ਡੇਟਾ (BreadcrumbList) ਵਿੱਚ ਵੀ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "ਪਹਿਲੇ ਕ੍ਰੰਬ ਦਾ ਲੇਬਲ"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr "ਪੋਸਟਾਂ ਅਤੇ ਉਤਪਾਦਾਂ ਲਈ, ਸ਼੍ਰੇਣੀ ਸ਼ਾਮਲ ਕਰੋ (ਸਭ ਤੋਂ ਡੂੰਘੀ ਅਤੇ ਇਸ ਦੀਆਂ ਪੇਰੈਂਟ ਸ਼੍ਰੇਣੀਆਂ)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "ਰਾਹ ਵਿੱਚ ਮੌਜੂਦਾ ਪੰਨੇ ਨੂੰ ਲਿੰਕ ਕਰੋ"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "ਸਥਾਨਕ ਕਾਰੋਬਾਰ ਦੇ ਵੇਰਵੇ"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr ""
 "ਸਿਰਫ਼ ਤਾਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ ਜਦੋਂ ਉੱਪਰ \"ਸਾਈਟ ਕਿਸ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਰਦੀ ਹੈ\" \"ਇੱਕ ਸਥਾਨਕ "
 "ਕਾਰੋਬਾਰ\" 'ਤੇ ਸੈੱਟ ਹੋਵੇ।"
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "ਗਲੀ ਦਾ ਪਤਾ"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "ਸ਼ਹਿਰ"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "ਰਾਜ/ਖੇਤਰ"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "ਡਾਕ ਕੋਡ"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "ਦੇਸ਼ (ISO 3166-1 alpha-2, ਜਿਵੇਂ DE, CH, US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "ਟੈਲੀਫ਼ੋਨ"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "ਕੀਮਤ ਸੀਮਾ (ਜਿਵੇਂ $$ ਜਾਂ €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "ਅਕਸ਼ਾਂਸ਼"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "ਰੇਖਾਂਸ਼"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2304,40 +2304,40 @@ msgstr ""
 "ਫਿਰ HH:MM-HH:MM। ਉਦਾਹਰਨ: ਦੋ ਲਾਈਨਾਂ ਵਿੱਚ \"Mo,Tu,We,Th,Fr 09:00-18:00\" ਅਤੇ \"Sa "
 "10:00-14:00\"।"
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "ਖੁੱਲ੍ਹਣ ਦਾ ਸਮਾਂ"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "%s ਸਿਰਲੇਖ ਟੈਂਪਲੇਟ"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "%s ਵੇਰਵਾ ਟੈਂਪਲੇਟ"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr "\"%s\" ਨੂੰ ਖੋਜ ਨਤੀਜਿਆਂ (noindex) ਅਤੇ ਸਾਈਟਮੈਪ ਤੋਂ ਬਾਹਰ ਰੱਖੋ"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "ਸਿਰਲੇਖ ਟੈਂਪਲੇਟ"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "ਵੇਰਵਾ ਟੈਂਪਲੇਟ"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2347,18 +2347,18 @@ msgstr ""
 "ਸਾਈਟਮੈਪ ਇੰਡੈਕਸ: %1$s (%2$s ਵਜੋਂ ਵੀ ਪਹੁੰਚਯੋਗ)। ਇੰਡੈਕਸ ਨੂੰ Google Search Console ਅਤੇ Bing "
 "Webmaster Tools ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰੋ — ਇਹ ਹੇਠਾਂ ਚਾਲੂ ਕੀਤੇ ਹਰ ਸਾਈਟਮੈਪ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
 msgstr ""
 "WordPress ਕੋਰ ਦੇ ਆਪਣੇ /wp-sitemap.xml ਨੂੰ ਬੰਦ ਕਰੋ (ਇਸ ਪਲੱਗਇਨ ਦੇ ਸਾਈਟਮੈਪ ਇਸ ਦੀ ਥਾਂ ਲੈਂਦੇ ਹਨ)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "ਸਾਈਟਮੈਪਾਂ ਵਿੱਚ hreflang ਬਦਲ (xhtml:link) ਸ਼ਾਮਲ ਕਰੋ"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2373,27 +2373,27 @@ msgstr ""
 "ਨੂੰ ਬੰਦ ਕਰੋ — ਕੁਝ ਸੈਟਅੱਪ ਦੋ ਥਾਵਾਂ ਦੀ ਬਜਾਏ ਸੱਚ ਦਾ ਇੱਕੋ ਸਰੋਤ ਪਸੰਦ ਕਰਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਖੋਜ ਇੰਜਣ "
 "ਸਿਧਾਂਤਕ ਤੌਰ 'ਤੇ ਅਸਹਿਮਤ ਹੋ ਸਕਦੇ ਹਨ।"
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "ਚਾਲੂ"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "ਸਾਈਟਮੈਪ"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "ਫਾਈਲ ਨਾਮ"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "ਸਾਈਟਮੈਪ ਇੰਡੈਕਸ"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "ਸਮੱਗਰੀ ਕਿਸਮਾਂ ਹੇਠ noindex ਸੈੱਟ ਹੈ, ਇਸ ਲਈ ਸੂਚੀਬੱਧ ਨਹੀਂ ਹੈ।"
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2405,7 +2405,7 @@ msgstr ""
 "ਨਾਲ ਬਦਲ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਪਹਿਲੇ ਤੋਂ ਬਾਅਦ ਦੇ ਪੰਨਿਆਂ ਦੇ ਨਾਮ ਨਾਲ ਆਪਣੇ-ਆਪ ਇੱਕ ਨੰਬਰ ਜੁੜ ਜਾਂਦਾ ਹੈ "
 "(sitemap_posts_2.xml)।"
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2420,7 +2420,7 @@ msgstr ""
 "ਏਮਬੈੱਡਾਂ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ, ਪਰ ਸਿਰਫ਼ ਅਸਲ ਥੰਬਨੇਲ ਨਾਲ (Vimeo ਫ਼ਿਲਹਾਲ ਯੋਗ ਨਹੀਂ); ਬੰਦ ਹੋਣ 'ਤੇ "
 "ਕਿਤੇ ਵੀ ਕੋਈ ਵੀਡੀਓ ਐਂਟਰੀ ਨਹੀਂ ਲਿਖੀ ਜਾਂਦੀ।"
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2434,40 +2434,40 @@ msgstr ""
 "ਵਿੱਚ ਇੱਕ ਵੱਖਰੀ ਅਰਜ਼ੀ ਹੈ।"
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (ਸਮੱਗਰੀ ਕਿਸਮ)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (ਟੈਕਸੋਨੋਮੀ)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "ਪਛਾਣਿਆ ਵਾਤਾਵਰਣ"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "ਸਟੇਜਿੰਗ/ਡਿਵੈਲਪਮੈਂਟ ਲੱਗਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "ਪ੍ਰੋਡਕਸ਼ਨ ਲੱਗਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "ਇਸ ਵੇਲੇ ਖੋਜ ਇੰਜਣਾਂ ਵੱਲੋਂ ਇੰਡੈਕਸ ਕਰਨਯੋਗ"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "ਨਹੀਂ — noindex ਕੀਤਾ ਹੋਇਆ (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2475,15 +2475,15 @@ msgstr ""
 "ਇਸ ਪਲੱਗਇਨ ਦਾ ਸਟੇਜਿੰਗ ਓਵਰਰਾਈਡ, ਅਤੇ WordPress ਦੀ ਆਪਣੀ \"ਖੋਜ ਇੰਜਣਾਂ ਨੂੰ ਨਿਰਉਤਸ਼ਾਹਿਤ ਕਰੋ\" "
 "ਸੈਟਿੰਗ"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "ਇਸ ਪਲੱਗਇਨ ਦਾ ਸਟੇਜਿੰਗ ਓਵਰਰਾਈਡ, ਉੱਪਰ"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr "WordPress ਦੀ ਆਪਣੀ ਸੈਟਿੰਗਾਂ > ਪੜ੍ਹਨਾ > \"ਖੋਜ ਇੰਜਣਾਂ ਨੂੰ ਨਿਰਉਤਸ਼ਾਹਿਤ ਕਰੋ\""
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2492,85 +2492,85 @@ msgstr ""
 "ਸੇਵਾ ਵੱਲੋਂ ਦਿੱਤਾ ਕੋਡ ਜਾਂ ਪੂਰਾ ਮੈਟਾ ਟੈਗ ਪੇਸਟ ਕਰੋ; ਟੈਗ ਹਰ ਪੰਨੇ ਦੇ ਹੈੱਡ ਵਿੱਚ ਪ੍ਰਿੰਟ ਹੁੰਦਾ ਹੈ। ਇਹ ਖੇਤਰ ਉਦੋਂ "
 "ਵਰਤੋ ਜਦੋਂ ਸੇਵਾ HTML ਟੈਗ ਨਾਲ ਤਸਦੀਕ ਕਰਨ ਦਿੰਦੀ ਹੈ।"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "Settings > Ownership verification > HTML tag (URL-prefix property)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "Settings > Claimed accounts > Claim your website > add HTML tag."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "ਕੋਡ ਜਾਂ ਪੂਰਾ ਮੈਟਾ ਟੈਗ"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "ਹੋਰ ਤਸਦੀਕ ਟੈਗ (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2584,7 +2584,7 @@ msgstr ""
 "ਖੇਤਰ ਵੱਲੋਂ ਪਹਿਲਾਂ ਹੀ ਪ੍ਰਿੰਟ ਹੁੰਦਾ ਹੈ, ਉਹ ਦੋ ਵਾਰ ਪ੍ਰਿੰਟ ਨਹੀਂ ਹੁੰਦਾ। ਜੇ ਕੋਈ ਸੇਵਾ ਇਸ ਦੀ ਬਜਾਏ "
 "ਸਕ੍ਰਿਪਟ ਜਾਂ ਫਾਈਲ ਮੰਗਦੀ ਹੈ, ਤਾਂ ਉਸ ਦਾ ਆਪਣਾ ਤਰੀਕਾ ਵਰਤੋ।"
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2594,15 +2594,15 @@ msgstr ""
 "Doe\" ਅਤੇ \"Role: Editor\" ਵਰਗੀਆਂ ਲਾਈਨਾਂ ਹੋਣ। ਸਿਰਫ਼ ਉਹੀ ਲਿਖੋ ਜੋ ਤੁਸੀਂ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨਾ "
 "ਚਾਹੁੰਦੇ ਹੋ; ਤੁਹਾਡੇ ਲਈ ਕੁਝ ਨਹੀਂ ਭਰਿਆ ਜਾਂਦਾ।"
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "ਫਾਈਲਾਂ ਖੋਲ੍ਹੋ"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(ਤਬਦੀਲੀਆਂ ਵੇਖਣ ਲਈ ਪਹਿਲਾਂ ਸੰਭਾਲੋ)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2612,7 +2612,7 @@ msgstr ""
 "ਆਪਣੇ-ਆਪ ਚਿੰਨ੍ਹਿਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ — ਇਹ ਚੈਕਬਾਕਸ ਉਹੀ ਓਵਰਰਾਈਡ ਹੈ, ਬੱਸ ਉਸ ਨੋਟਿਸ ਦੀ ਉਡੀਕ ਕੀਤੇ "
 "ਬਿਨਾਂ ਪਹੁੰਚਯੋਗ।"
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2620,27 +2620,27 @@ msgstr ""
 "ਇਸ ਪੂਰੀ ਸਾਈਟ ਨੂੰ noindex ਕਰੋ (ਸਟੇਜਿੰਗ/ਡਿਵੈਲਪਮੈਂਟ ਓਵਰਰਾਈਡ) — ਹਰ ਪੰਨੇ 'ਤੇ ਹਰ ਹੋਰ robots "
 "ਸੈਟਿੰਗ ਨੂੰ ਓਵਰਰਾਈਡ ਕਰਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "ਕਸਟਮ robots.txt ਨਿਯਮ"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "ਜਾਣੇ-ਪਛਾਣੇ AI ਸਿਖਲਾਈ ਕ੍ਰੌਲਰ ਬਲਾਕ ਕਰੋ"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "/llms.txt ਚਾਲੂ ਕਰੋ (ਲਿੰਕ ਅਤੇ ਹਰ ਪੰਨੇ ਦਾ ਮੈਟਾ ਵੇਰਵਾ)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "/llms-full.txt ਚਾਲੂ ਕਰੋ (ਵਾਧੂ ਤੌਰ 'ਤੇ ਹਰ ਪੰਨੇ ਦਾ ਮੁੱਖ ਟੈਕਸਟ ਸ਼ਾਮਲ)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "ਕਸਟਮ llms.txt ਸਮੱਗਰੀ (ਬਣਾਈ ਸੂਚੀ ਤੋਂ ਬਾਅਦ ਜੋੜੀ ਜਾਂਦੀ ਹੈ)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2648,23 +2648,23 @@ msgstr ""
 "ਕਸਟਮ llms-full.txt ਸਮੱਗਰੀ (ਬਣਾਈ ਸੂਚੀ ਤੋਂ ਬਾਅਦ ਜੋੜੀ ਜਾਂਦੀ ਹੈ; ਖਾਲੀ ਹੋਣ 'ਤੇ ਉੱਪਰਲਾ "
 "llms.txt ਟੈਕਸਟ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr "/humans.txt ਚਾਲੂ ਕਰੋ (ਲੋਕਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਿੱਛੇ ਦੀ ਸਾਈਟ ਬਾਰੇ ਸਾਦੇ ਟੈਕਸਟ ਦਾ ਨੋਟ)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr "humans.txt ਦਾ ਟੈਕਸਟ (ਖਾਲੀ ਹੋਣ 'ਤੇ ਸਾਈਟ ਬਾਰੇ ਸਿਰਫ਼ ਕੁਝ ਤੱਥ ਸੂਚੀਬੱਧ ਹੁੰਦੇ ਹਨ)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "Webmaster ਤਸਦੀਕ"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2672,48 +2672,48 @@ msgid ""
 msgstr ""
 "Google, Bing, Pinterest, Yandex, Ahrefs ਅਤੇ ਹੋਰਾਂ ਦੇ ਤਸਦੀਕ ਕੋਡ %s ਵਿੱਚ ਚਲੇ ਗਏ ਹਨ।"
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
 msgstr "ਜਦੋਂ ਕਿਸੇ ਪ੍ਰਕਾਸ਼ਿਤ ਪੰਨੇ ਦਾ ਪਤਾ ਬਦਲੇ, ਤਾਂ ਪੁਰਾਣੇ ਪਤੇ ਨੂੰ ਨਵੇਂ ਵੱਲ ਰੀਡਾਇਰੈਕਟ ਕਰੋ (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
 msgstr "...ਅਤੇ ਆਪਣੀ ਸਮੱਗਰੀ ਅਤੇ ਮੀਨੂ ਵਿੱਚ ਪੁਰਾਣੇ ਪਤੇ ਦੇ ਲਿੰਕਾਂ ਨੂੰ ਨਵੇਂ ਵਿੱਚ ਬਦਲੋ"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "ਲੇਖਕ ਆਰਕਾਈਵ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "ਮਿਤੀ ਆਰਕਾਈਵ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "ਅਟੈਚਮੈਂਟ ਪੰਨੇ"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "ਪੇਰੈਂਟ ਪੋਸਟ ਵੱਲ ਰੀਡਾਇਰੈਕਟ ਕਰੋ (ਸਿਫ਼ਾਰਸ਼ੀ)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "ਪਹੁੰਚਯੋਗ ਰੱਖੋ, ਪਰ noindex ਕਰੋ"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "WordPress ਕੋਰ 'ਤੇ ਛੱਡੋ"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2722,11 +2722,11 @@ msgstr ""
 "%s ਪੰਨੇ 'ਤੇ ਚਲਾ ਗਿਆ — ਇਸ ਨੂੰ ਚਾਲੂ ਕਰੋ, ਚਾਹੋ ਤਾਂ ਕਸਟਮ API ਕੁੰਜੀ ਸੈੱਟ ਕਰੋ, ਅਤੇ ਉੱਥੇ URL ਹੱਥੀਂ ਜਾਂ "
 "ਇੱਕ ਕਲਿੱਕ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "x-default hreflang"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2736,11 +2736,45 @@ msgstr ""
 "ਸੱਚਮੁੱਚ ਵਿਕਲਪਿਕ-ਭਾਸ਼ਾ URL ਦਿੰਦਾ ਹੈ — ਕੋਈ ਵੀ ਸਰਗਰਮ ਨਾ ਹੋਵੇ ਤਾਂ ਕੋਈ hreflang ਜਾਂ x-default "
 "ਟੈਗ ਆਊਟਪੁੱਟ ਨਹੀਂ ਹੁੰਦਾ।"
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "AI ਸਹਾਇਕ"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "WordPress 6.9 ਜਾਂ ਨਵੇਂ ਦੀ ਲੋੜ ਹੈ।"
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"ਤੁਹਾਡੇ ਵੱਲੋਂ WordPress ਨਾਲ ਜੋੜੇ AI ਸਹਾਇਕਾਂ ਨੂੰ ਇਸ ਸਾਈਟ ਦਾ SEO ਡੇਟਾ ਪੜ੍ਹਨ ਦਿੰਦਾ ਹੈ, ਜਿਵੇਂ ਕਿ "
+"MCP Adapter ਪਲੱਗਇਨ ਰਾਹੀਂ। ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ। ਹਰ ਕਾਰਵਾਈ ਸਾਈਨ-ਇਨ ਕੀਤੇ ਵਰਤੋਂਕਾਰ ਦੀਆਂ "
+"ਅਨੁਮਤੀਆਂ ਦੀ ਜਾਂਚ ਕਰਦੀ ਹੈ। ਸਹਾਇਕ ਜੋ ਕੁਝ ਪੜ੍ਹਦਾ ਹੈ, ਉਹ ਉੱਥੇ ਜੋੜੀ ਗਈ AI ਸੇਵਾ ਨੂੰ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।"
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"AI ਸਹਾਇਕਾਂ ਨੂੰ SEO ਡੇਟਾ (ਸਿਰਲੇਖ, ਵੇਰਵੇ, ਰੀਡਾਇਰੈਕਟ, 404 ਪੰਨੇ, ਲਿੰਕ ਆਡਿਟ, Alt ਟੈਕਸਟ ਤੋਂ ਬਿਨਾਂ "
+"ਚਿੱਤਰ) ਪੜ੍ਹਨ ਦਿਓ"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਿਰਲੇਖ, ਵੇਰਵੇ ਅਤੇ noindex ਬਦਲਣ, ਰੀਡਾਇਰੈਕਟ ਜੋੜਨ ਅਤੇ Alt ਟੈਕਸਟ ਸੈੱਟ ਕਰਨ ਦਿਓ"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "ਕਾਰੋਬਾਰ ਦੀ ਕਿਸਮ"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2749,26 +2783,26 @@ msgstr ""
 "ਤੁਹਾਡੇ ਸਟ੍ਰਕਚਰਡ ਡੇਟਾ ਵਿੱਚ ਲਿਖੀ ਜਾਣ ਵਾਲੀ Schema.org ਕਿਸਮ (ਬਰੈਕਟ ਵਿਚਲਾ ਨਾਮ ਸਹੀ ਮੁੱਲ "
 "ਹੈ)। ਸਭ ਤੋਂ ਖਾਸ ਮੇਲ ਖਾਂਦੀ ਚੁਣੋ; ਜੇ ਕੋਈ ਨਾ ਹੋਵੇ ਤਾਂ \"ਸਥਾਨਕ ਕਾਰੋਬਾਰ (ਆਮ)\"।"
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "WPML/Polylang ਦੀ ਮੂਲ ਭਾਸ਼ਾ"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "ਬੰਦ"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "ਹਮੇਸ਼ਾ %1$s (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Critical CSS ਅਤੇ ਨਾਨ-ਬਲਾਕਿੰਗ ਸਟਾਈਲਸ਼ੀਟਾਂ"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2777,11 +2811,11 @@ msgstr ""
 "Critical CSS ਬਾਰੇ ਸਭ ਕੁਝ, ਬਾਕੀ ਸਟਾਈਲਸ਼ੀਟਾਂ ਨੂੰ ਨਾਨ-ਬਲਾਕਿੰਗ ਲੋਡ ਕਰਨ ਸਮੇਤ, ਆਪਣੀ ਵੱਖਰੀ "
 "ਸਕ੍ਰੀਨ 'ਤੇ ਹੈ: %s।"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Resource hints"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2791,15 +2825,15 @@ msgstr ""
 "ਅਤੇ ਵਿਕਲਪਿਕ as=…, type=… ਅਤੇ crossorigin — ਜਿਵੇਂ ਹੇਠਾਂ ਦੀਆਂ ਦੋ ਲਾਈਨਾਂ ਇੱਕ ਆਮ Google "
 "Fonts ਸੈਟਅੱਪ ਨੂੰ ਕਵਰ ਕਰਦੀਆਂ ਹਨ।"
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Resource hints (<head> ਵਿੱਚ ਜਲਦੀ ਆਊਟਪੁੱਟ)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "ਸੁਝਾਵਾਂ ਲਈ ਸਾਈਟ ਸਕੈਨ ਕਰੋ"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2813,7 +2847,7 @@ msgstr ""
 "ਇਹ ਵੀ। ਚੁਣੋ ਕਿ ਕਿਹੜੇ ਸੁਝਾਏ ਹਿੰਟ ਜੋੜਨੇ ਹਨ; ਕੁਝ ਵੀ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਪਾਇਆ ਜਾਂ ਸੰਭਾਲਿਆ ਜਾਂਦਾ।"
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2822,15 +2856,15 @@ msgstr ""
 "Emoji, ਏਮਬੈੱਡ, Dashicons, ਰਿਵੀਜ਼ਨ, Heartbeat, ਟਿੱਪਣੀਆਂ ਅਤੇ ਹੋਰ \"ਨਾ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ "
 "WordPress ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ\" ਦੇ ਸਵਿੱਚਾਂ ਦਾ ਹੁਣ ਆਪਣਾ ਪੰਨਾ ਹੈ: %s।"
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "ਕੈਸ਼ ਸਾਫ਼ ਕੀਤਾ ਗਿਆ।"
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "ਸਟਾਈਲਸ਼ੀਟਾਂ ਅਤੇ ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ ਜੋੜੋ ਅਤੇ ਮਿਨੀਫ਼ਾਈ ਕਰੋ"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2849,15 +2883,15 @@ msgstr ""
 "ਬੰਦ ਹੈ — ਇੱਕ ਚੀਜ਼ ਚਾਲੂ ਕਰੋ, ਆਪਣੀ ਸਾਈਟ ਨੂੰ ਪ੍ਰਾਈਵੇਟ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ ਅਤੇ ਮਹੱਤਵਪੂਰਨ ਪੰਨੇ ਵੇਖੋ। ਕਿਸੇ "
 "ਵੀ ਪਤੇ ਵਿੱਚ ?seo_wp_no_optimize=1 ਜੋੜੋ ਤਾਂ ਜੋ ਉਸ ਪੰਨੇ ਨੂੰ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦੇ ਬਿਨਾਂ ਵੇਖ ਸਕੋ।"
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "ਸਟਾਈਲਸ਼ੀਟਾਂ (CSS) ਨੂੰ ਇੱਕ ਫਾਈਲ ਵਿੱਚ ਜੋੜੋ"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "ਸਟਾਈਲਸ਼ੀਟਾਂ ਮਿਨੀਫ਼ਾਈ ਕਰੋ (ਟਿੱਪਣੀਆਂ ਅਤੇ ਵਾਧੂ ਖਾਲੀ ਥਾਂਵਾਂ ਹਟਾਉਂਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2865,11 +2899,11 @@ msgstr ""
 "ਸਟਾਈਲਸ਼ੀਟਾਂ ਨੂੰ ਨਾਨ-ਬਲਾਕਿੰਗ ਢੰਗ ਨਾਲ ਲੋਡ ਕਰਨਾ (\"defer\") Critical CSS ਸਕ੍ਰੀਨ 'ਤੇ ਚਾਲੂ "
 "ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਅਤੇ ਜੋੜੀਆਂ ਫਾਈਲਾਂ 'ਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "ਇਨ੍ਹਾਂ ਸਟਾਈਲਸ਼ੀਟਾਂ ਨੂੰ ਕਦੇ ਨਾ ਛੇੜੋ"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2877,11 +2911,11 @@ msgstr ""
 "ਹਰ ਲਾਈਨ ਵਿੱਚ ਇੱਕ ਐਂਟਰੀ: ਇੱਕ ਹੈਂਡਲ (ਜਿਵੇਂ elementor-frontend) ਜਾਂ ਫਾਈਲ ਪਤੇ ਦਾ ਇੱਕ ਹਿੱਸਾ "
 "(ਜਿਵੇਂ /plugins/slider/)। # ਨਾਲ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੀਆਂ ਲਾਈਨਾਂ ਟਿੱਪਣੀਆਂ ਹਨ।"
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "ਸਕ੍ਰਿਪਟਾਂ (JavaScript) ਨੂੰ ਇੱਕ ਫਾਈਲ ਵਿੱਚ ਜੋੜੋ"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
@@ -2889,16 +2923,16 @@ msgstr ""
 "ਸਕ੍ਰਿਪਟਾਂ ਮਿਨੀਫ਼ਾਈ ਕਰੋ (ਸਾਵਧਾਨ: ਟਿੱਪਣੀਆਂ ਅਤੇ ਵਾਧੂ ਖਾਲੀ ਥਾਂਵਾਂ ਹਟਾਉਂਦਾ ਹੈ; .min.js ਨਾਲ "
 "ਖ਼ਤਮ ਹੋਣ ਵਾਲੀਆਂ ਫਾਈਲਾਂ ਜਿਉਂ ਦੀਆਂ ਤਿਉਂ ਰਹਿੰਦੀਆਂ ਹਨ)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ defer ਨਾਲ ਲੋਡ ਕਰੋ (ਇਹ ਪੰਨਾ ਪਾਰਸ ਹੋਣ ਤੋਂ ਬਾਅਦ ਚੱਲਦੀਆਂ ਹਨ)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr "ਸੁਤੰਤਰ ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ async ਨਾਲ ਲੋਡ ਕਰੋ (ਇਹ ਲੋਡ ਹੁੰਦੇ ਹੀ ਚੱਲ ਪੈਂਦੀਆਂ ਹਨ)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2913,12 +2947,12 @@ msgstr ""
 "ਨਹੀਂ ਬਦਲਦੇ, jQuery ਨੂੰ ਹੇਠਾਂ ਬਾਹਰ ਰੱਖਿਆ ਗਿਆ ਹੈ। ਜੇ ਕੁਝ ਕੰਮ ਕਰਨਾ ਬੰਦ ਕਰ ਦੇਵੇ, ਤਾਂ ਸਕ੍ਰਿਪਟ ਦਾ "
 "ਹੈਂਡਲ ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ ਜਾਂ ਵਿਕਲਪ ਬੰਦ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "ਇਨ੍ਹਾਂ ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ ਕਦੇ ਨਾ ਛੇੜੋ"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
@@ -2927,11 +2961,11 @@ msgstr ""
 "ਬਣਾਈਆਂ ਫਾਈਲਾਂ: %1$s (%2$s)। ਫਾਈਲ ਬਦਲਣ 'ਤੇ ਇਹ ਆਪਣੇ-ਆਪ ਮੁੜ ਬਣਦੀਆਂ ਹਨ ਅਤੇ ਥੀਮ ਜਾਂ ਪਲੱਗਇਨ "
 "ਬਦਲਣ 'ਤੇ ਹਟਾ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "ਹੁਣੇ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -2943,19 +2977,19 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਹੀ ਚਾਲੂ ਕਰੋ ਜਿਸ ਤੋਂ ਬਿਨਾਂ ਤੁਹਾਡੀ ਸਾਈਟ ਸੱਚਮੁੱਚ ਸਰ ਸਕਦੀ ਹੈ, ਅਤੇ ਪਹਿਲਾਂ \"ਸਿਰਫ਼ ਉਦੋਂ "
 "ਲੋੜੀਂਦਾ ਜਦੋਂ\" ਨੋਟ ਪੜ੍ਹੋ।"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "ਪੰਨਾ ਸਰੋਤ (<head> ਅਤੇ ਹੈਡਰ)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "ਅਦਿੱਖ ਗੰਦ-ਮੰਦ ਜਿਸ ਦੀ ਕ੍ਰੌਲਰਾਂ ਅਤੇ ਵਿਜ਼ਟਰਾਂ ਨੂੰ ਕਦੇ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ।"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "WordPress ਵਰਜਨ (generator ਟੈਗ) ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -2963,11 +2997,11 @@ msgstr ""
 "ਹਟਾਉਣਾ ਨੁਕਸਾਨ-ਰਹਿਤ ਹੈ। ਵਰਜਨ ਫਿਰ ਵੀ \"?ver=\" ਅਸੈੱਟ URL ਰਾਹੀਂ ਲੀਕ ਹੋ ਸਕਦਾ ਹੈ, ਜਦੋਂ ਤੱਕ "
 "ਤੁਸੀਂ ਹੇਠਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਵੀ ਨਾ ਹਟਾਓ।"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "ਪਲੱਗਇਨਾਂ ਅਤੇ ਥੀਮਾਂ ਦੇ generator ਟੈਗ ਵੀ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -2977,11 +3011,11 @@ msgstr ""
 "ਬਿਲਡਰਾਂ ਜਾਂ ਸ਼ੌਪ ਪਲੱਗਇਨਾਂ ਦੇ, ਤਾਂ ਜੋ ਪੰਨਾ ਹੁਣ ਇਹ ਸੂਚੀਬੱਧ ਨਾ ਕਰੇ ਕਿ ਇਹ ਕਿਹੜੇ ਟੂਲ ਅਤੇ ਵਰਜਨ "
 "ਵਰਤਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "RSD (Really Simple Discovery) ਲਿੰਕ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
@@ -2989,39 +3023,39 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਸੀਂ ਪੁਰਾਣੇ ਡੈਸਕਟਾਪ ਬਲੌਗਿੰਗ ਕਲਾਇੰਟ ਜਾਂ XML-RPC ਆਧਾਰਿਤ ਟੂਲ ਨਾਲ "
 "ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਦੇ ਹੋ।"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "wlwmanifest (Windows Live Writer) ਲਿੰਕ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
 msgstr "Windows Live Writer ਬੰਦ ਹੋ ਚੁੱਕਾ ਹੈ; ਲਗਭਗ ਕਿਸੇ ਵੀ ਮਾਮਲੇ ਵਿੱਚ ਇਸ ਦੀ ਹੁਣ ਲੋੜ ਨਹੀਂ।"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "ਸ਼ਾਰਟਲਿੰਕ ਹਟਾਓ (<head> ਟੈਗ ਅਤੇ Link ਹੈਡਰ)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਸੀਂ ਜਾਂ ਕੋਈ ਟੂਲ ਪੋਸਟਾਂ ਦੇ \"?p=123\" ਛੋਟੇ URL 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "ਗੁਆਂਢੀ ਪੋਸਟਾਂ ਦੇ rel=\"prev\"/\"next\" ਲਿੰਕ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr "ਖੋਜ ਇੰਜਣ ਅਤੇ ਬ੍ਰਾਊਜ਼ਰ ਆਮ ਪੋਸਟਾਂ ਲਈ ਹੁਣ ਇਨ੍ਹਾਂ ਨੂੰ ਨਹੀਂ ਵਰਤਦੇ।"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "RSS ਫੀਡ ਆਟੋ-ਡਿਸਕਵਰੀ ਲਿੰਕ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -3029,11 +3063,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਵਿਜ਼ਟਰ ਤੁਹਾਡੀ ਸਾਈਟ ਦਾ ਪਤਾ ਫੀਡ ਰੀਡਰ ਵਿੱਚ ਪੇਸਟ ਕਰਕੇ ਸਬਸਕ੍ਰਾਈਬ ਕਰਦੇ "
 "ਹਨ; ਫੀਡਾਂ ਆਪਣੇ-ਆਪ ਕੰਮ ਕਰਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ।"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "REST API ਡਿਸਕਵਰੀ ਲਿੰਕ ਹਟਾਓ (<head> ਅਤੇ HTTP ਹੈਡਰ)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
@@ -3041,20 +3075,20 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਕੋਈ ਐਪ ਜਾਂ ਟੂਲ ਤੁਹਾਡੀ REST API ਨੂੰ ਡਿਸਕਵਰੀ ਰਾਹੀਂ ਲੱਭਦਾ ਹੈ; API ਆਪਣੇ-"
 "ਆਪ ਪਹੁੰਚਯੋਗ ਰਹਿੰਦੀ ਹੈ।"
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "X-Pingback ਹੈਡਰ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਹੋਰ ਬਲੌਗਾਂ ਨੂੰ ਤੁਹਾਨੂੰ ਪਿੰਗਬੈਕ ਭੇਜਣ ਦੇ ਯੋਗ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr "ਏਮਬੈੱਡ ਬੰਦ ਕਰੋ (oEmbed ਡਿਸਕਵਰੀ, oEmbed JSON ਐਂਡਪੁਆਇੰਟ ਅਤੇ wp-embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3062,24 +3096,24 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਹੋਰ ਸਾਈਟਾਂ ਤੁਹਾਡੀਆਂ ਪੋਸਟਾਂ ਨੂੰ ਪ੍ਰੀਵਿਊ ਕਾਰਡਾਂ ਵਜੋਂ ਏਮਬੈੱਡ ਕਰਦੀਆਂ ਹਨ, ਜਾਂ "
 "ਤੁਸੀਂ ਆਪਣੀਆਂ ਪੋਸਟਾਂ ਦੇ ਲਿੰਕ ਸੰਪਾਦਕ ਵਿੱਚ ਪੇਸਟ ਕਰਕੇ ਕਾਰਡ ਦੀ ਉਮੀਦ ਕਰਦੇ ਹੋ।"
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "\"Recent Comments\" ਵਿਜੇਟ ਦੀ ਇਨਲਾਈਨ ਸਟਾਈਲ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਮਾਇਨੇ ਰੱਖਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਉਹ ਵਿਜੇਟ ਵਰਤਦੇ ਹੋ ਅਤੇ ਇਸ ਦੀ ਮੂਲ ਸਪੇਸਿੰਗ 'ਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹੋ।"
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "ਹਰ ਪੰਨੇ 'ਤੇ ਲੋਡ ਹੋਣ ਵਾਲੀਆਂ ਸਕ੍ਰਿਪਟਾਂ ਅਤੇ ਸਟਾਈਲ"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "Emoji ਸਕ੍ਰਿਪਟਾਂ ਅਤੇ ਸਟਾਈਲ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
@@ -3087,22 +3121,22 @@ msgstr ""
 "ਆਧੁਨਿਕ ਬ੍ਰਾਊਜ਼ਰ emoji ਆਪਣੇ-ਆਪ ਬਣਾਉਂਦੇ ਹਨ; ਸਿਰਫ਼ ਬਹੁਤ ਪੁਰਾਣੇ ਬ੍ਰਾਊਜ਼ਰਾਂ ਵਿੱਚ emoji ਚਿੱਤਰ ਗੁੰਮ "
 "ਹੁੰਦੇ ਹਨ।"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "ਲੌਗ ਇਨ ਨਾ ਹੋਏ ਵਿਜ਼ਟਰਾਂ ਲਈ Dashicons ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
 msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਹਾਡੀ ਥੀਮ ਜਾਂ ਕੋਈ ਪਲੱਗਇਨ ਜਨਤਕ ਸਾਈਟ 'ਤੇ Dashicons ਆਈਕਨ ਦਿਖਾਉਂਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr "ਬਲਾਕ ਸੰਪਾਦਕ ਦੀਆਂ ਫਰੰਟ ਐਂਡ ਸਟਾਈਲਸ਼ੀਟਾਂ (wp-block-library) ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3110,11 +3144,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਕਲਾਸਿਕ ਥੀਮਾਂ ਲਈ ਜਿਨ੍ਹਾਂ ਦੀ ਸਮੱਗਰੀ ਬਲਾਕ ਸਟਾਈਲਿੰਗ ਨਹੀਂ ਵਰਤਦੀ। ਬਲਾਕ ਥੀਮਾਂ ਅਤੇ "
 "ਬਲਾਕਾਂ ਨਾਲ ਬਣੇ ਪੰਨਿਆਂ ਨੂੰ ਇਨ੍ਹਾਂ ਸਟਾਈਲਾਂ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ — ਚਾਲੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "ਇਨਲਾਈਨ \"global styles\" ਅਤੇ SVG duotone ਫਿਲਟਰ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
@@ -3122,11 +3156,11 @@ msgstr ""
 "ਸਿਰਫ਼ theme.json ਤੋਂ ਬਿਨਾਂ ਕਲਾਸਿਕ ਥੀਮਾਂ ਲਈ। ਬਲਾਕ ਥੀਮਾਂ ਦਾ ਪੂਰਾ ਰੂਪ ਇਨ੍ਹਾਂ ਸਟਾਈਲਾਂ ਤੋਂ "
 "ਬਣਦਾ ਹੈ — ਉੱਥੇ ਇਸ ਨੂੰ ਬੰਦ ਹੀ ਰੱਖੋ।"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "jQuery Migrate ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3135,11 +3169,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਕੋਈ ਪੁਰਾਣੀ ਥੀਮ ਜਾਂ ਪਲੱਗਇਨ ਹਾਲੇ ਵੀ ਉਹ jQuery ਫੰਕਸ਼ਨ ਵਰਤਦਾ ਹੈ ਜੋ ਮੌਜੂਦਾ "
 "jQuery ਵਿੱਚੋਂ ਹਟਾ ਦਿੱਤੇ ਗਏ ਸਨ। ਜੇ ਪੰਨੇ 'ਤੇ ਕੁਝ ਟੁੱਟ ਜਾਵੇ, ਤਾਂ ਇਸ ਨੂੰ ਵਾਪਸ ਬੰਦ ਕਰ ਦਿਓ।"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "ਸਕ੍ਰਿਪਟ ਅਤੇ ਸਟਾਈਲ URL ਵਿੱਚੋਂ \"?ver=\" ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3148,11 +3182,11 @@ msgstr ""
 "ਕੁਝ ਕੈਸ਼ ਅਤੇ CDN ਫਿਰ ਅਸੈੱਟਾਂ ਨੂੰ ਵਧੇਰੇ ਜ਼ੋਰ ਨਾਲ ਸਟੋਰ ਕਰਦੇ ਹਨ, ਪਰ ਬ੍ਰਾਊਜ਼ਰ ਵੀ ਪਲੱਗਇਨ ਜਾਂ ਥੀਮ "
 "ਅੱਪਡੇਟ ਤੋਂ ਬਾਅਦ ਫਾਈਲ ਨੂੰ ਆਪਣੇ-ਆਪ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕਰਦੇ — ਅੱਪਡੇਟ ਤੋਂ ਬਾਅਦ ਆਪਣਾ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "Google Maps ਸਕ੍ਰਿਪਟਾਂ ਨੂੰ ਲੋਡ ਹੋਣ ਤੋਂ ਰੋਕੋ"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
@@ -3160,15 +3194,15 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਕੋਈ ਥੀਮ ਜਾਂ ਪਲੱਗਇਨ Google ਨਕਸ਼ਾ ਦਿਖਾਉਂਦਾ ਹੈ। ਉਦੋਂ ਵਰਤੋ ਜਦੋਂ ਕੋਈ ਪਲੱਗਇਨ "
 "ਉਨ੍ਹਾਂ ਪੰਨਿਆਂ 'ਤੇ ਵੀ Maps API ਲੋਡ ਕਰਦਾ ਹੈ ਜਿਨ੍ਹਾਂ 'ਤੇ ਕੋਈ ਨਕਸ਼ਾ ਨਹੀਂ।"
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "ਚਿੱਤਰ"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "ਪਾਏ ਚਿੱਤਰਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਅਟੈਚਮੈਂਟ ਪੰਨੇ ਨਾਲ ਲਿੰਕ ਨਾ ਕਰੋ"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3176,30 +3210,30 @@ msgstr ""
 "ਸਮੱਗਰੀ ਵਿੱਚ ਚਿੱਤਰਾਂ ਨੂੰ ਪਤਲੇ ਅਟੈਚਮੈਂਟ ਪੰਨੇ ਨਾਲ ਲਿੰਕ ਹੋਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਸੀਂ "
 "ਸੱਚਮੁੱਚ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਵਿਜ਼ਟਰ ਅਟੈਚਮੈਂਟ ਪੰਨਿਆਂ 'ਤੇ ਪਹੁੰਚਣ।"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਐਂਡਪੁਆਇੰਟ"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr "ਉਹ ਇੰਟਰਫ਼ੇਸ ਜੋ WordPress ਮੂਲ ਰੂਪ ਵਿੱਚ ਖੋਲ੍ਹਦਾ ਹੈ; ਕਈ ਹਮਲਿਆਂ ਦੇ ਆਮ ਨਿਸ਼ਾਨੇ ਹਨ।"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "XML-RPC ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
 msgstr "ਸਿਰਫ਼ Jetpack, ਕੁਝ ਪੁਰਾਣੀਆਂ ਮੋਬਾਈਲ/ਡੈਸਕਟਾਪ ਪ੍ਰਕਾਸ਼ਨ ਐਪਾਂ ਅਤੇ ਪਿੰਗਬੈਕਾਂ ਲਈ ਲੋੜੀਂਦਾ।"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "ਸਵੈ-ਪਿੰਗਬੈਕ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
@@ -3207,21 +3241,21 @@ msgstr ""
 "ਆਪਣੀਆਂ ਪੋਸਟਾਂ ਨੂੰ ਲਿੰਕ ਕਰਨ ਨਾਲ ਹੁਣ ਉਨ੍ਹਾਂ ਨੂੰ ਪਿੰਗ ਨਹੀਂ ਹੁੰਦਾ। ਅਜਿਹੇ ਪਿੰਗ ਚਾਹੁਣ ਦਾ ਸ਼ਾਇਦ ਹੀ ਕੋਈ "
 "ਕਾਰਨ ਹੁੰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "RSS ਫੀਡਾਂ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਕਰੋ (ਵਿਜ਼ਟਰਾਂ ਨੂੰ ਇਸ ਦੀ ਬਜਾਏ ਸੁਨੇਹਾ ਮਿਲਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਲੋਕ ਜਾਂ ਐਗਰੀਗੇਟਰ ਤੁਹਾਡੀ ਸਮੱਗਰੀ ਨੂੰ ਸਬਸਕ੍ਰਾਈਬ ਕਰਨ।"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "REST API ਨੂੰ ਲੌਗ ਇਨ ਵਰਤੋਂਕਾਰਾਂ ਤੱਕ ਸੀਮਤ ਕਰੋ"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3234,11 +3268,11 @@ msgstr ""
 "ਸਰਵਰ-ਤੋਂ-ਸਰਵਰ ਕਾਲਬੈਕ ਵੀ ਰੋਕਦਾ ਹੈ ਜੋ WordPress ਸੈਸ਼ਨ ਦੀ ਬਜਾਏ ਆਪਣੇ ਗੁਪਤ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰਦੇ "
 "ਹਨ; ਉਨ੍ਹਾਂ ਨੂੰ ਹੇਠਾਂ ਸੂਚੀਬੱਧ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "ਜੋ ਰੂਟ ਖੁੱਲ੍ਹੇ ਰਹਿੰਦੇ ਹਨ"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3251,11 +3285,11 @@ msgstr ""
 "manifest। ਸਿਰਫ਼ ਇੱਥੇ ਸੂਚੀਬੱਧ ਰੂਟ ਖੁੱਲ੍ਹੇ ਹਨ; ਬਾਕੀ ਸਭ ਬੰਦ ਰਹਿੰਦਾ ਹੈ। ਜੇ ਇਸ ਸਾਈਟ 'ਤੇ ਕੁਝ ਵੀ "
 "ਬਾਹਰੋਂ ਨਹੀਂ ਬੁਲਾਇਆ ਜਾਂਦਾ ਤਾਂ ਖਾਲੀ ਛੱਡੋ।"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "ਐਪਲੀਕੇਸ਼ਨ ਪਾਸਵਰਡ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3263,11 +3297,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਕੋਈ ਐਪ, ਸਕ੍ਰਿਪਟ ਜਾਂ ਇੰਟੀਗ੍ਰੇਸ਼ਨ ਐਪਲੀਕੇਸ਼ਨ ਪਾਸਵਰਡ ਨਾਲ REST API ਵਿੱਚ ਲੌਗ "
 "ਇਨ ਕਰਦਾ ਹੈ (ਜਿਵੇਂ ਹੈੱਡਲੈੱਸ ਫਰੰਟ ਐਂਡ ਜਾਂ ਆਟੋਮੇਸ਼ਨ ਟੂਲ)।"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr "ਵਰਤੋਂਕਾਰ ਨਾਮ ਦੀ ਗਿਣਤੀ ਰੋਕੋ (?author=1 ਅਤੇ ਜਨਤਕ REST ਵਰਤੋਂਕਾਰ ਸੂਚੀ)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3275,11 +3309,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਕੋਈ ਫਰੰਟ ਐਂਡ ਜਾਂ ਐਪ ਜਨਤਕ REST API ਤੋਂ ਲੇਖਕ ਡੇਟਾ ਪੜ੍ਹਦਾ ਹੈ। ਲੇਖਕ ਆਰਕਾਈਵ "
 "ਪੰਨੇ ਆਪਣੇ ਆਮ URL 'ਤੇ ਕੰਮ ਕਰਦੇ ਰਹਿੰਦੇ ਹਨ।"
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "ਇੱਕ ਨਿਰਪੱਖ ਲੌਗਇਨ ਗਲਤੀ ਸੁਨੇਹਾ ਦਿਖਾਓ"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3287,11 +3321,11 @@ msgstr ""
 "\"ਅਣਜਾਣ ਵਰਤੋਂਕਾਰ ਨਾਮ\" / \"ਗਲਤ ਪਾਸਵਰਡ\" ਦੀ ਥਾਂ ਇੱਕ ਹੀ ਸੁਨੇਹਾ ਦਿੰਦਾ ਹੈ, ਤਾਂ ਜੋ ਲੌਗਇਨ "
 "ਫਾਰਮ ਇਹ ਨਾ ਦੱਸੇ ਕਿ ਕਿਹੜੇ ਵਰਤੋਂਕਾਰ ਨਾਮ ਮੌਜੂਦ ਹਨ।"
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "ਟਿੱਪਣੀਆਂ"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
@@ -3299,7 +3333,7 @@ msgstr ""
 "ਪੂਰੀ ਸਾਈਟ 'ਤੇ ਟਿੱਪਣੀਆਂ ਬੰਦ ਕਰੋ (ਟਿੱਪਣੀਆਂ ਅਤੇ ਪਿੰਗ ਬੰਦ ਕਰਦਾ ਹੈ, ਐਡਮਿਨ ਮੀਨੂ ਵਿੱਚੋਂ ਟਿੱਪਣੀਆਂ "
 "ਲੁਕਾਉਂਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
@@ -3307,11 +3341,11 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਹਾਡੀ ਸਾਈਟ 'ਤੇ ਚਰਚਾ ਹੁੰਦੀ ਹੈ। ਮੌਜੂਦਾ ਟਿੱਪਣੀਆਂ ਡੇਟਾਬੇਸ ਵਿੱਚ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ "
 "ਹਨ।"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr "ਟਿੱਪਣੀਕਾਰਾਂ ਦੇ ਨਾਮ ਸਾਦੇ ਟੈਕਸਟ ਵਜੋਂ ਦਿਖਾਓ, ਉਨ੍ਹਾਂ ਦੇ URL ਦੇ ਲਿੰਕ ਤੋਂ ਬਿਨਾਂ"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3319,15 +3353,15 @@ msgstr ""
 "ਲਿੰਕ-ਸਪੈਮ ਟਿੱਪਣੀਆਂ ਦਾ ਮੁੱਖ ਲਾਲਚ ਖ਼ਤਮ ਕਰਦਾ ਹੈ; ਟਿੱਪਣੀਕਾਰਾਂ ਦੇ ਲਿੰਕ ਸਿਰਫ਼ ਬਹੁਤ ਖੁੱਲ੍ਹੇ ਕਮਿਊਨਿਟੀ "
 "ਬਲੌਗ 'ਤੇ ਹੀ ਲਾਭਦਾਇਕ ਹੁੰਦੇ ਹਨ।"
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "ਡੇਟਾਬੇਸ ਅਤੇ ਐਡਮਿਨ ਲੋਡ"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "ਰੱਖਣ ਲਈ ਪੋਸਟ ਰਿਵੀਜ਼ਨ"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3335,36 +3369,36 @@ msgstr ""
 "WordPress ਦੇ ਆਪਣੇ ਮੂਲ (ਅਸੀਮਤ) ਲਈ ਖਾਲੀ ਛੱਡੋ। 0 ਰਿਵੀਜ਼ਨ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਕਰ ਦਿੰਦਾ ਹੈ — ਇਹ "
 "ਸਿਰਫ਼ ਤਾਂ ਕਰੋ ਜੇ ਕਿਸੇ ਨੂੰ ਕਦੇ ਸੰਪਾਦਨ ਵਾਪਸ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ।"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "ਆਟੋਸੇਵ ਅੰਤਰਾਲ (ਸਕਿੰਟ)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "WordPress ਦੇ ਆਪਣੇ ਮੂਲ (60 ਸਕਿੰਟ) ਲਈ ਖਾਲੀ ਛੱਡੋ।"
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਰਹਿਣ ਦਿਓ"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "ਪੋਸਟ ਸੰਪਾਦਕ ਤੋਂ ਇਲਾਵਾ wp-admin ਵਿੱਚ ਹਰ ਥਾਂ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "ਜਨਤਕ ਸਾਈਟ 'ਤੇ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "ਹਰ ਥਾਂ ਬੰਦ ਕਰੋ"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3375,11 +3409,11 @@ msgstr ""
 "ਹੈ। ਸਿਰਫ਼ ਸੰਪਾਦਕ ਵਿੱਚ ਲੋੜੀਂਦਾ: ਹੋਰ ਥਾਂ ਬੰਦ ਕਰਨ ਨਾਲ ਸਰਵਰ ਲੋਡ ਬਚਦਾ ਹੈ, ਉੱਥੇ ਵੀ ਬੰਦ ਕਰਨ ਦਾ "
 "ਮਤਲਬ ਹੈ ਕਿ ਜਦੋਂ ਦੋ ਜਣੇ ਇੱਕੋ ਪੋਸਟ ਸੰਪਾਦਿਤ ਕਰਦੇ ਹਨ ਤਾਂ ਪੋਸਟ-ਲਾਕ ਦੀ ਚੇਤਾਵਨੀ ਨਹੀਂ ਮਿਲੇਗੀ।"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "Heartbeat ਬਾਰੰਬਾਰਤਾ (ਸਕਿੰਟ)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
@@ -3387,12 +3421,12 @@ msgstr ""
 "WordPress ਦੇ ਆਪਣੇ ਮੂਲ ਲਈ ਖਾਲੀ ਛੱਡੋ। ਜਦੋਂ ਉੱਪਰ Heartbeat ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਹੋਵੇ ਤਾਂ ਅਣਡਿੱਠਾ "
 "ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr "ਡੈਸ਼ਬੋਰਡ ਵਿੱਚੋਂ WordPress ਖ਼ਬਰਾਂ, ਇਵੈਂਟ ਅਤੇ Quick Draft ਬਾਕਸ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
@@ -3400,15 +3434,15 @@ msgstr ""
 "ਸਿਰਫ਼ ਐਡਮਿਨ ਡੈਸ਼ਬੋਰਡ 'ਤੇ ਅਸਰ ਪਾਉਂਦਾ ਹੈ; ਇਹ ਬਾਕਸ ਹਰ ਡੈਸ਼ਬੋਰਡ ਫੇਰੀ 'ਤੇ ਬਾਹਰੀ ਸਮੱਗਰੀ ਲੋਡ ਕਰਦੇ "
 "ਹਨ।"
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "ਕਾਰਟ ਫਰੈਗਮੈਂਟ ਬੰਦ ਕਰੋ (wc-ajax=get_refreshed_fragments ਬੇਨਤੀ)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
@@ -3416,13 +3450,13 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਮਿੰਨੀ-ਕਾਰਟ ਜਾਂ ਕਾਰਟ ਕਾਊਂਟਰ ਨੂੰ ਹਰ ਪੰਨੇ 'ਤੇ ਬਿਨਾਂ ਰੀਲੋਡ ਦੇ ਲਾਈਵ ਅੱਪਡੇਟ "
 "ਹੋਣਾ ਪਵੇ।"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
 msgstr "WooCommerce ਸਕ੍ਰਿਪਟਾਂ/ਸਟਾਈਲ ਸਿਰਫ਼ ਸ਼ੌਪ, ਕਾਰਟ, ਚੈੱਕਆਊਟ ਅਤੇ ਖਾਤਾ ਪੰਨਿਆਂ 'ਤੇ ਲੋਡ ਕਰੋ"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
@@ -3430,7 +3464,7 @@ msgstr ""
 "ਸਿਰਫ਼ ਉਦੋਂ ਲੋੜੀਂਦਾ ਜਦੋਂ ਤੁਸੀਂ ਹੋਰ ਪੰਨਿਆਂ 'ਤੇ WooCommerce ਬਲਾਕ ਜਾਂ ਸ਼ਾਰਟਕੋਡ (ਜਿਵੇਂ ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ "
 "ਬਟਨ) ਵਰਤਦੇ ਹੋ।"
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3442,11 +3476,11 @@ msgstr ""
 "ਵੀ ਜੋ ਦੋ ਵਾਰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ ਕਿਉਂਕਿ ਕੋਈ ਸੁਰੱਖਿਆ ਪਲੱਗਇਨ ਜਾਂ ਵੈੱਬ ਸਰਵਰ ਉਹੀ ਭੇਜਦਾ ਹੈ — ਸੰਭਾਲੋ ਬਟਨ ਦੇ "
 "ਹੇਠਾਂ \"ਹੁਣੇ ਹੈਡਰ ਜਾਂਚੋ\" ਵਰਤੋ।"
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "X-Content-Type-Options: nosniff ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3454,16 +3488,16 @@ msgstr ""
 "ਬ੍ਰਾਊਜ਼ਰਾਂ ਨੂੰ ਐਲਾਨੇ ਹੋਏ Content-Type ਦੇ ਉਲਟ ਫਾਈਲ ਦੀ ਕਿਸਮ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। "
 "ਲਗਭਗ ਹਰ ਸਾਈਟ 'ਤੇ ਚਾਲੂ ਕਰਨਾ ਸੁਰੱਖਿਅਤ ਹੈ।"
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "Referrer-Policy ਹੈਡਰ ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "ਨੀਤੀ"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3475,19 +3509,19 @@ msgstr ""
 "ਐਫੀਲੀਏਟ ਭਾਈਵਾਲਾਂ ਨੂੰ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਕਰਾਸ-ਸਾਈਟ ਲਿੰਕਾਂ 'ਤੇ ਪੂਰਾ ਪਤਾ ਚਾਹੀਦਾ ਹੈ, ਢਿੱਲੇ ਮੁੱਲ ਦੀ ਲੋੜ "
 "ਪੈ ਸਕਦੀ ਹੈ।"
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "X-Frame-Options ਹੈਡਰ ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (ਸਿਫ਼ਾਰਸ਼ੀ)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3497,11 +3531,11 @@ msgstr ""
 "ਹਰ ਫ਼ਰੇਮਿੰਗ ਨੂੰ ਰੋਕਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਹਾਡੇ ਆਪਣੇ ਪੰਨਾ ਬਿਲਡਰ ਜਾਂ ਕਸਟਮਾਈਜ਼ਰ ਦੀ ਝਲਕ ਵੀ ਫਰੰਟ ਐਂਡ "
 "'ਤੇ ਕੰਮ ਕਰਨੋਂ ਹਟ ਜਾਂਦੀ ਹੈ।"
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "Permissions-Policy ਹੈਡਰ ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3511,15 +3545,15 @@ msgstr ""
 "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੁੰਦੇ ਹਨ — ਜੇ ਤੁਹਾਡੀ ਸਾਈਟ ਕਿਸੇ ਨੂੰ ਵਰਤਦੀ ਹੈ (ਜਿਵੇਂ ਸਟੋਰ ਲੋਕੇਟਰ ਨੂੰ geolocation "
 "ਚਾਹੀਦਾ ਹੈ) ਤਾਂ ਉਹ ਐਂਟਰੀ ਹਟਾ ਦਿਓ।"
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "Strict-Transport-Security ਹੈਡਰ ਭੇਜੋ (ਸਿਰਫ਼ HTTPS ਉੱਤੇ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (ਸਕਿੰਟ)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3527,21 +3561,21 @@ msgstr ""
 "ਬ੍ਰਾਊਜ਼ਰ ਕਿੰਨੀ ਦੇਰ ਤੱਕ ਸਿਰਫ਼ HTTPS ਵਰਤਣਾ ਯਾਦ ਰੱਖਦੇ ਹਨ। 31536000 = ਇੱਕ ਸਾਲ (ਸਿਫ਼ਾਰਸ਼ੀ ਜਦੋਂ "
 "HTTPS ਹਰ ਥਾਂ ਕੰਮ ਕਰਦਾ ਹੋਵੇ)।"
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "ਸਬਡੋਮੇਨ ਸ਼ਾਮਲ ਕਰੋ (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
 msgstr "HSTS ਨੂੰ ਹਰ ਸਬਡੋਮੇਨ 'ਤੇ ਲਾਗੂ ਕਰਦਾ ਹੈ। ਸਿਰਫ਼ ਤਾਂ ਚਾਲੂ ਕਰੋ ਜੇ ਹਰ ਸਬਡੋਮੇਨ HTTPS ਦੇਂਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "ਪ੍ਰੀਲੋਡਿੰਗ ਦੀ ਆਗਿਆ ਦਿਓ (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3553,7 +3587,7 @@ msgstr ""
 "ਨੂੰ hstspreload.org 'ਤੇ ਜਮ੍ਹਾਂ ਕਰੋ। HSTS ਆਪ ਬ੍ਰਾਊਜ਼ਰਾਂ ਵੱਲੋਂ ਪੂਰੀ max-age ਤੱਕ ਕੈਸ਼ ਕੀਤਾ ਜਾਂਦਾ "
 "ਹੈ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਯਕੀਨੀ ਬਣਾਓ ਕਿ HTTPS ਪੂਰੀ ਸਾਈਟ 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3561,11 +3595,11 @@ msgstr ""
 "Content-Security-Policy ਹੈਡਰ ਭੇਜੋ (ਸਿਰਫ਼ ਜਨਤਕ ਪੰਨੇ, ਕਦੇ ਵੀ wp-admin ਜਾਂ ਲੌਗਇਨ ਸਕ੍ਰੀਨ "
 "ਨਹੀਂ)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "ਸਿਰਫ਼-ਰਿਪੋਰਟ ਮੋਡ (ਟਿਊਨਿੰਗ ਦੌਰਾਨ ਸਿਫ਼ਾਰਸ਼ੀ)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3575,7 +3609,7 @@ msgstr ""
 "ਬਲਾਕ ਨਹੀਂ ਕਰਦਾ। ਜਦੋਂ ਪੁਸ਼ਟੀ ਹੋ ਜਾਵੇ ਕਿ ਤੁਹਾਡੀ ਸਾਈਟ 'ਤੇ ਕੁਝ ਵੀ ਰਿਪੋਰਟ ਨਹੀਂ ਹੋ ਰਿਹਾ, ਤਾਂ ਇਸ "
 "ਨੂੰ ਬੰਦ ਕਰ ਦਿਓ।"
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3587,11 +3621,11 @@ msgstr ""
 "fonts.googleapis.com ਅਤੇ font-src ਵਿੱਚ fonts.gstatic.com, ਜਾਂ ਤੁਹਾਡੇ ਐਨਾਲਿਟਿਕਸ ਅਤੇ "
 "ਵੀਡੀਓ ਪ੍ਰਦਾਤਾ।"
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "ਸਟੈਟਿਕ ਫਾਈਲਾਂ (CSS, JavaScript, ਚਿੱਤਰ, ਫੌਂਟ)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3604,23 +3638,23 @@ msgstr ""
 "ਨਹੀਂ ਮਿਲਦੇ। ਉੱਪਰਲੇ ਹੈਡਰ (Content-Security-Policy ਨੂੰ ਛੱਡ ਕੇ, ਜੋ ਸਿਰਫ਼ ਪੰਨਿਆਂ ਨੂੰ ਨਿਯੰਤਰਿਤ "
 "ਕਰਦਾ ਹੈ) ਉਨ੍ਹਾਂ ਫਾਈਲਾਂ ਨਾਲ ਵੀ ਭੇਜਣ ਲਈ ਇਸ ਨੂੰ ਚਾਲੂ ਕਰੋ।"
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "ਉੱਪਰਲੇ ਹੈਡਰ ਸਟੈਟਿਕ ਫਾਈਲਾਂ ਨਾਲ ਵੀ ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr "ਇਸ ਲਈ ਵੈੱਬ ਸਰਵਰ ਦੀ ਸੰਰਚਨਾ ਚਾਹੀਦੀ ਹੈ। ਪਹਿਲਾਂ ਚੈੱਕਬਾਕਸ ਸੰਭਾਲੋ।"
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "ਹੁਣੇ ਹੈਡਰ ਜਾਂਚੋ"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "ਹੋਮ ਪੰਨਾ"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3633,58 +3667,58 @@ msgstr ""
 "ਨਹੀਂ ਵੇਖਦੀ। ਪੰਨਿਆਂ ਲਈ CSP ਦੀਆਂ ਦੋ ਕਤਾਰਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇੱਕ ਦੇ ਭੇਜੇ ਜਾਣ ਦੀ ਉਮੀਦ ਹੈ; ਸਟੈਟਿਕ "
 "ਫਾਈਲਾਂ ਨੂੰ ਇਸ ਪਲੱਗਇਨ ਤੋਂ ਕਦੇ CSP ਨਹੀਂ ਮਿਲਦਾ।"
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "ਸਟਾਈਲਸ਼ੀਟ (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "ਸਕ੍ਰਿਪਟ (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "ਚਿੱਤਰ (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "ਹੈਡਰ"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "ਭੇਜਿਆ ਮੁੱਲ"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "ਭੇਜਿਆ ਗਿਆ, ਸੰਰਚਨਾ ਅਨੁਸਾਰ"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "ਇੱਕ ਤੋਂ ਵੱਧ ਵਾਰ ਭੇਜਿਆ ਗਿਆ — ਕੋਈ ਹੋਰ ਪਲੱਗਇਨ ਜਾਂ ਸਰਵਰ ਵੀ ਇਸ ਨੂੰ ਭੇਜਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
 msgstr ""
 "ਸੰਰਚਿਤ ਮੁੱਲ ਤੋਂ ਵੱਖਰੇ ਮੁੱਲ ਨਾਲ ਪਹੁੰਚਦਾ ਹੈ — ਕੋਈ CDN, ਪ੍ਰੌਕਸੀ ਜਾਂ ਵੈੱਬ ਸਰਵਰ ਇਸ ਨੂੰ ਬਦਲ ਦਿੰਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr "ਸੰਰਚਿਤ ਹੈ, ਪਰ ਪਹੁੰਚ ਨਹੀਂ ਰਿਹਾ — ਕੋਈ ਕੈਸ਼ ਜਾਂ ਸਰਵਰ ਇਸ ਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr "ਭੇਜਿਆ ਗਿਆ, ਪਰ ਇਸ ਪਲੱਗਇਨ ਵੱਲੋਂ ਨਹੀਂ (ਹੋਰ ਪਲੱਗਇਨ, ਸਰਵਰ ਜਾਂ CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "ਸੰਰਚਿਤ ਨਹੀਂ, ਭੇਜਿਆ ਨਹੀਂ ਗਿਆ"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "ਸਟੈਟਿਕ ਫਾਈਲਾਂ ਲਈ ਹੈਡਰ"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3692,14 +3726,14 @@ msgstr ""
 "ਬੰਦ ਹੈ। \"ਉੱਪਰਲੇ ਹੈਡਰ ਸਟੈਟਿਕ ਫਾਈਲਾਂ ਨਾਲ ਵੀ ਭੇਜੋ\" 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਓ, ਸੰਭਾਲੋ, ਅਤੇ CSS, "
 "JavaScript, WebP ਅਤੇ ਹੋਰ ਫਾਈਲਾਂ ਦੇ ਨਿਯਮ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ।"
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr "ਉੱਪਰਲੇ ਹੈਡਰਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਚਾਲੂ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਸਟੈਟਿਕ ਫਾਈਲਾਂ ਨਾਲ ਭੇਜਣ ਲਈ ਕੁਝ ਨਹੀਂ।"
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3710,11 +3744,11 @@ msgstr ""
 "ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ, ਸੰਕੁਚਨ ਅਤੇ ਕੈਸ਼ਿੰਗ ਨਿਯਮਾਂ ਸਮੇਤ। mod_headers ਚਾਹੀਦਾ ਹੈ, ਜੋ ਜ਼ਿਆਦਾਤਰ "
 "ਹੋਸਟਿੰਗ ਕੋਲ ਹੁੰਦਾ ਹੈ।"
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "ਸਰਵਰ ਟੈਬ"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3727,48 +3761,48 @@ msgstr ""
 "add_header ਵਾਲੇ location ਦੇ ਅੰਦਰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਬਲਾਕ ਦੇ ਹੈਡਰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਕੋਈ ਵੀ ਹੋਰ "
 "ਇੱਥੇ ਦੁਹਰਾਓ (ਜਿਵੇਂ Cache-Control)।"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "ਰੀਡਾਇਰੈਕਟ ਅਤੇ URL ਮਾਨਕੀਕਰਨ"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP ਨੂੰ HTTPS 'ਤੇ ਰੀਡਾਇਰੈਕਟ ਕਰੋ"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ non-WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "www. 'ਤੇ ਰੀਡਾਇਰੈਕਟ ਕਰੋ"
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "ਸਿੱਧੇ ਡੋਮੇਨ (non-www) 'ਤੇ ਰੀਡਾਇਰੈਕਟ ਕਰੋ"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "ਟ੍ਰੇਲਿੰਗ ਸਲੈਸ਼"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "ਟ੍ਰੇਲਿੰਗ ਸਲੈਸ਼ ਲਾਜ਼ਮੀ ਕਰੋ"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "ਟ੍ਰੇਲਿੰਗ ਸਲੈਸ਼ ਹਟਾਓ"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "URL ਪਾਥ ਵਿੱਚ ਦੁਹਰਾਏ ਸਲੈਸ਼ਾਂ ਨੂੰ ਇੱਕ ਕਰੋ"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "ਰਿਸਪਾਂਸ ਹੈਡਰ"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3778,27 +3812,27 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS ਅਤੇ Content-Security-Policy ਆਪਣੇ ਵੱਖਰੇ ਪੰਨੇ 'ਤੇ ਸੰਰਚਿਤ ਕੀਤੇ ਜਾਂਦੇ ਹਨ: %s।"
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "Access-Control-Allow-Origin (CORS) ਭੇਜੋ"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "ਮਨਜ਼ੂਰ ਮੂਲ"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "ਜਿਵੇਂ https://example.com — ਖਾਲੀ ਛੱਡਣ 'ਤੇ ਕੋਈ CORS ਹੈਡਰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "WebP, AVIF, WOFF/WOFF2 ਅਤੇ JSON ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, ਬ੍ਰਾਊਜ਼ਰ ਕੈਸ਼ਿੰਗ, ਹੌਟਲਿੰਕ ਸੁਰੱਖਿਆ ਅਤੇ ਡਾਇਰੈਕਟਰੀ ਬ੍ਰਾਊਜ਼ਿੰਗ"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
@@ -3806,31 +3840,31 @@ msgstr ""
 "ਇਨ੍ਹਾਂ ਲਈ ਅਸਲ ਵੈੱਬ ਸਰਵਰ ਸੰਰਚਨਾ ਚਾਹੀਦੀ ਹੈ, ਸਿਰਫ਼ PHP ਹੁੱਕ ਨਹੀਂ — ਇਹ ਕਿਵੇਂ ਲਾਗੂ ਹੁੰਦੇ ਹਨ, ਇਸ "
 "ਲਈ ਸੰਭਾਲੋ ਬਟਨ ਦੇ ਹੇਠਾਂ ਵੇਖੋ।"
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "Gzip ਕੰਪ੍ਰੈਸ਼ਨ"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "Brotli ਕੰਪ੍ਰੈਸ਼ਨ (ਸਿਰਫ਼ ਤਾਂ ਅਸਰ ਕਰਦਾ ਹੈ ਜੇ ਸਰਵਰ ਇਸ ਨੂੰ ਸਮਰਥਨ ਦਿੰਦਾ ਹੈ)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "ਸਟੈਟਿਕ ਅਸੈੱਟਾਂ ਲਈ ਬ੍ਰਾਊਜ਼ਰ ਕੈਸ਼ਿੰਗ (Expires / Cache-Control)"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "ਚਿੱਤਰਾਂ ਲਈ ਹੌਟਲਿੰਕ ਸੁਰੱਖਿਆ"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "ਡਾਇਰੈਕਟਰੀ ਬ੍ਰਾਊਜ਼ਿੰਗ ਬੰਦ ਕਰੋ (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr ".htaccess 'ਤੇ ਲਾਗੂ ਕਰੋ"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3841,7 +3875,7 @@ msgstr ""
 "(Nginx 'ਤੇ ਇਹ ਆਮ ਹੈ)। ਇਸ ਦੀ ਬਜਾਏ ਹੇਠਾਂ ਦਿੱਤੇ ਨਿਯਮ ਆਪਣੇ ਸਰਵਰ ਦੀ ਸੰਰਚਨਾ ਵਿੱਚ ਪੇਸਟ ਕਰੋ ਅਤੇ "
 "ਇਸ ਨੂੰ ਮੁੜ ਲੋਡ ਕਰੋ — ਇਹ ਹਿੱਸਾ ਇਹ ਪਲੱਗਇਨ ਤੁਹਾਡੇ ਲਈ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3851,11 +3885,11 @@ msgstr ""
 "ਬਲਾਕ ਵਿੱਚ ਲਿਖਦਾ ਹੈ (ਸਿਰਫ਼ ਉਸੇ ਬਲਾਕ ਨੂੰ ਛੂਹਿਆ ਜਾਂਦਾ ਹੈ) — ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਸੰਭਾਲੋ, ਫਿਰ ਲਾਗੂ "
 "ਕਰੋ।"
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr ".htaccess ਅੱਪਡੇਟ ਹੋ ਗਈ।"
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

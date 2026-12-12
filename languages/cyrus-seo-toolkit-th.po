@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cyrus SEO Toolkit 1.17.0\n"
+"Project-Id-Version: Cyrus SEO Toolkit 1.18.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cyrus-seo-"
 "toolkit\n"
-"POT-Creation-Date: 2026-12-09T22:04:16+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:43:12+00:00\n"
 "PO-Revision-Date: 2026-12-09 00:00+0000\n"
 "Last-Translator: Cyrus Badde\n"
 "Language-Team: Thai\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: cyrus-seo-toolkit.php:3 src/Admin/AuthorFields.php:49
 #: src/Admin/Metabox.php:112 src/Admin/Metabox.php:218
-#: src/Admin/Settings.php:256 src/Admin/Settings.php:257
+#: src/Admin/Settings.php:258 src/Admin/Settings.php:259
 #: src/Frontend/Blocks.php:48 assets/admin/editor-sidebar.js:139
 #: assets/admin/editor-sidebar.js:204
 msgid "Cyrus SEO Toolkit"
@@ -74,7 +74,7 @@ msgstr "กำลังแปล…"
 
 #: src/Admin/BulkEditor.php:126 src/Admin/DuplicateChecker.php:115
 #: src/Admin/ImageSeo.php:122 src/Admin/ImportWizard.php:118
-#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:324
+#: src/Admin/LinkAudit.php:326 src/Admin/Settings.php:326
 #: assets/admin/link-suggestions.js:112 assets/admin/link-suggestions.js:118
 msgid "Something went wrong."
 msgstr "เกิดข้อผิดพลาดบางอย่าง"
@@ -120,7 +120,7 @@ msgstr ""
 "คำแนะนำและคำแปลจาก AI จะแสดงที่นี่เมื่อเชื่อมต่อผู้ให้บริการ AI แล้วที่ การตั้งค่า → ตัวเชื่อมต่อ "
 "ใน WordPress"
 
-#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1122
+#: src/Admin/BulkEditor.php:193 src/Admin/LinkAudit.php:1142
 msgid "Content"
 msgstr "เนื้อหา"
 
@@ -210,16 +210,16 @@ msgstr "ผลลัพธ์:"
 #: src/Admin/ImportWizard.php:343 src/Admin/IndexNowPage.php:377
 #: src/Admin/IndexNowPage.php:419 src/Admin/IndexNowPage.php:470
 #: src/Admin/IndexNowPage.php:496 src/Admin/LinkAudit.php:239
-#: src/Admin/LinkAudit.php:526 src/Admin/LinkAudit.php:573
-#: src/Admin/LinkAudit.php:850 src/Admin/LinkAudit.php:1164
+#: src/Admin/LinkAudit.php:546 src/Admin/LinkAudit.php:593
+#: src/Admin/LinkAudit.php:870 src/Admin/LinkAudit.php:1184
 #: src/Admin/LinkSuggestions.php:78 src/Admin/NotFoundMonitorPage.php:171
 #: src/Admin/NotFoundMonitorPage.php:188
 #: src/Admin/RecommendedSetupSection.php:355
 #: src/Admin/RecommendedSetupSection.php:390 src/Admin/RedirectsPage.php:505
 #: src/Admin/RedirectsPage.php:557 src/Admin/RedirectsPage.php:592
 #: src/Admin/RedirectsPage.php:609 src/Admin/RedirectsPage.php:637
-#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:376
-#: src/Admin/Settings.php:1475 src/Admin/Settings.php:1977
+#: src/Admin/RoleManager.php:348 src/Admin/Settings.php:378
+#: src/Admin/Settings.php:1492 src/Admin/Settings.php:1994
 #: src/Crawl/StagingProtection.php:143 src/Crawl/StagingProtection.php:162
 msgid "You are not allowed to do this."
 msgstr "คุณไม่มีสิทธิ์ทำสิ่งนี้"
@@ -306,7 +306,7 @@ msgstr "โพสต์"
 
 #: src/Admin/ContentFreshness.php:205 src/Admin/GoogleIndexingPage.php:205
 #: src/Admin/RedirectsPage.php:278 src/Admin/RedirectsPage.php:342
-#: src/Admin/Settings.php:899 src/Schema/ContentTypes.php:1245
+#: src/Admin/Settings.php:901 src/Schema/ContentTypes.php:1245
 msgid "Type"
 msgstr "ประเภท"
 
@@ -315,7 +315,7 @@ msgid "Last updated"
 msgstr "อัปเดตล่าสุด"
 
 #: src/Admin/CriticalCssPage.php:62 src/Admin/CriticalCssPage.php:63
-#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1396
+#: src/Admin/CriticalCssPage.php:221 src/Admin/Settings.php:1413
 msgid "Critical CSS"
 msgstr "Critical CSS"
 
@@ -454,8 +454,8 @@ msgid "Delete"
 msgstr "ลบ"
 
 #: src/Admin/CriticalCssPage.php:330 src/Admin/IndexNowPage.php:227
-#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:267
-#: src/Admin/Settings.php:268
+#: src/Admin/RoleManager.php:275 src/Admin/Settings.php:269
+#: src/Admin/Settings.php:270
 msgid "Settings"
 msgstr "การตั้งค่า"
 
@@ -610,7 +610,7 @@ msgstr "คำอธิบายซ้ำ"
 msgid "No duplicates found."
 msgstr "ไม่พบรายการซ้ำ"
 
-#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1643
+#: src/Admin/DuplicateChecker.php:177 src/Admin/Settings.php:1660
 msgid "Value"
 msgstr "ค่า"
 
@@ -618,7 +618,7 @@ msgstr "ค่า"
 msgid "Posts"
 msgstr "โพสต์"
 
-#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:855
+#: src/Admin/DuplicateChecker.php:213 src/Admin/LinkAudit.php:875
 msgid "A scan is already in progress."
 msgstr "กำลังสแกนอยู่แล้ว"
 
@@ -721,7 +721,7 @@ msgstr "ยังไม่มีการส่ง"
 msgid "Clear history"
 msgstr "ล้างประวัติ"
 
-#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:461
+#: src/Admin/GoogleIndexingPage.php:204 src/Admin/LinkAudit.php:481
 #: src/Admin/NotFoundMonitorPage.php:110
 msgid "URL"
 msgstr "URL"
@@ -1046,7 +1046,7 @@ msgid "Saved: the other plugin is switched off."
 msgstr "บันทึกแล้ว: ปิดปลั๊กอินอื่นแล้ว"
 
 #: src/Admin/IndexNowPage.php:109 src/Admin/IndexNowPage.php:110
-#: src/Admin/Settings.php:1295
+#: src/Admin/Settings.php:1298
 msgid "Instant Indexing"
 msgstr "Instant Indexing"
 
@@ -1129,7 +1129,7 @@ msgstr ""
 msgid "Current key file"
 msgstr "ไฟล์คีย์ปัจจุบัน"
 
-#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1028
+#: src/Admin/IndexNowPage.php:253 src/Admin/Settings.php:1030
 msgid "open"
 msgstr "เปิด"
 
@@ -1189,7 +1189,7 @@ msgstr "แหล่งที่มา"
 msgid "URLs"
 msgstr "URL"
 
-#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1806
+#: src/Admin/IndexNowPage.php:349 src/Admin/Settings.php:1823
 #: src/Schema/ContentTypes.php:104 src/Schema/ExtraContentTypes.php:1360
 msgid "Status"
 msgstr "สถานะ"
@@ -1317,76 +1317,76 @@ msgstr "รายเดือน"
 msgid "Automatic background check"
 msgstr "การตรวจสอบอัตโนมัติในเบื้องหลัง"
 
-#: src/Admin/LinkAudit.php:426
+#: src/Admin/LinkAudit.php:446
 msgid "Orphan pages"
 msgstr "หน้า Orphan"
 
-#: src/Admin/LinkAudit.php:429
+#: src/Admin/LinkAudit.php:449
 msgid "No orphan pages found."
 msgstr "ไม่พบหน้า orphan"
 
-#: src/Admin/LinkAudit.php:434
+#: src/Admin/LinkAudit.php:454
 msgid "Page"
 msgstr "หน้า"
 
-#: src/Admin/LinkAudit.php:455
+#: src/Admin/LinkAudit.php:475
 msgid "Link findings"
 msgstr "ผลการตรวจสอบลิงก์"
 
-#: src/Admin/LinkAudit.php:457
+#: src/Admin/LinkAudit.php:477
 msgid "No broken links or redirects found yet."
 msgstr "ยังไม่พบลิงก์เสียหรือการเปลี่ยนเส้นทาง"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Finding"
 msgstr "ผลที่พบ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Destination / chain"
 msgstr "ปลายทาง / ลำดับ"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Linked from"
 msgstr "ลิงก์มาจาก"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Source area"
 msgstr "พื้นที่ต้นทาง"
 
-#: src/Admin/LinkAudit.php:461
+#: src/Admin/LinkAudit.php:481
 msgid "Checked"
 msgstr "ตรวจสอบเมื่อ"
 
-#: src/Admin/LinkAudit.php:555
+#: src/Admin/LinkAudit.php:575
 msgid "Preparing content scan…"
 msgstr "กำลังเตรียมการสแกนเนื้อหา…"
 
-#: src/Admin/LinkAudit.php:731 src/Admin/LinkAudit.php:885
-#: src/Admin/LinkAudit.php:1144
+#: src/Admin/LinkAudit.php:751 src/Admin/LinkAudit.php:905
+#: src/Admin/LinkAudit.php:1164
 msgid "(no title)"
 msgstr "(ไม่มีชื่อเรื่อง)"
 
-#: src/Admin/LinkAudit.php:771
+#: src/Admin/LinkAudit.php:791
 msgid "Preparing link checks…"
 msgstr "กำลังเตรียมการตรวจสอบลิงก์…"
 
-#: src/Admin/LinkAudit.php:1123
+#: src/Admin/LinkAudit.php:1143
 msgid "Template / rendered element"
 msgstr "เทมเพลต / องค์ประกอบที่แสดงผล"
 
-#: src/Admin/LinkAudit.php:1124
+#: src/Admin/LinkAudit.php:1144
 msgid "Navigation menu"
 msgstr "เมนูนำทาง"
 
-#: src/Admin/LinkAudit.php:1125 src/Admin/LinkAudit.php:1148
+#: src/Admin/LinkAudit.php:1145 src/Admin/LinkAudit.php:1168
 msgid "Widget"
 msgstr "วิดเจ็ต"
 
-#: src/Admin/LinkAudit.php:1146
+#: src/Admin/LinkAudit.php:1166
 msgid "Menu"
 msgstr "เมนู"
 
-#: src/Admin/LinkAudit.php:1355
+#: src/Admin/LinkAudit.php:1375
 msgid "More than 10 redirects"
 msgstr "การเปลี่ยนเส้นทางมากกว่า 10 ครั้ง"
 
@@ -1421,7 +1421,7 @@ msgstr "ลบ"
 msgid "No image set"
 msgstr "ไม่ได้ตั้งรูปภาพ"
 
-#: src/Admin/Metabox.php:425 src/Admin/Settings.php:654
+#: src/Admin/Metabox.php:425 src/Admin/Settings.php:656
 #: src/Schema/LocalBusinessTypes.php:27
 msgid "General"
 msgstr "ทั่วไป"
@@ -1840,7 +1840,7 @@ msgstr ""
 msgid "auto-deactivated: unsafe pattern"
 msgstr "ปิดใช้งานอัตโนมัติ: รูปแบบไม่ปลอดภัย"
 
-#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1128
+#: src/Admin/RedirectsPage.php:389 src/Admin/Settings.php:1130
 #: src/Schema/ExtraContentTypes.php:2164
 msgid "Yes"
 msgstr "ใช่"
@@ -1986,64 +1986,64 @@ msgstr "บันทึกบทบาทแล้ว"
 msgid "Save roles"
 msgstr "บันทึกบทบาท"
 
-#: src/Admin/Settings.php:52 src/Admin/Settings.php:656
+#: src/Admin/Settings.php:52 src/Admin/Settings.php:658
 msgid "Sitemaps"
 msgstr "ไซต์แมป"
 
-#: src/Admin/Settings.php:53 src/Admin/Settings.php:658
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:53 src/Admin/Settings.php:660
+#: src/Admin/Settings.php:1276
 msgid "Webmaster Verification"
 msgstr "การยืนยันเว็บมาสเตอร์"
 
-#: src/Admin/Settings.php:54 src/Admin/Settings.php:660
-#: src/Admin/Settings.php:1418
+#: src/Admin/Settings.php:54 src/Admin/Settings.php:662
+#: src/Admin/Settings.php:1435
 msgid "WordPress Cleanup"
 msgstr "การล้างข้อมูล WordPress"
 
-#: src/Admin/Settings.php:55 src/Admin/Settings.php:661
-#: src/Admin/Settings.php:1910
+#: src/Admin/Settings.php:55 src/Admin/Settings.php:663
+#: src/Admin/Settings.php:1927
 msgid "Security Headers"
 msgstr "Security Headers"
 
-#: src/Admin/Settings.php:321
+#: src/Admin/Settings.php:323
 msgid "Scanning your home page and a few sample pages…"
 msgstr "กำลังสแกนหน้าแรกและหน้าตัวอย่างบางหน้าของคุณ…"
 
 #. translators: %d: number of pages scanned.
-#: src/Admin/Settings.php:323
+#: src/Admin/Settings.php:325
 #, php-format
 msgid "Scanned %d page(s)."
 msgstr "สแกนแล้ว %d หน้า"
 
-#: src/Admin/Settings.php:325
+#: src/Admin/Settings.php:327
 msgid "No external resources found — nothing to suggest."
 msgstr "ไม่พบทรัพยากรภายนอก — ไม่มีสิ่งที่จะแนะนำ"
 
-#: src/Admin/Settings.php:326
+#: src/Admin/Settings.php:328
 msgid "Origin"
 msgstr "ต้นทาง (Origin)"
 
-#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:329
 msgid "What loads from it"
 msgstr "สิ่งที่โหลดจากต้นทางนี้"
 
-#: src/Admin/Settings.php:328
+#: src/Admin/Settings.php:330
 msgid "Pages"
 msgstr "หน้า"
 
-#: src/Admin/Settings.php:329
+#: src/Admin/Settings.php:331
 msgid "Suggested hint"
 msgstr "Hint ที่แนะนำ"
 
-#: src/Admin/Settings.php:330
+#: src/Admin/Settings.php:332
 msgid "already in your hints"
 msgstr "อยู่ใน hint ของคุณแล้ว"
 
-#: src/Admin/Settings.php:331
+#: src/Admin/Settings.php:333
 msgid "Add checked to Resource Hints"
 msgstr "เพิ่มรายการที่เลือกลงใน Resource Hints"
 
-#: src/Admin/Settings.php:332
+#: src/Admin/Settings.php:334
 msgid ""
 "preconnect opens the connection early (use it for the few origins that block "
 "rendering: stylesheets, scripts, fonts); dns-prefetch only resolves the name "
@@ -2056,7 +2056,7 @@ msgstr ""
 "ดึงไฟล์เฉพาะ (เช่นฟอนต์) ก่อนที่เบราว์เซอร์จะค้นพบ ควรให้รายการสั้น — hint "
 "ที่เลือกมาอย่างดีไม่กี่รายการดีกว่าหลายรายการ"
 
-#: src/Admin/Settings.php:594
+#: src/Admin/Settings.php:596
 msgid ""
 "HSTS preload was switched off: it requires \"includeSubDomains\" and a max-"
 "age of at least 31536000 seconds (one year)."
@@ -2064,31 +2064,31 @@ msgstr ""
 "ปิด HSTS preload แล้ว: ต้องใช้ \"includeSubDomains\" และ max-age อย่างน้อย "
 "31536000 วินาที (หนึ่งปี)"
 
-#: src/Admin/Settings.php:655
+#: src/Admin/Settings.php:657
 msgid "Content Types"
 msgstr "ประเภทเนื้อหา"
 
-#: src/Admin/Settings.php:657
+#: src/Admin/Settings.php:659
 msgid "Crawl"
 msgstr "การรวบรวมข้อมูล"
 
-#: src/Admin/Settings.php:659
+#: src/Admin/Settings.php:661
 msgid "Performance"
 msgstr "ประสิทธิภาพ"
 
-#: src/Admin/Settings.php:662
+#: src/Admin/Settings.php:664
 msgid "Server"
 msgstr "เซิร์ฟเวอร์"
 
-#: src/Admin/Settings.php:668
+#: src/Admin/Settings.php:670
 msgid "Cyrus SEO Toolkit Settings"
 msgstr "การตั้งค่า Cyrus SEO Toolkit"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid "Coexistence with another SEO plugin"
 msgstr "การอยู่ร่วมกับปลั๊กอิน SEO อื่น"
 
-#: src/Admin/Settings.php:783
+#: src/Admin/Settings.php:785
 msgid ""
 "Cyrus SEO Toolkit can replace Yoast SEO or Rank Math, or run alongside one "
 "of them. To run alongside, choose that plugin here: it keeps printing the "
@@ -2104,59 +2104,59 @@ msgstr ""
 "ส่วนอื่นทั้งหมด (ไซต์แมป การเปลี่ยนเส้นทาง ตัวตรวจสอบ 404, IndexNow, การตรวจสอบลิงก์, "
 "ประสิทธิภาพ) ยังทำงานตามปกติ"
 
-#: src/Admin/Settings.php:786
+#: src/Admin/Settings.php:788
 msgid "Leave title/meta output to"
 msgstr "ปล่อยให้ผลลัพธ์ชื่อเรื่อง/เมตาเป็นของ"
 
-#: src/Admin/Settings.php:788
+#: src/Admin/Settings.php:790
 msgid "Cyrus SEO Toolkit itself (default)"
 msgstr "Cyrus SEO Toolkit เอง (ค่าเริ่มต้น)"
 
-#: src/Admin/Settings.php:789
+#: src/Admin/Settings.php:791
 msgid "Yoast SEO"
 msgstr "Yoast SEO"
 
-#: src/Admin/Settings.php:790
+#: src/Admin/Settings.php:792
 msgid "Rank Math"
 msgstr "Rank Math"
 
-#: src/Admin/Settings.php:795 src/Admin/Settings.php:822
+#: src/Admin/Settings.php:797 src/Admin/Settings.php:824
 msgid "Separator"
 msgstr "ตัวคั่น"
 
-#: src/Admin/Settings.php:796
+#: src/Admin/Settings.php:798
 msgid "Home title template"
 msgstr "เทมเพลตชื่อเรื่องหน้าแรก"
 
-#: src/Admin/Settings.php:797
+#: src/Admin/Settings.php:799
 msgid "Home description template"
 msgstr "เทมเพลตคำอธิบายหน้าแรก"
 
-#: src/Admin/Settings.php:800
+#: src/Admin/Settings.php:802
 msgid "Site represents"
 msgstr "เว็บไซต์เป็นตัวแทนของ"
 
-#: src/Admin/Settings.php:802
+#: src/Admin/Settings.php:804
 msgid "An organization"
 msgstr "องค์กร"
 
-#: src/Admin/Settings.php:803
+#: src/Admin/Settings.php:805
 msgid "A person"
 msgstr "บุคคล"
 
-#: src/Admin/Settings.php:804
+#: src/Admin/Settings.php:806
 msgid "A local business"
 msgstr "ธุรกิจท้องถิ่น"
 
-#: src/Admin/Settings.php:808
+#: src/Admin/Settings.php:810
 msgid "Organization/person/business name"
 msgstr "ชื่อองค์กร/บุคคล/ธุรกิจ"
 
-#: src/Admin/Settings.php:809
+#: src/Admin/Settings.php:811
 msgid "Profile addresses (one per line)"
 msgstr "ที่อยู่โปรไฟล์ (หนึ่งรายการต่อบรรทัด)"
 
-#: src/Admin/Settings.php:810
+#: src/Admin/Settings.php:812
 msgid ""
 "Pages elsewhere that are about you, for example LinkedIn, your Google "
 "Business Profile or Wikipedia. They are written into the structured data as "
@@ -2167,32 +2167,32 @@ msgstr ""
 "จะถูกเขียนลงในข้อมูลโครงสร้างเป็น sameAs ร่วมกับรายละเอียดการติดต่อด้านล่าง "
 "เพื่อให้เสิร์ชเอนจินและผู้ช่วย AI ทราบว่าใครอยู่เบื้องหลังเว็บไซต์"
 
-#: src/Admin/Settings.php:811
+#: src/Admin/Settings.php:813
 msgid "Founder (organizations and businesses)"
 msgstr "ผู้ก่อตั้ง (องค์กรและธุรกิจ)"
 
-#: src/Admin/Settings.php:812
+#: src/Admin/Settings.php:814
 msgid "Public contact email"
 msgstr "อีเมลติดต่อสาธารณะ"
 
-#: src/Admin/Settings.php:813
+#: src/Admin/Settings.php:815
 msgid "Public contact telephone"
 msgstr "เบอร์โทรศัพท์ติดต่อสาธารณะ"
 
-#: src/Admin/Settings.php:814
+#: src/Admin/Settings.php:816
 msgid "Twitter/X @handle for the site"
 msgstr "@handle Twitter/X ของเว็บไซต์"
 
-#: src/Admin/Settings.php:815
+#: src/Admin/Settings.php:817
 msgid "Default Twitter/X @handle for authors"
 msgstr "@handle Twitter/X เริ่มต้นสำหรับผู้เขียน"
 
-#: src/Admin/Settings.php:818 src/Frontend/Blocks.php:89
+#: src/Admin/Settings.php:820 src/Frontend/Blocks.php:89
 #: assets/blocks/blocks.js:37
 msgid "Breadcrumbs"
 msgstr "เบรดครัมบ์"
 
-#: src/Admin/Settings.php:819
+#: src/Admin/Settings.php:821
 msgid ""
 "Show the trail from the home page to the current page with the "
 "\"Breadcrumbs\" block, the [seooptimierung_breadcrumbs] shortcode, or "
@@ -2203,70 +2203,70 @@ msgstr ""
 "[seooptimierung_breadcrumbs] หรือ seooptimierung_breadcrumbs() ในธีมของคุณ "
 "เส้นทางเดียวกันนี้ถูกเขียนลงในข้อมูลโครงสร้างด้วย (BreadcrumbList)"
 
-#: src/Admin/Settings.php:821
+#: src/Admin/Settings.php:823
 msgid "Label of the first crumb"
 msgstr "ป้ายกำกับของรายการแรก"
 
-#: src/Admin/Settings.php:823
+#: src/Admin/Settings.php:825
 msgid ""
 "For posts and products, include the category (deepest one and its parents)"
 msgstr "สำหรับโพสต์และสินค้า ให้รวมหมวดหมู่ (หมวดหมู่ที่ลึกที่สุดและหมวดหมู่แม่ของมัน)"
 
-#: src/Admin/Settings.php:824
+#: src/Admin/Settings.php:826
 msgid "Link the current page in the trail"
 msgstr "ใส่ลิงก์ให้หน้าปัจจุบันในเส้นทาง"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid "Local business details"
 msgstr "รายละเอียดธุรกิจท้องถิ่น"
 
-#: src/Admin/Settings.php:826
+#: src/Admin/Settings.php:828
 msgid ""
 "only used when \"Site represents\" above is set to \"A local business\"."
 msgstr "ใช้เฉพาะเมื่อตั้ง \"เว็บไซต์เป็นตัวแทนของ\" ด้านบนเป็น \"ธุรกิจท้องถิ่น\""
 
-#: src/Admin/Settings.php:829 src/Schema/ContentTypes.php:170
+#: src/Admin/Settings.php:831 src/Schema/ContentTypes.php:170
 #: src/Schema/ExtraContentTypes.php:1556
 msgid "Street address"
 msgstr "ที่อยู่ถนน"
 
-#: src/Admin/Settings.php:830 src/Schema/ContentTypes.php:172
+#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:172
 #: src/Schema/ExtraContentTypes.php:244 src/Schema/ExtraContentTypes.php:1558
 msgid "City"
 msgstr "เมือง"
 
-#: src/Admin/Settings.php:831
+#: src/Admin/Settings.php:833
 msgid "State/region"
 msgstr "รัฐ/ภูมิภาค"
 
-#: src/Admin/Settings.php:832 src/Schema/ContentTypes.php:171
+#: src/Admin/Settings.php:834 src/Schema/ContentTypes.php:171
 #: src/Schema/ExtraContentTypes.php:1557
 msgid "Postal code"
 msgstr "รหัสไปรษณีย์"
 
-#: src/Admin/Settings.php:833
+#: src/Admin/Settings.php:835
 msgid "Country (ISO 3166-1 alpha-2, e.g. DE, CH, US)"
 msgstr "ประเทศ (ISO 3166-1 alpha-2 เช่น DE, CH, US)"
 
-#: src/Admin/Settings.php:834
+#: src/Admin/Settings.php:836
 msgid "Telephone"
 msgstr "โทรศัพท์"
 
-#: src/Admin/Settings.php:835
+#: src/Admin/Settings.php:837
 msgid "Price range (e.g. $$ or €€)"
 msgstr "ช่วงราคา (เช่น $$ หรือ €€)"
 
-#: src/Admin/Settings.php:836 src/Schema/ExtraContentTypes.php:340
+#: src/Admin/Settings.php:838 src/Schema/ExtraContentTypes.php:340
 #: src/Schema/ExtraContentTypes.php:436 src/Schema/ExtraContentTypes.php:968
 msgid "Latitude"
 msgstr "ละติจูด"
 
-#: src/Admin/Settings.php:837 src/Schema/ExtraContentTypes.php:341
+#: src/Admin/Settings.php:839 src/Schema/ExtraContentTypes.php:341
 #: src/Schema/ExtraContentTypes.php:437 src/Schema/ExtraContentTypes.php:969
 msgid "Longitude"
 msgstr "ลองจิจูด"
 
-#: src/Admin/Settings.php:839
+#: src/Admin/Settings.php:841
 msgid ""
 "Opening hours — one line per rule: comma-separated two-letter days, a space, "
 "then HH:MM-HH:MM. Example: \"Mo,Tu,We,Th,Fr 09:00-18:00\" and \"Sa "
@@ -2276,40 +2276,40 @@ msgstr ""
 "HH:MM-HH:MM ตัวอย่าง: \"Mo,Tu,We,Th,Fr 09:00-18:00\" และ \"Sa 10:00-14:00\" "
 "ในสองบรรทัด"
 
-#: src/Admin/Settings.php:840 src/Schema/ExtraContentTypes.php:336
+#: src/Admin/Settings.php:842 src/Schema/ExtraContentTypes.php:336
 #: src/Schema/ExtraContentTypes.php:431
 msgid "Opening hours"
 msgstr "เวลาทำการ"
 
 #. translators: %s: post type label.
 #. translators: %s: taxonomy label.
-#: src/Admin/Settings.php:856 src/Admin/Settings.php:872
+#: src/Admin/Settings.php:858 src/Admin/Settings.php:874
 #, php-format
 msgid "%s title template"
 msgstr "เทมเพลตชื่อเรื่องของ %s"
 
 #. translators: %s: post type label.
-#: src/Admin/Settings.php:862
+#: src/Admin/Settings.php:864
 #, php-format
 msgid "%s description template"
 msgstr "เทมเพลตคำอธิบายของ %s"
 
 #. translators: %s: content type or taxonomy label, e.g. "Tags".
-#: src/Admin/Settings.php:887
+#: src/Admin/Settings.php:889
 #, php-format
 msgid "Keep \"%s\" out of search results (noindex) and out of the sitemap"
 msgstr "ไม่ให้ \"%s\" ปรากฏในผลการค้นหา (noindex) และในไซต์แมป"
 
-#: src/Admin/Settings.php:900
+#: src/Admin/Settings.php:902
 msgid "Title template"
 msgstr "เทมเพลตชื่อเรื่อง"
 
-#: src/Admin/Settings.php:901
+#: src/Admin/Settings.php:903
 msgid "Description template"
 msgstr "เทมเพลตคำอธิบาย"
 
 #. translators: 1: link to the sitemap index, 2: link to the legacy sitemap.xml alias.
-#: src/Admin/Settings.php:962
+#: src/Admin/Settings.php:964
 #, php-format
 msgid ""
 "Sitemap index: %1$s (also reachable as %2$s). Submit the index to Google "
@@ -2319,17 +2319,17 @@ msgstr ""
 "ดัชนีไซต์แมป: %1$s (เข้าถึงได้ที่ %2$s ด้วย) ส่งดัชนีนี้ไปยัง Google Search Console และ "
 "Bing Webmaster Tools — ดัชนีนี้ระบุทุกไซต์แมปที่เปิดไว้ด้านล่าง"
 
-#: src/Admin/Settings.php:970
+#: src/Admin/Settings.php:972
 msgid ""
 "Disable WordPress core's own /wp-sitemap.xml (this plugin's sitemaps replace "
 "it)"
 msgstr "ปิด /wp-sitemap.xml ของแกนหลัก WordPress (ไซต์แมปของปลั๊กอินนี้แทนที่มัน)"
 
-#: src/Admin/Settings.php:976
+#: src/Admin/Settings.php:978
 msgid "Include hreflang alternates (xhtml:link) in sitemaps"
 msgstr "รวม hreflang ทางเลือก (xhtml:link) ในไซต์แมป"
 
-#: src/Admin/Settings.php:980
+#: src/Admin/Settings.php:982
 msgid ""
 "When WPML, Polylang or slim-hreflang provides alternate-language URLs, this "
 "plugin's sitemaps normally list them as xhtml:link entries alongside the per-"
@@ -2344,27 +2344,27 @@ msgstr ""
 "อยู่ในหน้าเองเท่านั้น — บางการตั้งค่าชอบให้มีแหล่งข้อมูลจริงเพียงแหล่งเดียว "
 "แทนที่จะมีสองที่ซึ่งเสิร์ชเอนจินอาจเห็นไม่ตรงกันตามทฤษฎี"
 
-#: src/Admin/Settings.php:985
+#: src/Admin/Settings.php:987
 msgid "On"
 msgstr "เปิด"
 
-#: src/Admin/Settings.php:986
+#: src/Admin/Settings.php:988
 msgid "Sitemap"
 msgstr "ไซต์แมป"
 
-#: src/Admin/Settings.php:987
+#: src/Admin/Settings.php:989
 msgid "File name"
 msgstr "ชื่อไฟล์"
 
-#: src/Admin/Settings.php:993
+#: src/Admin/Settings.php:995
 msgid "Sitemap index"
 msgstr "ดัชนีไซต์แมป"
 
-#: src/Admin/Settings.php:1012
+#: src/Admin/Settings.php:1014
 msgid "Set to noindex under Content Types, so it is not listed."
 msgstr "ตั้งเป็น noindex ใน ประเภทเนื้อหา จึงไม่ปรากฏในรายการ"
 
-#: src/Admin/Settings.php:1034
+#: src/Admin/Settings.php:1036
 msgid ""
 "Leave a file name empty to use its default (shown greyed out). Names may "
 "contain lowercase letters, digits, \"-\" and \"_\"; a name that clashes with "
@@ -2375,7 +2375,7 @@ msgstr ""
 "\"_\" ชื่อที่ชนกับไซต์แมปอื่นจะถูกแทนที่ด้วยค่าเริ่มต้น หน้าที่เกินหน้าแรกจะมีเลขต่อท้ายให้อัตโนมัติ "
 "(sitemap_posts_2.xml)"
 
-#: src/Admin/Settings.php:1037
+#: src/Admin/Settings.php:1039
 msgid ""
 "Images: switching the image sitemap on moves the image entries out of the "
 "page/post sitemaps into sitemap_images.xml; switching it off keeps them "
@@ -2389,7 +2389,7 @@ msgstr ""
 "ไซต์แมปวิดีโอแสดงองค์ประกอบ <video poster> ที่โฮสต์เองและวิดีโอฝัง YouTube "
 "แต่เฉพาะที่มีภาพขนาดย่อจริง (ขณะนี้ Vimeo ยังไม่เข้าเกณฑ์) เมื่อปิด จะไม่เขียนรายการวิดีโอที่ใดเลย"
 
-#: src/Admin/Settings.php:1040
+#: src/Admin/Settings.php:1042
 msgid ""
 "Google News: a separate sitemap listing only article-like content (non-"
 "hierarchical public post types) published in the last 48 hours, capped at "
@@ -2403,40 +2403,40 @@ msgstr ""
 "News เป็นคำขอแยกต่างหาก"
 
 #. translators: %s: post type label, e.g. "Products".
-#: src/Admin/Settings.php:1087
+#: src/Admin/Settings.php:1089
 #, php-format
 msgid "%s (content type)"
 msgstr "%s (ประเภทเนื้อหา)"
 
 #. translators: %s: taxonomy label, e.g. "Product categories".
-#: src/Admin/Settings.php:1090
+#: src/Admin/Settings.php:1092
 #, php-format
 msgid "%s (taxonomy)"
 msgstr "%s (แท็กโซโนมี)"
 
-#: src/Admin/Settings.php:1117
+#: src/Admin/Settings.php:1119
 msgid "Detected environment"
 msgstr "สภาพแวดล้อมที่ตรวจพบ"
 
-#: src/Admin/Settings.php:1119
+#: src/Admin/Settings.php:1121
 msgid "Looks like staging/development"
 msgstr "ดูเหมือนเป็นสเตจจิง/เซิร์ฟเวอร์พัฒนา"
 
-#: src/Admin/Settings.php:1120
+#: src/Admin/Settings.php:1122
 msgid "Looks like production"
 msgstr "ดูเหมือนเป็นเซิร์ฟเวอร์ใช้งานจริง"
 
-#: src/Admin/Settings.php:1126
+#: src/Admin/Settings.php:1128
 msgid "Currently indexable by search engines"
 msgstr "ขณะนี้เสิร์ชเอนจินทำดัชนีได้"
 
 #. translators: %s: reason the site is noindexed.
-#: src/Admin/Settings.php:1132
+#: src/Admin/Settings.php:1134
 #, php-format
 msgid "No — noindexed (%s)"
 msgstr "ไม่ — ตั้ง noindex (%s)"
 
-#: src/Admin/Settings.php:1152
+#: src/Admin/Settings.php:1154
 msgid ""
 "this plugin's staging override, and WordPress' own \"Discourage search "
 "engines\" setting"
@@ -2444,15 +2444,15 @@ msgstr ""
 "ตัวเลือกบังคับสเตจจิงของปลั๊กอินนี้ และการตั้งค่า \"ไม่ให้เสิร์ชเอนจินทำดัชนีเว็บไซต์\" ของ "
 "WordPress เอง"
 
-#: src/Admin/Settings.php:1156
+#: src/Admin/Settings.php:1158
 msgid "this plugin's staging override, above"
 msgstr "ตัวเลือกบังคับสเตจจิงของปลั๊กอินนี้ ด้านบน"
 
-#: src/Admin/Settings.php:1159
+#: src/Admin/Settings.php:1161
 msgid "WordPress' own Settings > Reading > \"Discourage search engines\""
 msgstr "การตั้งค่า > การอ่าน > \"ไม่ให้เสิร์ชเอนจินทำดัชนีเว็บไซต์\" ของ WordPress เอง"
 
-#: src/Admin/Settings.php:1181
+#: src/Admin/Settings.php:1183
 msgid ""
 "Paste either the code or the whole meta tag the service gives you; the tag "
 "is printed in the head of every page. Use these fields when the service lets "
@@ -2461,85 +2461,85 @@ msgstr ""
 "วางโค้ดหรือเมตาแท็กทั้งแท็กที่บริการให้มา แท็กจะถูกพิมพ์ใน head ของทุกหน้า "
 "ใช้ช่องเหล่านี้เมื่อบริการให้ยืนยันด้วยแท็ก HTML"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Google Search Console"
 msgstr "Google Search Console"
 
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1186
 msgid "Settings > Ownership verification > HTML tag (URL-prefix property)."
 msgstr "Settings > Ownership verification > HTML tag (URL-prefix property)."
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Bing Webmaster Tools"
 msgstr "Bing Webmaster Tools"
 
-#: src/Admin/Settings.php:1185
+#: src/Admin/Settings.php:1187
 msgid "Add a site > HTML Meta Tag."
 msgstr "Add a site > HTML Meta Tag."
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Pinterest"
 msgstr "Pinterest"
 
-#: src/Admin/Settings.php:1186
+#: src/Admin/Settings.php:1188
 msgid "Settings > Claimed accounts > Claim your website > add HTML tag."
 msgstr "Settings > Claimed accounts > Claim your website > add HTML tag."
 
-#: src/Admin/Settings.php:1187
+#: src/Admin/Settings.php:1189
 msgid "Yandex Webmaster"
 msgstr "Yandex Webmaster"
 
-#: src/Admin/Settings.php:1187 src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1189 src/Admin/Settings.php:1194
 msgid "Add site > Meta tag."
 msgstr "Add site > Meta tag."
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Baidu Webmaster"
 msgstr "Baidu Webmaster"
 
-#: src/Admin/Settings.php:1188
+#: src/Admin/Settings.php:1190
 msgid "Site verification > HTML tag."
 msgstr "Site verification > HTML tag."
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid "Facebook / Meta"
 msgstr "Facebook / Meta"
 
-#: src/Admin/Settings.php:1189
+#: src/Admin/Settings.php:1191
 msgid ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 msgstr ""
 "Business Settings > Brand safety > Domains > Add > Meta-tag verification."
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Ahrefs Webmaster Tools"
 msgstr "Ahrefs Webmaster Tools"
 
-#: src/Admin/Settings.php:1190
+#: src/Admin/Settings.php:1192
 msgid "Project > Ownership verification > HTML tag."
 msgstr "Project > Ownership verification > HTML tag."
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Naver Search Advisor"
 msgstr "Naver Search Advisor"
 
-#: src/Admin/Settings.php:1191
+#: src/Admin/Settings.php:1193
 msgid "Site registration > HTML tag."
 msgstr "Site registration > HTML tag."
 
-#: src/Admin/Settings.php:1192
+#: src/Admin/Settings.php:1194
 msgid "Seznam Webmaster"
 msgstr "Seznam Webmaster"
 
-#: src/Admin/Settings.php:1197
+#: src/Admin/Settings.php:1199
 msgid "Code or the whole meta tag"
 msgstr "โค้ดหรือเมตาแท็กทั้งแท็ก"
 
-#: src/Admin/Settings.php:1201
+#: src/Admin/Settings.php:1203
 msgid "Other verification tags (CJ Affiliate, impact.com, Awin, TikTok, …)"
 msgstr "แท็กยืนยันอื่นๆ (CJ Affiliate, impact.com, Awin, TikTok, …)"
 
-#: src/Admin/Settings.php:1202
+#: src/Admin/Settings.php:1204
 msgid ""
 "Paste the meta tags exactly as the service shows them, one per line. Only "
 "<meta name=\"…\" content=\"…\"> and <meta property=\"…\" content=\"…\"> tags "
@@ -2552,7 +2552,7 @@ msgstr ""
 "และมาร์กอัปอื่นจะถูกตัดออกเมื่อบันทึก และแท็กที่ช่องด้านบนช่องใดพิมพ์อยู่แล้วจะไม่ถูกพิมพ์ซ้ำ "
 "หากบริการต้องการสคริปต์หรือไฟล์ ให้ใช้วิธีของบริการนั้นเอง"
 
-#: src/Admin/Settings.php:1213
+#: src/Admin/Settings.php:1215
 msgid ""
 "Format (humanstxt.org): headings like \"/* TEAM */\" followed by lines such "
 "as \"Name: Jane Doe\" and \"Role: Editor\". Write only what you want to "
@@ -2561,15 +2561,15 @@ msgstr ""
 "รูปแบบ (humanstxt.org): หัวข้ออย่าง \"/* TEAM */\" ตามด้วยบรรทัดอย่าง \"Name: Jane "
 "Doe\" และ \"Role: Editor\" เขียนเฉพาะสิ่งที่ต้องการเผยแพร่ ระบบจะไม่เติมอะไรให้"
 
-#: src/Admin/Settings.php:1239
+#: src/Admin/Settings.php:1241
 msgid "Open the files"
 msgstr "เปิดไฟล์"
 
-#: src/Admin/Settings.php:1248
+#: src/Admin/Settings.php:1250
 msgid "(save first to see changes)"
 msgstr "(บันทึกก่อนเพื่อดูการเปลี่ยนแปลง)"
 
-#: src/Admin/Settings.php:1257
+#: src/Admin/Settings.php:1259
 msgid ""
 "A staging/development site is also automatically flagged with a dismissible "
 "admin notice suggesting this same setting — this checkbox is the same "
@@ -2578,7 +2578,7 @@ msgstr ""
 "เว็บไซต์สเตจจิง/พัฒนาจะถูกติดธงโดยอัตโนมัติด้วยประกาศผู้ดูแลที่ปิดได้ ซึ่งแนะนำการตั้งค่าเดียวกันนี้ — "
 "ช่องทำเครื่องหมายนี้เป็นตัวเลือกบังคับเดียวกัน เพียงแต่เข้าถึงได้โดยไม่ต้องรอประกาศนั้น"
 
-#: src/Admin/Settings.php:1258
+#: src/Admin/Settings.php:1260
 msgid ""
 "Noindex this entire site (staging/development override) — overrides every "
 "other robots setting on every page"
@@ -2586,27 +2586,27 @@ msgstr ""
 "ตั้ง noindex ให้ทั้งเว็บไซต์ (ตัวเลือกบังคับสำหรับสเตจจิง/พัฒนา) — แทนที่การตั้งค่า robots "
 "อื่นทั้งหมดในทุกหน้า"
 
-#: src/Admin/Settings.php:1260
+#: src/Admin/Settings.php:1262
 msgid "Custom robots.txt rules"
 msgstr "กฎ robots.txt แบบกำหนดเอง"
 
-#: src/Admin/Settings.php:1261
+#: src/Admin/Settings.php:1263
 msgid "Block known AI training crawlers"
 msgstr "บล็อกครอว์เลอร์ฝึก AI ที่ทราบ"
 
-#: src/Admin/Settings.php:1262
+#: src/Admin/Settings.php:1264
 msgid "Enable /llms.txt (links plus each page's meta description)"
 msgstr "เปิดใช้ /llms.txt (ลิงก์พร้อมคำอธิบายเมตาของแต่ละหน้า)"
 
-#: src/Admin/Settings.php:1263
+#: src/Admin/Settings.php:1265
 msgid "Enable /llms-full.txt (additionally includes each page's body text)"
 msgstr "เปิดใช้ /llms-full.txt (รวมข้อความเนื้อหาของแต่ละหน้าเพิ่มเติม)"
 
-#: src/Admin/Settings.php:1264
+#: src/Admin/Settings.php:1266
 msgid "Custom llms.txt content (appended after the generated list)"
 msgstr "เนื้อหา llms.txt แบบกำหนดเอง (ต่อท้ายรายการที่สร้างขึ้น)"
 
-#: src/Admin/Settings.php:1265
+#: src/Admin/Settings.php:1267
 msgid ""
 "Custom llms-full.txt content (appended after the generated list; while "
 "empty, the llms.txt text above is used)"
@@ -2614,23 +2614,23 @@ msgstr ""
 "เนื้อหา llms-full.txt แบบกำหนดเอง (ต่อท้ายรายการที่สร้างขึ้น ถ้าว่างจะใช้ข้อความ llms.txt "
 "ด้านบน)"
 
-#: src/Admin/Settings.php:1267
+#: src/Admin/Settings.php:1269
 msgid ""
 "Enable /humans.txt (a plain-text note about the people and the site behind "
 "it)"
 msgstr "เปิดใช้ /humans.txt (บันทึกข้อความธรรมดาเกี่ยวกับผู้อยู่เบื้องหลังเว็บไซต์)"
 
-#: src/Admin/Settings.php:1268
+#: src/Admin/Settings.php:1270
 msgid ""
 "Text of humans.txt (while empty, only a few facts about the site are listed)"
 msgstr "ข้อความของ humans.txt (ถ้าว่าง จะแสดงเพียงข้อเท็จจริงเล็กน้อยเกี่ยวกับเว็บไซต์)"
 
-#: src/Admin/Settings.php:1270
+#: src/Admin/Settings.php:1272
 msgid "Webmaster verification"
 msgstr "การยืนยันเว็บมาสเตอร์"
 
 #. translators: %s: link to the Webmaster Verification settings tab.
-#: src/Admin/Settings.php:1273
+#: src/Admin/Settings.php:1275
 #, php-format
 msgid ""
 "The verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and "
@@ -2638,48 +2638,48 @@ msgid ""
 msgstr ""
 "รหัสยืนยันสำหรับ Google, Bing, Pinterest, Yandex, Ahrefs และอื่นๆ ย้ายไปที่ %s แล้ว"
 
-#: src/Admin/Settings.php:1277
+#: src/Admin/Settings.php:1279
 msgid ""
 "When a published page's address changes, redirect the old address to the new "
 "one (301)"
 msgstr "เมื่อที่อยู่ของหน้าที่เผยแพร่แล้วเปลี่ยน ให้เปลี่ยนเส้นทางที่อยู่เดิมไปยังที่อยู่ใหม่ (301)"
 
-#: src/Admin/Settings.php:1278
+#: src/Admin/Settings.php:1280
 msgid ""
 "...and change links to the old address in your content and menus to the new "
 "one"
 msgstr "...และเปลี่ยนลิงก์ไปยังที่อยู่เดิมในเนื้อหาและเมนูของคุณเป็นที่อยู่ใหม่"
 
-#: src/Admin/Settings.php:1279
+#: src/Admin/Settings.php:1281
 msgid "Disable author archives"
 msgstr "ปิดหน้าเก็บถาวรของผู้เขียน"
 
-#: src/Admin/Settings.php:1280
+#: src/Admin/Settings.php:1282
 msgid "Disable date archives"
 msgstr "ปิดหน้าเก็บถาวรตามวันที่"
 
-#: src/Admin/Settings.php:1283
+#: src/Admin/Settings.php:1286
 msgid "Attachment pages"
 msgstr "หน้าไฟล์แนบ"
 
-#: src/Admin/Settings.php:1285
+#: src/Admin/Settings.php:1288
 msgid "Redirect to the parent post (recommended)"
 msgstr "เปลี่ยนเส้นทางไปยังโพสต์แม่ (แนะนำ)"
 
-#: src/Admin/Settings.php:1286
+#: src/Admin/Settings.php:1289
 msgid "Keep accessible, but noindex them"
 msgstr "ให้เข้าถึงได้ แต่ตั้ง noindex"
 
-#: src/Admin/Settings.php:1287
+#: src/Admin/Settings.php:1290
 msgid "Leave to WordPress core"
 msgstr "ปล่อยให้แกนหลักของ WordPress จัดการ"
 
-#: src/Admin/Settings.php:1291
+#: src/Admin/Settings.php:1294
 msgid "IndexNow (Bing, Yandex, Seznam, Naver)"
 msgstr "IndexNow (Bing, Yandex, Seznam, Naver)"
 
 #. translators: %s: link to the Instant Indexing admin page.
-#: src/Admin/Settings.php:1294
+#: src/Admin/Settings.php:1297
 #, php-format
 msgid ""
 "Moved to the %s page — enable it, optionally set a custom API key, and "
@@ -2688,11 +2688,11 @@ msgstr ""
 "ย้ายไปที่หน้า %s แล้ว — เปิดใช้งาน ตั้งคีย์ API แบบกำหนดเอง (ไม่บังคับ) และส่ง URL "
 "ด้วยตนเองหรือในคลิกเดียวที่นั่น"
 
-#: src/Admin/Settings.php:1300
+#: src/Admin/Settings.php:1303
 msgid "x-default hreflang"
 msgstr "hreflang x-default"
 
-#: src/Admin/Settings.php:1304
+#: src/Admin/Settings.php:1307
 msgid ""
 "Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-"
 "hreflang) actually provides alternate-language URLs — with none active, no "
@@ -2701,11 +2701,46 @@ msgstr ""
 "มีผลเฉพาะเมื่อ WPML, Polylang หรือปลั๊กอินที่เข้ากันได้ (เช่น slim-hreflang) ให้ URL "
 "ภาษาทางเลือกจริงเท่านั้น — หากไม่มีตัวใดทำงาน จะไม่แสดงแท็ก hreflang หรือ x-default เลย"
 
-#: src/Admin/Settings.php:1317 src/Schema/ExtraContentTypes.php:328
+#: src/Admin/Settings.php:1315 src/Admin/Settings.php:1319
+msgid "AI assistants"
+msgstr "ผู้ช่วย AI"
+
+#: src/Admin/Settings.php:1315
+msgid "Needs WordPress 6.9 or later."
+msgstr "ต้องใช้ WordPress 6.9 ขึ้นไป"
+
+#: src/Admin/Settings.php:1319
+msgid ""
+"Lets AI assistants that you connect to WordPress read SEO data of this site, "
+"for example through the MCP Adapter plugin. Off by default. Each action "
+"checks the permissions of the signed-in user. What an assistant reads is "
+"sent to the AI service you connected there."
+msgstr ""
+"ให้ผู้ช่วย AI ที่คุณเชื่อมต่อกับ WordPress อ่านข้อมูล SEO ของเว็บไซต์นี้ได้ เช่น ผ่านปลั๊กอิน MCP "
+"Adapter ปิดไว้เป็นค่าเริ่มต้น ทุกการดำเนินการจะตรวจสอบสิทธิ์ของผู้ใช้ที่ลงชื่อเข้าใช้ "
+"สิ่งที่ผู้ช่วยอ่านจะถูกส่งไปยังบริการ AI ที่คุณเชื่อมต่อไว้ที่นั่น"
+
+#: src/Admin/Settings.php:1320
+msgid ""
+"Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, "
+"link audit, images without alt text)"
+msgstr ""
+"ให้ผู้ช่วย AI อ่านข้อมูล SEO (ชื่อเรื่อง คำอธิบาย การเปลี่ยนเส้นทาง หน้า 404 การตรวจสอบลิงก์ "
+"รูปภาพที่ไม่มีข้อความ alt)"
+
+#: src/Admin/Settings.php:1321
+msgid ""
+"...and let them change titles, descriptions and noindex, add redirects and "
+"set alt text"
+msgstr ""
+"...และให้ผู้ช่วยเหล่านั้นแก้ไขชื่อเรื่อง คำอธิบาย และ noindex เพิ่มการเปลี่ยนเส้นทาง "
+"และกำหนดข้อความ alt"
+
+#: src/Admin/Settings.php:1334 src/Schema/ExtraContentTypes.php:328
 msgid "Business type"
 msgstr "ประเภทธุรกิจ"
 
-#: src/Admin/Settings.php:1336
+#: src/Admin/Settings.php:1353
 msgid ""
 "The Schema.org type written into your structured data (the name in brackets "
 "is the exact value). Pick the most specific one that fits; \"Local business "
@@ -2715,26 +2750,26 @@ msgstr ""
 "เลือกประเภทที่เฉพาะเจาะจงที่สุดที่เหมาะสม หรือ \"ธุรกิจท้องถิ่น (ทั่วไป)\" "
 "หากไม่มีประเภทใดเหมาะ"
 
-#: src/Admin/Settings.php:1347
+#: src/Admin/Settings.php:1364
 msgid "WPML/Polylang's default language"
 msgstr "ภาษาเริ่มต้นของ WPML/Polylang"
 
-#: src/Admin/Settings.php:1348
+#: src/Admin/Settings.php:1365
 msgid "Off"
 msgstr "ปิด"
 
 #. translators: 1: language name, 2: language code.
-#: src/Admin/Settings.php:1371
+#: src/Admin/Settings.php:1388
 #, php-format
 msgid "Always %1$s (%2$s)"
 msgstr "%1$s เสมอ (%2$s)"
 
-#: src/Admin/Settings.php:1391
+#: src/Admin/Settings.php:1408
 msgid "Critical CSS and non-blocking stylesheets"
 msgstr "Critical CSS และสไตล์ชีตแบบไม่บล็อก"
 
 #. translators: %s: link to the Critical CSS screen.
-#: src/Admin/Settings.php:1395
+#: src/Admin/Settings.php:1412
 #, php-format
 msgid ""
 "Everything about critical CSS, including loading the other stylesheets non-"
@@ -2742,11 +2777,11 @@ msgid ""
 msgstr ""
 "ทุกอย่างเกี่ยวกับ critical CSS รวมถึงการโหลดสไตล์ชีตอื่นแบบไม่บล็อก อยู่ในหน้าจอของตัวเอง: %s"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid "Resource hints"
 msgstr "Resource hints"
 
-#: src/Admin/Settings.php:1400
+#: src/Admin/Settings.php:1417
 msgid ""
 "one per line: preconnect/dns-prefetch/preload/prefetch/prerender, a URL, and "
 "optional as=…, type=… and crossorigin — e.g. the two lines below cover a "
@@ -2756,15 +2791,15 @@ msgstr ""
 "และ as=…, type=… และ crossorigin แบบไม่บังคับ — เช่น "
 "สองบรรทัดด้านล่างครอบคลุมการตั้งค่า Google Fonts ทั่วไป"
 
-#: src/Admin/Settings.php:1405
+#: src/Admin/Settings.php:1422
 msgid "Resource hints (output early in <head>)"
 msgstr "Resource hints (แสดงผลช่วงต้นใน <head>)"
 
-#: src/Admin/Settings.php:1408
+#: src/Admin/Settings.php:1425
 msgid "Scan site for suggestions"
 msgstr "สแกนเว็บไซต์เพื่อหาคำแนะนำ"
 
-#: src/Admin/Settings.php:1410
+#: src/Admin/Settings.php:1427
 msgid ""
 "Loads your home page and the newest post of a few content types, plus the "
 "stylesheets they use, and lists every external origin they pull scripts, "
@@ -2778,7 +2813,7 @@ msgstr ""
 "ระบบจะไม่แทรกหรือบันทึกอะไรโดยอัตโนมัติ"
 
 #. translators: %s: link to the WordPress Cleanup page.
-#: src/Admin/Settings.php:1417
+#: src/Admin/Settings.php:1434
 #, php-format
 msgid ""
 "Emoji, embeds, Dashicons, revisions, Heartbeat, comments and the other "
@@ -2787,15 +2822,15 @@ msgstr ""
 "อีโมจิ เนื้อหาฝัง Dashicons การแก้ไขย้อนหลัง Heartbeat ความคิดเห็น และสวิตช์ \"ฟีเจอร์ "
 "WordPress ที่ไม่ได้ใช้\" อื่นๆ ตอนนี้มีหน้าของตัวเอง: %s"
 
-#: src/Admin/Settings.php:1429
+#: src/Admin/Settings.php:1446
 msgid "The cache was cleared."
 msgstr "ล้างแคชแล้ว"
 
-#: src/Admin/Settings.php:1433
+#: src/Admin/Settings.php:1450
 msgid "Combine and minify stylesheets and scripts"
 msgstr "รวมและย่อสไตล์ชีตและสคริปต์"
 
-#: src/Admin/Settings.php:1434
+#: src/Admin/Settings.php:1451
 msgid ""
 "Files of this site that load next to each other are written into one cached "
 "file, optionally minified, so the browser needs fewer requests. The order "
@@ -2813,15 +2848,15 @@ msgstr ""
 "เปิดเว็บไซต์ในหน้าต่างส่วนตัวแล้วตรวจดูหน้าสำคัญ เพิ่ม ?seo_wp_no_optimize=1 "
 "ท้ายที่อยู่ใดก็ได้เพื่อดูหน้านั้นโดยไม่มีสิ่งเหล่านี้"
 
-#: src/Admin/Settings.php:1437
+#: src/Admin/Settings.php:1454
 msgid "Combine stylesheets (CSS) into one file"
 msgstr "รวมสไตล์ชีต (CSS) เป็นไฟล์เดียว"
 
-#: src/Admin/Settings.php:1438
+#: src/Admin/Settings.php:1455
 msgid "Minify stylesheets (removes comments and extra spaces)"
 msgstr "ย่อสไตล์ชีต (ลบความคิดเห็นและช่องว่างส่วนเกิน)"
 
-#: src/Admin/Settings.php:1439
+#: src/Admin/Settings.php:1456
 msgid ""
 "Loading stylesheets non-blocking (\"defer\") is switched on the Critical CSS "
 "screen and applies to the combined files too."
@@ -2829,11 +2864,11 @@ msgstr ""
 "การโหลดสไตล์ชีตแบบไม่บล็อก (\"defer\") เปิดได้ในหน้า Critical CSS "
 "และมีผลกับไฟล์ที่รวมแล้วด้วย"
 
-#: src/Admin/Settings.php:1440
+#: src/Admin/Settings.php:1457
 msgid "Never touch these stylesheets"
 msgstr "ไม่แตะต้องสไตล์ชีตเหล่านี้"
 
-#: src/Admin/Settings.php:1441
+#: src/Admin/Settings.php:1458
 msgid ""
 "One entry per line: a handle (e.g. elementor-frontend) or a part of the file "
 "address (e.g. /plugins/slider/). Lines starting with # are comments."
@@ -2841,27 +2876,27 @@ msgstr ""
 "หนึ่งรายการต่อบรรทัด: แฮนเดิล (เช่น elementor-frontend) หรือบางส่วนของที่อยู่ไฟล์ (เช่น /"
 "plugins/slider/) บรรทัดที่ขึ้นต้นด้วย # เป็นความคิดเห็น"
 
-#: src/Admin/Settings.php:1443
+#: src/Admin/Settings.php:1460
 msgid "Combine scripts (JavaScript) into one file"
 msgstr "รวมสคริปต์ (JavaScript) เป็นไฟล์เดียว"
 
-#: src/Admin/Settings.php:1444
+#: src/Admin/Settings.php:1461
 msgid ""
 "Minify scripts (careful: removes comments and extra spaces; files ending "
 "in .min.js are left as they are)"
 msgstr ""
 "ย่อสคริปต์ (ระวัง: ลบความคิดเห็นและช่องว่างส่วนเกิน ไฟล์ที่ลงท้ายด้วย .min.js จะคงเดิม)"
 
-#: src/Admin/Settings.php:1445
+#: src/Admin/Settings.php:1462
 msgid "Load scripts with defer (they run after the page is parsed)"
 msgstr "โหลดสคริปต์ด้วย defer (ทำงานหลังแยกวิเคราะห์หน้าเสร็จ)"
 
-#: src/Admin/Settings.php:1446
+#: src/Admin/Settings.php:1463
 msgid ""
 "Load independent scripts with async (they run as soon as they have loaded)"
 msgstr "โหลดสคริปต์ที่ไม่ขึ้นต่อกันด้วย async (ทำงานทันทีที่โหลดเสร็จ)"
 
-#: src/Admin/Settings.php:1447
+#: src/Admin/Settings.php:1464
 msgid ""
 "Defer and async use WordPress's own script loading, which keeps dependencies "
 "and inline code intact. What it cannot see is code printed by hand into a "
@@ -2876,23 +2911,23 @@ msgstr ""
 "แบบอินไลน์ ด้วยเหตุนี้ jQuery จึงถูกยกเว้นด้านล่างจนกว่าคุณจะเปลี่ยนรายการ "
 "หากมีบางอย่างหยุดทำงาน ให้เพิ่มแฮนเดิลของสคริปต์ลงในรายการหรือปิดตัวเลือกนี้"
 
-#: src/Admin/Settings.php:1453
+#: src/Admin/Settings.php:1470
 msgid "Never touch these scripts"
 msgstr "ไม่แตะต้องสคริปต์เหล่านี้"
 
 #. translators: 1: number of cached files, 2: their size.
-#: src/Admin/Settings.php:1462
+#: src/Admin/Settings.php:1479
 #, php-format
 msgid ""
 "Generated files: %1$s (%2$s). They are rebuilt automatically when a file "
 "changes and removed when the theme or a plugin changes."
 msgstr "ไฟล์ที่สร้าง: %1$s (%2$s) สร้างใหม่อัตโนมัติเมื่อไฟล์เปลี่ยน และลบเมื่อธีมหรือปลั๊กอินเปลี่ยน"
 
-#: src/Admin/Settings.php:1466
+#: src/Admin/Settings.php:1483
 msgid "Clear the cache now"
 msgstr "ล้างแคชตอนนี้"
 
-#: src/Admin/Settings.php:1541
+#: src/Admin/Settings.php:1558
 msgid ""
 "WordPress ships with features that many sites never use but that still add "
 "markup, requests or attack surface. Every switch below is off by default — "
@@ -2903,19 +2938,19 @@ msgstr ""
 "หรือพื้นที่เสี่ยงต่อการโจมตี ทุกสวิตช์ด้านล่างปิดไว้เป็นค่าเริ่มต้น — "
 "เปิดเฉพาะสิ่งที่เว็บไซต์ของคุณไม่ต้องใช้จริงๆ และอ่านหมายเหตุ \"จำเป็นเฉพาะเมื่อ\" ก่อน"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Page source (<head> and headers)"
 msgstr "ซอร์สหน้า (<head> และส่วนหัว)"
 
-#: src/Admin/Settings.php:1544
+#: src/Admin/Settings.php:1561
 msgid "Invisible clutter that crawlers and visitors never need."
 msgstr "สิ่งรกที่มองไม่เห็นซึ่งครอว์เลอร์และผู้เข้าชมไม่เคยต้องใช้"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid "Remove the WordPress version (generator tag)"
 msgstr "ลบเวอร์ชัน WordPress (แท็ก generator)"
 
-#: src/Admin/Settings.php:1545
+#: src/Admin/Settings.php:1562
 msgid ""
 "Harmless to remove. The version can still leak through \"?ver=\" asset URLs "
 "unless you also strip those below."
@@ -2923,11 +2958,11 @@ msgstr ""
 "ลบได้โดยไม่มีผลเสีย เวอร์ชันอาจยังรั่วไหลผ่าน URL ของแอสเซ็ตที่มี \"?ver=\" "
 "เว้นแต่คุณจะตัดสิ่งเหล่านั้นด้านล่างด้วย"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid "Remove the generator tags of plugins and themes as well"
 msgstr "ลบแท็ก generator ของปลั๊กอินและธีมด้วย"
 
-#: src/Admin/Settings.php:1548
+#: src/Admin/Settings.php:1565
 msgid ""
 "Takes every <meta name=\"generator\"> out of the page head, for example "
 "those of Site Kit, page builders or shop plugins, so the page no longer "
@@ -2936,48 +2971,48 @@ msgstr ""
 "เอา <meta name=\"generator\"> ทุกตัวออกจาก head ของหน้า เช่นของ Site Kit "
 "เพจบิลเดอร์ หรือปลั๊กอินร้านค้า เพื่อไม่ให้หน้าบอกว่าใช้เครื่องมือและเวอร์ชันใด"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid "Remove the RSD (Really Simple Discovery) link"
 msgstr "ลบลิงก์ RSD (Really Simple Discovery)"
 
-#: src/Admin/Settings.php:1550
+#: src/Admin/Settings.php:1567
 msgid ""
 "Only needed if you publish with an old desktop blogging client or XML-RPC "
 "based tool."
 msgstr "จำเป็นเฉพาะเมื่อคุณเผยแพร่ด้วยไคลเอนต์บล็อกบนเดสก์ท็อปรุ่นเก่าหรือเครื่องมือที่ใช้ XML-RPC"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid "Remove the wlwmanifest (Windows Live Writer) link"
 msgstr "ลบลิงก์ wlwmanifest (Windows Live Writer)"
 
-#: src/Admin/Settings.php:1551
+#: src/Admin/Settings.php:1568
 msgid ""
 "Windows Live Writer is discontinued; there is practically no case where this "
 "is still needed."
 msgstr "Windows Live Writer เลิกให้บริการแล้ว แทบไม่มีกรณีใดที่ยังจำเป็นต้องใช้"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid "Remove the shortlink (<head> tag and Link header)"
 msgstr "ลบ shortlink (แท็ก <head> และส่วนหัว Link)"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1569
 msgid ""
 "Only needed if you or a tool relies on the \"?p=123\" short URL of posts."
 msgstr "จำเป็นเฉพาะเมื่อคุณหรือเครื่องมือใดพึ่งพา URL สั้น \"?p=123\" ของโพสต์"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Remove rel=\"prev\"/\"next\" links to neighbouring posts"
 msgstr "ลบลิงก์ rel=\"prev\"/\"next\" ไปยังโพสต์ข้างเคียง"
 
-#: src/Admin/Settings.php:1553
+#: src/Admin/Settings.php:1570
 msgid "Search engines and browsers no longer use these for ordinary posts."
 msgstr "เสิร์ชเอนจินและเบราว์เซอร์ไม่ใช้ลิงก์เหล่านี้กับโพสต์ทั่วไปอีกต่อไป"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid "Remove RSS feed auto-discovery links"
 msgstr "ลบลิงก์ค้นพบฟีด RSS อัตโนมัติ"
 
-#: src/Admin/Settings.php:1554
+#: src/Admin/Settings.php:1571
 msgid ""
 "Only needed if visitors subscribe by pasting your site address into a feed "
 "reader; the feeds themselves keep working."
@@ -2985,31 +3020,31 @@ msgstr ""
 "จำเป็นเฉพาะเมื่อผู้เข้าชมติดตามด้วยการวางที่อยู่เว็บไซต์ของคุณลงในโปรแกรมอ่านฟีด "
 "ตัวฟีดเองยังทำงานตามปกติ"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid "Remove REST API discovery links (<head> and HTTP headers)"
 msgstr "ลบลิงก์ค้นพบ REST API (<head> และส่วนหัว HTTP)"
 
-#: src/Admin/Settings.php:1555
+#: src/Admin/Settings.php:1572
 msgid ""
 "Only needed if an app or tool finds your REST API by discovery; the API "
 "itself stays reachable."
 msgstr ""
 "จำเป็นเฉพาะเมื่อแอปหรือเครื่องมือค้นหา REST API ของคุณด้วยการค้นพบ ตัว API เองยังเข้าถึงได้"
 
-#: src/Admin/Settings.php:1556 src/Support/RecommendedSetup.php:111
+#: src/Admin/Settings.php:1573 src/Support/RecommendedSetup.php:111
 msgid "Remove the X-Pingback header"
 msgstr "ลบส่วนหัว X-Pingback"
 
-#: src/Admin/Settings.php:1556
+#: src/Admin/Settings.php:1573
 msgid "Only needed if other blogs should be able to send you pingbacks."
 msgstr "จำเป็นเฉพาะเมื่อต้องการให้บล็อกอื่นส่งพิงก์แบ็กถึงคุณได้"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Disable embeds (oEmbed discovery, the oEmbed JSON endpoint and wp-embed.js)"
 msgstr "ปิด embeds (การค้นพบ oEmbed, JSON endpoint ของ oEmbed และ wp-embed.js)"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1574
 msgid ""
 "Only needed if other sites embed your posts as preview cards, or you paste "
 "links to your own posts into the editor and expect a card."
@@ -3017,43 +3052,43 @@ msgstr ""
 "จำเป็นเฉพาะเมื่อเว็บไซต์อื่นฝังโพสต์ของคุณเป็นการ์ดแสดงตัวอย่าง "
 "หรือคุณวางลิงก์โพสต์ของตัวเองในตัวแก้ไขแล้วคาดหวังให้แสดงการ์ด"
 
-#: src/Admin/Settings.php:1558 src/Support/RecommendedSetup.php:112
+#: src/Admin/Settings.php:1575 src/Support/RecommendedSetup.php:112
 msgid "Remove the inline style of the \"Recent Comments\" widget"
 msgstr "ลบสไตล์อินไลน์ของวิดเจ็ต \"ความคิดเห็นล่าสุด\""
 
-#: src/Admin/Settings.php:1558
+#: src/Admin/Settings.php:1575
 msgid "Only matters if you use that widget and rely on its default spacing."
 msgstr "สำคัญเฉพาะเมื่อคุณใช้วิดเจ็ตนั้นและพึ่งพาระยะห่างเริ่มต้นของมัน"
 
-#: src/Admin/Settings.php:1560
+#: src/Admin/Settings.php:1577
 msgid "Scripts and styles loaded on every page"
 msgstr "สคริปต์และสไตล์ที่โหลดในทุกหน้า"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid "Disable emoji scripts and styles"
 msgstr "ปิดสคริปต์และสไตล์ของอีโมจิ"
 
-#: src/Admin/Settings.php:1561
+#: src/Admin/Settings.php:1578
 msgid ""
 "Modern browsers draw emoji natively; only very old browsers lose the emoji "
 "images."
 msgstr "เบราว์เซอร์สมัยใหม่วาดอีโมจิได้เอง มีเพียงเบราว์เซอร์เก่ามากที่จะไม่เห็นรูปอีโมจิ"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid "Disable Dashicons for visitors who aren't logged in"
 msgstr "ปิด Dashicons สำหรับผู้เข้าชมที่ไม่ได้เข้าสู่ระบบ"
 
-#: src/Admin/Settings.php:1562
+#: src/Admin/Settings.php:1579
 msgid ""
 "Only needed if your theme or a plugin shows Dashicons icons on the public "
 "site."
 msgstr "จำเป็นเฉพาะเมื่อธีมหรือปลั๊กอินแสดงไอคอน Dashicons บนเว็บไซต์สาธารณะ"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid "Remove the block editor's front-end stylesheets (wp-block-library)"
 msgstr "ลบสไตล์ชีตหน้าบ้านของตัวแก้ไขบล็อก (wp-block-library)"
 
-#: src/Admin/Settings.php:1563
+#: src/Admin/Settings.php:1580
 msgid ""
 "Only for classic themes whose content does not use block styling. Block "
 "themes and block-built pages need these styles — test before enabling."
@@ -3061,22 +3096,22 @@ msgstr ""
 "เฉพาะธีมคลาสสิกที่เนื้อหาไม่ใช้การจัดสไตล์ของบล็อก "
 "ธีมบล็อกและหน้าที่สร้างด้วยบล็อกต้องใช้สไตล์เหล่านี้ — ทดสอบก่อนเปิด"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid "Remove inline \"global styles\" and SVG duotone filters"
 msgstr "ลบ \"global styles\" อินไลน์และฟิลเตอร์ SVG duotone"
 
-#: src/Admin/Settings.php:1564
+#: src/Admin/Settings.php:1581
 msgid ""
 "Only for classic themes without theme.json. Block themes build their whole "
 "look from these styles — leave off there."
 msgstr ""
 "เฉพาะธีมคลาสสิกที่ไม่มี theme.json ธีมบล็อกสร้างรูปลักษณ์ทั้งหมดจากสไตล์เหล่านี้ — อย่าเปิดตรงนั้น"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid "Remove jQuery Migrate"
 msgstr "ลบ jQuery Migrate"
 
-#: src/Admin/Settings.php:1565
+#: src/Admin/Settings.php:1582
 msgid ""
 "Only needed if an old theme or plugin still uses jQuery functions that were "
 "removed from current jQuery. If something on the page breaks, switch it back "
@@ -3085,11 +3120,11 @@ msgstr ""
 "จำเป็นเฉพาะเมื่อธีมหรือปลั๊กอินเก่ายังใช้ฟังก์ชัน jQuery ที่ถูกลบออกจาก jQuery ปัจจุบัน "
 "หากมีบางอย่างในหน้าเสีย ให้ปิดกลับ"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid "Remove \"?ver=\" from script and style URLs"
 msgstr "ลบ \"?ver=\" ออกจาก URL ของสคริปต์และสไตล์"
 
-#: src/Admin/Settings.php:1566
+#: src/Admin/Settings.php:1583
 msgid ""
 "Some caches and CDNs then store assets more aggressively, but browsers also "
 "no longer re-download a file automatically after a plugin or theme update — "
@@ -3099,26 +3134,26 @@ msgstr ""
 "แต่เบราว์เซอร์ก็จะไม่ดาวน์โหลดไฟล์ซ้ำโดยอัตโนมัติหลังอัปเดตปลั๊กอินหรือธีม — "
 "ให้ล้างแคชหลังการอัปเดต"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid "Block Google Maps scripts from loading"
 msgstr "บล็อกการโหลดสคริปต์ Google Maps"
 
-#: src/Admin/Settings.php:1567
+#: src/Admin/Settings.php:1584
 msgid ""
 "Only needed if a theme or plugin shows a Google map. Use it when a plugin "
 "loads the Maps API on pages that have no map."
 msgstr ""
 "จำเป็นเฉพาะเมื่อธีมหรือปลั๊กอินแสดงแผนที่ Google ใช้เมื่อปลั๊กอินโหลด Maps API ในหน้าที่ไม่มีแผนที่"
 
-#: src/Admin/Settings.php:1569 src/Sitemaps/SitemapNames.php:168
+#: src/Admin/Settings.php:1586 src/Sitemaps/SitemapNames.php:168
 msgid "Images"
 msgstr "รูปภาพ"
 
-#: src/Admin/Settings.php:1570 src/Support/RecommendedSetup.php:115
+#: src/Admin/Settings.php:1587 src/Support/RecommendedSetup.php:115
 msgid "Don't link inserted images to their attachment page"
 msgstr "ไม่ลิงก์รูปภาพที่แทรกไปยังหน้าไฟล์แนบ"
 
-#: src/Admin/Settings.php:1570
+#: src/Admin/Settings.php:1587
 msgid ""
 "Stops images in content from linking to a thin attachment page. Only needed "
 "if you actually want visitors to land on attachment pages."
@@ -3126,49 +3161,49 @@ msgstr ""
 "ป้องกันไม่ให้รูปภาพในเนื้อหาลิงก์ไปยังหน้าไฟล์แนบที่มีเนื้อหาน้อย "
 "จำเป็นเฉพาะเมื่อคุณต้องการให้ผู้เข้าชมเข้าสู่หน้าไฟล์แนบจริงๆ"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid "Features and endpoints"
 msgstr "ฟีเจอร์และ endpoint"
 
-#: src/Admin/Settings.php:1572
+#: src/Admin/Settings.php:1589
 msgid ""
 "Interfaces WordPress exposes by default; several are common attack targets."
 msgstr "อินเทอร์เฟซที่ WordPress เปิดให้ใช้เป็นค่าเริ่มต้น หลายรายการเป็นเป้าโจมตีที่พบบ่อย"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid "Disable XML-RPC"
 msgstr "ปิด XML-RPC"
 
-#: src/Admin/Settings.php:1573
+#: src/Admin/Settings.php:1590
 msgid ""
 "Only needed for Jetpack, some old mobile/desktop publishing apps and "
 "pingbacks."
 msgstr "จำเป็นเฉพาะสำหรับ Jetpack แอปเผยแพร่บนมือถือ/เดสก์ท็อปรุ่นเก่าบางตัว และพิงก์แบ็ก"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid "Disable self-pingbacks"
 msgstr "ปิดพิงก์แบ็กตัวเอง"
 
-#: src/Admin/Settings.php:1574
+#: src/Admin/Settings.php:1591
 msgid ""
 "Linking to your own posts no longer pings them. There is rarely a reason to "
 "want those pings."
 msgstr "การลิงก์ไปยังโพสต์ของคุณเองจะไม่ส่งพิงก์อีกต่อไป แทบไม่มีเหตุผลที่ต้องการพิงก์เหล่านั้น"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid "Disable RSS feeds entirely (visitors get a message instead)"
 msgstr "ปิดฟีด RSS ทั้งหมด (ผู้เข้าชมจะเห็นข้อความแทน)"
 
-#: src/Admin/Settings.php:1575
+#: src/Admin/Settings.php:1592
 msgid ""
 "Only needed if you want people or aggregators to subscribe to your content."
 msgstr "จำเป็นเฉพาะเมื่อต้องการให้ผู้คนหรือตัวรวบรวมเนื้อหาติดตามเนื้อหาของคุณ"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid "Restrict the REST API to logged-in users"
 msgstr "จำกัด REST API ให้เฉพาะผู้ใช้ที่เข้าสู่ระบบ"
 
-#: src/Admin/Settings.php:1576
+#: src/Admin/Settings.php:1593
 msgid ""
 "Careful: many themes, page builders and the block editor itself rely on the "
 "REST API, including for visitors who aren't logged in — test thoroughly "
@@ -3181,11 +3216,11 @@ msgstr ""
 "และยังหยุดการเรียกกลับระหว่างเซิร์ฟเวอร์ที่เข้าสู่ระบบด้วยความลับของตัวเองแทนเซสชัน WordPress "
 "ให้ระบุสิ่งเหล่านั้นด้านล่าง"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid "Routes that stay open"
 msgstr "เส้นทางที่ยังเปิดอยู่"
 
-#: src/Admin/Settings.php:1577
+#: src/Admin/Settings.php:1594
 msgid ""
 "One route per line, and everything below it stays reachable — wopcart/v1/"
 "connect for connecting Stripe through WopCart, slim-hreflang/v1/manifest for "
@@ -3198,11 +3233,11 @@ msgstr ""
 "ระหว่างเว็บไซต์ของคุณ เฉพาะเส้นทางที่ระบุไว้ที่นี่เท่านั้นที่เปิด ส่วนที่เหลือถูกล็อก "
 "เว้นว่างไว้หากไม่มีสิ่งใดในเว็บไซต์นี้ถูกเรียกจากภายนอก"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid "Disable application passwords"
 msgstr "ปิดรหัสผ่านแอปพลิเคชัน"
 
-#: src/Admin/Settings.php:1578
+#: src/Admin/Settings.php:1595
 msgid ""
 "Only needed if an app, script or integration logs in to the REST API with an "
 "application password (e.g. a headless front end or an automation tool)."
@@ -3210,11 +3245,11 @@ msgstr ""
 "จำเป็นเฉพาะเมื่อแอป สคริปต์ หรือการเชื่อมต่อเข้าสู่ REST API ด้วยรหัสผ่านแอปพลิเคชัน (เช่น "
 "หน้าบ้านแบบ headless หรือเครื่องมืออัตโนมัติ)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid "Block username enumeration (?author=1 and the public REST user list)"
 msgstr "บล็อกการไล่ตรวจชื่อผู้ใช้ (?author=1 และรายชื่อผู้ใช้สาธารณะของ REST)"
 
-#: src/Admin/Settings.php:1579
+#: src/Admin/Settings.php:1596
 msgid ""
 "Only needed if a front end or app reads author data from the public REST "
 "API. Author archive pages keep working at their normal URLs."
@@ -3222,11 +3257,11 @@ msgstr ""
 "จำเป็นเฉพาะเมื่อหน้าบ้านหรือแอปอ่านข้อมูลผู้เขียนจาก REST API สาธารณะ "
 "หน้าเก็บถาวรของผู้เขียนยังทำงานที่ URL ปกติ"
 
-#: src/Admin/Settings.php:1580 src/Support/RecommendedSetup.php:117
+#: src/Admin/Settings.php:1597 src/Support/RecommendedSetup.php:117
 msgid "Show one neutral login error message"
 msgstr "แสดงข้อความผิดพลาดการเข้าสู่ระบบที่เป็นกลางเพียงข้อความเดียว"
 
-#: src/Admin/Settings.php:1580
+#: src/Admin/Settings.php:1597
 msgid ""
 "Replaces \"unknown username\" / \"wrong password\" with a single message so "
 "the login form doesn't reveal which usernames exist."
@@ -3234,27 +3269,27 @@ msgstr ""
 "แทนที่ \"ไม่รู้จักชื่อผู้ใช้\" / \"รหัสผ่านไม่ถูกต้อง\" ด้วยข้อความเดียว "
 "เพื่อไม่ให้แบบฟอร์มเข้าสู่ระบบเปิดเผยว่ามีชื่อผู้ใช้ใดอยู่บ้าง"
 
-#: src/Admin/Settings.php:1582
+#: src/Admin/Settings.php:1599
 msgid "Comments"
 msgstr "ความคิดเห็น"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Disable comments sitewide (closes comments and pings, hides the Comments "
 "admin menu)"
 msgstr "ปิดความคิดเห็นทั้งเว็บไซต์ (ปิดความคิดเห็นและพิงก์ ซ่อนเมนูผู้ดูแล ความคิดเห็น)"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1600
 msgid ""
 "Only needed if your site has a discussion. Existing comments are kept in the "
 "database."
 msgstr "จำเป็นเฉพาะเมื่อเว็บไซต์ของคุณมีการสนทนา ความคิดเห็นที่มีอยู่จะยังคงอยู่ในฐานข้อมูล"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid "Show comment author names as plain text, without a link to their URL"
 msgstr "แสดงชื่อผู้แสดงความคิดเห็นเป็นข้อความธรรมดา ไม่มีลิงก์ไปยัง URL ของพวกเขา"
 
-#: src/Admin/Settings.php:1584
+#: src/Admin/Settings.php:1601
 msgid ""
 "Takes away the main incentive for link-spam comments; commenters' links are "
 "only ever useful on a very open community blog."
@@ -3262,15 +3297,15 @@ msgstr ""
 "ตัดแรงจูงใจหลักของความคิดเห็นสแปมลิงก์ "
 "ลิงก์ของผู้แสดงความคิดเห็นมีประโยชน์เฉพาะในบล็อกชุมชนที่เปิดกว้างมากเท่านั้น"
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1603
 msgid "Database and admin load"
 msgstr "ฐานข้อมูลและภาระของผู้ดูแล"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid "Post revisions to keep"
 msgstr "จำนวนการแก้ไขย้อนหลังของโพสต์ที่เก็บไว้"
 
-#: src/Admin/Settings.php:1587
+#: src/Admin/Settings.php:1604
 msgid ""
 "Leave empty for WordPress' own default (unlimited). 0 disables revisions "
 "entirely — only do that if nobody ever needs to roll back an edit."
@@ -3278,36 +3313,36 @@ msgstr ""
 "เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นของ WordPress (ไม่จำกัด) 0 ปิดการแก้ไขย้อนหลังทั้งหมด — "
 "ทำเฉพาะเมื่อไม่มีใครต้องย้อนการแก้ไขกลับ"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Autosave interval (seconds)"
 msgstr "ช่วงเวลาบันทึกอัตโนมัติ (วินาที)"
 
-#: src/Admin/Settings.php:1588
+#: src/Admin/Settings.php:1605
 msgid "Leave empty for WordPress' own default (60 seconds)."
 msgstr "เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นของ WordPress (60 วินาที)"
 
-#: src/Admin/Settings.php:1591
+#: src/Admin/Settings.php:1608
 msgid "Heartbeat API"
 msgstr "Heartbeat API"
 
-#: src/Admin/Settings.php:1593 src/Admin/Settings.php:1886
-#: src/Admin/Settings.php:1896
+#: src/Admin/Settings.php:1610 src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:1913
 msgid "Leave as-is"
 msgstr "คงไว้ตามเดิม"
 
-#: src/Admin/Settings.php:1594
+#: src/Admin/Settings.php:1611
 msgid "Disable everywhere in wp-admin except the post editor"
 msgstr "ปิดทุกที่ใน wp-admin ยกเว้นตัวแก้ไขโพสต์"
 
-#: src/Admin/Settings.php:1595
+#: src/Admin/Settings.php:1612
 msgid "Disable on the public site"
 msgstr "ปิดบนเว็บไซต์สาธารณะ"
 
-#: src/Admin/Settings.php:1596
+#: src/Admin/Settings.php:1613
 msgid "Disable everywhere"
 msgstr "ปิดทุกที่"
 
-#: src/Admin/Settings.php:1600
+#: src/Admin/Settings.php:1617
 msgid ""
 "The Heartbeat polls admin-ajax.php on a timer for post locks, autosave and "
 "the dashboard widgets. Only needed in the editor: switching it off elsewhere "
@@ -3318,55 +3353,55 @@ msgstr ""
 "และวิดเจ็ตแดชบอร์ด จำเป็นเฉพาะในตัวแก้ไข: การปิดที่อื่นช่วยลดภาระเซิร์ฟเวอร์ "
 "การปิดในตัวแก้ไขด้วยหมายความว่าจะไม่มีคำเตือนการล็อกโพสต์เมื่อสองคนแก้ไขโพสต์เดียวกัน"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid "Heartbeat frequency (seconds)"
 msgstr "ความถี่ของ Heartbeat (วินาที)"
 
-#: src/Admin/Settings.php:1601
+#: src/Admin/Settings.php:1618
 msgid ""
 "Leave empty for WordPress' own default. Ignored when Heartbeat is fully "
 "disabled above."
 msgstr "เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นของ WordPress ไม่มีผลเมื่อปิด Heartbeat ทั้งหมดด้านบน"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Remove the WordPress news, events and Quick Draft boxes from the dashboard"
 msgstr "ลบกล่องข่าว WordPress, กิจกรรม และ Quick Draft ออกจากแดชบอร์ด"
 
-#: src/Admin/Settings.php:1602
+#: src/Admin/Settings.php:1619
 msgid ""
 "Only affects the admin dashboard; the boxes load external content on every "
 "dashboard visit."
 msgstr "มีผลกับแดชบอร์ดผู้ดูแลเท่านั้น กล่องเหล่านี้โหลดเนื้อหาภายนอกทุกครั้งที่เข้าแดชบอร์ด"
 
-#: src/Admin/Settings.php:1605
+#: src/Admin/Settings.php:1622
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid "Disable cart fragments (the wc-ajax=get_refreshed_fragments request)"
 msgstr "ปิด cart fragments (คำขอ wc-ajax=get_refreshed_fragments)"
 
-#: src/Admin/Settings.php:1606
+#: src/Admin/Settings.php:1623
 msgid ""
 "Only needed if a mini-cart or cart counter must update live on every page "
 "without a reload."
 msgstr "จำเป็นเฉพาะเมื่อมินิตะกร้าหรือตัวนับตะกร้าต้องอัปเดตสดในทุกหน้าโดยไม่โหลดซ้ำ"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only load WooCommerce scripts/styles on shop, cart, checkout and account "
 "pages"
 msgstr "โหลดสคริปต์/สไตล์ของ WooCommerce เฉพาะหน้าร้านค้า ตะกร้า ชำระเงิน และบัญชี"
 
-#: src/Admin/Settings.php:1607
+#: src/Admin/Settings.php:1624
 msgid ""
 "Only needed if you use WooCommerce blocks or shortcodes (e.g. add-to-cart "
 "buttons) on other pages."
 msgstr ""
 "จำเป็นเฉพาะเมื่อคุณใช้บล็อกหรือช็อตโค้ดของ WooCommerce (เช่น ปุ่มเพิ่มลงตะกร้า) ในหน้าอื่น"
 
-#: src/Admin/Settings.php:1622
+#: src/Admin/Settings.php:1639
 msgid ""
 "Response headers that tell browsers how to treat your pages. Each one can be "
 "switched on individually. Use \"Check headers now\" below the Save button to "
@@ -3377,11 +3412,11 @@ msgstr ""
 "\"ตรวจสอบส่วนหัวตอนนี้\" ใต้ปุ่มบันทึกเพื่อดูว่าเว็บไซต์ของคุณส่งอะไรจริง — "
 "รวมถึงส่วนหัวที่ถูกส่งสองครั้งเพราะปลั๊กอินความปลอดภัยหรือเว็บเซิร์ฟเวอร์ส่งชุดเดียวกัน"
 
-#: src/Admin/Settings.php:1626 src/Support/RecommendedSetup.php:120
+#: src/Admin/Settings.php:1643 src/Support/RecommendedSetup.php:120
 msgid "Send X-Content-Type-Options: nosniff"
 msgstr "ส่ง X-Content-Type-Options: nosniff"
 
-#: src/Admin/Settings.php:1627
+#: src/Admin/Settings.php:1644
 msgid ""
 "Stops browsers from guessing a file's type against the declared Content-"
 "Type. Safe to enable on practically every site."
@@ -3389,16 +3424,16 @@ msgstr ""
 "ป้องกันไม่ให้เบราว์เซอร์เดาประเภทไฟล์ขัดกับ Content-Type ที่ประกาศไว้ "
 "เปิดได้อย่างปลอดภัยกับแทบทุกเว็บไซต์"
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1647
 msgid "Send the Referrer-Policy header"
 msgstr "ส่งส่วนหัว Referrer-Policy"
 
-#: src/Admin/Settings.php:1633 src/Admin/Settings.php:1656
-#: src/Admin/Settings.php:1682
+#: src/Admin/Settings.php:1650 src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1699
 msgid "Policy"
 msgstr "นโยบาย"
 
-#: src/Admin/Settings.php:1637
+#: src/Admin/Settings.php:1654
 msgid ""
 "How much of the page address is passed on when a visitor follows a link. "
 "\"strict-origin-when-cross-origin\" is the current browser default and a "
@@ -3409,19 +3444,19 @@ msgstr ""
 "เป็นค่าเริ่มต้นของเบราว์เซอร์ปัจจุบันและเป็นตัวเลือกที่สมเหตุสมผล "
 "พาร์ตเนอร์วิเคราะห์ข้อมูลหรือแอฟฟิลิเอตที่ต้องการที่อยู่เต็มในลิงก์ข้ามเว็บไซต์อาจต้องใช้ค่าที่หลวมกว่า"
 
-#: src/Admin/Settings.php:1640
+#: src/Admin/Settings.php:1657
 msgid "Send the X-Frame-Options header"
 msgstr "ส่งส่วนหัว X-Frame-Options"
 
-#: src/Admin/Settings.php:1645
+#: src/Admin/Settings.php:1662
 msgid "SAMEORIGIN (recommended)"
 msgstr "SAMEORIGIN (แนะนำ)"
 
-#: src/Admin/Settings.php:1646
+#: src/Admin/Settings.php:1663
 msgid "DENY"
 msgstr "DENY"
 
-#: src/Admin/Settings.php:1650
+#: src/Admin/Settings.php:1667
 msgid ""
 "Protects against clickjacking. SAMEORIGIN lets your own site frame itself; "
 "DENY blocks all framing, which also stops your own page builder's or "
@@ -3430,11 +3465,11 @@ msgstr ""
 "ป้องกัน clickjacking SAMEORIGIN ให้เว็บไซต์ของคุณเองฝังตัวเองได้ DENY บล็อกการฝังทั้งหมด "
 "ซึ่งทำให้ตัวอย่างของเพจบิลเดอร์หรือตัวปรับแต่งของคุณเองใช้งานที่หน้าบ้านไม่ได้ด้วย"
 
-#: src/Admin/Settings.php:1653
+#: src/Admin/Settings.php:1670
 msgid "Send the Permissions-Policy header"
 msgstr "ส่งส่วนหัว Permissions-Policy"
 
-#: src/Admin/Settings.php:1660
+#: src/Admin/Settings.php:1677
 msgid ""
 "Switches off browser features for your pages. The default turns off "
 "geolocation, camera and microphone — remove an entry if your site uses it "
@@ -3443,15 +3478,15 @@ msgstr ""
 "ปิดฟีเจอร์ของเบราว์เซอร์สำหรับหน้าของคุณ ค่าเริ่มต้นปิดตำแหน่งที่ตั้ง กล้อง และไมโครโฟน — "
 "ลบรายการออกหากเว็บไซต์ของคุณใช้ (เช่น ตัวค้นหาสาขาร้านต้องใช้ตำแหน่งที่ตั้ง)"
 
-#: src/Admin/Settings.php:1663
+#: src/Admin/Settings.php:1680
 msgid "Send the Strict-Transport-Security header (only sent over HTTPS)"
 msgstr "ส่งส่วนหัว Strict-Transport-Security (ส่งผ่าน HTTPS เท่านั้น)"
 
-#: src/Admin/Settings.php:1666
+#: src/Admin/Settings.php:1683
 msgid "max-age (seconds)"
 msgstr "max-age (วินาที)"
 
-#: src/Admin/Settings.php:1669
+#: src/Admin/Settings.php:1686
 msgid ""
 "How long browsers remember to use HTTPS only. 31536000 = one year "
 "(recommended once HTTPS works everywhere)."
@@ -3459,21 +3494,21 @@ msgstr ""
 "ระยะเวลาที่เบราว์เซอร์จดจำให้ใช้ HTTPS เท่านั้น 31536000 = หนึ่งปี (แนะนำเมื่อ HTTPS "
 "ใช้งานได้ทุกที่แล้ว)"
 
-#: src/Admin/Settings.php:1671
+#: src/Admin/Settings.php:1688
 msgid "Include subdomains (includeSubDomains)"
 msgstr "รวมโดเมนย่อย (includeSubDomains)"
 
-#: src/Admin/Settings.php:1672
+#: src/Admin/Settings.php:1689
 msgid ""
 "Applies HSTS to every subdomain. Only enable it if every subdomain serves "
 "HTTPS."
 msgstr "ใช้ HSTS กับทุกโดเมนย่อย เปิดเฉพาะเมื่อทุกโดเมนย่อยให้บริการ HTTPS"
 
-#: src/Admin/Settings.php:1673
+#: src/Admin/Settings.php:1690
 msgid "Allow preloading (preload)"
 msgstr "อนุญาตการ preload (preload)"
 
-#: src/Admin/Settings.php:1674
+#: src/Admin/Settings.php:1691
 msgid ""
 "Marks the domain for the browsers' built-in HSTS list; needs "
 "includeSubDomains and a max-age of at least one year, and is hard to undo — "
@@ -3485,7 +3520,7 @@ msgstr ""
 "เบราว์เซอร์แคช HSTS ตลอดระยะ max-age ดังนั้นตรวจสอบให้แน่ใจก่อนว่า HTTPS "
 "ใช้งานได้ทั้งเว็บไซต์"
 
-#: src/Admin/Settings.php:1677
+#: src/Admin/Settings.php:1694
 msgid ""
 "Send the Content-Security-Policy header (public pages only, never wp-admin "
 "or the login screen)"
@@ -3493,11 +3528,11 @@ msgstr ""
 "ส่งส่วนหัว Content-Security-Policy (เฉพาะหน้าสาธารณะ ไม่รวม wp-admin "
 "หรือหน้าเข้าสู่ระบบ)"
 
-#: src/Admin/Settings.php:1678
+#: src/Admin/Settings.php:1695
 msgid "Report-only mode (recommended while tuning)"
 msgstr "โหมดรายงานอย่างเดียว (แนะนำขณะปรับแต่ง)"
 
-#: src/Admin/Settings.php:1679
+#: src/Admin/Settings.php:1696
 msgid ""
 "In report-only mode the browser only logs violations in its developer "
 "console and blocks nothing. Switch it off once you have confirmed that "
@@ -3507,7 +3542,7 @@ msgstr ""
 "เบราว์เซอร์จะบันทึกการละเมิดลงในคอนโซลนักพัฒนาเท่านั้นและไม่บล็อกอะไร "
 "ปิดเมื่อยืนยันแล้วว่าไม่มีสิ่งใดในเว็บไซต์ถูกรายงาน"
 
-#: src/Admin/Settings.php:1685
+#: src/Admin/Settings.php:1702
 msgid ""
 "The default suits a typical WordPress site (inline scripts/styles allowed, "
 "https images and embeds). Add the hosts you really load from, e.g. "
@@ -3519,11 +3554,11 @@ msgstr ""
 "fonts.gstatic.com ใน font-src สำหรับ Google Fonts "
 "หรือผู้ให้บริการวิเคราะห์ข้อมูลและวิดีโอของคุณ"
 
-#: src/Admin/Settings.php:1689
+#: src/Admin/Settings.php:1706
 msgid "Static files (CSS, JavaScript, images, fonts)"
 msgstr "ไฟล์สแตติก (CSS, JavaScript, รูปภาพ, ฟอนต์)"
 
-#: src/Admin/Settings.php:1690
+#: src/Admin/Settings.php:1707
 msgid ""
 "The headers above are sent by PHP, but the web server answers CSS, "
 "JavaScript, WebP and other images, fonts and media files on its own, without "
@@ -3536,23 +3571,23 @@ msgstr ""
 "เปิดตัวเลือกนี้เพื่อส่งส่วนหัวด้านบน (ยกเว้น Content-Security-Policy ซึ่งควบคุมเฉพาะหน้า) "
 "พร้อมไฟล์เหล่านั้นด้วย"
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1709
 msgid "Also send the headers above with static files"
 msgstr "ส่งส่วนหัวด้านบนพร้อมไฟล์สแตติกด้วย"
 
-#: src/Admin/Settings.php:1693
+#: src/Admin/Settings.php:1710
 msgid "This needs web-server configuration. Save the checkbox first."
 msgstr "ต้องตั้งค่าเว็บเซิร์ฟเวอร์ โปรดบันทึกช่องทำเครื่องหมายก่อน"
 
-#: src/Admin/Settings.php:1704
+#: src/Admin/Settings.php:1721
 msgid "Check headers now"
 msgstr "ตรวจสอบส่วนหัวตอนนี้"
 
-#: src/Admin/Settings.php:1736
+#: src/Admin/Settings.php:1753
 msgid "Home page"
 msgstr "หน้าแรก"
 
-#: src/Admin/Settings.php:1760
+#: src/Admin/Settings.php:1777
 msgid ""
 "The check requests your home page and one stylesheet, one script and one "
 "image from the server itself; a CDN or caching layer in front of the site "
@@ -3564,57 +3599,57 @@ msgstr ""
 "CDN หรือชั้นแคชที่อยู่หน้าเว็บไซต์อาจเพิ่มหรือลบส่วนหัวที่คำขอนี้เห็นหรือไม่เห็น สำหรับหน้า "
 "คาดว่าจะมีการส่งเพียงหนึ่งในสองแถว CSP ไฟล์สแตติกจะไม่ได้รับ CSP จากปลั๊กอินนี้"
 
-#: src/Admin/Settings.php:1774
+#: src/Admin/Settings.php:1791
 msgid "Stylesheet (CSS)"
 msgstr "สไตล์ชีต (CSS)"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:1792
 msgid "Script (JavaScript)"
 msgstr "สคริปต์ (JavaScript)"
 
-#: src/Admin/Settings.php:1776
+#: src/Admin/Settings.php:1793
 msgid "Image (WebP, PNG, JPEG)"
 msgstr "รูปภาพ (WebP, PNG, JPEG)"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Header"
 msgstr "ส่วนหัว"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:1823
 msgid "Value sent"
 msgstr "ค่าที่ส่ง"
 
-#: src/Admin/Settings.php:1811
+#: src/Admin/Settings.php:1828
 msgid "sent, as configured"
 msgstr "ส่งตามที่กำหนด"
 
-#: src/Admin/Settings.php:1814
+#: src/Admin/Settings.php:1831
 msgid "sent more than once — another plugin or the server sends it too"
 msgstr "ส่งมากกว่าหนึ่งครั้ง — ปลั๊กอินอื่นหรือเซิร์ฟเวอร์ส่งด้วย"
 
-#: src/Admin/Settings.php:1817
+#: src/Admin/Settings.php:1834
 msgid ""
 "arrives with a different value than configured — a CDN, proxy or the web "
 "server replaces it"
 msgstr "มาถึงด้วยค่าที่ต่างจากที่กำหนด — CDN พร็อกซี หรือเว็บเซิร์ฟเวอร์แทนที่ค่า"
 
-#: src/Admin/Settings.php:1820
+#: src/Admin/Settings.php:1837
 msgid "configured, but not arriving — a cache or the server strips it"
 msgstr "กำหนดไว้แล้ว แต่ไม่มาถึง — แคชหรือเซิร์ฟเวอร์ตัดออก"
 
-#: src/Admin/Settings.php:1823
+#: src/Admin/Settings.php:1840
 msgid "sent, but not by this plugin (another plugin, the server or a CDN)"
 msgstr "ส่งแล้ว แต่ไม่ใช่โดยปลั๊กอินนี้ (ปลั๊กอินอื่น เซิร์ฟเวอร์ หรือ CDN)"
 
-#: src/Admin/Settings.php:1826
+#: src/Admin/Settings.php:1843
 msgid "not configured, not sent"
 msgstr "ไม่ได้กำหนด ไม่ได้ส่ง"
 
-#: src/Admin/Settings.php:1842
+#: src/Admin/Settings.php:1859
 msgid "Headers for static files"
 msgstr "ส่วนหัวสำหรับไฟล์สแตติก"
 
-#: src/Admin/Settings.php:1845
+#: src/Admin/Settings.php:1862
 msgid ""
 "Switched off. Tick \"Also send the headers above with static files\", save, "
 "and the rules for CSS, JavaScript, WebP and other files appear here."
@@ -3622,14 +3657,14 @@ msgstr ""
 "ปิดอยู่ ทำเครื่องหมาย \"ส่งส่วนหัวด้านบนพร้อมไฟล์สแตติกด้วย\" แล้วบันทึก กฎสำหรับ CSS, "
 "JavaScript, WebP และไฟล์อื่นจะปรากฏที่นี่"
 
-#: src/Admin/Settings.php:1853
+#: src/Admin/Settings.php:1870
 msgid ""
 "None of the headers above is switched on, so there is nothing to send with "
 "static files."
 msgstr "ไม่ได้เปิดส่วนหัวใดด้านบนเลย จึงไม่มีสิ่งที่จะส่งพร้อมไฟล์สแตติก"
 
 #. translators: %s: link to the Server tab of the settings.
-#: src/Admin/Settings.php:1862
+#: src/Admin/Settings.php:1879
 #, php-format
 msgid ""
 "On Apache and LiteSpeed these rules are written to .htaccess from the "
@@ -3640,11 +3675,11 @@ msgstr ""
 "“นำไปใช้กับ .htaccess” ใน%s พร้อมกับกฎการบีบอัดและการแคช ต้องใช้ mod_headers "
 "ซึ่งโฮสติ้งส่วนใหญ่มีให้"
 
-#: src/Admin/Settings.php:1863
+#: src/Admin/Settings.php:1880
 msgid "Server tab"
 msgstr "แท็บเซิร์ฟเวอร์"
 
-#: src/Admin/Settings.php:1869
+#: src/Admin/Settings.php:1886
 msgid ""
 "This server does not look like Apache or LiteSpeed, so .htaccess has no "
 "effect. For nginx, add this block to the server configuration and reload "
@@ -3657,48 +3692,48 @@ msgstr ""
 "จะทิ้งส่วนหัวของบล็อกที่ครอบอยู่ภายใน location ที่มี add_header ของตัวเอง "
 "ดังนั้นให้ใส่ส่วนหัวอื่นซ้ำที่นี่ (เช่น Cache-Control)"
 
-#: src/Admin/Settings.php:1879
+#: src/Admin/Settings.php:1896
 msgid "Redirects & URL normalization"
 msgstr "การเปลี่ยนเส้นทางและการทำ URL ให้เป็นมาตรฐาน"
 
-#: src/Admin/Settings.php:1881
+#: src/Admin/Settings.php:1898
 msgid "Redirect HTTP to HTTPS"
 msgstr "เปลี่ยนเส้นทาง HTTP ไปยัง HTTPS"
 
-#: src/Admin/Settings.php:1884
+#: src/Admin/Settings.php:1901
 msgid "WWW ↔ non-WWW"
 msgstr "WWW ↔ ไม่มี WWW"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:1904
 msgid "Redirect to www."
 msgstr "เปลี่ยนเส้นทางไปยัง www."
 
-#: src/Admin/Settings.php:1888
+#: src/Admin/Settings.php:1905
 msgid "Redirect to the bare domain (non-www)"
 msgstr "เปลี่ยนเส้นทางไปยังโดเมนเปล่า (ไม่มี www)"
 
-#: src/Admin/Settings.php:1894
+#: src/Admin/Settings.php:1911
 msgid "Trailing slash"
 msgstr "สแลชท้าย"
 
-#: src/Admin/Settings.php:1897
+#: src/Admin/Settings.php:1914
 msgid "Force a trailing slash"
 msgstr "บังคับให้มีสแลชท้าย"
 
-#: src/Admin/Settings.php:1898
+#: src/Admin/Settings.php:1915
 msgid "Remove the trailing slash"
 msgstr "ลบสแลชท้าย"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:1919
 msgid "Collapse duplicate slashes in the URL path"
 msgstr "รวมสแลชซ้ำในพาธของ URL"
 
-#: src/Admin/Settings.php:1904
+#: src/Admin/Settings.php:1921
 msgid "Response headers"
 msgstr "ส่วนหัวการตอบกลับ"
 
 #. translators: %s: link to the Security Headers page.
-#: src/Admin/Settings.php:1909
+#: src/Admin/Settings.php:1926
 #, php-format
 msgid ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
@@ -3708,58 +3743,58 @@ msgstr ""
 "X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-"
 "Policy, HSTS และ Content-Security-Policy ตั้งค่าได้ในหน้าของตัวเอง: %s"
 
-#: src/Admin/Settings.php:1913
+#: src/Admin/Settings.php:1930
 msgid "Send Access-Control-Allow-Origin (CORS)"
 msgstr "ส่ง Access-Control-Allow-Origin (CORS)"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "Allowed origin"
 msgstr "ต้นทางที่อนุญาต"
 
-#: src/Admin/Settings.php:1914
+#: src/Admin/Settings.php:1931
 msgid "e.g. https://example.com — left blank, no CORS header is sent at all"
 msgstr "เช่น https://example.com — หากเว้นว่างไว้ จะไม่ส่งส่วนหัว CORS เลย"
 
-#: src/Admin/Settings.php:1915
+#: src/Admin/Settings.php:1932
 msgid "Allow uploading WebP, AVIF, WOFF/WOFF2 and JSON files"
 msgstr "อนุญาตให้อัปโหลดไฟล์ WebP, AVIF, WOFF/WOFF2 และ JSON"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid "Gzip, Brotli, browser caching, hotlink protection & directory browsing"
 msgstr "Gzip, Brotli, การแคชของเบราว์เซอร์, การป้องกัน hotlink และการเรียกดูไดเรกทอรี"
 
-#: src/Admin/Settings.php:1917
+#: src/Admin/Settings.php:1934
 msgid ""
 "these need actual web-server configuration, not just a PHP hook — see below "
 "the Save button for how they're applied."
 msgstr ""
 "สิ่งเหล่านี้ต้องตั้งค่าเว็บเซิร์ฟเวอร์จริง ไม่ใช่แค่ hook ของ PHP — ดูใต้ปุ่มบันทึกว่านำไปใช้อย่างไร"
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:1936
 msgid "Gzip compression"
 msgstr "การบีบอัด Gzip"
 
-#: src/Admin/Settings.php:1920
+#: src/Admin/Settings.php:1937
 msgid "Brotli compression (only takes effect if the server supports it)"
 msgstr "การบีบอัด Brotli (มีผลเฉพาะเมื่อเซิร์ฟเวอร์รองรับ)"
 
-#: src/Admin/Settings.php:1921
+#: src/Admin/Settings.php:1938
 msgid "Browser caching (Expires / Cache-Control) for static assets"
 msgstr "การแคชของเบราว์เซอร์ (Expires / Cache-Control) สำหรับแอสเซ็ตสแตติก"
 
-#: src/Admin/Settings.php:1922
+#: src/Admin/Settings.php:1939
 msgid "Hotlink protection for images"
 msgstr "การป้องกัน hotlink สำหรับรูปภาพ"
 
-#: src/Admin/Settings.php:1923
+#: src/Admin/Settings.php:1940
 msgid "Disable directory browsing (Options -Indexes)"
 msgstr "ปิดการเรียกดูไดเรกทอรี (Options -Indexes)"
 
-#: src/Admin/Settings.php:1936 src/Admin/Settings.php:1967
+#: src/Admin/Settings.php:1953 src/Admin/Settings.php:1984
 msgid "Apply to .htaccess"
 msgstr "นำไปใช้กับ .htaccess"
 
-#: src/Admin/Settings.php:1939
+#: src/Admin/Settings.php:1956
 msgid ""
 "This server doesn't look like Apache or LiteSpeed, so .htaccess has no "
 "effect here (this is normal on Nginx). Paste the rules below into your "
@@ -3769,7 +3804,7 @@ msgstr ""
 "เซิร์ฟเวอร์นี้ดูไม่เหมือน Apache หรือ LiteSpeed จึงไม่มีผลกับ .htaccess ที่นี่ (ปกติบน Nginx) "
 "ให้วางกฎด้านล่างลงในการตั้งค่าของเซิร์ฟเวอร์เองแล้วโหลดใหม่แทน — ปลั๊กอินนี้ทำส่วนนั้นให้ไม่ได้"
 
-#: src/Admin/Settings.php:1941
+#: src/Admin/Settings.php:1958
 msgid ""
 "Writes the rules below into a marked block in this site's .htaccess (only "
 "that block is ever touched), using the checkboxes above — save them first, "
@@ -3778,11 +3813,11 @@ msgstr ""
 "เขียนกฎด้านล่างลงในบล็อกที่มีเครื่องหมายกำกับใน .htaccess ของเว็บไซต์นี้ "
 "(แตะต้องเฉพาะบล็อกนั้น) ตามช่องทำเครื่องหมายด้านบน — บันทึกก่อน แล้วจึงนำไปใช้"
 
-#: src/Admin/Settings.php:1946
+#: src/Admin/Settings.php:1963
 msgid ".htaccess updated."
 msgstr "อัปเดต .htaccess แล้ว"
 
-#: src/Admin/Settings.php:1960
+#: src/Admin/Settings.php:1977
 msgid ""
 "(No .htaccess-backed toggle is currently enabled — save the checkboxes above "
 "first.)"

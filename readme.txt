@@ -5,35 +5,69 @@ Tags: seo, wpml, polylang, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.17.0
+Stable tag: 1.18.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A slim SEO plugin with full WPML and Polylang support: meta tags, JSON-LD schema, XML sitemaps and crawl control.
+Slim SEO plugin: meta tags, JSON-LD schema, XML sitemaps, redirects and technical SEO, with full WPML and Polylang support.
 
 == Description ==
 
-Cyrus SEO Toolkit covers the essentials of on-page and technical SEO without a scoring UI, nag screens or external tracking. It works out of the box with sensible defaults, and stays out of the way for any public post type or taxonomy your site adds — nothing here is hardcoded to "post" or "page".
+Cyrus SEO Toolkit covers on-page and technical SEO without a scoring UI, nag screens or external tracking. It works out of the box with sensible defaults and covers any public post type or taxonomy your site adds — nothing here is hardcoded to "post" or "page".
 
-**What it adds beyond meta tags and sitemaps:** 42 structured-data content blocks, a link audit that finds orphan pages, broken links and redirect chains, a bulk editor that shows the title and description each page really outputs, automatic redirects when an address changes, critical CSS generated per theme template, and a Coexistence Mode that runs next to Yoast SEO or Rank Math without duplicate tags.
+**Highlights:** 42 structured-data content blocks, redirects with a 404 monitor and link updates, a link audit that finds orphan pages and broken links, a bulk editor that shows the title and description each page really outputs, critical CSS generated per theme template, and a Coexistence Mode that runs next to Yoast SEO or Rank Math without duplicate tags.
 
 Built and maintained by [Cyrus Badde](https://seooptimierung.de/seotoolkit/). If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/cyrusbadde) — entirely optional, the plugin stays fully free either way.
 
-**Meta & social:** title/description templates with Yoast/Rank Math/AIOSEO token syntax, robots meta, canonicals, Open Graph, Twitter Cards, live previews.
+**Meta & social**
 
-**Structured data:** one deduplicated JSON-LD graph (WebSite, Organization/Person/LocalBusiness with a type dropdown, WebPage, Article, BreadcrumbList, FAQPage, Product), plus 42 content blocks (FAQ, How-to, Recipe, Event, Job posting, Product, Review, Local business, Holiday rental, Quiz, Q&A page, Paywall and more) to place structured data inside any page.
+* Title and description templates with Yoast/Rank Math/AIOSEO token syntax
+* Robots meta and canonicals, with noindex per content type and taxonomy
+* Open Graph and Twitter Cards with live previews
+* A warning while the home page has no title or description of its own
 
-**Links & images:** breadcrumbs (block, shortcode, template function), internal link suggestions in the editor, automatic 301 redirects and link updates when a page's address changes, and an Image SEO screen that finds images without alt text.
+**Structured data**
 
-**Sitemaps:** an index plus one readable, renamable sitemap per content type and taxonomy (`sitemap_page.xml`, `sitemap_posts.xml`, `sitemap_products.xml` …), dedicated image, video and news sitemaps, each switchable.
+* One deduplicated JSON-LD graph: WebSite, Organization, Person or LocalBusiness, WebPage, Article, BreadcrumbList, FAQPage, Product
+* Profile addresses, founder and public contact details for your organization or business
+* 42 content blocks, among them FAQ, How-to, Recipe, Event, Job posting, Product, Review, Local business, Holiday rental, Quiz, Q&A page and Paywall
 
-**Crawl control:** robots.txt, llms.txt / llms-full.txt, redirects with a 404 monitor, IndexNow, Google Indexing API (for job and live-stream pages), staging protection.
+**Redirects and links**
 
-**Performance & security:** a WordPress Cleanup page for unused core features, critical CSS generated per theme template in your own browser (no outside service), optional combining, minifying and deferring of your own files, a resource-hint scanner, and a Security Headers page (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Content-Type-Options) with a live check.
+* 301, 302, 307, 410 and 451 redirects, with regular expressions and CSV import and export
+* 404 monitor
+* Automatic 301 redirects and link updates when a page's address changes
+* Links in pages and menus that still point at a redirected address can be pointed at the final one
+* Link audit for orphan pages, broken links and redirect chains, on demand or on a schedule
+* Internal link suggestions in the editor, breadcrumbs as block, shortcode or template function
 
-**Multilingual:** hreflang for WPML and Polylang, x-default control, optional companion plugin for separate installations.
+**Sitemaps and crawling**
 
-**Import & admin:** a one-click recommended setup for the settings that are safe on practically every site (with undo), non-destructive import from Yoast SEO, Rank Math and All in One SEO, bulk editor for titles, descriptions and slugs with optional AI suggestions through the AI client built into WordPress, link audit, duplicate checker, role manager, public filters for developers.
+* A sitemap index plus one readable, renamable sitemap per content type and taxonomy, with image, video and news sitemaps
+* robots.txt rules, blocking of known AI training crawlers, llms.txt, llms-full.txt and humans.txt
+* IndexNow and the Google Indexing API (for job and live-stream pages)
+* Verification codes for Google, Bing, Pinterest, Yandex, Ahrefs and others
+* Staging protection
+
+**Performance, server and security**
+
+* WordPress Cleanup: switch off unused core features, generator tags and load on the database and admin
+* Critical CSS generated per theme template in your own browser, without an outside service
+* Optional combining, minifying and deferring of your own files, and a resource-hint scanner
+* HTTPS, www and trailing-slash rules, plus compression, browser caching and hotlink protection through .htaccess
+* Security headers (HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Content-Type-Options) with a live check
+
+**Multilingual:** hreflang for WPML and Polylang, in the page and in the XML sitemaps, with x-default control.
+
+**Editing, import and admin**
+
+* One-click recommended setup for settings that are safe on practically every site, with undo
+* Non-destructive import from Yoast SEO, Rank Math and All in One SEO
+* Bulk editor for titles, descriptions and slugs, with optional AI suggestions through the AI client built into WordPress
+* Image SEO screen for images without alt text
+* Duplicate title and description checker, list of content that has not been updated for a long time
+* Role manager and public filters for developers
+* Optional access for AI assistants through the WordPress Abilities API, off by default
 
 == Installation ==
 
@@ -59,13 +93,13 @@ Under Cyrus SEO Toolkit > Critical CSS, one click loads sample pages of your sit
 
 No. Existing redirect *rules* from another plugin aren't migrated automatically — the import wizard tells you when it found some so you can recreate them by hand. Cyrus SEO Toolkit does have its own Redirects screen (exact-path source → target URL, 301/302/307/410/451) and a 404 monitor for creating new ones going forward.
 
+= Can an AI assistant work with Cyrus SEO Toolkit? =
+
+Yes, if you allow it. Under Settings > Crawl two switches, both off by default, let an AI assistant connected to WordPress (for example through the MCP Adapter plugin) read titles, descriptions, redirects, 404 pages, the link audit and images without alt text, and, with the second switch, change titles, descriptions, noindex, redirects and alt text. Each action checks the permissions of the signed-in user. Settings, .htaccess, headers, roles and the import cannot be reached this way. It needs WordPress 6.9 or later.
+
 = Does this work without WPML or Polylang? =
 
 Yes. Every WPML/Polylang-specific feature (hreflang, per-language templates) is a no-op when neither is active — nothing here is a hard dependency.
-
-= Do I need slim-hreflang if I'm already using WPML or Polylang? =
-
-No. slim-hreflang exists for cross-*domain* hreflang (separate WordPress installs, e.g. one per market) — a scenario WPML and Polylang don't cover since they translate within a single install. If you're using WPML or Polylang, Cyrus SEO Toolkit's built-in hreflang support already covers your site; there's nothing more to install.
 
 == External services ==
 
@@ -76,6 +110,8 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 **IndexNow** (Bing, Yandex, Seznam, Naver) — pings the shared IndexNow endpoint (api.indexnow.org) on publish/update/delete if enabled under Cyrus SEO Toolkit > Instant Indexing, or when you manually submit URLs there. Sends the affected page URL(s) and your site's IndexNow key (auto-generated, or one you choose). [IndexNow protocol & privacy](https://www.indexnow.org/privacy).
 
 **WordPress AI** — the AI actions (title/description suggestions and translations in the Bulk Editor, alt-text suggestions on the Image SEO screen) use only the AI client built into WordPress 7.0 and later, with the provider you connected in WordPress itself (Settings → Connectors). Cyrus SEO Toolkit stores no API key and makes no request to an AI service of its own. A request is made only when you click an AI action; it contains the page URL, your focus keyword and up to roughly 1200 characters of the page's rendered content (for a suggestion), the text to translate, or — for alt text — the image with its title, caption and the title of the page it is used on. Which service receives it is whatever you connected in WordPress, and its terms and privacy policy apply.
+
+**AI assistants (Abilities API)** — off by default, switched on under Cyrus SEO Toolkit > Settings > Crawl. The plugin itself contacts no outside service. When you connect an assistant to WordPress (for example with the MCP Adapter plugin), what it reads or asks for is sent to the AI service you chose there, and that service's terms and privacy policy apply.
 
 **Resource Hint Scanner** — contacted only when you click "Scan site for suggestions" under Settings > Performance. Fetches your *own* site's pages (the home page and the newest post of a few content types) and your *own* stylesheets — never a third-party URL — to detect which external origins they load scripts, styles, fonts, images and media from. The result is a list of suggested lines you may choose to add to your own settings — nothing is applied automatically and nothing is sent anywhere else.
 
@@ -92,6 +128,9 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 9. Security headers, each one switched on individually.
 
 == Changelog ==
+
+= 1.18.0 =
+* New: AI assistants can read SEO data of the site and, with a second switch, change titles, descriptions, noindex, redirects and alt text (Settings > Crawl, WordPress 6.9+). Both switches are off by default. It uses the WordPress Abilities API, so it works with the MCP Adapter plugin.
 
 = 1.17.0 =
 * New: noindex per content type and taxonomy (Content Types tab).
@@ -127,7 +166,7 @@ Cyrus SEO Toolkit integrates with several third-party services. Every one is opt
 * Changed: "Diagnostics" appears in the menu only while something is logged.
 
 = 1.15.0 =
-* New: **Routes that stay open** (Cyrus SEO Toolkit > WordPress Cleanup). While "Restrict the REST API to logged-in users" is on, the routes listed here still answer anonymous requests. One route per line; everything below a listed route is covered, matched on whole path segments. Needed for server-to-server callbacks that sign in with a secret of their own rather than a WordPress session — connecting Stripe through WopCart (wopcart/v1/connect) and hreflang sync between sites (slim-hreflang/v1/manifest) both failed silently before, with nothing on the screen to let them through.
+* New: **Routes that stay open** (Cyrus SEO Toolkit > WordPress Cleanup). While "Restrict the REST API to logged-in users" is on, the routes listed here still answer anonymous requests. One route per line; everything below a listed route is covered, matched on whole path segments. Needed for server-to-server callbacks that sign in with a secret of their own rather than a WordPress session — connecting Stripe through WopCart (wopcart/v1/connect), for example, failed silently before, with nothing on the screen to let it through.
 * Changed: the help text under "Restrict the REST API to logged-in users" no longer tells you to exempt a route yourself without offering any way to do it.
 
 = 1.14.3 =
