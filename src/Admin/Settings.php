@@ -82,6 +82,8 @@ final class Settings {
 			'staging_noindex',
 			'auto_redirect_slug_change',
 			'auto_update_internal_links',
+			'abilities_enabled',
+			'abilities_write',
 		),
 		'performance' => array(
 			'css_combine',
@@ -1278,6 +1280,7 @@ final class Settings {
 		$this->checkbox_field( 'auto_update_internal_links', __( '...and change links to the old address in your content and menus to the new one', 'cyrus-seo-toolkit' ), true );
 		$this->checkbox_field( 'disable_author_archives', __( 'Disable author archives', 'cyrus-seo-toolkit' ), false );
 		$this->checkbox_field( 'disable_date_archives', __( 'Disable date archives', 'cyrus-seo-toolkit' ), false );
+		$this->render_abilities_fields();
 		$this->select_field(
 			'attachment_handling',
 			__( 'Attachment pages', 'cyrus-seo-toolkit' ),
@@ -1302,6 +1305,20 @@ final class Settings {
 			'default'
 		);
 		echo '<tr><td colspan="2"><p class="description">' . esc_html__( 'Only takes effect when WPML, Polylang, or a compatible plugin (e.g. slim-hreflang) actually provides alternate-language URLs — with none active, no hreflang or x-default tags are output at all.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+	}
+
+	/**
+	 * Renders the two switches for AI assistants: reading, and changing.
+	 */
+	private function render_abilities_fields(): void {
+		if ( ! function_exists( 'wp_register_ability' ) ) {
+			echo '<tr><th scope="row">' . esc_html__( 'AI assistants', 'cyrus-seo-toolkit' ) . '</th><td><p class="description">' . esc_html__( 'Needs WordPress 6.9 or later.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+			return;
+		}
+
+		echo '<tr><th scope="row">' . esc_html__( 'AI assistants', 'cyrus-seo-toolkit' ) . '</th><td><p class="description">' . esc_html__( 'Lets AI assistants that you connect to WordPress read SEO data of this site, for example through the MCP Adapter plugin. Off by default. Each action checks the permissions of the signed-in user. What an assistant reads is sent to the AI service you connected there.', 'cyrus-seo-toolkit' ) . '</p></td></tr>';
+		$this->checkbox_field( 'abilities_enabled', __( 'Let AI assistants read SEO data (titles, descriptions, redirects, 404 pages, link audit, images without alt text)', 'cyrus-seo-toolkit' ), false );
+		$this->checkbox_field( 'abilities_write', __( '...and let them change titles, descriptions and noindex, add redirects and set alt text', 'cyrus-seo-toolkit' ), false );
 	}
 
 	/**

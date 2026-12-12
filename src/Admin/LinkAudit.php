@@ -416,6 +416,26 @@ final class LinkAudit {
 	}
 
 	/**
+	 * The stored result of the last audit: when it ran, which pages nothing
+	 * links to and what the link check found. Reads only; it starts nothing.
+	 *
+	 * @return array{scanned_at:int,orphans:int[],findings:array<string,array<string,mixed>>}
+	 */
+	public static function report(): array {
+		$scan   = get_option( self::SCAN_OPTION, array() );
+		$scan   = is_array( $scan ) ? $scan : array();
+		$broken = get_option( self::RESULTS_OPTION, array() );
+		$broken = is_array( $broken ) ? $broken : array();
+		$done   = isset( $scan['scanned_at'] );
+
+		return array(
+			'scanned_at' => $done ? (int) $scan['scanned_at'] : 0,
+			'orphans'    => $done ? ( new self() )->orphan_post_ids( $scan ) : array(),
+			'findings'   => $broken,
+		);
+	}
+
+	/**
 	 * Renders the orphan-pages table.
 	 *
 	 * @param array{linked_post_ids: array<int,bool>, scanned_at?: int} $scan Completed scan data.
@@ -488,7 +508,7 @@ final class LinkAudit {
 	 * @param array{linked_post_ids: array<int,bool>} $scan Completed scan data.
 	 * @return int[]
 	 */
-	private function orphan_post_ids( array $scan ): array {
+	public function orphan_post_ids( array $scan ): array {
 		$linked = array_map( 'intval', array_keys( (array) ( $scan['linked_post_ids'] ?? array() ) ) );
 
 		$front_page_id = 'page' === get_option( 'show_on_front' ) ? (int) get_option( 'page_on_front' ) : 0;

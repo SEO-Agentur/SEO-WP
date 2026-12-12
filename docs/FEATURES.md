@@ -79,6 +79,14 @@ Moved out of `readme.txt` (WordPress.org truncates the Description tab at 2500 c
 * A Diagnostics page recording anything that went wrong during detection or import (a database error, an unexpected data shape), with a site-wide admin notice when something needs attention
 * A Role Manager controlling which WordPress roles can access which parts of the plugin (settings, metabox editing, bulk editor, import, diagnostics, redirects, 404 monitor, duplicate checker, link audit, content freshness), via virtual capabilities rather than rewriting your roles — safe to enable/disable at any time, and a no-op until you actively configure it
 
+**AI assistants (Abilities API, WordPress 6.9+)**
+
+* Off by default. Two switches under Settings > Crawl: one lets AI assistants read, the second also lets them change data. Without the first, nothing is registered.
+* Twelve abilities in the category `cyrus-seo-toolkit`, reachable through the core REST route `/wp-json/wp-abilities/v1/` and, with the separate MCP Adapter plugin, as MCP tools. The plugin does not depend on the adapter and has no server of its own.
+* Read: `get-site-overview`, `get-page-seo` (stored and output title and description), `find-pages-missing-meta`, `find-duplicate-meta` (last scan), `list-404s`, `list-redirects`, `get-link-audit` (last audit), `list-images-without-alt`, `list-stale-content`.
+* Change (second switch): `update-page-seo` (title, description, focus keyword, noindex), `create-redirect` (checks the target, loops, duplicates and regular expressions), `set-image-alt`. Nothing here touches settings, `.htaccess`, headers, roles or the import.
+* Each ability checks the capability of the matching admin screen (Role Manager areas) and, for single pages and images, `edit_post`. Descriptions and labels are plain English because they are written for machines.
+
 **Developers**
 
 * `seooptimierung/title`, `seooptimierung/meta_description` and `seooptimierung/canonical` filter the final title/description/canonical, after Cyrus SEO Toolkit's own override and template resolution

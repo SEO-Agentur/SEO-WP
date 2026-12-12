@@ -279,6 +279,34 @@ final class DuplicateChecker {
 	}
 
 	/**
+	 * The groups of the last finished scan that share a value: title and
+	 * description text with the IDs of the posts that use it. Reads only.
+	 *
+	 * @return array{scanned_at:int,titles:array<int,array{value:string,post_ids:int[]}>,descriptions:array<int,array{value:string,post_ids:int[]}>}
+	 */
+	public static function stored_report(): array {
+		$scan   = self::scan_data();
+		$groups = static function ( array $map ): array {
+			$out = array();
+			foreach ( $map as $value => $ids ) {
+				if ( is_array( $ids ) && count( $ids ) > 1 ) {
+					$out[] = array(
+						'value'    => (string) $value,
+						'post_ids' => array_values( array_map( 'intval', $ids ) ),
+					);
+				}
+			}
+			return $out;
+		};
+
+		return array(
+			'scanned_at'   => (int) ( $scan['scanned_at'] ?? 0 ),
+			'titles'       => $groups( (array) $scan['titles'] ),
+			'descriptions' => $groups( (array) $scan['descriptions'] ),
+		);
+	}
+
+	/**
 	 * Reads the stored scan data, defaulting missing pieces to empty.
 	 *
 	 * @return array{titles: array<string,int[]>, descriptions: array<string,int[]>, scanned_at?: int}

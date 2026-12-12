@@ -48,6 +48,7 @@ use Seooptimierung\Toolkit\Performance\Optimizations;
 use Seooptimierung\Toolkit\Performance\ServerHeaders;
 use Seooptimierung\Toolkit\Sitemaps\Router;
 use Seooptimierung\Toolkit\Wpml\StringTranslation;
+use Seooptimierung\Toolkit\Support\Abilities;
 use Seooptimierung\Toolkit\Support\PostTypes;
 use Seooptimierung\Toolkit\Support\Secrets;
 
@@ -127,6 +128,7 @@ final class Plugin {
 		( new Optimizations() )->register();
 		( new AssetOptimizer() )->register();
 		( new StagingProtection() )->register();
+		( new Abilities() )->register();
 
 		if ( is_admin() ) {
 			( new Metabox() )->register();

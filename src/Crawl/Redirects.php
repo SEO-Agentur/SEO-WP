@@ -43,7 +43,7 @@ final class Redirects {
 	 * Maximum accepted length for a regex rule's source pattern. Generous
 	 * for any real redirect rule; bounds the worst-case PCRE search space.
 	 */
-	private const MAX_PATTERN_LENGTH = 500;
+	public const MAX_PATTERN_LENGTH = 500;
 
 	/**
 	 * How many times a regex rule may hit PCRE's own backtrack/recursion
